@@ -1235,7 +1235,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "うちの天祥が、俺を『パパ』なんて呼ぶか！！[nl]ウチの教育はキビシイんだぞ！！　てめぇ、[nl]許さねぇぞ、息子の姿を切らせやがって！",
-  "en": "You think my Tensho would ever call me \"Papa\"!? I[nl]run a strict house!! I ain't forgivin' you, you punk![01][04]You made me swing my sword at the spittin' image of[nl]my own boy!"
+  "en": "You think my Tensho would ever call me 'Papa'!? I run[nl]a strict house!! I ain't forgivin' you, you punk![01][04]You made me swing my sword at the spittin' image of[nl]my own boy!"
  },
  {
   "id": "AV04_00.06.0390",
@@ -1415,7 +1415,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "おまえたちの母親……賈氏は死んだ。仙女妲己に[nl]操られた紂王陛下に、妻となることを求められ、[nl]俺への愛を守るため自ら命を絶ったんだ……",
-  "en": "Your mother... Kashi is dead. King Chu, controlled by[nl]the sennin Dakki, demanded that she become his wife.[nl]She took her own life to stay true to me..."
+  "en": "Your mother... Kashi is dead. His Majesty, under the[nl]sennin Dakki's spell, demanded she become his wife.[nl]She took her own life to stay true to me..."
  },
  {
   "id": "AV04_00.07.016b",
@@ -1428,7 +1428,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "すべては、自分の野望の邪魔になった俺を殷から[nl]追い出すための、妲己の策略だった。だが、俺は[nl]紂王陛下を許すことはできなかった……[01][04]たとえ妲己の策略があって、陛下が操られている[nl]とわかっていても……だから、陛下に一騎討ちを[nl]挑んだ……そして、俺は裏切り者となった……",
-  "en": "It was all Dakki's scheme. I was in the way of her[nl]ambitions, so she wanted me gone from Yin. But I[nl]couldn't forgive King Chu...[01][04]Even knowin' it was Dakki's scheme, and that His[nl]Majesty was bein' controlled... So I challenged him to[nl]single combat... and that made me a traitor..."
+  "en": "It was all Dakki's scheme. I was in the way of her[nl]ambitions, so she wanted me gone from Yin. But I[nl]couldn't forgive His Majesty...[01][04]Even knowin' it was Dakki's scheme, and that His[nl]Majesty was bein' controlled... So I challenged him to[nl]single combat... and that made me a traitor..."
  },
  {
   "id": "AV04_00.07.02a0",
@@ -1506,7 +1506,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "ああ、強く、大きな人だ……[nl]天祥、顔を上げろ。涙を拭け。その悲しみと怒り[nl]を打倒妲己のエネルギーにするんだ。[01][04]いつかあの世で母さんと会った時に、妲己を倒し[nl]たことを報告できるように、おまえもがんばるん[nl]だ、いいな！！",
-  "en": "Yeah. He's strong, and he's got a big heart... Tensho,[nl]chin up. Wipe those tears. Take that sadness and that[nl]anger and turn it into the strength to beat Dakki.[01][04]Someday you'll see your mom again in the next world.[nl]Give it all you've got, so you can tell her we beat[nl]Dakki. You hear me!?"
+  "en": "Yeah. He's strong, and he's a big man... Tensho, chin[nl]up. Wipe those tears. Take that sadness and that[nl]anger and turn it into the strength to beat Dakki.[01][04]Someday you'll see your mom again in the next world.[nl]Give it all you've got, so you can tell her we beat[nl]Dakki. You hear me!?"
  },
  {
   "id": "AV04_00.07.0726",
@@ -2620,7 +2620,7 @@
   "box": "say",
   "speaker": "紂王",
   "jp": "東伯候の叛乱鎮圧、ご苦労であった。[nl]せっかくの時だが、悪い知らせがある……[nl]武成王・黄飛虎が、殷を捨てた……",
-  "en": "You have done well to put down the Lord of the East's[nl]rebellion. I hate to spoil the moment, but there is bad[nl]news... The Buseio, Hiko Ko, has forsaken Yin..."
+  "en": "You have done well to put down the Lord of the East's[nl]rebellion. I wish I had better news for you on your[nl]return... The Buseio, Hiko Ko, has forsaken Yin..."
  },
  {
   "id": "AV04_00.0b.0105",

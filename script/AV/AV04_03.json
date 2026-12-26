@@ -573,7 +573,7 @@
   "box": "say",
   "speaker": "崇黒虎",
   "jp": "おおっと、両者早くもヒートアップ。[nl]では、ルール説明を行います。[01][04]２人には、伯邑考さまからオーダーされた料理を[nl]作っていただきます。[01][04]勝敗は、大会委員長の伯邑考さま、スポンサーの[nl]大富豪さん、通りすがりの道士・韋護さんの御三[nl]方に試食していただき、判定を仰ぎます！！[01][04]それでは、伯邑考さまの方から、オーダーを[nl]していただきましょう。伯邑考さま、どうぞ！！",
-  "en": "Ohhh, and both men are heating up already!! Now,[nl]allow me to explain the rules.[01][04]Our two contestants will prepare a dish ordered by[nl]Hakuyuko-sama.[01][04]Three judges will taste the dishes and decide the[nl]winner! Our contest chair, Hakuyuko-sama, our[nl]sponsor, the Tycoon...[01][04]And Igo-san, a doshi who just happened to be[nl]passing by!![01][04]And now, let us hear the order from Hakuyuko-sama[nl]himself. Hakuyuko-sama, take it away!!"
+  "en": "Ohhh, and both men are heating up already!! Now,[nl]allow me to explain the rules.[01][04]Our two contestants will prepare a dish ordered by[nl]Hakuyuko-sama.[01][04]Three judges will taste the dishes and decide the[nl]winner! Our contest chair, Hakuyuko-sama, our[nl]sponsor, Tycoon-san...[01][04]And Igo-san, a doshi who just happened to be[nl]passing by!![01][04]And now, let us hear the order from Hakuyuko-sama[nl]himself. Hakuyuko-sama, take it away!!"
  },
  {
   "id": "AV04_03.03.0691",
@@ -664,7 +664,7 @@
   "box": "say",
   "speaker": "黄天化",
   "jp": "なるほど……相性のいい材料を組み合せて、[nl]それぞれのウマ味を引き出そうってわけか？[nl]さすがさ、おやじ。",
-  "en": "I get it... So ya put together stuff that goes well and[nl]bring out the flavor in each of 'em? Way to go, Pops."
+  "en": "I get it... So ya pick ingredients that go well together[nl]and bring out each other's flavor? Way to go, Pops."
  },
  {
   "id": "AV04_03.03.0a76",
@@ -3245,7 +3245,7 @@
   "box": "say",
   "speaker": "南宮剋",
   "jp": "やい、テメーら！！　さっきから聞いてりゃ、[nl]西岐のメシをバカにしやがって！！　そんなに[nl]マズけりゃ食うんじゃねえ、黄ファミリー！",
-  "en": "Hey, you lot!! I've been listenin' to you trash Seiki's[nl]food!! If it's that bad, then don't eat it, Ko family!"
+  "en": "Hey, you lot!! I've been listenin' to you trash Seiki's[nl]food!! If it's that bad, then don't eat it, Ko Family!"
  },
  {
   "id": "AV04_03.0c.077e",
@@ -3682,7 +3682,7 @@
   "box": "say",
   "speaker": "伯邑考",
   "jp": "発表します！！[nl]勝者は……武成王・黄飛虎どのです！！",
-  "en": "And now, the result!! The winner is... Buseio, Hiko[nl]Ko-dono!!"
+  "en": "And now, the result!! The winner is... Buseio Hiko[nl]Ko-dono!!"
  },
  {
   "id": "AV04_03.0e.0458",
@@ -3741,7 +3741,7 @@
   "box": "say",
   "speaker": "伯邑考",
   "jp": "うぉっ！　辛さに慣れた西岐の私にも[nl]ビンビンとくるこの辛さ！[01][04]まさしく、失われた伝説のレシピ、[nl]大激辛ラーメンの味に相違ない！[nl]……しかし、効くなあ！！",
-  "en": "Whoa! It has a kick even for me, a Seiki man raised on[nl]spice![01][04]This is without a doubt the lost legendary recipe,[nl]Mega-Hot Ramen!... But wow, does it hit hard!!"
+  "en": "Whoa! Even I feel the burn, and I grew up on Seiki[nl]spice![01][04]There's no mistaking that taste! It's the lost,[nl]legendary recipe for Mega-Hot Ramen! ...What a kick!!"
  },
  {
   "id": "AV04_03.0e.0690",
@@ -3793,7 +3793,7 @@
   "box": "say",
   "speaker": "伯邑考",
   "jp": "発表します！！[nl]勝者は……武成王・黄飛虎どのです！！",
-  "en": "And now, the result!! The winner is... Buseio, Hiko[nl]Ko-dono!!"
+  "en": "And now, the result!! The winner is... Buseio Hiko[nl]Ko-dono!!"
  },
  {
   "id": "AV04_03.0e.082e",
@@ -3904,7 +3904,7 @@
   "box": "say",
   "speaker": "伯邑考",
   "jp": "発表します！！[nl]勝者は……武成王・黄飛虎どのです！！",
-  "en": "And now, the result!! The winner is... Buseio, Hiko[nl]Ko-dono!!"
+  "en": "And now, the result!! The winner is... Buseio Hiko[nl]Ko-dono!!"
  },
  {
   "id": "AV04_03.0e.0b78",
@@ -4008,7 +4008,7 @@
   "box": "say",
   "speaker": "伯邑考",
   "jp": "発表します！！[nl]勝者は……武成王・黄飛虎どのです！！",
-  "en": "And now, the result!! The winner is... Buseio, Hiko[nl]Ko-dono!!"
+  "en": "And now, the result!! The winner is... Buseio Hiko[nl]Ko-dono!!"
  },
  {
   "id": "AV04_03.0e.0e82",

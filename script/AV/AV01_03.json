@@ -503,7 +503,7 @@
   "box": "say",
   "speaker": "趙公明",
   "jp": "それはどういう意味かな、太公望クン。[nl]答えいかんによっては、僕も黙ってはいないよ。",
-  "en": "And what is that supposed to mean, Taikobo-kun?[nl]Depending on your answer, I shall not take this[nl]lying down."
+  "en": "And what is that supposed to mean, Taikobo-kun?[nl]Choose your words carefully. I may have to demand[nl]satisfaction!"
  },
  {
   "id": "AV01_03.02.0574",
@@ -1203,7 +1203,7 @@
   "box": "say",
   "speaker": "お客",
   "jp": "ねえ、それ買わないんならオレ立ち読みする[nl]から、ちょっと貸してくんない？[nl]あんた、別に好きじゃないっしょ、アン学。",
-  "en": "Hey, if you're not gonna buy that, lemme have it for a[nl]sec, I wanna read it here. You're not even into Ennui[nl]A., right?"
+  "en": "Hey, if you're not gonna buy that, lemme have it for a[nl]sec. I wanna read it here. You're not even into Ennui[nl]A., right?"
  },
  {
   "id": "AV01_03.03.0c4c",
@@ -1229,7 +1229,7 @@
   "box": "say",
   "speaker": "お客",
   "jp": "当然ッしょ。[nl]そんなことも知らないなんて、おっさん、[nl]チョーヤバイよ。マジデ……デジマ。",
-  "en": "Uh, duh. You don't even know that? Old dude, you are,[nl]like, soooo out of it. For real... Lear rof."
+  "en": "Uh, duh. You don't even know that? Old dude, you are,[nl]like, soooo out of it. For real... Laer rof."
  },
  {
   "id": "AV01_03.03.0d5c",
@@ -1396,7 +1396,7 @@
   "box": "say",
   "speaker": "四不象",
   "jp": "御主人……なんだかんだ言って、アンニュイ学園[nl]の大ファンになっちゃったっスね……ああ～ん。[nl]ボ、ボクも読みたいっス～！！",
-  "en": "Master... For all your griping, you've turned into a[nl]huge Ennui Academy fan, huh... Aww, m-me too, I[nl]wanna read it!!"
+  "en": "Master... For all your griping, you've turned into a[nl]huge Ennui Academy fan, huh... Awww, I-I wanna read[nl]it too!!"
  },
  {
   "id": "AV01_03.03.1c1e",
@@ -2936,7 +2936,7 @@
   "box": "say",
   "speaker": "趙公明",
   "jp": "ああ。だが、その前に、物陰でモジモジしている[nl]司会者……いや、崇黒虎クン、出て来たまえ！！[01][04]遠慮することはない。キミも太公望クンと共に、[nl]僕と戦うがいい。僕の辞書に『密告』などという[nl]醜い言葉はないからね。[01][04]だから、安心してかかって来なさい！",
-  "en": "Oui. But first, the quizmaster fidgeting there in the[nl]shadows... or rather, Kokuko Su-kun, come on out!![01][04]No need to hold back. Fight me side by side with[nl]Taikobo-kun. There is no such ugly word as 'snitch' in[nl]my dictionary.[01][04]So have no fear! Come and fight me!"
+  "en": "Oui. But first, the quizmaster fidgeting there in the[nl]shadows... or rather, Kokuko Su-kun, come on out!![01][04]No need to hold back. Fight me side by side with[nl]Taikobo-kun. There is no such ugly word as 'snitching'[nl]in my dictionary.[01][04]So have no fear! Come and fight me!"
  },
  {
   "id": "AV01_03.08.09c5",
@@ -3040,7 +3040,7 @@
   "box": "say",
   "speaker": "趙公明",
   "jp": "ああ。だが、その前に、物陰でモジモジしている[nl]司会者……いや、崇黒虎クン、出て来たまえ！！[01][04]遠慮することはない。キミも太公望クンと共に、[nl]僕と戦うがいい。僕の辞書に『密告』などという[nl]醜い言葉はないからね。[01][04]だから、安心してかかって来なさい！",
-  "en": "Oui. But first, the quizmaster fidgeting there in the[nl]shadows... or rather, Kokuko Su-kun, come on out!![01][04]No need to hold back. Fight me side by side with[nl]Taikobo-kun. There is no such ugly word as 'snitch' in[nl]my dictionary.[01][04]So have no fear! Come and fight me!"
+  "en": "Oui. But first, the quizmaster fidgeting there in the[nl]shadows... or rather, Kokuko Su-kun, come on out!![01][04]No need to hold back. Fight me side by side with[nl]Taikobo-kun. There is no such ugly word as 'snitching'[nl]in my dictionary.[01][04]So have no fear! Come and fight me!"
  },
  {
   "id": "AV01_03.08.0f4f",

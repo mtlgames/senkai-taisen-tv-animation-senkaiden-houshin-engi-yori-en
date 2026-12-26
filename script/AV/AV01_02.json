@@ -197,7 +197,7 @@
   "box": "say",
   "speaker": "武吉",
   "jp": "はあ、なるほど！　つまり、こういう事ですね。[nl]前方不注意で走ってると、人やカバにぶつかる。[nl]だから、よおく前を見て走りなさい。[01][04]すばらしいです！　なんと含蓄のある言葉だ！",
-  "en": "Oh, I see! So it's like this, right? If you don't watch the[nl]road, you'll run into people and hippos. So keep your[nl]eyes wide open when you run![01][04]Wonderful! What deep, deep words!"
+  "en": "Oh, I see! So it's like this, right? If you don't watch[nl]where you're going, you'll run into people and hippos.[nl]So always look well ahead when you run![01][04]Wonderful! What deep, deep words!"
  },
  {
   "id": "AV01_02.01.0a7b",
@@ -1285,7 +1285,7 @@
   "box": "say",
   "speaker": "四不象",
   "jp": "まちがいないっスよ～！！[nl]御主人、やばいっスよ！　指名手配されてるのに[nl]ノコノコ出て行ったら……アレ？[01][04]でも、なんでドロボーなんスかね？[nl]武吉クンは御主人に速達を届けに来たんスよね？[nl]……とにかく、急いでお屋敷に行くっスよ！！",
-  "en": "It's gotta be him!! Master, this is bad! He's a wanted[nl]man, and if he goes strolling right in there... Huh?[01][04]But why's he a thief? Bukichi-kun came to deliver a[nl]letter to you, right, Master? ...Anyway, let's hurry to[nl]the mansion!!"
+  "en": "It's gotta be him!! Master, this is bad! He's a wanted[nl]man, and if he goes strolling right in there... Huh?[01][04]But why's he a thief? Bukichi-kun came to deliver an[nl]express letter to you, right, Master? ...Anyway, let's[nl]hurry to the mansion!!"
  },
  {
   "id": "AV01_02.07.0487",
@@ -2156,7 +2156,7 @@
   "box": "say",
   "speaker": "武吉",
   "jp": "で、では、あなたが……太公望師匠さま！？[nl]あなたが、僕のお師匠さまだったなんて……[01][04]そんなぁ、なんで最初に会った時に[nl]おっしゃってくれなかったのですか？",
-  "en": "Th-Then you're... Teacher Taikobo!? I can't believe it,[nl]you were my teacher all along...[01][04]Aw, why didn't you say so when we first met, sir?"
+  "en": "Th-Then you're... Teacher Taikobo!? To think you were[nl]my teacher all along...[01][04]Aw, why didn't you say so when we first met, sir?"
  },
  {
   "id": "AV01_02.09.1ad1",
@@ -3138,7 +3138,7 @@
   "box": "say",
   "speaker": "四不象",
   "jp": "御主人……ゲームオーバーッスよ。[nl]ボクは情けないッス、最低っス。[nl]それでも主人公なんスか！？　御主人～！！",
-  "en": "Master... It's game over. I'm so ashamed! This is the[nl]absolute pits! And you call yourself the hero!?[nl]Masterrr!!"
+  "en": "Master... It's game over. I'm so ashamed! You're the[nl]worst!! And you call yourself the hero!? Masterrr!!"
  },
  {
   "id": "AV01_02.0c.15bb",
@@ -3514,7 +3514,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "その通り！　だまされてくれてありがとう。[nl]金鰲の刺客よ！　悪いが、速達は返してもらう。[nl]それは非常に大事なものなんでのう！",
-  "en": "Exactly! Thank you for falling for it, you Kingo[nl]assassins! Sorry, but I'll be taking that letter back. It's[nl]very important, you see!"
+  "en": "Exactly! Thank you for falling for it! Now, you Kingo[nl]assassins, I'm afraid I'll be taking that letter back. It's[nl]very important, you see!"
  },
  {
   "id": "AV01_02.0d.03c4",
@@ -4368,7 +4368,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "ともかく……[nl]魔家四将クラスの連中まで[nl]登場してきたことを考えると近々何かが動く。[01][04]今は、先へ急いだほうが良さそうだ。",
-  "en": "At any rate... if even men of the Maka Yonsho's class[nl]are showing up, something big is about to happen.[01][04]For now, I had best hurry on."
+  "en": "At any rate... if even the likes of the Maka Yonsho are[nl]showing up, something is going to happen before long.[01][04]For now, we had better hurry on ahead."
  },
  {
   "id": "AV01_02.10.0380",

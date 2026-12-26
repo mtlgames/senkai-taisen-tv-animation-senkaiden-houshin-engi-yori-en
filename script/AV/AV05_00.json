@@ -146,7 +146,7 @@
   "box": "say",
   "speaker": "烈破蒼尚寵児",
   "jp": "…それで、元始天尊さまが[nl]わざわざ呼び出すほどの重大任務ってのは？",
-  "en": "...So what's this mission that's so big, Genshi[nl]Tenson-sama went and called me in person?"
+  "en": "...So what's this mission that's so important you had to[nl]call me here yourself, Genshi Tenson-sama?"
  },
  {
   "id": "AV05_00.00.06bd",
@@ -1321,7 +1321,7 @@
   "box": "say",
   "speaker": "紂王",
   "jp": "東伯候の叛乱鎮圧、ご苦労であった。[nl]せっかくの時だが、悪い知らせがある……[nl]武成王・黄飛虎が、殷を捨てた……",
-  "en": "You have done well to put down the Lord of the East's[nl]rebellion. I hate to spoil the moment, but there is bad[nl]news... The Buseio, Hiko Ko, has forsaken Yin..."
+  "en": "You have done well to put down the Lord of the East's[nl]rebellion. I wish I had better news for you on your[nl]return... The Buseio, Hiko Ko, has forsaken Yin..."
  },
  {
   "id": "AV05_00.09.00c2",
@@ -1954,7 +1954,7 @@
   "box": "say",
   "speaker": "妲己",
   "jp": "もう、貴人ったら、美味しいところ全部[nl]一人で持ってっちゃうんだから～ん鶚",
-  "en": "Oh, Okijin, you always keep all the tasty parts for[nl]yourseeelf♥"
+  "en": "Oh, Okijin, you always hog all the fun for yourseeelf♥"
  },
  {
   "id": "AV05_00.09.22d8",

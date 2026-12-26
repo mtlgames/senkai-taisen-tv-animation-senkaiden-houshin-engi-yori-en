@@ -2220,7 +2220,7 @@
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "キャー、あたしのダーリン！！[nl]……に変化した楊喘。お久しぶり！！[nl]お見事、テストは合格よ。[01][04]あなたが本物かどうか、確かめたかったのよ。[nl]未確認情報なんだけど、あなたの他にも、変化[nl]とか変装名人の道士が来てるって噂だから。[01][04]そいつが、スパイとしてコンテスト事務局に[nl]潜り込んでるあたしの正体を探りに来てると[nl]ヤバいから、今のテストをしてみたってワケ。[01][04]あらためて……ようこそ、楊喘。[nl]これまでにスパイした情報を報告するわ。[nl]なんでも聞いてちょうだい。",
-  "en": "Eeek, my Darling!! ...As played by Yozen. Long time no[nl]see!! Well done, you pass the test.[01][04]I wanted to make sure you were the real one.[01][04]It's not confirmed, but there's a rumor that another[nl]doshi who's a master of transformation or disguise is[nl]in town.[01][04]I'm undercover as a spy in the contest office, so it'd[nl]be bad if he came to sniff out who I am. That's why I[nl]gave you that test.[01][04]So, once again... welcome, Yozen. I'll report[nl]everything I've spied out so far. Ask me anything."
+  "en": "Eeek, my Darling!! ...As played by Yozen. Long time no[nl]see!! Nice work, you passed![01][04]I wanted to make sure you were the real thing.[01][04]It's just a rumor, but apparently there's another doshi[nl]in town who's a whiz at transformations or disguises.[01][04]I'm working undercover at the contest office. If he's[nl]here to blow my cover, I'm in trouble! Hence the[nl]little test.[01][04]So, once again... welcome, Yozen! I'll fill you in on[nl]everything I've dug up so far. Ask me anything!"
  },
  {
   "id": "AV02_02.08.0b6c",
@@ -2999,7 +2999,7 @@
   "box": "say",
   "speaker": "張鳳",
   "jp": "もう、美しいの、美しくないの、どっちなんだ？[nl]……って言うぐらい美しいですよぉ鶚[01][04]お顔もすてきで……あの、額の模様が特に[nl]セクシーですね。あれが何を意味するのか、[nl]私にはわかりませんが……",
-  "en": "She's so beautiful, you want to shout, \"Are you[nl]beautiful, or are you not!? Which is it!?\" That's how[nl]beautiful she is♥[01][04]Her face is lovely, too... and that mark on her[nl]forehead is especially sexy. What it means, I couldn't[nl]tell you, but..."
+  "en": "Is she beautiful or what!? ...Wait, which is it? Beautiful[nl]or what!? That's how beautiful she is♥[01][04]Her face is lovely, too... and that mark on her[nl]forehead is especially sexy. What it means, I couldn't[nl]tell you..."
  },
  {
   "id": "AV02_02.0a.04c6",
@@ -3560,7 +3560,7 @@
   "box": "say",
   "speaker": "よっぱらい",
   "jp": "妲己さまはよぉ……ヒック……ヒック！！[nl]オレみてぇに、酒飲んだり、遊んだりしない[nl]らしいぜぇ～規則正しい生活してるってよ。[01][04]酒池肉林なんてぇ、ゼイタクな暮らしは、[nl]じぇーんじぇん、してないってよぉ～[nl]グビ……グビッとなぁ……",
-  "en": "Dakki-sama, she... hic... hic!! They say she don't drink[nl]or play around like me. Lives a nice, regular life,[nl]they say.[01][04]All those wild feasts, that life of luxury? Nooo, not one[nl]bit of it, they say... Glug... glug-glug..."
+  "en": "Dakki-sama, she... hic... hic!! They say she don't drink[nl]or play around like me. Lives a nice, regular life,[nl]they say.[01][04]A pool of wine and a forest of meat? They say she[nl]doesn't live it up like that at aaall... Glug... glug-glug..."
  },
  {
   "id": "AV02_02.0b.0a11",
@@ -3724,7 +3724,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_02.0c.02cb",
@@ -3974,7 +3974,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_02.0c.0e6a",
@@ -4230,7 +4230,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_02.0c.18e7",
@@ -4696,7 +4696,7 @@
   "box": "say",
   "speaker": "ウニヨン",
   "jp": "わらわは、紂王が妻、妲己ちゃんよ～～ん鶚[nl]紂王さま～ん、スキスキ～ん鶚[01][04]『民は生かさず殺さず』が鉄則よん鶚　うふん鶚[nl]あは～ん鶚　ほほほほほ、ほほほほほ鶚[nl]あははははははは……",
-  "en": "I'm Dakki-chan, King Chu's wiiife♥ King Chu-samaaa, I[nl]love you, love youuu♥[01][04]\"Give the people just enough to stay alive.\" That's the[nl]golden ruuule♥ Teehee♥ Aahn♥ Hohohohoho,[nl]hohohohoho♥ Ahahahahahaha..."
+  "en": "I'm Dakki-chan, King Chu's wiiife♥ King Chu-samaaa, I[nl]love you, love youuu♥[01][04]\"Keep the people alive, but only just.\" That's the[nl]golden ruuule♥ Teehee♥ Aahn♥ Hohohohoho,[nl]hohohohoho♥ Ahahahahahaha..."
  },
  {
   "id": "AV02_02.0e.094b",
@@ -4839,7 +4839,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "ニセコンテスト……？[nl]じゃあ、本物の妲己が賞金や副賞を[nl]手渡してくれるというのは……！？",
-  "en": "A fake contest...? Then the real Dakki handing over the[nl]prize money and the trip was...!?"
+  "en": "A fake contest...? Then that bit about the real Dakki[nl]presenting the prize money and the trip in person[nl]was...!?"
  },
  {
   "id": "AV02_02.0e.12b1",
@@ -4917,7 +4917,7 @@
   "box": "say",
   "speaker": "司会者",
   "jp": "ああ～ん！！　もう、張鳳さま、ナンパを[nl]やめないと、出て行ってもらいますよ！！[nl]いいから、採点してください。[01][04]集計が終わり次第、結果発表に移ります！！",
-  "en": "Oh, for the love of...!! Choho-sama, if you don't stop[nl]hitting on people, I'll have to ask you to leave!! Just[nl]give us your score, please.[01][04]As soon as they're added up, we'll announce the[nl]results!!"
+  "en": "Oh, for the love of...!! Choho-sama, if you don't stop[nl]hitting on people, I'll have to ask you to leave!! Just[nl]give us your score, please.[01][04]As soon as the scores are added up, we'll announce[nl]the results!!"
  },
  {
   "id": "AV02_02.0e.17b0",
@@ -4969,7 +4969,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "ニセコンテスト……？[nl]じゃあ、本物の妲己が賞金や副賞を[nl]手渡してくれるというのは……！？",
-  "en": "A fake contest...? Then the real Dakki handing over the[nl]prize money and the trip was...!?"
+  "en": "A fake contest...? Then that bit about the real Dakki[nl]presenting the prize money and the trip in person[nl]was...!?"
  },
  {
   "id": "AV02_02.0e.1a97",

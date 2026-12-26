@@ -22,7 +22,7 @@ B01-12	STR/B/01	speech	44.4	46.8	Narrator	そう、妲己の正体は、	For Dak
 B01-13	STR/B/01	speech	46.92	51.7	Narrator	仙人界でも屈指の邪悪な妖怪仙人だったのである。	a yokai sennin, one of the most wicked in all the Sennin World.	
 B01-14	STR/B/01	speech	51.96	54.76	Narrator	妲己は紂王を裏で操り、	Dakki controlled King Chu from the shadows,	
 B01-15	STR/B/01	speech	54.76	57.62	Narrator	仲間の妖怪仙人たちを呼び集め、	called her fellow yokai sennin to her side,	
-B01-16	STR/B/01	speech	57.62	60.9	Narrator	人々を思いのままに支配した。	and lorded it over the people as she pleased.	
+B01-16	STR/B/01	speech	57.62	60.9	Narrator	人々を思いのままに支配した。	and ruled the people as she pleased.	
 B01-17	STR/B/01	speech	61.24	63.96	Narrator	だが、三大仙人の一人、	But one of the Three Great Sennin,	
 B01-18	STR/B/01	speech	63.96	67.42	Narrator	崑崙山の仙道を治める元始天尊は、	Genshi Tenson, who ruled the sendo of the Kongrong Mountains,	
 B01-19	STR/B/01	speech	67.98	70.26	Narrator	破滅に向かう人間界を救うべく、	sought to save the human world from ruin,	
@@ -47,9 +47,9 @@ B03-03	STR/B/03	song	19.0	22.24	Dakki	らんらららん　らんらん　らら
 B03-04	STR/B/03	song	22.24	25.4	Dakki	紂王さまも大好きよ	And I love King Chu-sama, too	
 B03-05	STR/B/03	song	25.56	32.4	Dakki	好きやん　いやん　うふん　あっはん	Love you, ooh, no, mm-hmm, ah-haaan	
 B03-06	STR/B/03	song	32.86	40.4	Dakki	ららららー　らららー　ららららー	La-la-la-laaa, la-la-laaa, la-la-la-laaa	
-B03-07	STR/B/03	song	40.6	45.6	Dakki	殷のすべてが欲しいのよ	All of Yin is what I want, and I want it all	
+B03-07	STR/B/03	song	40.6	45.6	Dakki	殷のすべてが欲しいのよ	I want all of Yin for my very own	
 B03-n2	STR/B/03	none	45.6	50.6				end of the song, music
-B03-08	STR/B/03	speech	50.6	54.0	Dakki	わらわが、妲己よー！	I am Dakkiii♥	shouted over the last chord
+B03-08	STR/B/03	speech	50.6	54.0	Dakki	わらわが、妲己よー！	I am Dakkiii!	shouted over the last chord
 B03-n3	STR/B/03	none	54	58.24				no voice: music and effects
 B04-n1	STR/B/04	none	0	7				no voice: music and effects
 B04-01	STR/B/04	speech	7.0	10.4	Bunchu	ここから先へは一歩たりとも行かせはせん。	Not one step farther shall you go.	
@@ -133,7 +133,7 @@ T08-02	STR/T/08	speech	2.9	6.4	Dakki	ああん、紂王さま、好き好きー�
 T08-n1	STR/T/08	none	6.4	7.7				no voice: music and effects
 T08-03	STR/T/08	speech	7.7	9.0	Dakki	いいわね？	Now, is that clear?	after a pause, as her eyes change
 T10-n1	STR/T/10	none	0	10.48				no voice: music and effects
-T10-01	STR/T/10	speech	10.48	12.4	Nataku	痺れたぞ。	That stung.	
+T10-01	STR/T/10	speech	10.48	12.4	Nataku	痺れたぞ。	I went numb.	
 T10-02	STR/T/10	speech	13.18	15.6	Nataku	お前、強い。	You are strong.	
 T10-n2	STR/T/10	none	15.6	17.41				no voice: music and effects
 T12-01	STR/T/12	speech	0.0	4.4	Taikobo	元始天尊さま直伝、泥酔拳！	Straight from Genshi Tenson-sama: Drunk Fist!	then a belch
@@ -177,7 +177,7 @@ T27-n2	STR/T/27	none	7	15.28				cries without words
 V30-01	STR/V/30	speech	0.6	1.8	Nataku	おい。	Hey.	
 V30-02	STR/V/30	speech	2.44	4.1	Nataku	俺を早く修理しろ。	Fix me. Now.	
 V30-03	STR/V/30	speech	4.36	8.0	Taiitsu	相変わらず横柄な口を利くね、この子は。	This kid's as mouthy as ever.	
-V30-04	STR/V/30	speech	8.58	10.9	Taiitsu	諸君、往診に来たぞ。	Gentlemen, I've come on a house call!	
+V30-04	STR/V/30	speech	8.58	10.9	Taiitsu	諸君、往診に来たぞ。	Time for a house call, gentlemen!	
 V31-n1	STR/V/31	none	0	4.34				a cry without words, effects
 V31-01	STR/V/31	speech	4.34	5.6	Tenka	遅くなったさ。	Sorry I'm late.	
 V31-02	STR/V/31	speech	5.64	7.4	Hiko	天化！	Tenka!	

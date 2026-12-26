@@ -338,7 +338,7 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "あるとも。[nl]だが……殷と比較して、[nl]どちらが大切かということだ。",
-  "en": "I do. But... which matters more to me? My teacher[nl]or Yin?"
+  "en": "I do. But... as I said, Yin comes first."
  },
  {
   "id": "AV07_00.01.0adf",
@@ -468,7 +468,7 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "愚かな……[nl]そのまま逃げれば死なずに済んだものを！！",
-  "en": "Fool... Had you simply run, you would not have had[nl]to die!!"
+  "en": "Fools... Had you kept running, you would have lived!!"
  },
  {
   "id": "AV07_00.01.124e",
@@ -583,7 +583,7 @@
   "box": "say",
   "speaker": "申公豹",
   "jp": "ナニ、わけわかんねぇ会話やってんだよ！！[nl]オレたちはテメェのヨタ話に付き合ってるヒマは[nl]ねーんだよ！！　人の命がかかってるんだ！！",
-  "en": "What kinda crazy talk is this!? We ain't got time to[nl]listen to your baloney!! There's lives at stake here!!"
+  "en": "What kinda crazy talk is this!? We ain't got time to[nl]listen to your baloney!! People's lives are on the line!!"
  },
  {
   "id": "AV07_00.02.060d",
@@ -609,7 +609,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "申公豹よ……おぬしの話はおそらく正しい。[01][04]だがのう、わしはこれまで、一度たりとも他人に[nl]自分の運命を預けたことはない。そして、それは[nl]これからも変わることはない！！[01][04]未来は自分の手で切り開くものだよ、申公豹。[nl]わしは自分を信じている。共に戦う仲間を信じて[nl]いる。信じれば必ず願いはかなうのだ！！",
-  "en": "Shinkohyo... What you say is most likely true.[01][04]But you see, I have never once left my fate in[nl]another's hands. And I never will!![01][04]We shape the future with our own hands, Shinkohyo. I[nl]believe in myself. I believe in the friends who fight[nl]beside me. Believe, and our wish will come true!!"
+  "en": "Shinkohyo... What you say is most likely true.[01][04]But you see, I have never once left my fate in[nl]another's hands. And I never will!![01][04]We shape the future with our own hands, Shinkohyo. I[nl]believe in myself. I believe in the friends who fight[nl]beside me.[01][04]As long as we believe, our wish will come true!!"
  },
  {
   "id": "AV07_00.02.07e9",
@@ -749,7 +749,7 @@
   "box": "say",
   "speaker": "申公豹",
   "jp": "……不覚でした……いえ、これがあなたたちの[nl]実力というべきでしょうね……あなたたちなら[nl]あるいは……楽しくなってきましたよ……",
-  "en": "...That was careless of me... No, I should say this is[nl]your true strength... With you people, perhaps... Oh,[nl]this is getting to be fun..."
+  "en": "...That was careless of me... No, I should say this is[nl]your true strength... Perhaps you really can... Oh, this[nl]is getting interesting..."
  },
  {
   "id": "AV07_00.02.0e5a",
@@ -899,7 +899,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "……それは、妲己に会って、直接正解を聞こう[nl]ではないか。この戦いの答えとともに……",
-  "en": "...For that, let us go and hear the right answer from[nl]Dakki herself. Along with the answer to this whole[nl]war..."
+  "en": "...Then let us ask Dakki herself why. And while we are[nl]at it, what this whole war has been for..."
  },
  {
   "id": "AV07_00.02.1484",
@@ -2056,7 +2056,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "こ、これは！！　今、何かが妲己の中へ！？[nl]『女寰』とは、眠りについてもまだ、[nl]力をもたらすことのできる存在なのか！？",
-  "en": "Wh-what's this!? Something just entered Dakki...!? Can[nl]this 'Joka' lend out her power even while she sleeps!?"
+  "en": "Wh-what's this!? Something just entered Dakki...!? Can[nl]'Joka' grant power even while asleep!?"
  },
  {
   "id": "AV07_00.06.063b",
@@ -2760,7 +2760,7 @@
   "box": "say",
   "speaker": "妲己",
   "jp": "やっぱり、普賢ちゃんの一人芝居だったのねん鶚[nl]飛んでいった魂魄に、今いちリアリティが[nl]足りなかったものねん鶚[01][04]発明好きな十二仙の考えそうな、手口だったわん",
-  "en": "So it was all Fugen-chan's one-man show♥ That soul[nl]flying away did lack a certain realism♥[01][04]Just the sort of trick one of those gadget-loving[nl]Twelve Sennin would think up."
+  "en": "I knew it! It was all Fugen-chan's little one-man[nl]show♥ That soul flying away did lack a certain[nl]realism♥[01][04]Just the sort of trick one of those gadget-loving[nl]Twelve Sennin would think up."
  },
  {
   "id": "AV07_00.08.04e3",
@@ -2851,7 +2851,7 @@
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "太公望！！　人質は我々十二仙が救出した！！[nl]心おきなく戦え！！",
-  "en": "Taikobo!! We Twelve Sennin have rescued the[nl]hostages!! Fight to your heart's content!!"
+  "en": "Taikobo!! We Twelve Sennin have rescued the[nl]hostages!! You can fight without fear for them now!!"
  },
  {
   "id": "AV07_00.08.091a",
@@ -3080,7 +3080,7 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "愚かな……[nl]そのまま逃げれば死なずに済んだものを！！",
-  "en": "Fool... Had you simply run, you would not have had[nl]to die!!"
+  "en": "Fools... Had you kept running, you would have lived!!"
  },
  {
   "id": "AV07_00.09.07e5",
@@ -3272,7 +3272,7 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "飛……飛虎……[nl]おまえはどこまで……お人よしなのだ……[nl]ぐ……ううっ……",
-  "en": "Hi... Hiko... You really are... too kind for your own[nl]good... Ngh... Ugh..."
+  "en": "H-Hiko... You really are... too kind for your own good...[nl]Ngh... Ugh..."
  },
  {
   "id": "AV07_00.09.1007",
@@ -4058,7 +4058,7 @@
   "box": "say",
   "speaker": "瓊霄",
   "jp": "長い戦いだったわね。[nl]でも、もうあと少しのがんばりよ。[nl]修行なさって……勝つために！！",
-  "en": "It's been a long war, hasn't it? But just a little more[nl]effort and you're there. Do train... so that you'll win!!"
+  "en": "It's been a long war, hasn't it? Just one last push and[nl]you're there. Now go train... and win!!"
  },
  {
   "id": "AV07_00.10.012f",
@@ -4524,7 +4524,7 @@
   "box": "say",
   "speaker": "瓊霄",
   "jp": "長い戦いだったわね。[nl]でも、もうあと少しのがんばりよ。[nl]修行なさって……勝つために！！",
-  "en": "It's been a long war, hasn't it? But just a little more[nl]effort and you're there. Do train... so that you'll win!!"
+  "en": "It's been a long war, hasn't it? Just one last push and[nl]you're there. Now go train... and win!!"
  },
  {
   "id": "AV07_00.11.012f",
@@ -6112,7 +6112,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV07_00.29.035b",
@@ -6355,7 +6355,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV07_00.29.0e1a",
@@ -6598,7 +6598,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV07_00.29.18dd",
@@ -6841,7 +6841,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV07_00.29.23e8",
@@ -7084,7 +7084,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV07_00.29.2f04",
@@ -10063,7 +10063,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "ばかいえ。[nl]俺は武成王だぞ。[nl]兵士の上に立つ者が、落ちこんだりするかよ。",
-  "en": "Don't be stupid. I'm Buseio. You think a man who leads[nl]soldiers goes around mopin'?"
+  "en": "Aw, don't talk nonsense. I'm Buseio. You think a man[nl]who leads soldiers goes around mopin'?"
  },
  {
   "id": "AV07_00.5f.021d",
@@ -10894,7 +10894,7 @@
   "box": "say",
   "speaker": "普賢真人",
   "jp": "何かを成す時には、誰かの犠牲が必要なんだよ。[nl]残念ながら、今回は僕がそれだった……[nl]でも、これは僕が選んだ道なんだ……",
-  "en": "To accomplish anything, someone has to make a[nl]sacrifice. This time, I'm afraid it was me... But this is the[nl]path I chose..."
+  "en": "To accomplish anything, someone has to pay the price.[nl]This time, I'm afraid it was me... But this is the path I[nl]chose..."
  },
  {
   "id": "AV07_00.62.0de4",

@@ -381,7 +381,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "…[02 01001e00]…[02 01001e00]…[02 01001e00]",
-  "en": "...[02 01001e00]...[02 01001e00]...[02 01001e00]"
+  "en": ".[02 01001e00].[02 01001e00].[02 01001e00]"
  },
  {
   "id": "AV03_00.03.0189",
@@ -2368,7 +2368,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "………………[nl]本当にいな……",
-  "en": "...So nobody's really he..."
+  "en": "...So he really isn't..."
  },
  {
   "id": "AV03_00.09.0104",
@@ -2498,7 +2498,7 @@
   "box": "say",
   "speaker": "雷震子",
   "jp": "……強いって言うか……デケェよ、アイツは。[nl]デケェ……うん、そう、大きい。",
-  "en": "...Strong? Nah, more like... He's big, that guy. Real[nl]big... Yeah, that's it. Big."
+  "en": "...Strong? More like... He's big, that guy. Real big...[nl]Yeah, that's it. Big."
  },
  {
   "id": "AV03_00.09.06e1",
@@ -2550,7 +2550,7 @@
   "box": "say",
   "speaker": "雷震子",
   "jp": "オレ様もおんなじようなもんだったぜ。[nl]捨て子だったオレ様を、西伯候・姫昌が拾って[nl]養子にしてくれたんだ。[01][04]自分の子じゃないのに、オヤジはオレ様を大切に[nl]育ててくれた。オレ様はオヤジの力になりたいと[nl]思った……それを、仙人にスカウトされて……[01][04]修行してた時、ダマされて改造されちまった[nl]……こんなバケモノの姿にな……[nl]だから、師匠の目を盗んで人間界に戻って来た。",
-  "en": "Heh, same kinda deal with me. I got abandoned as a[nl]kid. Sho Ki, the Lord of the West, found me and took[nl]me in.[01][04]I wasn't his own kid, but the old man raised me like I[nl]was somethin' precious. I wanted to do somethin' for[nl]him... Then a sennin scouted me...[01][04]While I was trainin', they tricked me and turned me[nl]into... this monster ya see here... So I gave my teacher[nl]the slip and came back to the human world."
+  "en": "Heh, same kinda deal with me. I was abandoned as a[nl]kid. Sho Ki, the Lord of the West, found me and made[nl]me his son.[01][04]I wasn't his flesh and blood, but the old man raised me[nl]like I was his own. I wanted to do somethin' for him...[nl]Then a sennin scouted me...[01][04]While I was trainin', they tricked me and turned me[nl]into... this monster ya see here... So I gave my teacher[nl]the slip and came back to the human world."
  },
  {
   "id": "AV03_00.09.0ae3",
@@ -3225,7 +3225,7 @@
   "box": "say",
   "speaker": "雷震子",
   "jp": "自慢じゃねぇけど、オレ様もさっぱりだ。[nl]意味はオメェ自身で考えてくれよな。",
-  "en": "It ain't somethin' to brag about, but I don't get a word[nl]of it, either. Work out what it means for[nl]yourself, okay?"
+  "en": "Not to brag, but I ain't got a clue either. Figure out[nl]what it means yourself, okay?"
  },
  {
   "id": "AV03_00.0a.194e",
@@ -3446,7 +3446,7 @@
   "box": "say",
   "speaker": "黄倉",
   "jp": "宝貝人間には学習能力がないのか？[nl]何度修理してきても結果は同じだぜ！！[nl]高丙、もう一回遊んでやろうぜ！！",
-  "en": "Can't a paope human learn? You can come back[nl]repaired as often as you like, it'll end the same way!![nl]Kohei, let's play with him one more time!!"
+  "en": "Can't a paope human learn? No matter how often they[nl]patch you up, the result will be the same!! Kohei, let's[nl]play with him one more time!!"
  },
  {
   "id": "AV03_00.0a.2460",
@@ -3715,7 +3715,7 @@
   "box": "say",
   "speaker": "雷震子",
   "jp": "自慢じゃねぇけど、オレ様もさっぱりだ。[nl]意味はオメェ自身で考えてくれよな。",
-  "en": "It ain't somethin' to brag about, but I don't get a word[nl]of it, either. Work out what it means for[nl]yourself, okay?"
+  "en": "Not to brag, but I ain't got a clue either. Figure out[nl]what it means yourself, okay?"
  },
  {
   "id": "AV03_00.0a.31fd",

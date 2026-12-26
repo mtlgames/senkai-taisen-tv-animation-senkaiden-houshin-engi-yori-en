@@ -315,7 +315,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "こらこら……一人なんてダメだ。[nl]ちゃんと組み分けは考えてある。[nl]Ａ班は、わし、武成王、拿澤の３人。[01][04]Ｂ班は、楊喘、[0a 0100050000]。[nl]……むっ？　だがこれでは、Ｂ班の数が[nl]ひとり少ない。これは弱ったのう……",
-  "en": "Now, now... nobody goes alone. I have the teams all[nl]worked out. Team A is the three of us: myself, Buseio,[nl]and Nataku.[01][04]Team B is Yozen, [0a 0100050000]... Hmm? But that leaves[nl]Team B one short. Well, this is a pickle..."
+  "en": "Now, now... nobody goes alone. I have the teams all[nl]worked out. Team A is the three of us: myself, Buseio,[nl]and Nataku.[01][04]Team B is Yozen and [0a 0100050000]... Hmm? But that[nl]leaves Team B one short. Well, this is a pickle..."
  },
  {
   "id": "AV06_01.02.05ed",
@@ -6135,7 +6135,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "よかった……[nl]だが……どういうつもりなのだ、通天教主よ？[nl]なぜ、おぬし自ら手を退く？",
-  "en": "I am relieved... And yet... what is the meaning of this,[nl]Tsuten Kyoshu? Why would you withdraw of your own[nl]accord?"
+  "en": "Thank goodness... But... what are you up to, Tsuten[nl]Kyoshu? Why withdraw of your own accord?"
  },
  {
   "id": "AV06_01.16.04ff",
@@ -6148,7 +6148,7 @@
   "box": "say",
   "speaker": "通天教主",
   "jp": "犠牲が多すぎた……もとをただせば妲己の暴挙に[nl]元始天尊が手を打ったまでのこと。妲己のために[nl]これ以上の死者を出したくない。[01][04]わしは、間もなく金鰲島を撤退させる。もちろん[nl]今後一切の争いには加わるつもりはない。[01][04]もはや、わしの手には負えない。単独で妲己を[nl]止められるのは申公豹ぐらいだが、ヤツは何を[nl]考えているのかすら読めない……潮時だ。",
-  "en": "Too many have been lost... It all began when Genshi[nl]Tenson moved to stop Dakki's outrages. I will have no[nl]more die for Dakki's sake.[01][04]I shall soon withdraw Kingo Island. And of course, I[nl]will take no part in any conflict from this day on.[01][04]It is beyond me now. Shinkohyo may be the only one[nl]who can stop Dakki single-handedly, but I cannot even[nl]guess what he is thinking... It is time."
+  "en": "Too many have been lost... It all began when Genshi[nl]Tenson moved to stop Dakki's outrages. I will not let[nl]anyone else die for Dakki.[01][04]I shall soon withdraw Kingo Island. And of course, I[nl]will take no part in any conflict from this day on.[01][04]It is beyond me now. Shinkohyo may be the only one[nl]who can stop Dakki single-handedly, but I cannot even[nl]guess what he is thinking... It is time."
  },
  {
   "id": "AV06_01.16.0693",
@@ -6168,7 +6168,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "このオヤジは強いニオイがする……[nl]だが、その力を使えるだけの意志が見えない……",
-  "en": "This old man smells strong... But he lacks the will to[nl]use that strength..."
+  "en": "This old man smells strong... But I sense no fighting[nl]spirit..."
  },
  {
   "id": "AV06_01.16.077c",
@@ -6207,7 +6207,7 @@
   "box": "say",
   "speaker": "通天教主",
   "jp": "楊喘よ……この戦いで、金鰲島は多くを失い、[nl]そして、傷ついた。一から出直す必要がある。[nl]わしと一緒に金鰲島を再建する気はないか？",
-  "en": "Yozen... Kingo Island has lost much in this battle, and[nl]it is wounded. We must start again from nothing. Will[nl]you not rebuild it together with me?"
+  "en": "Yozen... Kingo Island has suffered great losses in this[nl]battle. Its wounds run deep. We must start anew. Will[nl]you help me rebuild Kingo Island?"
  },
  {
   "id": "AV06_01.16.093d",
@@ -6696,7 +6696,7 @@
   "box": "say",
   "speaker": "普賢真人",
   "jp": "じゃあ、説明するから、よく聞いてね。[nl]今回は、障害物をよけるだけじゃなくて、[nl]少し難しくなってるんだ。[01][04]飛んで来るアンマンを、全部で１０個ゲットして[nl]無事にゴールにたどり着くことができればクリア[nl]だよ。[01][04]障害物に当たるごとに魂魄が減って、[nl]無くなったらゲームオーバーなのは、[nl]これまでと同じだからね。[01][04]もちろん、飛んで来る仙桃をゲットすると[nl]体力が回復するから、見逃さないでね。",
-  "en": "I'll explain, so listen carefully, okay? This time it's a[nl]little harder. Dodging the obstacles isn't enough.[01][04]Catch 10 of the bean buns that come flying at you and[nl]reach the goal safely, and you've cleared it.[01][04]Each obstacle you hit costs you a soul, and when[nl]you're out of them, it's game over, same as before.[01][04]And of course, any Sento you catch gives you back[nl]some strength, so don't miss them."
+  "en": "I'll explain, so listen carefully, okay? This time it's a[nl]little harder. Dodging the obstacles isn't enough.[01][04]Catch 10 of the bean buns that come flying at you and[nl]reach the goal safely, and you've cleared it.[01][04]Each obstacle you hit costs you a soul, and when[nl]you're out of them, it's game over, same as before.[01][04]And of course, any Sento you catch restores some[nl]stamina, so don't miss them."
  },
  {
   "id": "AV06_01.18.0d69",
@@ -6900,7 +6900,7 @@
   "box": "say",
   "speaker": "普賢真人",
   "jp": "じゃあ、説明するから、よく聞いてね。[nl]今回は、またまた少し難しくなってるんだ。[01][04]飛んで来るアンマンを、全部で２０個ゲットして[nl]無事にゴールにたどり着くことができればクリア[nl]だよ。いいかい、２０個だよ。[01][04]障害物に当たるごとに魂魄が減って、[nl]無くなったらゲームオーバーなのは、[nl]これまでと同じだからね。[01][04]もちろん、飛んで来る仙桃をゲットすると[nl]体力が回復するから、見逃さないでね。",
-  "en": "I'll explain, so listen carefully, okay? This time it's a[nl]little bit harder yet again.[01][04]Catch 20 of the bean buns that come flying at you and[nl]reach the goal safely, and you've cleared it. That's[nl]20, okay?[01][04]Each obstacle you hit costs you a soul, and when[nl]you're out of them, it's game over, same as before.[01][04]And of course, any Sento you catch gives you back[nl]some strength, so don't miss them."
+  "en": "I'll explain, so listen carefully, okay? This time it's a[nl]little bit harder yet again.[01][04]Catch 20 of the bean buns that come flying at you and[nl]reach the goal safely, and you've cleared it. That's[nl]20, okay?[01][04]Each obstacle you hit costs you a soul, and when[nl]you're out of them, it's game over, same as before.[01][04]And of course, any Sento you catch restores some[nl]stamina, so don't miss them."
  },
  {
   "id": "AV06_01.18.16d6",
@@ -7104,7 +7104,7 @@
   "box": "say",
   "speaker": "普賢真人",
   "jp": "じゃあ、説明するから、よく聞いてね。[nl]今回は、前回と同じく[01][04]飛んで来るアンマンを２０個ゲットして無事に[nl]ゴールにたどり着くことができればクリアだよ。[01][04]障害物に当たるごとに魂魄が減って、[nl]無くなったらゲームオーバーなのは、[nl]これまでと同じだよ。[01][04]もちろん、飛んで来る仙桃をゲットすると[nl]体力が回復するから、見逃さないでね。",
-  "en": "OK, I'll explain, so listen closely. It's the same as[nl]last time.[01][04]Get 20 of the bean buns that come flying at you and[nl]make it safely to the goal, and you've cleared it.[01][04]You lose a soul every time you hit an obstacle, and[nl]when they run out it's game over, same as always.[01][04]And of course, catching a flying Sento gives you your[nl]strength back, so don't miss those, OK?"
+  "en": "OK, I'll explain, so listen closely. It's the same as[nl]last time.[01][04]Get 20 of the bean buns that come flying at you and[nl]make it safely to the goal, and you've cleared it.[01][04]You lose a soul every time you hit an obstacle, and[nl]when they run out it's game over, same as always.[01][04]And of course, catching a flying Sento restores some[nl]stamina, so don't miss those, OK?"
  },
  {
   "id": "AV06_01.18.2017",

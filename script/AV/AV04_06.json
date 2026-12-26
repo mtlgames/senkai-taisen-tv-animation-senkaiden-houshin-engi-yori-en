@@ -381,7 +381,7 @@
   "box": "say",
   "speaker": "余化",
   "jp": "ほほう……大した自信ですね。[nl]それでは、今度こそ、あの世に送って[nl]あげましょう。",
-  "en": "Oh ho... Such confidence. In that case, allow me to[nl]send you to the next world, and this time for good."
+  "en": "Oh ho... Such confidence. In that case, allow me to[nl]send you to the next world this time."
  },
  {
   "id": "AV04_06.03.13a9",
@@ -504,7 +504,7 @@
   "id": "AV04_06.05.00b3",
   "box": "say",
   "jp": "「タカノツメ」を入手！",
-  "en": "Obtained Hawk's Claw!"
+  "en": "Obtained Hawk's Claw chili!"
  },
  {
   "id": "AV04_06.05.00e9",
@@ -775,7 +775,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "飛刀（ひとう）か……。[nl]なかなかおもしれぇ能力を持った剣だな。[nl]久しぶりにいいもん見せてもらったぜ。[01][04]だが、こんな幻に惑わされる程、[nl]俺は若くはねぇ……",
-  "en": "So this is Hito... A sword with a pretty interestin'[nl]power. Been a while since I saw a trick that good.[01][04]But I'm too old to fall for an illusion like that..."
+  "en": "So this is Hito... A sword with a pretty interestin'[nl]power. Now that was a sight for sore eyes.[01][04]But I'm too old to fall for an illusion like that..."
  },
  {
   "id": "AV04_06.06.0869",

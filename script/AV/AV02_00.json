@@ -813,7 +813,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_00.04.02cb",
@@ -1180,7 +1180,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_00.04.11b8",
@@ -1436,7 +1436,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_00.04.1c1b",
@@ -2813,7 +2813,7 @@
   "box": "say",
   "speaker": "少女",
   "jp": "…[02 01001e00]…[02 01001e00]…[02 01001e00]",
-  "en": "...[02 01001e00]...[02 01001e00]...[02 01001e00]"
+  "en": ".[02 01001e00].[02 01001e00].[02 01001e00]"
  },
  {
   "id": "AV02_00.08.0285",
@@ -3214,7 +3214,7 @@
   "box": "say",
   "speaker": "奈菜",
   "jp": "…[02 01001e00]…[02 01001e00]…[02 01001e00]",
-  "en": "...[02 01001e00]...[02 01001e00]...[02 01001e00]"
+  "en": ".[02 01001e00].[02 01001e00].[02 01001e00]"
  },
  {
   "id": "AV02_00.09.032c",
@@ -5169,7 +5169,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "父上が亡くなったときの話を聞いた。[nl]おぬしの父上は、妲己に囚われて、殺人兵器を[nl]作るように命令された。[01][04]だが、父上は断った。[nl]そして、妲己に抵抗しつづけ、自ら死を選んだ。[01][04]父上は最後におっしゃったそうだ。[nl]『発明は人を生かすためにある』……と。[nl]人を殺す兵器は作れない……と。[01][04]いますぐに元気になれとはいわぬ。[nl]だが、時が過ぎて、おぬしがその気になったら、[nl]発明をしてほしい。父上のように……。",
-  "en": "I heard how your father died. Dakki held him captive[nl]and ordered him to build a killing machine.[01][04]But he refused. He stood up to Dakki to the very end[nl]and chose death instead.[01][04]They say his last words were, 'We invent things to[nl]help people live.' He could never build a weapon[nl]meant to kill...[01][04]I will not ask you to cheer up right away. But in time,[nl]when you feel ready, I want you to invent things. Like[nl]your father did..."
+  "en": "I heard how your father died. Dakki held him captive[nl]and ordered him to build a killing machine.[01][04]But he refused. He stood up to Dakki to the very end[nl]and chose death instead.[01][04]They say his last words were, 'We invent things to[nl]help people live.' He could never build a weapon[nl]meant to kill...[01][04]I do not expect you to feel better right away. But in[nl]time, when you feel ready, I want you to invent[nl]things. Like your father did..."
  },
  {
   "id": "AV02_00.0b.0392",
@@ -5369,7 +5369,7 @@
   "box": "say",
   "speaker": "四不象",
   "jp": "えっ？　あーっ！　あっー！！[nl]陳桐、そのまんまじゃないっスか！！",
-  "en": "Huh? Aah! Aaah!! It's Chinto, and he's not even trying[nl]to hide it!!"
+  "en": "Huh? Aah! Aaah!! He's the spitting image of Chinto!!"
  },
  {
   "id": "AV02_00.0c.01b3",
@@ -6141,7 +6141,7 @@
   "box": "say",
   "speaker": "四不象",
   "jp": "いまの感触って、いまのカンジって……[nl]あこがれの……！！",
-  "en": "What I just felt... That feeling just now... Was that the[nl]thing I've always dreamed of...!!"
+  "en": "That feeling just now... Could it be... What I've always[nl]dreamed of...!!"
  },
  {
   "id": "AV02_00.0d.0f76",
@@ -6193,7 +6193,7 @@
   "box": "say",
   "speaker": "四不象",
   "jp": "ヒドい、ヒド過ぎるっス！！[nl]男の純情をもてあそぶなんて～！！[01][04]大体、なんで「アホ」なんてハンコが[nl]売ってるんだぁ！！",
-  "en": "That's mean! That's just too mean!! Toying with a[nl]man's pure heart!![01][04]And who the heck sells a stamp that says \"DUMMY,\"[nl]anyway!?"
+  "en": "That's mean! That's just too mean!! Toying with a[nl]man's pure heart!![01][04]And who the heck would sell a stamp that says[nl]\"DUMMY\"!?"
  },
  {
   "id": "AV02_00.0d.118c",

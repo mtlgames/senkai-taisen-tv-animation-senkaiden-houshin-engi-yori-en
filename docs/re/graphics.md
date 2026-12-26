@@ -49,7 +49,10 @@ every 2 s). Text is burned into:
 - `STR/B/10`: 完; `STR/B/15`: caption cards (自分を除いたみんなが、 … でしょ？);
 - `STR/B/11`, `B/12`: place names on the scenery (崑崙 玉虚宮, 金鰲島).
 
-Decision D10: subtitles drawn at run time in the empty bands above (burned-in text) and below (voice) the picture (phase 7).
+Decision D10: subtitles drawn at run time in the empty bands above (burned-in text) and below (voice) the picture:
+`asm/subs.asm` draws the cues `tools/subs.py` writes from `movies.tsv`, matched by movie table row (`0x800C40A4`,
+32 bytes) and frame number, just before the frame is shown. `T` and `V` movies have a framed picture with a title band:
+only the lower band is cleared and restored from the screen around it (D19).
 `STR` files are 2336-byte sectors: `str2352.py` then ffmpeg reads them.
 
 The cue sheet is `movies.tsv` (`tools/movies.py` checks it: every movie listed, times, 1 s and 18 letters a second, 2 lines

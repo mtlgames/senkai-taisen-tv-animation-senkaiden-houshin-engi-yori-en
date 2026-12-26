@@ -2,6 +2,10 @@
 
 Findings of the story pass that were decided against, with the reason. Story reviewers get this file.
 
+Phase 7 closed the polish loop (2026-12-27): three rounds of Minors were applied (98, 89 and 75 changed entries), each
+review after them found about as many new ones, mostly rewordings. The Minors still listed by the last reviews are
+ticked in `docs/polish.md` without being applied; Critical and Important findings were all applied.
+
 | Lines | Finding | Ruling and reason |
 |---|---|---|
 | AV01_00.12.0836 | plate Kokutenko, but Shinkohyo speaks | A slip of the original (the plate itself is wrong in the Japanese). Plates are translated as they are. |

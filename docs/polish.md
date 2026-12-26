@@ -1,4 +1,4 @@
-- [ ] AV01_00.12.0b34	Ambiguous who the enemy is	Hmm. You may be my enemy, but I need information right now...
+- [x] AV01_00.12.0b34	Ambiguous who the enemy is	Hmm. You may be my enemy, but I need information right now...
 - [x] AV01_00.0f.0878	Shunryo sounds too formal in his anger	Hey, you! Dakki! Chinto!! I'm Shunryo! Shunkai was my dad!![01][04]You killed him!! Now I'm gonna make you pay!!
 - [x] AV01_00.11.0171	Unnecessary age assumption before graveyard reveal	Taikobo... I hereby declare him my rival. A fine doshi with real backbone, don't you think? It would be a shame to kill a man of such talent...
 - [x] AV01_00.0e.1209	Earlier conversation mentioned his employer but not his rank	You're not making any sense! I told you about Taijo Rokun-sama! I was his top spirit beast breeder! Got a problem? Go ask him, punk!
@@ -104,3 +104,141 @@
 - [x] B01-21	Restore the opening-of-war narration (the check wants "human world" in B01-21, where the Japanese has it)	So began a mighty war
 - [x] B01-22	Complete the restored opening narration	that would engulf the Sennin World and the human world.
 - [x] B14-04	Insult lacks Otenkun's bite	you lousy Kongrong sennin!
+- [x] AV01_00.05.0675	Awkward reply about waiting for a chance	Why wait for a chance!? Dakki and her pals are always drinking. They're drunk all the time! And I don't wanna wait!![01][04]You're just scared, aren't you!? Forget it![02 01000f00] I'll go beat Dakki all by myself!!
+- [x] AV01_00.0e.0fe7	Awkward switch from third to second person	That's right... If you're Chinto, then who am I? Taikobo, you're dumber than I thought!! Half-yokai form!!
+- [x] AV01_00.08.0a8a	Repetitive phrasing dulls Fugen's gentle teasing	Yes. There's only so much you can do training alone, and you do tend to go easy on yourself, don't you?
+- [x] AV01_01.05.34d5	Awkward repeated "for"	Fugen, look after Supu while I'm gone.
+- [x] AV01_01.09.1f08	Unclear what to leave alone	Do nothing and you'll die. And wouldn't you regret getting killed by a pair of idiots like that?[01][04]Well, which is it? Live? Or die?
+- [x] AV01_01.5a.0fa2	Mountain wordplay lost	A mountain's worth.
+- [x] AV01_02.01.09af	Sharpen the literal reading of the proverb	Oh, I see! So it's like this, right? If you don't watch where you're going, you'll run into people and hippos. So always look well ahead when you run![01][04]Wonderful! What deep, deep words!
+- [x] AV01_02.0d.032a	Only Mareisei fell for the impersonation	Exactly! Thank you for falling for it, Mareisei! Now, you Kingo assassins, I'm afraid I'll be taking that letter back. It's very important, you see!
+- [x] AV01_02.10.02ee	Awkward phrasing of the parallel ending	At any rate... if even the likes of the Maka Yonsho are showing up, something is going to happen before long.[01][04]For now, we had better hurry on ahead.
+- [x] AV01_03.02.04ed	Awkward conditional threat	And what is that supposed to mean, Taikobo-kun? Choose your words carefully. I may have to demand satisfaction!
+- [x] AV01_03.03.0bba	Comma splice in customer's slang	Hey, if you're not gonna buy that, lemme have it for a sec. I wanna read it here. You're not even into Ennui A., right?
+- [x] EXE.00519c	Odd wording for treating ulcers	The answer was 3, mouth ulcers.[n]They really do hurt, don't they?[n]Let's hope she gets them treated soon.
+- [x] EXE.0bf790	Author's given name dropped	Ryu Fujisaki
+- [x] AV02_00.08.024d	Timed ellipsis produces nine dots	.[02 01001e00].[02 01001e00].[02 01001e00]
+- [x] AV02_00.04.015b	Yozen's acceptance sounds like pleading	Yes, Teacher!! I am ready whenever you are!!
+- [x] AV02_00.04.1048	Yozen's acceptance sounds like pleading	Yes, Teacher!! I am ready whenever you are!!
+- [x] AV02_00.04.1b99	Yozen's acceptance sounds like pleading	Yes, Teacher!! I am ready whenever you are!!
+- [x] AV02_00.09.02f4	Timed ellipsis produces nine dots	.[02 01001e00].[02 01001e00].[02 01001e00]
+- [x] AV02_00.0d.10fd	Comma appears inside stamped word	That's mean! That's just too mean!! Toying with a man's pure heart!![01][04]And who the heck would sell a stamp that says "DUMMY"!?
+- [x] AV02_06.04.1638	Use the glossary's full place name	You're... Ryukan!? Popping up out of nowhere, talking nonsense... Can't you see you're startling Honey and Yozen?[01][04]Meet Ryukan! He's a disciple of Chokomei, a sennin of Kingo Island, and he's a stalker who won't leave me alone![01][04]The flames from his paope look like birds, so he's the reason I can't stand birds![01][04]I don't like this creep one little bit, so don't get the wrong idea, Honey♥
+- [x] AV02_01.05.0439	Strengthen Yozen's recurring advice	Whew... The power of a stalker is truly something. Had he put that power to better use, he could have made a fine doshi... It really is what's inside that counts...
+- [x] AV02_01.05.14a8	Same callback on rematch	Whew... The power of a stalker is truly something. Had he put that power to better use, he could have made a fine doshi... It really is what's inside that counts...
+- [x] AV02_02.08.0971	Stiff phrasing dulls Sengyoku's chatter	Eeek, my Darling!! ...As played by Yozen. Long time no see!! Nice work, you passed![01][04]I wanted to make sure you were the real thing.[01][04]It's just a rumor, but apparently there's another doshi in town who's a whiz at transformations or disguises.[01][04]I'm working undercover at the contest office. If he's here to blow my cover, I'm in trouble! Hence the little test.[01][04]So, once again... welcome, Yozen! I'll fill you in on everything I've dug up so far. Ask me anything!
+- [x] AV02_02.0a.03e8	Choho's comic reversal lands awkwardly	Is she beautiful or what!? ...Wait, which is it? Beautiful or what!? That's how beautiful she is♥[01][04]Her face is lovely, too... and that mark on her forehead is especially sexy. What it means, I couldn't tell you...
+- [x] AV02_03.01.0f85	Awkward wording blunts the date revelation	...And he already has a partner as wonderful as Sengyoku To. Some men don't know how lucky they are...[01][04]If only he would put that much passion into our project... Hm? This letter is dated... yesterday...[01][04]Then he came all the way from Kongrong in a single day... without sleep or rest... Thank you, Dokoson. Leave the rest to me.
+- [x] AV02_03.05.0309	Awkward switch into direct speech	He asked me about date spots, so I told him about a ruined temple on the edge of town. Perfect for meeting a girl in secret.[01][04]Nobody will see you out there, after all. But that temple... there are some strange rumors about it, too...
+- [x] AV03_00.09.095d	Adoption could be more explicit for the father-son parallel	Heh, same kinda deal with me. I was abandoned as a kid. Sho Ki, the Lord of the West, found me and made me his son.[01][04]I wasn't his flesh and blood, but the old man raised me like I was his own. I wanted to do somethin' for him... Then a sennin scouted me...[01][04]While I was trainin', they tricked me and turned me into... this monster ya see here... So I gave my teacher the slip and came back to the human world.
+- [x] AV03_00.0a.2397	Awkward phrasing and comma splice in Koso's taunt	Can't a paope human learn? No matter how often they patch you up, the result will be the same!! Kohei, let's play with him one more time!!
+- [x] AV03_01.08.0306	"Stay" implies lodging instead of stopping by	Quiet, woman. Just answer me. Which doshi came here? Where did he go? Where would Kingo sennin stop at Rindo Pass?
+- [x] AV03_02.02.095e	Nataku's retort is too wordy	...Can't fix me? Can't upgrade me? Then you're useless. You should be grateful. How did the battle go?
+- [x] AV03_03.0a.208b	Nataku's protest loses his clipped delivery	Go all out against a dummy yokai!? Let me try it in a real fight. Then you'll know!!
+- [x] AV03_03.06.0094	Destination loses the abandoned temple's identity	Enter Abandoned Temple
+- [x] AV04_00.06.02f2	Use single quotes for the giveaway word	You think my Tensho would ever call me 'Papa'!? I run a strict house!! I ain't forgivin' you, you punk![01][04]You made me swing my sword at the spittin' image of my own boy!
+- [x] AV04_00.07.00d5	Hiko still calls the king His Majesty	Your mother... Kashi is dead. His Majesty, under the sennin Dakki's spell, demanded she become his wife. She took her own life to stay true to me...
+- [x] AV04_00.07.017c	Keep Hiko's lingering respect for the king	It was all Dakki's scheme. I was in the way of her ambitions, so she wanted me gone from Yin. But I couldn't forgive His Majesty...[01][04]Even knowin' it was Dakki's scheme, and that His Majesty was bein' controlled... So I challenged him to single combat... and that made me a traitor...
+- [x] AV04_01.09.1956	"For good" implies Hiko died before	Oh ho... Such confidence. In that case, allow me to send you to the next world this time.
+- [x] AV04_02.0b.1edb	Hiko's admiration gets lost	From Taikobo-dono? So he figured I'd be comin' through here... That man's somethin' else. So, what's Taikobo-dono got to say?
+- [x] AV04_02.0c.023d	Stiff phrasing for Tenka	Our enemies just keep gettin' stronger. You and me both gotta train and get stronger, too, Pops.
+- [x] AV04_03.0c.06e4	Ko Family nickname capitalization	Hey, you lot!! I've been listenin' to you trash Seiki's food!! If it's that bad, then don't eat it, Ko Family!
+- [x] AV04_03.03.09f6	Awkward ingredient reference	I get it... So ya pick ingredients that go well together and bring out each other's flavor? Way to go, Pops.
+- [x] AV04_06.05.00b3	Chili name incomplete	Obtained Hawk's Claw chili!
+- [x] AV05_01.02.0532	Past tense weakens the wedding incentive	Just between us... Taikobo's my senior. So, y'know, dependin' on how things go, I might be able to introduce ya...[01][04]But if I can't get outta here, there's no introducin' anybody... If I weren't a prisoner, I might even get to see ya in a pure white wedding dress, Venus-san...
+- [x] AV05_01.02.19fc	Past tense weakens the matchmaking incentive	That's 'cause this is Kingo Island. Yokai sennin got no eye for women. Out in the world, the guys'd be all over ya! I'd find ya a boyfriend myself...[01][04]But if I can't get outta here, there's no introducin' anybody... If I weren't a prisoner, I might get to see ya happy, Queen...
+- [x] AV05_02.01.1948	Hotengyo's dialect feels forced	That's what I've been waitin' to hear, boss!! I'm ready any time you are!!
+- [x] AV05_02.06.1033	Koyuken offered recruitment himself	Is that all...? Just as well you never joined us. But remember, now you know that you are neither human nor sennin. You have no place to go back to.[01][04]And you have rejected even the last refuge I offered you... Wander forever, little monster... in search of a place to belong...
+- [x] AV06_00.01.00eb	Loses the conditional threat to Kingo's reputation	...The Maka Yonsho, the Shisei, and now even Chokomei, all sealed! At this rate, we shall disgrace Kingo Island... I must turn to Bunchu after all...
+- [x] AV06_01.02.050c	Team B roster sounds like an address	Now, now... nobody goes alone. I have the teams all worked out. Team A is the three of us: myself, Buseio, and Nataku.[01][04]Team B is Yozen and [0a 0100050000]... Hmm? But that leaves Team B one short. Well, this is a pickle...
+- [x] AV06_01.09.052a	Full castle name omitted	Menchi Castle
+- [x] AV06_01.16.0491	Stiff wording weakens Taikobo's relief	Thank goodness... But... what are you up to, Tsuten Kyoshu? Why withdraw of your own accord?
+- [x] AV06_01.16.08a3	Awkward phrasing blunts the father's appeal	Yozen... Kingo Island has suffered great losses in this battle. Its wounds run deep. We must start anew. Will you help me rebuild Kingo Island?
+- [x] AV06_02.01.012d	Awkward recollection of the old layout	What a mess this place is... I hardly recognize it anymore.
+- [x] AV06_02.1a.153b	Adjacent ellipses obscure Sosho's broken call	Ngggh... Aaaah... Z-zen... Uwaaaaaaaah!!
+- [x] AV07_00.01.0a85	Bunchu's reply loses his blunt priorities	I do. But... as I said, Yin comes first.
+- [x] AV07_00.02.06a5	Awkward shift from imperative to collective wish	Shinkohyo... What you say is most likely true.[01][04]But you see, I have never once left my fate in another's hands. And I never will!![01][04]We shape the future with our own hands, Shinkohyo. I believe in myself. I believe in the friends who fight beside me. As long as we believe, our wish will come true!!
+- [x] AV07_00.08.042d	Dakki's comic claim she knew all along is muted	I knew it! It was all Fugen-chan's little one-man show♥ That soul flying away did lack a certain realism♥[01][04]Just the sort of trick one of those gadget-loving Twelve Sennin would think up.
+- [x] AV07_00.62.0d4a	Fugen was himself the sacrifice	To accomplish anything, someone has to pay the price. This time, I'm afraid it was me... But this is the path I chose...
+- [x] B01-21	Restore the war's opening beat	Thus began a mighty war
+- [x] B01-22	Complete the opening narration	that drew in both the Sennin World and the human world.
+- [x] B03-08	Shouted finale softened by added heart	I am Dakkiii!
+- [x] T10-01	Numbness rendered as stinging	I went numb.
+- [x] AV01_00.00.067f	Fugen's reassurance sounds repetitive	Really? I have a feeling it's time for you to make your move, Bo-chan...
+- [x] AV01_00.07.053c	Awkward fragments weaken Shunryo's grief	Shut up! I know what you did!! What Dakki and her pals did to my dad... To my dad... Damn it!! Someday I'll make you pay!
+- [x] AV01_00.11.061b	"Sennin woman" sounds stiff for Hiko	I swore loyalty to Yin and to His Majesty King Chu. I ain't sold my soul to that rotten excuse for a sennin.[01][04]I got a meetin' at the Forbidden Palace with His Majesty and the Empress. While that's goin' on, Dakki and Chinto shouldn't spot ya in town.[01][04]Make a clean getaway. See ya.
+- [x] AV01_00.0e.0182	"Their kind" risks implying all sendo	Supu... In the graveyard up ahead lie my father, my mother... my whole clan. Sixty years ago, they fell victim to Dakki...[01][04]And even now, people suffer because of foolish sennin and doshi... I will make the human world safe, free of such fools...
+- [x] AV01_01.03.1087	"Like I said" assumes the player already asked about Supu	Well, you'll just have to give him medicine.[01][04]All right, please listen verrry carefully. Arginamin Beta-Carotium Grada... That's it. Have you got it?
+- [x] AV01_01.5a.0469	Already planning to fetch it sounds odd after learning why	Yeah, ya don't even have to ask!!
+- [x] AV01_01.0c.023b	Awkward password reminder	A 'Secret', huh... Got it. Go on, give it a shot. Try to remember that password you picked up, yeah?
+- [x] AV01_01.0c.03ad	Awkward repeated password reminder	...Wrong, pal. I juuust can't hand over the goods for that. Think hard! What was that password again!?
+- [x] AV01_02.01.0ea3	"I'm that Taikobo" sounds unnatural	Hey, you, wait! I'm the very Taikobo you're looking for!! Who are you running off to find, you reckless boy!?[01][04]And who said I'd make you my disciple!? Bukichi, wait! ...Argh, he can't hear me.
+- [x] AV01_02.07.0128	"Walked" undercuts Bukichi's running gag	You just missed him. He left here only a moment ago.[01][04]He asked me where an important doshi-sama would be likely to go, so I told him that'd be Choho-sama's mansion.[01][04]He should be getting there about now. But there's something that worries me a little. This notice just came around...
+- [x] AV01_02.0e.0692	Awkward description of the delivery ordeal	Phew, what an ordeal over one express letter. I do wish sending letters could be fun and easy.
+- [x] AV01_03.01.0cca	Tea location is needlessly ambiguous	Back on Kingo Island, Chokomei remodeled Bunchu's nap room without permission and had afternoon tea there with Dakki. This is the very same tea.[01][04]Bunchu was furious, but Chokomei, pacifist that he is, managed to calm him down, and it all ended well. It's the perfect tea for settling a quarrel.
+- [x] AV01_03.02.0ca1	Awkward question about the test criteria	Easy for you to say, but how am I supposed to study? Whose idea of 'the aesthetics of battle' are we going by? Who decides what the answers are?
+- [x] AV01_03.08.1488	Unnatural encouragement from Kokuko	Train hard, friend. I'll be waiting here, so just say the word when you're ready!
+- [x] AV01_03.08.1866	Same awkward encouragement on rematch	Train hard, friend. I'll be waiting here, so just say the word when you're ready!
+- [x] AV02_00.09.256f	Nana asks for a promise	Yozen-san... when your work's all done, come back someday, OK...? Next time, Dad and Nana will treat you to a yummy dinner...[01][04]You promise, right?
+- [x] AV02_00.09.33e4	Nana asks for a promise	Yozen-san... when your work's all done, come back someday, OK...? Next time, Dad and Nana will treat you to a yummy dinner...[01][04]You promise, right?
+- [x] AV02_00.0d.0c04	Quoted term needs single quotes	Did you hear that, Master? She just called me a 'spirit beast'! That's a first for this whole trip!![01][04]And a lady that pretty says I'm cute... Aah!! I'm so touched, I could cry!!
+- [x] AV02_00.0d.0fdd	Stamp text needs single quotes	Aaah! There's a mark on my face that says 'DUMMY'!! You mean that was... She just stamped my face!?
+- [x] AV02_00.0b.05be	Echo father's exact wording	Live, Shunryo. And invent things to help people live. You have the talent...
+- [x] AV02_01.03.0fe3	Awkward phrasing weakens Yozen's exasperation	Ah... N-No, you have it all wrong... It isn't as though I make a hobby of dressing as a woman...[01][04]Haah... Why does everyone seem to get the wrong idea about me...?
+- [x] AV02_01.07.0806	Misses Yozen's earlier "wrong idea" wording	Ah, wait, you...!! Hmm, I have a feeling she's got entirely the wrong idea... Oh, well. Let me try someone else.
+- [x] AV02_06.04.17d1	Stilted repetition blunts Ryukan's creepy punch line	A stalker? Ouch, that's harsh. But I understand. Saying nasty things to me, claiming you love some little man you don't even care for...[01][04]You do it all on purpose, just to get my attention, don't you? How sweet you are... No need to be shy. I understand.[01][04]Because I've been watching you, and only you, all this time. Every single moment... every single moment...
+- [x] AV02_01.08.0ae5	Awkward question tag	Welcome, Yozen. You haven't had much chance to train properly on the road from Rakan Village, have you? It has been a while, so stay and test your skills.
+- [x] ```tsv
+- [x] AV02_02.08.0d2f	Sengyoku sounds overly formal	The contest is in three days. You've got until then to get ready![01][04]The judges will give you one overall score for "looks," "way of speaking" and "knowledge."[01][04]You only get one shot, so it all comes down to the information you dig up beforehand.[01][04]Get out there and keep your eyes and ears open! The more facts you get right, the better your transformation will be.
+- [x] AV02_02.08.120a	Same briefing, same voice drift	The contest is in three days. You've got until then to get ready![01][04]The judges will give you one overall score for "looks," "way of speaking" and "knowledge."[01][04]You only get one shot, so it all comes down to the information you dig up beforehand.[01][04]Get out there and keep your eyes and ears open! The more facts you get right, the better your transformation will be.
+- [x] AV02_02.0e.292c	Awkward romantic payoff	Okay...[01][04]That way the war will end sooner, and the sooner it's over, the sooner Darling and I get to live happily ever after, right?
+- [x] AV02_02.0e.309b	Same awkward romantic payoff	Okay...[01][04]That way the war will end sooner, and the sooner it's over, the sooner Darling and I get to live happily ever after, right?
+- [x] ```
+- [x] AV02_03.07.05dc	The eye joke loses the link to shyness	I get it... The white of the eye's big, the dark part's small. Good thinkin', man.[01][04]But you got my name wrong, so I can't come out and meet ya. Iris is a shy one, see... Can't even look a stranger in the eye...
+- [x] AV02_03.05.0441	Make Iris clearer as a possible name	Rumor has it that a suspicious man has been turning up at the temple on the edge of town lately.[01][04]I heard it from the children. When you go there, a mysterious voice says, "The black ball is smaller than the white one... What is it?"[01][04]And if you answer, you get to meet him, they say. Maybe he means an eyeball, and his name's Iris? Eyeballs have white and black in them, right?
+- [x] AV02_04.04.0085	"They got one of us" sounds too casual for Oma	Tch... One of us has fallen... It seems we must fight in earnest. Here we come!!
+- [x] AV02_04.0c.00dd	Tighten Kokutenko's deadpan punch line	...Shinkohyo... You've got too much time on your hands.
+- [x] ```text
+- [x] AV03_00.05.0072	Inconsistent capitalization of teacher	So glad you came, Nataku. Do stay and train a while. Well? Isn't your teacher good to his pupil?
+- [x] AV03_00.09.0565	Unwarranted patronizing tone	...Huh, so ya can own up when you're wrong. Okay, I forgive ya!! Besides, Taikobo told me about ya.
+- [x] AV03_00.0a.0e05	Awkward phrasing weakens emotional insight	Hmmm... Can't just come out and say it, huh... Okay![01][04]Nataku, now I get what ya meant!! This old man ain't normal!! He's a damn fool! Do it, go on and kill him!! I'll hold him for ya!![01][04]...Can't do it, huh? Knew it. Ya don't hate your old man as much as ya think! If ya did, you'd have killed him ages ago!
+- [x] AV03_00.0a.277e	Awkward phrasing weakens emotional insight	Hmmm... Can't just come out and say it, huh... Okay![01][04]Nataku, now I get what ya meant!! This old man ain't normal!! He's a damn fool! Do it, go on and kill him!! I'll hold him for ya!![01][04]...Can't do it, huh? Knew it. Ya don't hate your old man as much as ya think! If ya did, you'd have killed him ages ago!
+- [x] AV03_01.09.19b6	Weakens Nataku's self-sacrifice	No, Mother!! Only I need to die...[01][04]Mother... I return this body to you...
+- [x] AV03_02.02.095e	Questions obscure Nataku's sarcastic reversal	...If you couldn't fix or upgrade me, you'd be useless. Be grateful you can. How did the battle go?
+- [x] AV04_00.07.05cf	"amazing enough" sounds awkward	This doshi, Taikobo... Is he really that good? Good enough to beat Dakki??
+- [x] AV04_01.08.0162	Ambiguous switch from attacker to rescuer	Uh-uh... He almost did, but a guy in a headband saved me. He had this funny stick in his mouth...
+- [x] AV04_01.09.178a	Double verbal tag weakens family reunion	Well, whaddaya know. I saved my own brother without even knowin' it. Guess we really are family, huh?
+- [x] AV04_02.04.019c	Whale comparison sounds like size alone	Maka Yonsho! Stop that whale-shaped paope from running wild, right now!! Ya can't go dragging the townsfolk into a fight between sendo!!
+- [x] AV04_02.03.03a8	Tenka sounds too much like Hiko	What Pops said!! You don't need a hostage. We're not gonna run or hide, ya know!!
+- [x] AV04_02.03.0819	Tenka's second demand loses its anger	Aah, what're ya doing!? That wasn't the deal!! Stop it!! Damn it, stop it!!
+- [x] AV04_03.0c.0b6b	Match the Tycoon name plate	Very well... The cooking duel will be held at the Tycoon's mansion. Come there, both of you, as soon as you are ready.
+- [x] AV04_06.03.01c3	Regrouping becomes an emotional reprimand	Pops, I'll hold 'em off here, no sweat. You head outside and regroup!!
+- [x] AV05_00.00.060e	Stiff greeting for Sosho	Yo, Craney. We're gonna get along just fine, huh?
+- [x] AV05_00.0b.1eec	Awkward reply to Venus's compliment	Th... thanks... You gals are even prettier on the inside!!
+- [x] AV05_00.0e.02b4	Unclear pronouns obscure Bunchu's motive	...The Maka Yonsho have moved to kill the Buseio. Knowing them, they will stoop to any foul means to assassinate him.[01][04]Bunchu-sama has resolved to kill him, but he still honors his foe... He asks you to kill the Buseio before the Maka Yonsho do...[01][04]...That is all. Will you not grant Bunchu-sama's request?
+- [x] AV05_00.14.0183	First-meeting wording after tailing Bunchu	(There he is!! Finally caught up with ya, Bunchu-san. Sneakin' onto the island in Stealth was the right call... Now, what's your move...)
+- [x] AV05_01.02.41ff	Clarify four prisoners remain to rescue	You... All right! Let's save 'em all!! There are four prisoners left to rescue. I don't know which islands they're on, but there's four.
+- [x] AV05_02.06.06fd	Sharpen the joke before Koyuken's rebuttal	I'm... half yokai sennin... and half human!? I'm gonna awaken as a yokai, so you'll let me join ya!? Quit jokin' around!! Your face is funny enough!!
+- [x] AV06_01.07.04f1	Unclear comparison between ki and sennin	No, his "ki" is unlike that of Kingo Island's yokai sennin... I even feel we have met somewhere before. Could he be a sennin of Kongrong...?
+- [x] AV06_01.13.0803	Awkward comparative	Why? One on one, we were stronger... Ugh... What a bitter end...
+- [x] AV06_01.13.10f8	Awkward comparative	Why? One on one, we were stronger... Ugh... What a bitter end...
+- [x] AV06_01.16.032a	Awkward apology	I am quite all right, Taikobo. ...Forgive me for making you all come so far. You have my thanks...
+- [x] AV06_01.16.03a5	Yozen addresses her in third person	There is no need for such formality... No one in the Kongrong Mountains would stand idly by while you were in danger, Ryukitsu Koshu.
+- [x] AV06_02.1a.15fc	Yozen's hesitation is cut short	I'm sorry... I... I don't want to be a yokai again...
+- [x] AV06_02.1a.1d35	Missed echo of Otenkun being broken	...Heh!! H-Hotengyo!! Did ya really think a guy like me was gonna turn into a yokai? Ya big dope!![01][04]I'm no half, y'know... I'm a double!! I've got the powers of humans AND yokai!! Like I'd break that easy!!
+- [x] AV06_02.1a.1fa9	Tenka's drawl feels forced	Me, too... I don't think I'm ever gonna like you, either!!
+- [x] AV07_00.09.0078	Guidepost imagery lost before Shinkohyo's reveal	Damn...!! That's Bunchu for ya... He's lost sight of his guidepost, but his strength... ain't faded one bit... Ugh...
+- [x] AV07_00.02.03cd	Taikobo deduces what Shinkohyo hasn't told him	...So it sleeps in Seiki...? That explains why Dakki has done nothing but get in our way...
+- [x] AV07_00.29.0795	Health terminology differs from later training stages	Very well. I shall explain.[01][04]In this training, you pick off targets with your paope, Kotenken.[01][04]Nine panels in a grid will spin around, and wrong pictures will appear. Aim with the directional buttons and shoot them with the ○ button.[01][04]Hit 50 panels within the time limit and you succeed. But shooting a panel with the right picture is a miss and costs you health (a Sento).
+- [x] AV07_00.2c.0156	Sosho sounds like Taikobo	Well, what's it gonna be?
+- [x] AV07_00.2c.039c	Sosho sounds like Taikobo	Well, what's it gonna be?
+- [x] AV07_00.2c.0852	Sosho sounds like Taikobo	Well, what's it gonna be?
+- [x] AV07_00.2c.0a98	Sosho sounds like Taikobo	Well, what's it gonna be?
+- [x] AV07_00.2c.0f58	Sosho sounds like Taikobo	Well, what's it gonna be?
+- [x] AV07_00.2c.119e	Sosho sounds like Taikobo	Well, what's it gonna be?
+- [x] AV07_00.2c.165e	Sosho sounds like Taikobo	Well, what's it gonna be?
+- [x] AV07_00.2c.18a4	Sosho sounds like Taikobo	Well, what's it gonna be?
+- [x] B01-21	The opening loses the war's beginning	So began a mighty war that would engulf
+- [x] B01-22	Complete the opening narration	the Sennin World and the human world.
+- [x] B06-03	Awkward phrasing dulls Chokomei's theatrical farewell	What a fitting opponent for my grand finale!
+- [x] T19-03	战略 move sounds like physical movement	So you've made your move at last,

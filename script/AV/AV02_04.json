@@ -913,7 +913,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_04.08.03e6",
@@ -1156,7 +1156,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_04.08.0eb3",
@@ -1399,7 +1399,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_04.08.1984",
@@ -1642,7 +1642,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_04.08.249d",
@@ -4083,7 +4083,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "いいだろう……",
-  "en": "Fine by me..."
+  "en": "So be it..."
  },
  {
   "id": "AV02_04.0e.062c",

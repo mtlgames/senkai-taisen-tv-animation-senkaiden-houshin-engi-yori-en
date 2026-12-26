@@ -1873,7 +1873,7 @@
   "box": "say",
   "speaker": "普賢真人",
   "jp": "逆効果みたいだよ、望ちゃん！！[nl]ねえ、本当にこの名前の薬だったの？[nl]もう一回よーく考えて！！",
-  "en": "I think it made him worse, Bo-chan!! Are you sure that[nl]was the name? Think it over one more time, nice and[nl]hard!!"
+  "en": "I think it made him worse, Bo-chan!! Are you sure that[nl]was the name? Try to remember! Think really hard!!"
  },
  {
   "id": "AV01_01.05.0d4d",
@@ -1938,7 +1938,7 @@
   "box": "say",
   "speaker": "普賢真人",
   "jp": "かなりまずい方向に行っちゃってるよ！[nl]望ちゃん、本当にこの名前の薬だったの？[nl]もう一回よーく考えて！！",
-  "en": "This is going very wrong, Bo-chan! Are you sure that[nl]was the name? Think it over one more time, nice and[nl]hard!!"
+  "en": "This is going very wrong, Bo-chan! Are you sure that[nl]was the name? Try to remember! Think really hard!!"
  },
  {
   "id": "AV01_01.05.10c2",
@@ -2689,7 +2689,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "では、しばしの間、スープーを頼む。",
-  "en": "Then look after Supu for me for a while."
+  "en": "Fugen, look after Supu while I'm gone."
  },
  {
   "id": "AV01_01.05.352c",
@@ -3093,7 +3093,7 @@
   "box": "say",
   "speaker": "申公豹",
   "jp": "もう、ホントにどこまでもおかしな人ですね。[nl]自分が飲んでどうするおつもりなんでしょう。[nl]まったく予想のできない人です。",
-  "en": "Honestly, is there no end to your oddness? What good[nl]did you think it would do to drink it yourself? You are[nl]utterly unpredictable."
+  "en": "You really are a most amusing fellow. What good did[nl]you think it would do to drink it yourself? You are[nl]utterly unpredictable."
  },
  {
   "id": "AV01_01.06.0c86",
@@ -3158,7 +3158,7 @@
   "box": "say",
   "speaker": "申公豹",
   "jp": "ふふ……どうしてでしょう。[nl]私は楽しい気持ちになりたい、それだけです。",
-  "en": "Heh heh... I wonder why. I simply wish to be amused,[nl]that is all."
+  "en": "Heh heh... I wonder why. I simply wish to be amused.[nl]That is all."
  },
  {
   "id": "AV01_01.06.1011",
@@ -3210,7 +3210,7 @@
   "box": "say",
   "speaker": "申公豹",
   "jp": "もう、ホントにどこまでもおかしな人ですね。[nl]お酒なんて飲んだってナニも好転しませんよ。[nl]目の前は回転するかもしれませんけどね。",
-  "en": "Honestly, is there no end to your oddness? Drink never[nl]turned anything around. Except the room, perhaps."
+  "en": "You really are a most amusing fellow. Drink never[nl]turned anything around. Except the room, perhaps."
  },
  {
   "id": "AV01_01.06.1268",
@@ -3288,7 +3288,7 @@
   "box": "say",
   "speaker": "申公豹",
   "jp": "ふふ……どうしてでしょう。[nl]私は楽しい気持ちになりたい、それだけです。",
-  "en": "Heh heh... I wonder why. I simply wish to be amused,[nl]that is all."
+  "en": "Heh heh... I wonder why. I simply wish to be amused.[nl]That is all."
  },
  {
   "id": "AV01_01.06.1e5d",
@@ -4313,7 +4313,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "放っておいたら死んでしまうぞ。[nl]それに、あんなバカコンビに殺されて[nl]後悔はしないのかな？[01][04]さあ、どうする？　生きるか？　死ぬか？",
-  "en": "Leave it alone and you'll die. And wouldn't you regret[nl]getting killed by a pair of idiots like that?[01][04]Well, which is it? Live? Or die?"
+  "en": "Do nothing and you'll die. And wouldn't you regret[nl]getting killed by a pair of idiots like that?[01][04]Well, which is it? Live? Or die?"
  },
  {
   "id": "AV01_01.09.1faa",
@@ -5908,7 +5908,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "山ほどな。",
-  "en": "More than you can imagine."
+  "en": "A mountain's worth."
  },
  {
   "id": "AV01_01.5a.0fcc",

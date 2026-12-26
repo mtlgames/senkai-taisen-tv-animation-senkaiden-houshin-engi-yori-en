@@ -14,6 +14,9 @@
 - assets/batches.py: an honorific that is part of a term (お師匠さま, 御主人さま) needs its own glossary row, and a drawn-out name ("Yozeeen") must count as the name.
 - scripts/review_agent.py: the output file exists, empty, while the review runs; read it only once it holds "### Assessment".
 - assets/batches.py: `fix` copies a line to every identical Japanese; correcting a slip of the original in one scene also changed the scene where the line was right. Put both ids in the file.
+- references/emulator-qa.md (PS1): a Lua poke into code that PCSX-Redux has already recompiled may have no effect (poked code ran unchanged); patch the build for a temporary experiment instead.
+- references/emulator-qa.md: a screen that needs a won minigame is quicker to test by running the built routine on unicorn (`tests/test_miniyz.py`) than by forcing the game there.
+- references/pipeline.md (Checks): a story pass that writes new Minors into the polish list on every run never converges; say in the phase rules when to stop applying them.
 - references/pipeline.md (Width gate): a group guessed from text length put a 16-character description among the names, so the translator squeezed it into nonsense. Look at the lengths next to the cut.
 - references/emulator-qa.md: a warp to a scene id that does not exist gives a black screen and exit 0; tours should reject unknown ids.
 - references/translation.md (Story pass): an empty speaker column in the chapters hides the main thing the reviewer should judge. Assert in a test that known lines carry their speaker, and take speakers and branches from the bytecode, not from the file order.

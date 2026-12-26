@@ -1139,7 +1139,7 @@
   "box": "say",
   "speaker": "黄天祥",
   "jp": "う……うわっ……なんだ、この音……！！[nl]ボ、ボクだって、黄ファミリーの一員なんだ！[nl]街を守るためなら、死ぬのも恐くないやい！",
-  "en": "W... Waah... What is that noise...!? I-I'm part of the Ko[nl]Family, too! If it's to protect the town, I'm not even[nl]scared of dying!"
+  "en": "W... Waah... What's that noise...!? I-I'm part of the Ko[nl]Family, too! I'm not scared to die if it means saving[nl]the town!"
  },
  {
   "id": "AV04_02.05.03c8",
@@ -2445,7 +2445,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "太公望どのから？　俺がここに来ることを[nl]見越してたってコトか……さすがだぜ。[nl]で、太公望どのは何だと言ってるんだ？",
-  "en": "From Taikobo-dono? So he figured I'd be comin'[nl]through here... That's him all over. So, what's[nl]Taikobo-dono got to say?"
+  "en": "From Taikobo-dono? So he figured I'd be comin'[nl]through here... That man's somethin' else. So, what's[nl]Taikobo-dono got to say?"
  },
  {
   "id": "AV04_02.0b.1f67",
@@ -2673,7 +2673,7 @@
   "box": "say",
   "speaker": "黄天化",
   "jp": "どんどん敵も強くなってくるさ。[nl]おやじも俺っちも、修行してもっと強くなん[nl]ねぇといけないさ。",
-  "en": "The enemies are just gonna keep getting stronger. You[nl]and me both gotta train and get stronger, too, Pops."
+  "en": "Our enemies just keep gettin' stronger. You and me[nl]both gotta train and get stronger, too, Pops."
  },
  {
   "id": "AV04_02.0c.02b3",

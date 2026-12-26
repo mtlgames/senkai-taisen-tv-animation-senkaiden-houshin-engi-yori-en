@@ -90,7 +90,7 @@
   "box": "say",
   "speaker": "韋護",
   "jp": "元始天尊のじーさんの命令で、金鰲島をスパイに[nl]来たんだ。でも、聞仲の尾行に失敗して、一撃[nl]でブチのめされて、ジ・エンドってワケさ。",
-  "en": "Old man Genshi Tenson sent me to spy on Kingo Island.[nl]But I blew it tailin' Bunchu, got flattened in one hit,[nl]and my spy mission... the end."
+  "en": "Old man Genshi Tenson sent me to spy on Kingo Island.[nl]But I blew it tailin' Bunchu, got flattened in one hit,[nl]and that was it for my spy mission... The end."
  },
  {
   "id": "AV05_01.01.0610",
@@ -103,7 +103,7 @@
   "box": "say",
   "speaker": "韋護",
   "jp": "……おかしいな。オレが金鰲島でのスパイ活動は[nl]無理だって、伝書鳩を送っておいたんだが……[01][04]いいか、いくらうまく変装しても、金鰲島出身の[nl]妖怪仙人どもと、崑崙の仙人では、発する『気』[nl]の質が違うから、すぐバレちまうんだ……",
-  "en": "...That's weird. I sent a carrier pigeon saying spying on[nl]Kingo Island can't be done...[01][04]Listen, no matter how good your disguise, yokai sennin[nl]from Kingo Island and sennin from Kongrong give off a[nl]different kind of 'ki', so they spot you right away..."
+  "en": "...That's weird. I sent a carrier pigeon saying spying on[nl]Kingo Island can't be done...[01][04]Listen, pal, a Kongrong sennin's 'ki' is different from a[nl]Kingo Island yokai sennin's. No matter how good your[nl]disguise, they spot you right away..."
  },
  {
   "id": "AV05_01.01.072a",
@@ -578,7 +578,7 @@
   "box": "say",
   "speaker": "雲霄",
   "jp": "ここだけの話……太公望はオレの兄弟子なんだ。[nl]だから、場合によっちゃあ紹介できなくもないと[nl]思うんだけどなぁ……[01][04]でも、ここから出られなきゃ、紹介も何もないし[nl]なぁ……捕虜じゃなきゃ、ビーナスさんの純白の[nl]ウェディングドレスも見られたかもなぁ……",
-  "en": "Just between us... Taikobo's my senior. So, y'know,[nl]dependin' on how things go, I might be able to[nl]introduce ya...[01][04]But if I can't get outta here, there's no introducin'[nl]anybody... If I weren't a prisoner, I coulda seen ya in[nl]a pure white wedding dress, Venus-san..."
+  "en": "Just between us... Taikobo's my senior. So, y'know,[nl]dependin' on how things go, I might be able to[nl]introduce ya...[01][04]But if I can't get outta here, there's no introducin'[nl]anybody... If I weren't a prisoner, I might even get to[nl]see ya in a pure white wedding dress, Venus-san..."
  },
  {
   "id": "AV05_01.02.0644",
@@ -898,7 +898,7 @@
   "box": "say",
   "speaker": "瓊霄",
   "jp": "それは、ここが金鰲島だからさ。妖怪仙人どもは[nl]女を見る目がないんだ。外界へ行けば、モテモテ[nl]だぜ！　オレがカレシを見つけちゃうのに……[01][04]でも、ここから出られなきゃ、紹介も何もないし[nl]なぁ……捕虜じゃなきゃ、クイーンの幸せな姿を[nl]見られたかもなぁ……",
-  "en": "That's 'cause this is Kingo Island. Yokai sennin got no[nl]eye for women. Out in the world, the guys'd be all[nl]over ya! I'd find ya a boyfriend myself...[01][04]But if I can't get outta here, there's no introducin'[nl]anybody... If I weren't a prisoner, I coulda seen ya[nl]happy, Queen..."
+  "en": "That's 'cause this is Kingo Island. Yokai sennin got no[nl]eye for women. Out in the world, the guys'd be all[nl]over ya! I'd find ya a boyfriend myself...[01][04]But if I can't get outta here, there's no introducin'[nl]anybody... If I weren't a prisoner, I might get to see[nl]ya happy, Queen..."
  },
  {
   "id": "AV05_01.02.1b10",

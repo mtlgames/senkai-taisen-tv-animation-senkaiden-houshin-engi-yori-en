@@ -42,7 +42,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "滅茶苦茶な場所ですね、ここは……[nl]昔の面影はまるでないなあ。",
-  "en": "What an absurd place this is... Nothing is left of the[nl]way it used to be."
+  "en": "What a mess this place is... I hardly recognize it[nl]anymore."
  },
  {
   "id": "AV06_02.01.0196",
@@ -156,7 +156,7 @@
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "何もないわ……いえ、ダンジョンが永久に続くと[nl]言った方が正しいかしら。このダンジョンに出口[nl]はないの。[01][04][0a 0100050000]クン、あなたが潜入・脱出した直後、[nl]防衛システムとして２つのダンジョンが金鰲島内[nl]に作られたの。[01][04]１つは正解ルートをたどれば内部に行けるもの。[nl]もう１つは、ダミーの永久ダンジョン。正しい[nl]入口の見分け方は金鰲の仙道しかしらないわ。[01][04]あたしたちがいるのは……永久ダンジョンよ。",
-  "en": "Nothing... No, it'd be more accurate to say the[nl]dungeon goes on forever. This dungeon has no exit.[01][04][0a 0100050000]-kun, right after you snuck in and broke[nl]out, two dungeons were built inside Kingo Island as a[nl]defense system.[01][04]One leads inside, if you follow the right route. The[nl]other's a dummy, the Eternal Dungeon. Only the sendo[nl]of Kingo know how to tell the two entrances apart.[01][04]And the one we're in is... the Eternal Dungeon."
+  "en": "Nothing... No, it'd be more accurate to say the[nl]dungeon goes on forever. This dungeon has no exit.[01][04][0a 0100050000]-kun, right after you snuck in and broke[nl]out, two dungeons were built inside Kingo Island as a[nl]defense system.[01][04]One leads inside, if you follow the right route. The[nl]other's a dummy, the Eternal Dungeon. Only Kingo's[nl]own sendo can tell the two entrances apart.[01][04]And the one we're in is... the Eternal Dungeon."
  },
  {
   "id": "AV06_02.02.0407",
@@ -176,7 +176,7 @@
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "話は最後まで聞いて！　間違えてこっちに入った[nl]金鰲の仙道のために、どこかに非常口があるの。[nl]そこさえ抜けられれば、脱出は可能よ。[01][04]でも、そこを通るには、金鰲島の中枢部へ行き[nl]非常口のロックを、解除しなければならないわ。",
-  "en": "Let me finish! There's an emergency exit somewhere,[nl]for any sendo of Kingo who get in here by mistake. Get[nl]through that, and we can escape.[01][04]But to use it, we have to go to the Kingo Island core[nl]and unlock the emergency exit."
+  "en": "Let me finish! There's an emergency exit somewhere[nl]for any of Kingo's sendo who wander in by mistake.[nl]Get through that, and we can escape.[01][04]But to use it, we have to go to the Kingo Island core[nl]and unlock the emergency exit."
  },
  {
   "id": "AV06_02.02.058f",
@@ -1552,7 +1552,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV06_02.11.0400",
@@ -1795,7 +1795,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV06_02.11.0ec5",
@@ -2038,7 +2038,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV06_02.11.198e",
@@ -2281,7 +2281,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV06_02.11.249f",
@@ -4548,7 +4548,7 @@
   "box": "say",
   "speaker": "王天君",
   "jp": "元始天尊はキサマが妖怪であることを秘密にし、[nl]人間同様に育てたが、王奕は薄暗い封印牢[nl]に閉じ込められ、生かされた。",
-  "en": "Genshi Tenson kept it secret that you were a yokai and[nl]raised you like a human. But Oeki got locked up in a[nl]dark sealed prison, and kept alive."
+  "en": "Genshi Tenson kept it secret that you were a yokai and[nl]raised you like a human. But they locked Oeki in a dark[nl]sealed prison and kept him alive."
  },
  {
   "id": "AV06_02.1a.059d",
@@ -4864,7 +4864,7 @@
   "box": "say",
   "speaker": "泡天魚",
   "jp": "ぐぅぅ……あぁぁぁ……[nl]ぜ……うぁぁぁぁぁぁぁ！！",
-  "en": "Ngggh... Aaaah... ...zen... Uwaaaaaaaah!!"
+  "en": "Ngggh... Aaaah... Z-zen... Uwaaaaaaaah!!"
  },
  {
   "id": "AV06_02.1a.1587",
@@ -5194,7 +5194,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "どうやらあそこが迷宮の出口のようですね。",
-  "en": "That would appear to be the exit of the labyrinth."
+  "en": "That would appear to be the way out of the maze."
  },
  {
   "id": "AV06_02.1b.014f",

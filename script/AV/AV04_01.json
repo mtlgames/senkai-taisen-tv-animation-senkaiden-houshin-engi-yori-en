@@ -2215,7 +2215,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "天化……だが、おめぇは、大事な家族を救った。[nl]おめぇが助けた小さいのは、新しい弟・天祥だ。",
-  "en": "Tenka... But you did save someone mighty dear to us.[nl]That little squirt you helped is Tensho, your new little[nl]brother."
+  "en": "Tenka... But you did save one of the family. That little[nl]squirt you helped is Tensho, your new little brother."
  },
  {
   "id": "AV04_01.09.1779",
@@ -2267,7 +2267,7 @@
   "box": "say",
   "speaker": "余化",
   "jp": "ほほう……大した自信ですね。[nl]それでは、今度こそ、あの世に送って[nl]あげましょう。",
-  "en": "Oh ho... Such confidence. In that case, allow me to[nl]send you to the next world, and this time for good."
+  "en": "Oh ho... Such confidence. In that case, allow me to[nl]send you to the next world this time."
  },
  {
   "id": "AV04_01.09.2237",
@@ -2422,7 +2422,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「巨大月餅」を入手！",
-  "en": "Obtained a Giant Mooncake!"
+  "en": "Obtained the item \"Giant Mooncake\"!"
  },
  {
   "id": "AV04_01.0a.0700",
@@ -2436,7 +2436,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「仙丹」を入手！",
-  "en": "Obtained a Sentan!"
+  "en": "Obtained the item \"Sentan\"!"
  },
  {
   "id": "AV04_01.0a.07a1",
@@ -2594,7 +2594,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「巨大月餅」を入手！",
-  "en": "Obtained a Giant Mooncake!"
+  "en": "Obtained the item \"Giant Mooncake\"!"
  },
  {
   "id": "AV04_01.0a.0f8d",
@@ -2608,7 +2608,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「仙丹」を入手！",
-  "en": "Obtained a Sentan!"
+  "en": "Obtained the item \"Sentan\"!"
  },
  {
   "id": "AV04_01.0a.1028",
@@ -2876,7 +2876,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「巨大月餅」を入手！",
-  "en": "Obtained a Giant Mooncake!"
+  "en": "Obtained the item \"Giant Mooncake\"!"
  },
  {
   "id": "AV04_01.0a.1c1a",
@@ -2890,7 +2890,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「仙丹」を入手！",
-  "en": "Obtained a Sentan!"
+  "en": "Obtained the item \"Sentan\"!"
  },
  {
   "id": "AV04_01.0a.1cb5",

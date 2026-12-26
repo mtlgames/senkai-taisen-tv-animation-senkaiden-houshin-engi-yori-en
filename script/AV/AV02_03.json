@@ -334,7 +334,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "……せっかく鄧筅玉というすばらしい伴侶を[nl]得たというのに、ゼイタクな男だ……[01][04]あのくらいの情熱を持って、この計画に参加[nl]してくれるといいのですが……ん？[nl]この速達の日付……昨日……[01][04]ということは、彼は崑崙からたった１日で[nl]ここまで……不眠不休で……ありがとう、[nl]土行孫。あとは僕に任せてください。",
-  "en": "...And after winning a partner as wonderful as[nl]Sengyoku To, too. Some men don't know how lucky[nl]they are...[01][04]If only he would put that much passion into our[nl]project... Hm? The date on this letter... It's[nl]yesterday's...[01][04]Then he came all the way from Kongrong in a single[nl]day... without sleep or rest... Thank you, Dokoson.[nl]Leave the rest to me."
+  "en": "...And he already has a partner as wonderful as[nl]Sengyoku To. Some men don't know how lucky they[nl]are...[01][04]If only he would put that much passion into our[nl]project... Hm? This letter is dated... yesterday...[01][04]Then he came all the way from Kongrong in a single[nl]day... without sleep or rest... Thank you, Dokoson.[nl]Leave the rest to me."
  },
  {
   "id": "AV02_03.01.10db",
@@ -622,7 +622,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_03.03.02cb",
@@ -924,7 +924,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_03.03.113b",
@@ -1180,7 +1180,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Yes, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_03.03.1bba",
@@ -1592,7 +1592,7 @@
   "box": "say",
   "speaker": "行商人",
   "jp": "デートスポットを聞かれたから、女子と密会する[nl]なら、街の郊外に壊れた寺があるって教えて[nl]あげましたよ。[01][04]あそこなら、誰にも見られませんからね。[nl]でも、あの寺。ヘンなウワサもあるんですよ…",
-  "en": "He asked me about date spots, so I told him, if you[nl]want to meet a girl in secret, there's a ruined temple[nl]on the edge of town.[01][04]Nobody will see you out there, after all. But that[nl]temple... there are some strange rumors about it,[nl]too..."
+  "en": "He asked me about date spots, so I told him about a[nl]ruined temple on the edge of town. Perfect for[nl]meeting a girl in secret.[01][04]Nobody will see you out there, after all. But that[nl]temple... there are some strange rumors about it,[nl]too..."
  },
  {
   "id": "AV02_03.05.0411",
@@ -1747,7 +1747,7 @@
   "box": "say",
   "speaker": "王魔",
   "jp": "言ったはずだ！　おまえたちを始末した後で[nl]この街も滅ぼすとな。この街は、殷を裏切る[nl]空気で満ちている……[01][04]殷に仇なすものの存在を私は一切認めない！",
-  "en": "I told you! Once I have dealt with you, I will destroy[nl]this town as well. The very air here reeks of treachery[nl]against Yin...[01][04]I will not tolerate the existence of anyone who would[nl]harm Yin!"
+  "en": "I told you! Once I have dealt with you, I will destroy[nl]this town as well. The very air here reeks of treachery[nl]against Yin...[01][04]I will let no enemy of Yin live!"
  },
  {
   "id": "AV02_03.05.0bfb",
@@ -1848,7 +1848,7 @@
   "box": "say",
   "speaker": "王魔",
   "jp": "……ぐぁ……ううっ、この私がやられるとは……[nl]楊喘……崑崙一の天才道士の名……見せかけでは[nl]なかったようだ……",
-  "en": "...Gwah... Ugh, that I of all people should fall...[nl]Yozen... Kongrong's greatest genius doshi... It seems[nl]the name was not for show..."
+  "en": "...Gwah... Ugh... To think that I should fall... Yozen...[nl]Kongrong's greatest genius doshi... You live up to your[nl]reputation..."
  },
  {
   "id": "AV02_03.05.0fd8",
@@ -2092,7 +2092,7 @@
   "box": "say",
   "speaker": "王魔",
   "jp": "……ぐぁ……ううっ、この私がやられるとは……[nl]楊喘……崑崙一の天才道士の名……見せかけでは[nl]なかったようだ……",
-  "en": "...Gwah... Ugh, that I of all people should fall...[nl]Yozen... Kongrong's greatest genius doshi... It seems[nl]the name was not for show..."
+  "en": "...Gwah... Ugh... To think that I should fall... Yozen...[nl]Kongrong's greatest genius doshi... You live up to your[nl]reputation..."
  },
  {
   "id": "AV02_03.05.1a43",
@@ -2482,7 +2482,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "い、韋護！！　僕をかばって……！！[nl]早く手当てをしなくては……",
-  "en": "I-Igo!! You shielded me...!! I have to get him treated,[nl]quickly..."
+  "en": "I-Igo!! You took that hit for me...!! I must get him help[nl]at once..."
  },
  {
   "id": "AV02_03.06.0554",

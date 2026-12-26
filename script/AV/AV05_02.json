@@ -141,7 +141,7 @@
   "box": "say",
   "speaker": "元始天尊",
   "jp": "……あーあ、ったくヒマだぜ！！[nl]やってらんねーよ。くそくそくそくそ……",
-  "en": "...Aaagh, man, I'm bored!! I can't take this. Shoot,[nl]shoot, shoot, shoot..."
+  "en": "...Aaagh, man, I'm bored!! I can't take this. This stinks,[nl]stinks, stinks, STINKS..."
  },
  {
   "id": "AV05_02.01.0b95",
@@ -408,7 +408,7 @@
   "box": "say",
   "speaker": "泡天魚",
   "jp": "その言葉を待っとったんや、あんさん！！[nl]わてはいつでもＯＫや！！",
-  "en": "Them's the words I been waitin' for, boss!! I'm ready[nl]any time you are!!"
+  "en": "That's what I've been waitin' to hear, boss!! I'm ready[nl]any time you are!!"
  },
  {
   "id": "AV05_02.01.19b5",
@@ -1179,7 +1179,7 @@
   "box": "say",
   "speaker": "高友乾",
   "jp": "妖怪として覚醒すれば、相当な戦士になるだろう[nl]……崑崙はおまえが敵に回るのを恐れ、これまで[nl]ひた隠しにして、育ててきただけだ。[01][04]仲間だなんて、これっぽっちも思ってない。[nl]現に、そこにいるサカナはおまえの監視役だ。[nl]殺すには惜しい……どうだ、我々の仲間になれ。",
-  "en": "If you awaken as a yokai, you will be a formidable[nl]warrior... Kongrong raised you in secrecy because they[nl]feared you might turn against them.[01][04]They never once thought of you as one of their own.[nl]That fish there was sent to watch you. You are too[nl]good to kill... Well? Join us."
+  "en": "If you awaken as a yokai, you will be a formidable[nl]warrior... Kongrong raised you without ever telling you[nl]the truth for fear you might turn against them.[01][04]They never once thought of you as one of their own.[nl]That fish there was sent to watch you. You are too[nl]good to kill... Well? Join us."
  },
  {
   "id": "AV05_02.06.06fd",
@@ -1301,7 +1301,7 @@
   "box": "say",
   "speaker": "丘引",
   "jp": "み……見たか……誰が……妖怪だと！？[nl]こんなスゲーヤツ、妖怪にいたら連れて[nl]来やがれ……こんチクショウ……",
-  "en": "Y... ya see that...? Who're you... callin' a yokai!? If[nl]there's a yokai this awesome, bring him here... you[nl]lousy..."
+  "en": "Y... ya see that...? Who're ya... callin' a yokai!? Show[nl]me one yokai who can do what I just did... Go on, ya[nl]lousy creep..."
  },
  {
   "id": "AV05_02.06.0e76",
@@ -1334,7 +1334,7 @@
   "box": "say",
   "speaker": "高友乾",
   "jp": "その程度か……仲間にしないで正解だったな。[nl]だが覚えておけ。おまえは、人間でも仙人でも[nl]ないと知ってしまった。戻る場所はない。[01][04]私が用意してやった最後の安息の場所すら蹴って[nl]しまったのだ……バケモノ君よ……永遠に行き場[nl]を求めてさまようがいい……",
-  "en": "Is that all...? I was right not to take you in. But[nl]remember, now you know that you are neither human[nl]nor sennin. You have no place to go back to.[01][04]And you have rejected even the last refuge I offered[nl]you... Wander forever, little monster... in search of a[nl]place to belong..."
+  "en": "Is that all...? Just as well you never joined us. But[nl]remember, now you know that you are neither human[nl]nor sennin. You have no place to go back to.[01][04]And you have rejected even the last refuge I offered[nl]you... Wander forever, little monster... in search of a[nl]place to belong..."
  },
  {
   "id": "AV05_02.06.115d",

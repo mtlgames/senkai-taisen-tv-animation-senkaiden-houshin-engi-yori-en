@@ -1311,7 +1311,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "ふう……ストーカーのパワーはスゴイですね。[nl]普通にパワーを使ってたら、良い道士になれた[nl]のに……つくづく、大切なのは心ですね……",
-  "en": "Whew... The power of a stalker is truly something. Had[nl]he put it to normal use, he could have made a fine[nl]doshi... It really is the heart that counts..."
+  "en": "Whew... The power of a stalker is truly something. Had[nl]he put that power to better use, he could have made[nl]a fine doshi... It really is what's inside that counts..."
  },
  {
   "id": "AV02_01.05.04d9",
@@ -1421,7 +1421,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "あ、あの……セン玉、せっかく盛り上がってる[nl]のに申し訳ないのですが、土行孫には、まだ、[nl]ひとつだけ大事な任務が残っているのです。[01][04]一旦、崑崙山に戻り、長年の課題だったトンネル[nl]完成を、元始天尊さまに報告しなくてはならない[nl]のです。[01][04]ですから、しばらく式はおあずけということに[nl]してください。[01][04]そして、彼が戻ってくるまでの間は、崑崙側の[nl]スパイとして働いていただけませんか？[nl]ねえ、土行孫。それがベストですよね？",
-  "en": "E-Excuse me... Sengyoku, I hate to interrupt when[nl]you're having such fun, but Dokoson still has one[nl]important duty left.[01][04]He must return to the Kongrong Mountains and report[nl]to Genshi Tenson-sama that the tunnel he spent so[nl]many years digging is finally complete.[01][04]So please, let us put the wedding on hold for a while.[01][04]And until he returns, would you serve as a spy for[nl]Kongrong? Well, Dokoson? That would be for the best,[nl]wouldn't it?"
+  "en": "E-Excuse me... Sengyoku, I hate to interrupt when[nl]you're having such fun, but Dokoson still has one[nl]important duty left.[01][04]He must return to the Kongrong Mountains and report[nl]to Genshi Tenson-sama that the tunnel he was[nl]assigned to dig years ago is finally complete.[01][04]So please, let us put the wedding on hold for a while.[01][04]And until he returns, would you serve as a spy for[nl]Kongrong? Well, Dokoson? That would be for the best,[nl]wouldn't it?"
  },
  {
   "id": "AV02_01.05.0c45",
@@ -1593,7 +1593,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "ふう……ストーカーのパワーはスゴイですね。[nl]普通にパワーを使ってたら、良い道士になれた[nl]のに……つくづく、大切なのは心ですね……",
-  "en": "Whew... The power of a stalker is truly something. Had[nl]he put it to normal use, he could have made a fine[nl]doshi... It really is the heart that counts..."
+  "en": "Whew... The power of a stalker is truly something. Had[nl]he put that power to better use, he could have made[nl]a fine doshi... It really is what's inside that counts..."
  },
  {
   "id": "AV02_01.05.1542",
@@ -1703,7 +1703,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "あ、あの……セン玉、せっかく盛り上がってる[nl]のに申し訳ないのですが、土行孫には、まだ、[nl]ひとつだけ大事な任務が残っているのです。[01][04]一旦、崑崙山に戻り、長年の課題だったトンネル[nl]完成を、元始天尊さまに報告しなくてはならない[nl]のです。[01][04]ですから、しばらく式はおあずけということに[nl]してください。[01][04]そして、彼が戻ってくるまでの間は、崑崙側の[nl]スパイとして働いていただけませんか？[nl]ねえ、土行孫。それがベストですよね？",
-  "en": "E-Excuse me... Sengyoku, I hate to interrupt when[nl]you're having such fun, but Dokoson still has one[nl]important duty left.[01][04]He must return to the Kongrong Mountains and report[nl]to Genshi Tenson-sama that the tunnel he spent so[nl]many years digging is finally complete.[01][04]So please, let us put the wedding on hold for a while.[01][04]And until he returns, would you serve as a spy for[nl]Kongrong? Well, Dokoson? That would be for the best,[nl]wouldn't it?"
+  "en": "E-Excuse me... Sengyoku, I hate to interrupt when[nl]you're having such fun, but Dokoson still has one[nl]important duty left.[01][04]He must return to the Kongrong Mountains and report[nl]to Genshi Tenson-sama that the tunnel he was[nl]assigned to dig years ago is finally complete.[01][04]So please, let us put the wedding on hold for a while.[01][04]And until he returns, would you serve as a spy for[nl]Kongrong? Well, Dokoson? That would be for the best,[nl]wouldn't it?"
  },
  {
   "id": "AV02_01.05.1ca8",
@@ -2614,7 +2614,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「巨大月餅」を入手！",
-  "en": "Obtained a Giant Mooncake!"
+  "en": "Obtained the item \"Giant Mooncake\"!"
  },
  {
   "id": "AV02_01.08.0489",
@@ -2628,7 +2628,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙丹」を入手！",
-  "en": "Obtained a Sentan!"
+  "en": "Obtained the item \"Sentan\"!"
  },
  {
   "id": "AV02_01.08.052a",
@@ -2851,7 +2851,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「巨大月餅」を入手！",
-  "en": "Obtained a Giant Mooncake!"
+  "en": "Obtained the item \"Giant Mooncake\"!"
  },
  {
   "id": "AV02_01.08.0f3b",
@@ -2865,7 +2865,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙丹」を入手！",
-  "en": "Obtained a Sentan!"
+  "en": "Obtained the item \"Sentan\"!"
  },
  {
   "id": "AV02_01.08.0fdc",
@@ -3198,7 +3198,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「巨大月餅」を入手！",
-  "en": "Obtained a Giant Mooncake!"
+  "en": "Obtained the item \"Giant Mooncake\"!"
  },
  {
   "id": "AV02_01.08.1e98",
@@ -3212,7 +3212,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙丹」を入手！",
-  "en": "Obtained a Sentan!"
+  "en": "Obtained the item \"Sentan\"!"
  },
  {
   "id": "AV02_01.08.1f33",

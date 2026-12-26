@@ -83,13 +83,26 @@ A dialogue line looks like `0F <mask> 01 00 <u16> <text> 1B 00`; the name box is
 | `SLPS_027.36` `0x84200..0x86240` | character records (stride `0x40`, name first) | `script/EXE.json` |
 | `SLPS_027.36` `0xBF2C0..0xBFA00` | short item and command names | `script/EXE.json` |
 | `SCP/MAIN` `S11 S14` | NUL strings among u16 tables: save menu, staff roll | `script/MAIN/` |
-| `SCP/MAIN/S12` | name-entry character sets (`namegrid`: replaced by engine work, not translated) | `script/MAIN/S12.json` |
+| `SCP/MAIN/S12` | name-entry character sets (`namegrid`: not translated, rewritten by `insert.name_entry`) | `script/MAIN/S12.json` |
 | `MINI*/MINI*.BIN` | minigame strings; almost all developer logs, `MINIYZ` has the panel-game rules | `script/OVL/` |
+
+The panel-game rules have their own renderer (`0x80149FB0` in `MINIYZ`), sent to ours at `0x800BE000`
+(`asm/miniyz.asm`, `tests/test_miniyz.py` runs it). The staff roll is rewritten as one stream at the end of `S14`
+(`insert.staff_roll`).
+
+## Name entry - verified on screen
+
+One screen (code `0x800320C0..0x80033340`, again at `0x8004D300`) for the hero's name (`0xCFA(gp)` = 0: default,
+forbidden names) and for the save shop's passwords. A cell is two bytes; the typed text is built at `0x800F1710`.
+`S12` holds the pages (7 rows of 17 cells at `0xB12` and `0xC00`), the kanji list by reading and, from `0x25AC`, the
+names the hero may not take, each ended by two NULs. In English: full-width Latin pages, digits in the one kanji
+group kept, 6 letters for name and password, default "Sosho", the accepted name stored as ASCII
+(`asm/nameentry.asm`). The five passwords (pointers at `0x800AD564`) are "Staff", "Amity", "Lotus", "Crest" and
+"Meteor", full width in the program (`insert.PASSWORDS`): a player who knows the Japanese ones needs the README.
 
 Log strings (only handed to `printf`, or written like a log) carry box `debug` and are not translated
 (`textfmt.LOGS` names the ones the rules miss). u16 tables of character codes at `0xB43C0` and `0xB6F00` are not
-strings. The password `藤崎竜` (`0BF790`) is compared with what the player types (`strcmp` at `0x800F1710`): change it
-only together with the name-entry grid.
+strings.
 
 ## Save titles - verified by reading the code
 
@@ -98,7 +111,7 @@ play time. The load menu reads the title back **by byte position**, so these par
 `textfmt.SAVE_KEYS`). What the menu shows comes from tables: `0x8003BE10` returns column 2 of the place table
 `0x800C4A10` (12 bytes a row), hero names sit in `0x800C4CD8` (12 bytes a row) with special cases hard-coded at
 `0x8003EC14..0x8003EC9C`; the row's format is `0x6908`. For English rows, fill column 2 with our own strings and
-replace the special cases with a table lookup (phase 7).
+replace the special cases with a table lookup. Done in `asm/savelist.asm` with tables from `tools/savelist.py`.
 
 ## Script files (`tools/textfmt.py`)
 

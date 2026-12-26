@@ -1387,7 +1387,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "……あの少年は、一体どこに住んでるのだ？[nl]申公豹はこの辺りに住んでいると言っていたが。[nl]どこにいるんだ、春了よ……",
-  "en": "...Where in the world does that boy live? Shinkohyo[nl]said it was somewhere around here. Where are you,[nl]Shunryo...?"
+  "en": "...Where in the world is that boy hiding? Shinkohyo said[nl]he was somewhere around here. Where are you,[nl]Shunryo...?"
  },
  {
   "id": "AV01_00.05.0344",
@@ -1452,7 +1452,7 @@
   "box": "say",
   "speaker": "春了",
   "jp": "チャンスなんて関係ないよ！　妲己たちは、[nl]いつも酒ばかり飲んで、酔っ払ってるんだから！[nl]それにおいらは待ってるなんてイヤだ！！[01][04]あんた、ホントは怖いんだろ！！[nl]もういい！[02 01000f00]　やっぱり、おいらが一人で妲己を倒してやるんだ！！",
-  "en": "Who cares about chances!? Dakki and her pals are[nl]always drinking. They're drunk all the time! And I don't[nl]wanna wait!![01][04]You're just scared, aren't you!? Forget it![02 01000f00] I'll go beat[nl]Dakki all by myself!!"
+  "en": "Why wait for a chance!? Dakki and her pals are always[nl]drinking. They're drunk all the time! And I don't wanna[nl]wait!![01][04]You're just scared, aren't you!? Forget it![02 01000f00] I'll go beat[nl]Dakki all by myself!!"
  },
  {
   "id": "AV01_00.05.0779",
@@ -2402,7 +2402,7 @@
   "box": "say",
   "speaker": "普賢真人",
   "jp": "うん。やっぱり一人での修行には限界もあるし、[nl]甘さも出ちゃうもんね。",
-  "en": "Yes. There's only so much you can do training by[nl]yourself, and it's easy to go soft, isn't it?"
+  "en": "Yes. There's only so much you can do training alone,[nl]and you do tend to go easy on yourself, don't you?"
  },
  {
   "id": "AV01_00.08.0af2",
@@ -4422,7 +4422,7 @@
   "box": "say",
   "speaker": "行商人Ｃ",
   "jp": "だよな……おまえが陳桐だったら、俺は誰だ？[nl]太公望よ、キサマ、意外とバカだな！！[nl]半妖態！！",
-  "en": "Yeah, right... If you're Chinto, then who am I? Taikobo,[nl]you're dumber than I thought!! Half-yokai form!!"
+  "en": "That's right... If you're Chinto, then who am I?[nl]Taikobo, you're dumber than I thought!! Half-yokai[nl]form!!"
  },
  {
   "id": "AV01_00.0e.1063",
@@ -4487,7 +4487,7 @@
   "box": "say",
   "speaker": "行商人Ｃ",
   "jp": "だよな……天下の陳桐将軍が、そんな[nl]しゃべり方するはずがないよな！　太公望よ、[nl]キサマ、思ったよりバカだな！　半妖態！！",
-  "en": "Yeah, right... As if the mighty General Chinto would[nl]ever talk like that! Taikobo, you're even dumber than I[nl]thought! Half-yokai form!!"
+  "en": "He's right... As if the mighty General Chinto would ever[nl]talk like that! Taikobo, you're even dumber than I[nl]thought! Half-yokai form!!"
  },
  {
   "id": "AV01_00.0e.1350",
@@ -5301,7 +5301,7 @@
   "box": "say",
   "speaker": "紂王",
   "jp": "……消滅、したのか……[nl]妲己ちゃん、ケガはないかい？",
-  "en": "...Is he... wiped out...? Dakki-chan, you didn't get hurt,[nl]did you?"
+  "en": "...Did that... wipe him out...? Dakki-chan, you didn't get[nl]hurt, did you?"
  },
  {
   "id": "AV01_00.0f.1065",

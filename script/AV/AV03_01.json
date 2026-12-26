@@ -881,7 +881,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "黙れ、女。質問にだけ答えろ。[nl]ここに来た道士は誰で、どこへ行った？[nl]臨潼関で金鰲仙人が寄るとしたらどこだ？",
-  "en": "Quiet, woman. Just answer me. Which doshi came[nl]here? Where did he go? Where do Kingo sennin stay at[nl]Rindo Pass?"
+  "en": "Quiet, woman. Just answer me. Which doshi came[nl]here? Where did he go? Where would Kingo sennin[nl]stop at Rindo Pass?"
  },
  {
   "id": "AV03_01.08.0390",
@@ -2405,7 +2405,7 @@
   "box": "say",
   "speaker": "馬元",
   "jp": "……おまえのお母さん……返す……[nl]おまえになら頼める……たのむ……おでを……[nl]おでを殺し……",
-  "en": "...Your mother... me give back... Only you... Me can ask[nl]only you... Please... Kill... kill me..."
+  "en": "...Your mother... Me give her back... You... Me can ask[nl]you... Please... Kill... kill me..."
  },
  {
   "id": "AV03_01.0a.0f85",
@@ -2548,7 +2548,7 @@
   "box": "say",
   "speaker": "馬元",
   "jp": "おで……ただお父さんに好かれたかっただけ……[nl]強くなったら好きになってくれると思った……[nl]……のに……[01][04]ありがとう…………拿澤…………",
-  "en": "Me... just wanted Father to like me... Thought being[nl]strong would make him like me... But...[01][04]Thank you... Nataku..."
+  "en": "Just wanted Father to like me... Thought he'd like me[nl]if I got stronger... But...[01][04]Thank you... Nataku..."
  },
  {
   "id": "AV03_01.0a.1580",
@@ -2836,7 +2836,7 @@
   "box": "say",
   "speaker": "馬元",
   "jp": "おで……ただお父さんに好かれたかっただけ……[nl]強くなったら好きになってくれると思った……[nl]……のに……[01][04]ありがとう…………拿澤…………",
-  "en": "Me... just wanted Father to like me... Thought being[nl]strong would make him like me... But...[01][04]Thank you... Nataku..."
+  "en": "Just wanted Father to like me... Thought he'd like me[nl]if I got stronger... But...[01][04]Thank you... Nataku..."
  },
  {
   "id": "AV03_01.0a.2108",
