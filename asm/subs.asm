@@ -27,6 +27,8 @@ ROW_BYTES   equ 960         ; 320 pixels of 3 bytes
     jal     subs_reset
 .org 0x800656f4             ; PutDispEnv(a0), once a frame; s1 = the movie's table row
     jal     subs_show
+.org 0x8003ecc4             ; the sprintf of a save list row
+    jal     save_row
 
 .org 0x800ba000
 .area 0x800beb08 - 0x800ba000
@@ -436,4 +438,7 @@ symbols:    ; heart, star: 8x12
 rowbuf:     .fill ROW_BYTES, 0
 .align 2
 cues:       .incbin "work/gen/subs.bin"
+
+.align 4
+.include "asm/savelist.asm"
 .endarea
