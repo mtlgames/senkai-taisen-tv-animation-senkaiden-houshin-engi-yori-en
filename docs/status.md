@@ -7,8 +7,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `tools/build.py` makes `build/senkai_en.cue`, the whole game in English.
 - **Cleaned on 2026-12-27, after publishing:** the built images, `work/tree`, `work/qa/play` (what the phase 8 proof reads),
   and the emulator, armips and xdelta3 are deleted. Before more work: `tools/skill.py fetch_emu.py` for each (AGENTS.md, Paths),
-  then `tools/build.py`; a new release needs a full QA round. `work/states` is still there; the playtest
-  sessions (`work/playtest`) are deleted, their findings are in `docs/bugs.md`.
+  then `tools/build.py`; a new release needs a full QA round. `work/states` is deleted too:
+  `tools/debug/regen.py --fresh --rom build/senkai_en.cue` makes the scene states again. The playtest sessions (`work/playtest`) are deleted, their findings are in `docs/bugs.md`.
 - **Release:** `python -X utf8 tools/release.py --version 1.0 --force` (needs a current QA round of the build). Player
   README: `docs/release/README.md`. Screenshots: `docs/screenshots/`. Playtest findings and their rulings: `docs/bugs.md`;
   the playtesters did not reach the end of any chapter by playing (the warps and QA runs cover every scene).
