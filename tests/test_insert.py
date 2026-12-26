@@ -1,0 +1,103 @@
+"""Text insertion: moving a script keeps its structure, unchanged text gives unchanged files, nothing is lost."""
+import struct
+import sys
+import unittest
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.append(str(ROOT / "tools"))
+import insert  # noqa: E402
+import marker  # noqa: E402
+import reloc  # noqa: E402
+import scripts  # noqa: E402
+import textfmt  # noqa: E402
+import vm  # noqa: E402
+
+TREE = textfmt.TREE
+
+
+def outline(b):
+    """The script as a list of instructions, offsets replaced by the number of the instruction they point at."""
+    seen, errors = vm.disasm(b)
+    texts = {start for start, _, _ in textfmt.runs(b, seen)}
+    seen = {(start, mode): item for (start, mode), item in seen.items() if mode != "text" or start in texts}
+    starts = {start: n for n, start in enumerate(sorted({s for s, _ in seen}))}
+    names = {start for start, _, e in textfmt.script_entries(b, "x") if e["box"] == "name"}
+    out = []
+    for (start, mode), (end, kind, _, _) in sorted(seen.items(), key=lambda i: i[0][0]):
+        if start in texts:
+            out.append("text")
+            continue
+        raw = bytearray(b[start:end])
+        if raw[0] == 0x95 and end + 7 in names:  # the width of this name's box follows the name: check_file looks at it
+            raw[-1] = 0
+        targets = []
+        if kind == "op":
+            for position, target in reloc.pointers(b, start, mode):
+                raw[position - start:position - start + 2] = b"\0\0"
+                targets.append(starts.get(target, ("data", target - max(s for s in starts if s <= target))))
+        out.append((bytes(raw), targets))
+    return errors, out
+
+
+def check_file(path):
+    """Problems of one AV file: rebuilt with its own text, then with every line at three lengths."""
+    bad = []
+    entries, bodies = {}, {}
+    for i, _, data, _ in scripts.chunks(path):
+        ident = f"{path.stem}.{i:02x}"
+        bodies[ident] = data[4:]
+        for _, _, e in textfmt.script_entries(data[4:], ident):
+            if e["box"] != "unused":  # nothing points at it, so only its Japanese bytes tell it is text
+                entries[e["id"]] = e
+    same, over = insert.av_file(path, {k: e["jp"] for k, e in entries.items()})
+    if same != path.read_bytes():
+        bad.append(f"{path.name}: the original text does not give the original file")
+    for n, (ident, b) in enumerate(bodies.items()):
+        texts = {k: marker.text(e, 7, (0.4, 1.0, 2.0)[n % 3]) for k, e in entries.items() if k.startswith(ident + ".")}
+        try:
+            new = insert.chunk_body(b, ident, texts)
+        except reloc.Unknown as e:
+            bad.append(f"{ident}: {e}")
+            continue
+        if outline(new) != outline(b):
+            bad.append(f"{ident}: the structure changed")
+        written = [(start, e) for start, _, e in textfmt.script_entries(new, ident) if e["box"] != "unused"]
+        if len(written) != len(texts):
+            bad.append(f"{ident}: {len(texts)} texts went in, {len(written)} came out")
+        for start, e in written:
+            if e["box"] == "name" and new[start - 11:start - 8] == b"\x95\0\0" and new[start - 8] != insert.name_cells(e["jp"]):
+                bad.append(f"{e['id']}: a name box of {new[start - 8]} for {e['jp']}")
+    return bad
+
+
+@unittest.skipUnless((TREE / textfmt.EXE).is_file(), "no unpacked disc: run tools/build.py first")
+class Insert(unittest.TestCase):
+    def test_scenarios(self):
+        with ProcessPoolExecutor(8) as pool:
+            bad = [b for found in pool.map(check_file, scripts.files(TREE)) for b in found]
+        self.assertEqual(bad, [])
+
+    def test_grown_file_keeps_its_images(self):
+        path = scripts.files(TREE)[0]
+        texts = {k: v for k, v in marker.texts("stress").items() if k.startswith(path.stem + ".")}
+        old, (new, over) = path.read_bytes(), insert.av_file(path, texts)
+        self.assertEqual(over, [])
+        self.assertGreater(len(new), len(old))
+        tables = [struct.unpack("<512I", b[:2048]) for b in (old, new)]
+        for n in range(1, 512, 2):
+            if tables[0][n] * 2048 < len(old) and tables[0][n] > tables[0][n - 1] > 0:
+                a, b = (t[n] * 2048 for t in tables)
+                self.assertEqual(old[a:a + 2048], new[b:b + 2048], f"image archive after chunk {n // 2}")
+
+    def test_program_in_place(self):
+        exe = (TREE / textfmt.EXE).read_bytes()
+        texts = {k: e["jp"] for k, e in insert.load().items() if k.startswith("EXE.")}
+        report = insert.Report()
+        new, used = insert.program(exe, texts, report)
+        self.assertEqual((new == exe, used, report.long), (True, 0, []))
+
+
+if __name__ == "__main__":
+    unittest.main()

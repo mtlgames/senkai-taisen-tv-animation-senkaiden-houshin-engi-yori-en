@@ -3,6 +3,7 @@ import json
 import re
 import sys
 import unittest
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,6 +17,20 @@ import vm  # noqa: E402
 KANA = re.compile(rb"(?:\x82[\x9f-\xf1]|\x83[\x40-\x96]|\x81\x5b){2,}")
 # u16 tables of character codes in the program (ASCII and kana conversion, font order): codes, not strings
 CODE_TABLES = ((0xB43C0, 0xB4700), (0xB6F00, 0xB7200))
+
+
+def decode_whole(path):
+    """[(chunk, problems)] of one AV file."""
+    out = []
+    for index, _, data, _ in scripts.chunks(path):
+        b = data[4:]
+        seen, errors = vm.disasm(b)
+        bad = [f"no decode at {p:X}: {why}" for p, why in errors.items()]
+        bad += ["bytes not covered"] * (vm.covered(b, seen).count(0) > 0)
+        spans = sorted({(start, item[0]) for (start, _), item in seen.items()})
+        bad += [f"instructions overlap at {start:X}" for (_, end), (start, _) in zip(spans, spans[1:]) if end > start]
+        out.append((f"{path.name} chunk {index}", bad))
+    return out
 
 
 @unittest.skipUnless((TREE / textfmt.EXE).is_file(), "no unpacked disc (run tools/build.py)")
@@ -41,15 +56,10 @@ class Extract(unittest.TestCase):
 
     def test_scenario_chunks_decode_whole(self):
         """Every byte of every chunk is an instruction, a character or the number table: no text can hide in code."""
-        for f in scripts.files(TREE):
-            for index, _, data, _ in scripts.chunks(f):
-                b = data[4:]
-                seen, errors = vm.disasm(b)
-                self.assertEqual(errors, {}, f"{f.name} chunk {index}")
-                self.assertEqual(vm.covered(b, seen).count(0), 0, f"{f.name} chunk {index}")
-                spans = sorted({(start, item[0]) for (start, _), item in seen.items()})
-                for (_, end), (start, _) in zip(spans, spans[1:]):
-                    self.assertLessEqual(end, start, f"{f.name} chunk {index}: instructions overlap at {start:X}")
+        with ProcessPoolExecutor(8) as pool:
+            results = [r for found in pool.map(decode_whole, scripts.files(TREE)) for r in found]
+        self.assertEqual(len(results), 404)
+        self.assertEqual([r for r in results if r[1]], [])
 
     def test_no_japanese_left_out(self):
         for _, parts in self.sources:

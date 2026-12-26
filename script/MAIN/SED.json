@@ -1,1957 +1,1957 @@
 [
  {
   "id": "SED.009d",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]■■■　仙界大戦テストメニュー　■■■",
   "en": ""
  },
  {
   "id": "SED.012c",
-  "box": "choice",
+  "box": "debug",
   "jp": "[0a 0100050000]喘拿澤筅剋雹洸痲汜鄧黜寰籠囁杞",
   "en": ""
  },
  {
   "id": "SED.0153",
-  "box": "text",
+  "box": "debug",
   "jp": "火竜雹／瘟洸傘／痲池城／懼留孫",
   "en": ""
  },
  {
   "id": "SED.0173",
-  "box": "choice",
+  "box": "debug",
   "jp": "太公望シナリオテスト",
   "en": ""
  },
  {
   "id": "SED.0189",
-  "box": "choice",
+  "box": "debug",
   "jp": "各種ＣＧサンプル",
   "en": ""
  },
  {
   "id": "SED.019b",
-  "box": "choice",
+  "box": "debug",
   "jp": "アドベンチャーモード画面テスト",
   "en": ""
  },
  {
   "id": "SED.01bb",
-  "box": "choice",
+  "box": "debug",
   "jp": "メインシナリオテスト",
   "en": ""
  },
  {
   "id": "SED.01d1",
-  "box": "choice",
+  "box": "debug",
   "jp": "バトルテスト",
   "en": ""
  },
  {
   "id": "SED.01df",
-  "box": "choice",
+  "box": "debug",
   "jp": "ミニゲームテストプレイ",
   "en": ""
  },
  {
   "id": "SED.01f7",
-  "box": "choice",
+  "box": "debug",
   "jp": "ムービーテスト",
   "en": ""
  },
  {
   "id": "SED.0207",
-  "box": "choice",
+  "box": "debug",
   "jp": "サウンドテスト",
   "en": ""
  },
  {
   "id": "SED.0217",
-  "box": "choice",
+  "box": "debug",
   "jp": "特殊画面",
   "en": ""
  },
  {
   "id": "SED.0242",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼ＡＤＶモードのテスト▼▲▼",
   "en": ""
  },
  {
   "id": "SED.02a9",
-  "box": "choice",
+  "box": "debug",
   "jp": "オープニングイベント",
   "en": ""
  },
  {
   "id": "SED.02bf",
-  "box": "choice",
+  "box": "debug",
   "jp": "テスト０１（０９＿００１）",
   "en": ""
  },
  {
   "id": "SED.02db",
-  "box": "choice",
+  "box": "debug",
   "jp": "テスト０２（０９＿００２）",
   "en": ""
  },
  {
   "id": "SED.02f7",
-  "box": "choice",
+  "box": "debug",
   "jp": "テスト０３（０９＿００３）",
   "en": ""
  },
  {
   "id": "SED.0313",
-  "box": "choice",
+  "box": "debug",
   "jp": "テスト０４（０９＿００４）",
   "en": ""
  },
  {
   "id": "SED.032f",
-  "box": "choice",
+  "box": "debug",
   "jp": "テスト０５（０９＿００５）",
   "en": ""
  },
  {
   "id": "SED.034b",
-  "box": "choice",
+  "box": "debug",
   "jp": "テスト０６（０９＿００６）",
   "en": ""
  },
  {
   "id": "SED.0367",
-  "box": "choice",
+  "box": "debug",
   "jp": "戻る",
   "en": ""
  },
  {
   "id": "SED.0444",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼オープニングイベント▼▲▼",
   "en": ""
  },
  {
   "id": "SED.04a1",
-  "box": "choice",
+  "box": "debug",
   "jp": "太公望篇",
   "en": ""
  },
  {
   "id": "SED.04ab",
-  "box": "choice",
+  "box": "debug",
   "jp": "楊喘篇",
   "en": ""
  },
  {
   "id": "SED.04b3",
-  "box": "choice",
+  "box": "debug",
   "jp": "拿澤篇",
   "en": ""
  },
  {
   "id": "SED.04bb",
-  "box": "choice",
+  "box": "debug",
   "jp": "黄飛虎篇",
   "en": ""
  },
  {
   "id": "SED.04c5",
-  "box": "choice",
+  "box": "debug",
   "jp": "主人公篇",
   "en": ""
  },
  {
   "id": "SED.04cf",
-  "box": "text",
+  "box": "debug",
   "jp": "戻る",
   "en": ""
  },
  {
   "id": "SED.0789",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼バトルメニュー▼▲▼[nl]０４／１８バトル版ＣＤ",
   "en": ""
  },
  {
   "id": "SED.07d6",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "△でスキップ＝",
   "en": ""
  },
  {
   "id": "SED.07f8",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "敵のコマンド＝",
   "en": ""
  },
  {
   "id": "SED.081a",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＢＧ設定＝",
   "en": ""
  },
  {
   "id": "SED.088c",
-  "box": "choice",
+  "box": "debug",
   "jp": "エフェクト確認",
   "en": ""
  },
  {
   "id": "SED.089c",
-  "box": "choice",
+  "box": "debug",
   "jp": "第一章・太公望",
   "en": ""
  },
  {
   "id": "SED.08ac",
-  "box": "choice",
+  "box": "debug",
   "jp": "第二章・楊ゼン",
   "en": ""
  },
  {
   "id": "SED.08bc",
-  "box": "choice",
+  "box": "debug",
   "jp": "第三章・ナタク",
   "en": ""
  },
  {
   "id": "SED.08cc",
-  "box": "choice",
+  "box": "debug",
   "jp": "第四章・黄飛虎",
   "en": ""
  },
  {
   "id": "SED.08dc",
-  "box": "choice",
+  "box": "debug",
   "jp": "第？章・小合流編",
   "en": ""
  },
  {
   "id": "SED.08ee",
-  "box": "choice",
+  "box": "debug",
   "jp": "第五章・蒼尚",
   "en": ""
  },
  {
   "id": "SED.08fc",
-  "box": "choice",
+  "box": "debug",
   "jp": "第六章・合流編",
   "en": ""
  },
  {
   "id": "SED.090c",
-  "box": "choice",
+  "box": "debug",
   "jp": "ナタク修行バトル",
   "en": ""
  },
  {
   "id": "SED.091e",
-  "box": "choice",
+  "box": "debug",
   "jp": "予備",
   "en": ""
  },
  {
   "id": "SED.0924",
-  "box": "choice",
+  "box": "debug",
   "jp": "妖怪墓場",
   "en": ""
  },
  {
   "id": "SED.092e",
-  "box": "choice",
+  "box": "debug",
   "jp": "戻る",
   "en": ""
  },
  {
   "id": "SED.0934",
-  "box": "choice",
+  "box": "debug",
   "jp": "△でスキップ",
   "en": ""
  },
  {
   "id": "SED.0942",
-  "box": "choice",
+  "box": "debug",
   "jp": "敵のコマンド",
   "en": ""
  },
  {
   "id": "SED.0950",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ設定",
   "en": ""
  },
  {
   "id": "SED.095a",
-  "box": "choice",
+  "box": "debug",
   "jp": "サウンドテスト",
   "en": ""
  },
  {
   "id": "SED.09b2",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼バトルメニュー▼▲▼[nl]●第一章・太公望編",
   "en": ""
  },
  {
   "id": "SED.0a31",
-  "box": "choice",
+  "box": "debug",
   "jp": "（０１）１部・妲己イベント戦",
   "en": ""
  },
  {
   "id": "SED.0a4f",
-  "box": "choice",
+  "box": "debug",
   "jp": "（０２）１部・陳桐戦",
   "en": ""
  },
  {
   "id": "SED.0a65",
-  "box": "choice",
+  "box": "debug",
   "jp": "（０３）２部・方弼＆方相イベント戦",
   "en": ""
  },
  {
   "id": "SED.0a89",
-  "box": "choice",
+  "box": "debug",
   "jp": "（０４）２部・方弼＆方相戦",
   "en": ""
  },
  {
   "id": "SED.0aa5",
-  "box": "choice",
+  "box": "debug",
   "jp": "（０５）３部・張桂芳＆風林戦",
   "en": ""
  },
  {
   "id": "SED.0ac3",
-  "box": "choice",
+  "box": "debug",
   "jp": "（０６）３部・魔礼青戦",
   "en": ""
  },
  {
   "id": "SED.0adb",
-  "box": "choice",
+  "box": "debug",
   "jp": "（０７）４部・趙公明＆サトル戦",
   "en": ""
  },
  {
   "id": "SED.0afb",
-  "box": "choice",
+  "box": "debug",
   "jp": "（０８）４部・趙公明戦",
   "en": ""
  },
  {
   "id": "SED.0b13",
-  "box": "choice",
+  "box": "debug",
   "jp": "（０９）４部・半妖趙公明戦",
   "en": ""
  },
  {
   "id": "SED.0b2f",
-  "box": "choice",
+  "box": "debug",
   "jp": "戻る",
   "en": ""
  },
  {
   "id": "SED.0c39",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼バトルメニュー▼▲▼[nl]●第二章・楊ゼン編",
   "en": ""
  },
  {
   "id": "SED.0c9f",
-  "box": "choice",
+  "box": "debug",
   "jp": "（１０）１部・ザコ×２戦",
   "en": ""
  },
  {
   "id": "SED.0cb9",
-  "box": "choice",
+  "box": "debug",
   "jp": "（１１）２部・劉環戦",
   "en": ""
  },
  {
   "id": "SED.0ccf",
-  "box": "choice",
+  "box": "debug",
   "jp": "（１２）３部・楊任戦",
   "en": ""
  },
  {
   "id": "SED.0ce5",
-  "box": "choice",
+  "box": "debug",
   "jp": "（１３）４部・王魔＆ザコ×２戦",
   "en": ""
  },
  {
   "id": "SED.0d05",
-  "box": "choice",
+  "box": "debug",
   "jp": "戻る",
   "en": ""
  },
  {
   "id": "SED.0d6c",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼バトルメニュー▼▲▼[nl]●第三章・ナタク編",
   "en": ""
  },
  {
   "id": "SED.0ddc",
-  "box": "choice",
+  "box": "debug",
   "jp": "（１４）１部・高丙イベント戦",
   "en": ""
  },
  {
   "id": "SED.0dfa",
-  "box": "choice",
+  "box": "debug",
   "jp": "（１５）２部・高丙＆黄倉戦",
   "en": ""
  },
  {
   "id": "SED.0e16",
-  "box": "choice",
+  "box": "debug",
   "jp": "（１６）３部・ザコ戦",
   "en": ""
  },
  {
   "id": "SED.0e2c",
-  "box": "choice",
+  "box": "debug",
   "jp": "（１７）３部・馬元戦",
   "en": ""
  },
  {
   "id": "SED.0e42",
-  "box": "choice",
+  "box": "debug",
   "jp": "（１８）４部・妲己イベント戦",
   "en": ""
  },
  {
   "id": "SED.0e60",
-  "box": "choice",
+  "box": "debug",
   "jp": "（１９）４部・李興覇戦",
   "en": ""
  },
  {
   "id": "SED.0e78",
-  "box": "choice",
+  "box": "debug",
   "jp": "戻る",
   "en": ""
  },
  {
   "id": "SED.0efd",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼バトルメニュー▼▲▼[nl]●第四章・黄飛虎編",
   "en": ""
  },
  {
   "id": "SED.0f7c",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５５）１部・ザコ×１戦Ａ",
   "en": ""
  },
  {
   "id": "SED.0f98",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５６）１部・ザコ×１戦Ｂ",
   "en": ""
  },
  {
   "id": "SED.0fb4",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５７）１部・ザコ×１戦Ｃ",
   "en": ""
  },
  {
   "id": "SED.0fd0",
-  "box": "choice",
+  "box": "debug",
   "jp": "（２０）１部・ザコ×３戦",
   "en": ""
  },
  {
   "id": "SED.0fea",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５８）２部・ザコ×２戦",
   "en": ""
  },
  {
   "id": "SED.1004",
-  "box": "choice",
+  "box": "debug",
   "jp": "（２１）２部・高継能＆余化戦",
   "en": ""
  },
  {
   "id": "SED.1022",
-  "box": "choice",
+  "box": "debug",
   "jp": "（２２）３部・魔家四将戦",
   "en": ""
  },
  {
   "id": "SED.103c",
-  "box": "choice",
+  "box": "debug",
   "jp": "（２３）３部・合体魔家四将戦",
   "en": ""
  },
  {
   "id": "SED.105a",
-  "box": "choice",
+  "box": "debug",
   "jp": "（２４）４部・楊森戦",
   "en": ""
  },
  {
   "id": "SED.1070",
-  "box": "choice",
+  "box": "debug",
   "jp": "戻る",
   "en": ""
  },
  {
   "id": "SED.1122",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼バトルメニュー▼▲▼[nl]●第？章・小合流編編",
   "en": ""
  },
  {
   "id": "SED.118f",
-  "box": "choice",
+  "box": "debug",
   "jp": "（２５）１・四聖戦その１",
   "en": ""
  },
  {
   "id": "SED.11a9",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５１）２・四聖戦その２Ａ（高友乾抜け）",
   "en": ""
  },
  {
   "id": "SED.11d3",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５３）２・四聖戦その２Ｂ（楊森抜け）",
   "en": ""
  },
  {
   "id": "SED.11fb",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５４）２・四聖戦その２Ｃ（李興覇抜け）",
   "en": ""
  },
  {
   "id": "SED.1225",
-  "box": "choice",
+  "box": "debug",
   "jp": "（２６）３・聞仲イベント戦",
   "en": ""
  },
  {
   "id": "SED.1241",
-  "box": "choice",
+  "box": "debug",
   "jp": "戻る",
   "en": ""
  },
  {
   "id": "SED.12b7",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼バトルメニュー▼▲▼[nl]●第５章・蒼尚編",
   "en": ""
  },
  {
   "id": "SED.1320",
-  "box": "choice",
+  "box": "debug",
   "jp": "（２７）１部・ザコ戦その１",
   "en": ""
  },
  {
   "id": "SED.133c",
-  "box": "choice",
+  "box": "debug",
   "jp": "（２８）１部・ザコ戦その２",
   "en": ""
  },
  {
   "id": "SED.1358",
-  "box": "choice",
+  "box": "debug",
   "jp": "（２９）１部・ザコ戦その３",
   "en": ""
  },
  {
   "id": "SED.1374",
-  "box": "choice",
+  "box": "debug",
   "jp": "（３０）２部・陳奇＆丘引戦",
   "en": ""
  },
  {
   "id": "SED.1390",
-  "box": "choice",
+  "box": "debug",
   "jp": "（３１）３部・高友乾戦",
   "en": ""
  },
  {
   "id": "SED.13a8",
-  "box": "choice",
+  "box": "debug",
   "jp": "戻る",
   "en": ""
  },
  {
   "id": "SED.1423",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼バトルメニュー▼▲▼[nl]●第６章・合流編",
   "en": ""
  },
  {
   "id": "SED.149b",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５２）１・ザコ×３戦",
   "en": ""
  },
  {
   "id": "SED.14b3",
-  "box": "choice",
+  "box": "debug",
   "jp": "（３３）２・金光聖母＆姚天君戦",
   "en": ""
  },
  {
   "id": "SED.14d3",
-  "box": "choice",
+  "box": "debug",
   "jp": "（３２）３・張天君＆袁天君＆薫天君戦",
   "en": ""
  },
  {
   "id": "SED.14f9",
-  "box": "choice",
+  "box": "debug",
   "jp": "（３４）４・王天君戦",
   "en": ""
  },
  {
   "id": "SED.150f",
-  "box": "choice",
+  "box": "debug",
   "jp": "（３５）５・聞仲戦",
   "en": ""
  },
  {
   "id": "SED.1523",
-  "box": "choice",
+  "box": "debug",
   "jp": "（３９）６・申公豹戦",
   "en": ""
  },
  {
   "id": "SED.1539",
-  "box": "choice",
+  "box": "debug",
   "jp": "（４３）７・妲己三姉妹戦",
   "en": ""
  },
  {
   "id": "SED.1553",
-  "box": "choice",
+  "box": "debug",
   "jp": "（４７）８・妲己最終戦",
   "en": ""
  },
  {
   "id": "SED.156b",
-  "box": "choice",
+  "box": "debug",
   "jp": "戻る",
   "en": ""
  },
  {
   "id": "SED.160e",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼バトルメニュー▼▲▼[nl]●●ナタク修行バトル",
   "en": ""
  },
  {
   "id": "SED.1676",
-  "box": "choice",
+  "box": "debug",
   "jp": "（６０）ステージ１",
   "en": ""
  },
  {
   "id": "SED.168a",
-  "box": "choice",
+  "box": "debug",
   "jp": "（６１）ステージ２",
   "en": ""
  },
  {
   "id": "SED.169e",
-  "box": "choice",
+  "box": "debug",
   "jp": "（６２）ステージ３",
   "en": ""
  },
  {
   "id": "SED.16b2",
-  "box": "choice",
+  "box": "debug",
   "jp": "（６３）ステージ４",
   "en": ""
  },
  {
   "id": "SED.16c6",
-  "box": "choice",
+  "box": "debug",
   "jp": "戻る",
   "en": ""
  },
  {
   "id": "SED.1732",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼バトルメニュー▼▲▼[nl]●予備",
   "en": ""
  },
  {
   "id": "SED.17a0",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５２）予備その１",
   "en": ""
  },
  {
   "id": "SED.17b4",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５３）予備その２",
   "en": ""
  },
  {
   "id": "SED.17c8",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５４）予備その３",
   "en": ""
  },
  {
   "id": "SED.17dc",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５５）予備その４",
   "en": ""
  },
  {
   "id": "SED.17f0",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５６）予備その５",
   "en": ""
  },
  {
   "id": "SED.1804",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５７）予備その６",
   "en": ""
  },
  {
   "id": "SED.1818",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５８）予備その７",
   "en": ""
  },
  {
   "id": "SED.182c",
-  "box": "choice",
+  "box": "debug",
   "jp": "（５９）予備その８",
   "en": ""
  },
  {
   "id": "SED.1840",
-  "box": "choice",
+  "box": "debug",
   "jp": "戻る",
   "en": ""
  },
  {
   "id": "SED.18e3",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼バトルメニュー▼▲▼[nl]●妖怪墓場",
   "en": ""
  },
  {
   "id": "SED.1969",
-  "box": "choice",
+  "box": "debug",
   "jp": "（６４）妖怪墓場その１",
   "en": ""
  },
  {
   "id": "SED.1981",
-  "box": "choice",
+  "box": "debug",
   "jp": "（６５）妖怪墓場その２",
   "en": ""
  },
  {
   "id": "SED.1999",
-  "box": "choice",
+  "box": "debug",
   "jp": "（６６）妖怪墓場その３",
   "en": ""
  },
  {
   "id": "SED.19b1",
-  "box": "choice",
+  "box": "debug",
   "jp": "（６７）妖怪墓場その４",
   "en": ""
  },
  {
   "id": "SED.19c9",
-  "box": "choice",
+  "box": "debug",
   "jp": "（６８）妖怪墓場その５",
   "en": ""
  },
  {
   "id": "SED.19e1",
-  "box": "choice",
+  "box": "debug",
   "jp": "（６９）妖怪墓場その６",
   "en": ""
  },
  {
   "id": "SED.19f9",
-  "box": "choice",
+  "box": "debug",
   "jp": "（７０）妖怪墓場その７",
   "en": ""
  },
  {
   "id": "SED.1a11",
-  "box": "choice",
+  "box": "debug",
   "jp": "（７１）妖怪墓場その８",
   "en": ""
  },
  {
   "id": "SED.1a29",
-  "box": "choice",
+  "box": "debug",
   "jp": "（７２）妖怪墓場その９",
   "en": ""
  },
  {
   "id": "SED.1a41",
-  "box": "choice",
+  "box": "debug",
   "jp": "（７３）妖怪墓場その１０",
   "en": ""
  },
  {
   "id": "SED.1a5b",
-  "box": "choice",
+  "box": "debug",
   "jp": "（７４）妖怪墓場その１１",
   "en": ""
  },
  {
   "id": "SED.1a75",
-  "box": "choice",
+  "box": "debug",
   "jp": "（７５）妖怪墓場その１２",
   "en": ""
  },
  {
   "id": "SED.1a8f",
-  "box": "choice",
+  "box": "debug",
   "jp": "戻る",
   "en": ""
  },
  {
   "id": "SED.1bcd",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼バトルメニュー▼▲▼[nl]●ＢＧ設定",
   "en": ""
  },
  {
   "id": "SED.1c7b",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ００",
   "en": ""
  },
  {
   "id": "SED.1c85",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ０１",
   "en": ""
  },
  {
   "id": "SED.1c8f",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ０２",
   "en": ""
  },
  {
   "id": "SED.1c99",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ０３",
   "en": ""
  },
  {
   "id": "SED.1ca3",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ０４",
   "en": ""
  },
  {
   "id": "SED.1cad",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ０５",
   "en": ""
  },
  {
   "id": "SED.1cb7",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ０６",
   "en": ""
  },
  {
   "id": "SED.1cc1",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ０７",
   "en": ""
  },
  {
   "id": "SED.1ccb",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ０８",
   "en": ""
  },
  {
   "id": "SED.1cd5",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ０９",
   "en": ""
  },
  {
   "id": "SED.1cdf",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ１０",
   "en": ""
  },
  {
   "id": "SED.1ce9",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ１１",
   "en": ""
  },
  {
   "id": "SED.1cf3",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ１２",
   "en": ""
  },
  {
   "id": "SED.1cfd",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ１３",
   "en": ""
  },
  {
   "id": "SED.1d07",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ１４",
   "en": ""
  },
  {
   "id": "SED.1d11",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ１５",
   "en": ""
  },
  {
   "id": "SED.1d1b",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ１６",
   "en": ""
  },
  {
   "id": "SED.1d25",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ１７",
   "en": ""
  },
  {
   "id": "SED.1d2f",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧ１８",
   "en": ""
  },
  {
   "id": "SED.1d39",
-  "box": "choice",
+  "box": "debug",
   "jp": "初期設定の通り",
   "en": ""
  },
  {
   "id": "SED.1d49",
-  "box": "choice",
+  "box": "debug",
   "jp": "戻る",
   "en": ""
  },
  {
   "id": "SED.1ea6",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼バトルメニュー▼▲▼[nl]●サウンドテスト",
   "en": ""
  },
  {
   "id": "SED.1fa5",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＶＯＩＣＥ＃＝",
   "en": ""
  },
  {
   "id": "SED.1fcf",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＳＥ＃＝",
   "en": ""
  },
  {
   "id": "SED.2438",
-  "box": "choice",
+  "box": "debug",
   "jp": "　　　　第１章　太公望篇",
   "en": ""
  },
  {
   "id": "SED.2452",
-  "box": "choice",
+  "box": "debug",
   "jp": "　　　　第２章　楊喘篇",
   "en": ""
  },
  {
   "id": "SED.246a",
-  "box": "choice",
+  "box": "debug",
   "jp": "　　　　第３章　拿澤篇",
   "en": ""
  },
  {
   "id": "SED.2482",
-  "box": "choice",
+  "box": "debug",
   "jp": "　　　　第４章　黄飛虎篇",
   "en": ""
  },
  {
   "id": "SED.249c",
-  "box": "choice",
+  "box": "debug",
   "jp": "　　　　第５章　オリジナル主人公篇",
   "en": ""
  },
  {
   "id": "SED.24c0",
-  "box": "choice",
+  "box": "debug",
   "jp": "　　　　　　　　小合流編",
   "en": ""
  },
  {
   "id": "SED.24da",
-  "box": "choice",
+  "box": "debug",
   "jp": "　　　　第６章　合流編",
   "en": ""
  },
  {
   "id": "SED.24f2",
-  "box": "win0f_0",
+  "box": "debug",
   "jp": "[07 000000][06 050001000400]　　　　第１章　太公望篇[nl]　　　　第２章　楊喘篇[nl]　　　　第３章　拿澤篇[nl]　　　　第４章　黄飛虎篇[nl]　　　　第５章　オリジナル主人公篇[nl]",
   "en": ""
  },
  {
   "id": "SED.2688",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼メインシナリオテスト▼▲▼",
   "en": ""
  },
  {
   "id": "SED.26f5",
-  "box": "choice",
+  "box": "debug",
   "jp": "太公望編",
   "en": ""
  },
  {
   "id": "SED.26ff",
-  "box": "choice",
+  "box": "debug",
   "jp": "楊喘編",
   "en": ""
  },
  {
   "id": "SED.2707",
-  "box": "choice",
+  "box": "debug",
   "jp": "拿澤編",
   "en": ""
  },
  {
   "id": "SED.270f",
-  "box": "choice",
+  "box": "debug",
   "jp": "黄飛虎編",
   "en": ""
  },
  {
   "id": "SED.2719",
-  "box": "choice",
+  "box": "debug",
   "jp": "オリジナル主人公編",
   "en": ""
  },
  {
   "id": "SED.272d",
-  "box": "choice",
+  "box": "debug",
   "jp": "合流後",
   "en": ""
  },
  {
   "id": "SED.2735",
-  "box": "choice",
+  "box": "debug",
   "jp": "ロード",
   "en": ""
  },
  {
   "id": "SED.273d",
-  "box": "choice",
+  "box": "debug",
   "jp": "ミニキャラ変更",
   "en": ""
  },
  {
   "id": "SED.274d",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＥＸＩＴ",
   "en": ""
  },
  {
   "id": "SED.27b5",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "上下キーでミニキャラ変更、○で決定",
   "en": ""
  },
  {
   "id": "SED.2893",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "［太公望］",
   "en": ""
  },
  {
   "id": "SED.28a7",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "［楊喘］",
   "en": ""
  },
  {
   "id": "SED.28b9",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "［拿澤］",
   "en": ""
  },
  {
   "id": "SED.28cb",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "［黄飛虎］",
   "en": ""
  },
  {
   "id": "SED.28df",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "［オリジナル主人公］",
   "en": ""
  },
  {
   "id": "SED.28fd",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "［太公望＋四不象］",
   "en": ""
  },
  {
   "id": "SED.292d",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "▼太公望編",
   "en": ""
  },
  {
   "id": "SED.2975",
-  "box": "choice",
+  "box": "debug",
   "jp": "オープニング～本編",
   "en": ""
  },
  {
   "id": "SED.2989",
-  "box": "choice",
+  "box": "debug",
   "jp": "全体マップ",
   "en": ""
  },
  {
   "id": "SED.2995",
-  "box": "choice",
+  "box": "debug",
   "jp": "朝歌",
   "en": ""
  },
  {
   "id": "SED.299b",
-  "box": "choice",
+  "box": "debug",
   "jp": "羌族の村",
   "en": ""
  },
  {
   "id": "SED.29a5",
-  "box": "choice",
+  "box": "debug",
   "jp": "陳塘関",
   "en": ""
  },
  {
   "id": "SED.29ad",
-  "box": "choice",
+  "box": "debug",
   "jp": "臨潼関",
   "en": ""
  },
  {
   "id": "SED.29b5",
-  "box": "choice",
+  "box": "debug",
   "jp": "界牌関",
   "en": ""
  },
  {
   "id": "SED.29bd",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＥＸＩＴ",
   "en": ""
  },
  {
   "id": "SED.2bd6",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "▼楊喘編",
   "en": ""
  },
  {
   "id": "SED.2c26",
-  "box": "choice",
+  "box": "debug",
   "jp": "オープニング～本編",
   "en": ""
  },
  {
   "id": "SED.2c3a",
-  "box": "choice",
+  "box": "debug",
   "jp": "全体マップ",
   "en": ""
  },
  {
   "id": "SED.2c46",
-  "box": "choice",
+  "box": "debug",
   "jp": "羅漢村",
   "en": ""
  },
  {
   "id": "SED.2c4e",
-  "box": "choice",
+  "box": "debug",
   "jp": "睡蓮村",
   "en": ""
  },
  {
   "id": "SED.2c56",
-  "box": "choice",
+  "box": "debug",
   "jp": "臨潼関",
   "en": ""
  },
  {
   "id": "SED.2c5e",
-  "box": "choice",
+  "box": "debug",
   "jp": "穿雲関",
   "en": ""
  },
  {
   "id": "SED.2c66",
-  "box": "choice",
+  "box": "debug",
   "jp": "小合流",
   "en": ""
  },
  {
   "id": "SED.2c6e",
-  "box": "choice",
+  "box": "debug",
   "jp": "土行孫ダンジョン１",
   "en": ""
  },
  {
   "id": "SED.2c82",
-  "box": "choice",
+  "box": "debug",
   "jp": "土行孫ダンジョン２",
   "en": ""
  },
  {
   "id": "SED.2c96",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＥＸＩＴ",
   "en": ""
  },
  {
   "id": "SED.2f5e",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "▼拿澤編",
   "en": ""
  },
  {
   "id": "SED.2f9f",
-  "box": "choice",
+  "box": "debug",
   "jp": "オープニング～本編",
   "en": ""
  },
  {
   "id": "SED.2fb3",
-  "box": "choice",
+  "box": "debug",
   "jp": "全体マップ",
   "en": ""
  },
  {
   "id": "SED.2fbf",
-  "box": "choice",
+  "box": "debug",
   "jp": "陳塘関",
   "en": ""
  },
  {
   "id": "SED.2fc7",
-  "box": "choice",
+  "box": "debug",
   "jp": "臨潼関",
   "en": ""
  },
  {
   "id": "SED.2fcf",
-  "box": "choice",
+  "box": "debug",
   "jp": "花狐貂シューティング",
   "en": ""
  },
  {
   "id": "SED.2fe5",
-  "box": "choice",
+  "box": "debug",
   "jp": "穿雲関",
   "en": ""
  },
  {
   "id": "SED.2fed",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＥＸＩＴ",
   "en": ""
  },
  {
   "id": "SED.3255",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "▼黄飛虎編",
   "en": ""
  },
  {
   "id": "SED.329d",
-  "box": "choice",
+  "box": "debug",
   "jp": "オープニング～本編",
   "en": ""
  },
  {
   "id": "SED.32b1",
-  "box": "choice",
+  "box": "debug",
   "jp": "全体マップ",
   "en": ""
  },
  {
   "id": "SED.32bd",
-  "box": "choice",
+  "box": "debug",
   "jp": "朝歌",
   "en": ""
  },
  {
   "id": "SED.32c3",
-  "box": "choice",
+  "box": "debug",
   "jp": "メンチ城",
   "en": ""
  },
  {
   "id": "SED.32cd",
-  "box": "choice",
+  "box": "debug",
   "jp": "陳塘関",
   "en": ""
  },
  {
   "id": "SED.32d5",
-  "box": "choice",
+  "box": "debug",
   "jp": "臨潼関",
   "en": ""
  },
  {
   "id": "SED.32dd",
-  "box": "choice",
+  "box": "debug",
   "jp": "穿雲関",
   "en": ""
  },
  {
   "id": "SED.32e5",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＥＸＩＴ",
   "en": ""
  },
  {
   "id": "SED.352d",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "▼烈破蒼尚寵児編",
   "en": ""
  },
  {
   "id": "SED.3576",
-  "box": "choice",
+  "box": "debug",
   "jp": "オープニング～本編",
   "en": ""
  },
  {
   "id": "SED.358a",
-  "box": "choice",
+  "box": "debug",
   "jp": "全体マップ",
   "en": ""
  },
  {
   "id": "SED.3596",
-  "box": "choice",
+  "box": "debug",
   "jp": "朝歌",
   "en": ""
  },
  {
   "id": "SED.359c",
-  "box": "choice",
+  "box": "debug",
   "jp": "金鰲島（１）",
   "en": ""
  },
  {
   "id": "SED.35aa",
-  "box": "choice",
+  "box": "debug",
   "jp": "金鰲島（２）",
   "en": ""
  },
  {
   "id": "SED.35b8",
-  "box": "choice",
+  "box": "debug",
   "jp": "睡蓮村",
   "en": ""
  },
  {
   "id": "SED.35c0",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＥＸＩＴ",
   "en": ""
  },
  {
   "id": "SED.381f",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "▼合流後",
   "en": ""
  },
  {
   "id": "SED.386a",
-  "box": "choice",
+  "box": "debug",
   "jp": "オープニング～本編",
   "en": ""
  },
  {
   "id": "SED.387e",
-  "box": "choice",
+  "box": "debug",
   "jp": "全体マップ",
   "en": ""
  },
  {
   "id": "SED.388a",
-  "box": "choice",
+  "box": "debug",
   "jp": "汜水関",
   "en": ""
  },
  {
   "id": "SED.3892",
-  "box": "choice",
+  "box": "debug",
   "jp": "金鰲島前半",
   "en": ""
  },
  {
   "id": "SED.389e",
-  "box": "choice",
+  "box": "debug",
   "jp": "金鰲島後半",
   "en": ""
  },
  {
   "id": "SED.38aa",
-  "box": "choice",
+  "box": "debug",
   "jp": "西岐（７章）",
   "en": ""
  },
  {
   "id": "SED.38b8",
-  "box": "choice",
+  "box": "debug",
   "jp": "西岐エリアマップ",
   "en": ""
  },
  {
   "id": "SED.38ca",
-  "box": "choice",
+  "box": "debug",
   "jp": "エンディング",
   "en": ""
  },
  {
   "id": "SED.38d8",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＥＸＩＴ",
   "en": ""
  },
  {
   "id": "SED.44bf",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼ミニゲームのテストプレイ▼▲▼",
   "en": ""
  },
  {
   "id": "SED.4525",
-  "box": "choice",
+  "box": "debug",
   "jp": "飛べ四不象",
   "en": ""
  },
  {
   "id": "SED.4531",
-  "box": "choice",
+  "box": "debug",
   "jp": "撃て哮天犬",
   "en": ""
  },
  {
   "id": "SED.453d",
-  "box": "choice",
+  "box": "debug",
   "jp": "打て黄飛虎",
   "en": ""
  },
  {
   "id": "SED.4549",
-  "box": "choice",
+  "box": "debug",
   "jp": "趙公明クイズ大会",
   "en": ""
  },
  {
   "id": "SED.455b",
-  "box": "choice",
+  "box": "debug",
   "jp": "五光石ミニゲーム",
   "en": ""
  },
  {
   "id": "SED.456d",
-  "box": "choice",
+  "box": "debug",
   "jp": "花狐貂シューティング",
   "en": ""
  },
  {
   "id": "SED.4583",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＥＸＩＴ",
   "en": ""
  },
  {
   "id": "SED.45b0",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲飛べ四不象（ミニゲーム）▲▼",
   "en": ""
  },
  {
   "id": "SED.4629",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲撃て哮天犬（ミニゲーム）▲▼",
   "en": ""
  },
  {
   "id": "SED.46a2",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲打て黄飛虎（ミニゲーム）▲▼",
   "en": ""
  },
  {
   "id": "SED.47ac",
-  "box": "choice",
+  "box": "debug",
   "jp": "第１部",
   "en": ""
  },
  {
   "id": "SED.47b4",
-  "box": "choice",
+  "box": "debug",
   "jp": "第２部",
   "en": ""
  },
  {
   "id": "SED.47bc",
-  "box": "choice",
+  "box": "debug",
   "jp": "第３部",
   "en": ""
  },
  {
   "id": "SED.47c4",
-  "box": "choice",
+  "box": "debug",
   "jp": "第４部",
   "en": ""
  },
  {
   "id": "SED.47cc",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＥＸＩＴ",
   "en": ""
  },
  {
   "id": "SED.481d",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■■　サウンドテスト　■■■",
   "en": ""
  },
  {
   "id": "SED.4878",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＢＧＭテスト",
   "en": ""
  },
  {
   "id": "SED.4886",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＳＥのテスト",
   "en": ""
  },
  {
   "id": "SED.4894",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＶＯＩＣＥテスト",
   "en": ""
  },
  {
   "id": "SED.48a6",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＴＶアニメＳＥ",
   "en": ""
  },
  {
   "id": "SED.48b6",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＥＸＩＴ",
   "en": ""
  },
  {
   "id": "SED.48d4",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■■　ＳＥのテスト　■■■",
   "en": ""
  },
  {
   "id": "SED.4937",
-  "box": "choice",
+  "box": "debug",
   "jp": "常駐ＳＥ",
   "en": ""
  },
  {
   "id": "SED.4941",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＡＤＶＳＥ",
   "en": ""
  },
  {
   "id": "SED.494d",
-  "box": "choice",
+  "box": "debug",
   "jp": "バトルＳＥ",
   "en": ""
  },
  {
   "id": "SED.4959",
-  "box": "choice",
+  "box": "debug",
   "jp": "四不象ミニＳＥ",
   "en": ""
  },
  {
   "id": "SED.4969",
-  "box": "choice",
+  "box": "debug",
   "jp": "花狐貂ミニＳＥ",
   "en": ""
  },
  {
   "id": "SED.4979",
-  "box": "choice",
+  "box": "debug",
   "jp": "黄飛虎ミニＳＥ",
   "en": ""
  },
  {
   "id": "SED.4989",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＥＸＩＴ",
   "en": ""
  },
  {
   "id": "SED.4ac1",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■■　常駐ＳＥテスト　■■■",
   "en": ""
  },
  {
   "id": "SED.4b16",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■■　ＡＤＶＳＥテスト　■■■",
   "en": ""
  },
  {
   "id": "SED.4b82",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■■　バトルＳＥテスト　■■■",
   "en": ""
  },
  {
   "id": "SED.4bee",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■■　ミニスープーＳＥテスト　■■■",
   "en": ""
  },
  {
   "id": "SED.4c60",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■■　ミニ花狐貂ＳＥテスト　■■■",
   "en": ""
  },
  {
   "id": "SED.4cd0",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■■　ミニ黄飛虎ＳＥテスト　■■■",
   "en": ""
  },
  {
   "id": "SED.4def",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＳＥ＃＝",
   "en": ""
  },
  {
   "id": "SED.4e26",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■■　ＴＶアニメＳＥテスト　■■■",
   "en": ""
  },
  {
   "id": "SED.4f6a",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＴＶ＿０００００",
   "en": ""
  },
  {
   "id": "SED.4f9b",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "００００００００００",
   "en": ""
  },
  {
   "id": "SED.4fc0",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■■　ＶＯＩＣＥテスト　■■■",
   "en": ""
  },
  {
   "id": "SED.501d",
-  "box": "choice",
+  "box": "debug",
   "jp": "バトル用",
   "en": ""
  },
  {
   "id": "SED.5027",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＡＤＶ用",
   "en": ""
  },
  {
   "id": "SED.5031",
-  "box": "choice",
+  "box": "debug",
   "jp": "修行ステージ用",
   "en": ""
  },
  {
   "id": "SED.5041",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＸＡ音声",
   "en": ""
  },
  {
   "id": "SED.504b",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＥＸＩＴ",
   "en": ""
  },
  {
   "id": "SED.50ad",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "○で２２ＫＨ／△で１１ＫＨ",
   "en": ""
  },
  {
   "id": "SED.51be",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＶＯＩＣＥ＃＝",
   "en": ""
  },
  {
   "id": "SED.51f6",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＳＥＬＥＣＴでＥＸＩＴ",
   "en": ""
  },
  {
   "id": "SED.5259",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＸＡ再生中",
   "en": ""
  },
  {
   "id": "SED.52fc",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＸＡ＃＝",
   "en": ""
  },
  {
   "id": "SED.5335",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■■　ＢＧＭのテスト　■■■",
   "en": ""
  },
  {
   "id": "SED.540d",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＢＧＭ＃＝",
   "en": ""
  },
  {
   "id": "SED.544c",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■■　ムービーテスト　■■■",
   "en": ""
  },
  {
   "id": "SED.5485",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "再生中のスキップはＳＴＡＲＴ",
   "en": ""
  },
  {
   "id": "SED.5541",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＭＯＶ＃＝",
   "en": ""
  },
  {
   "id": "SED.556d",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼特殊画面▼▲▼",
   "en": ""
  },
  {
   "id": "SED.55cd",
-  "box": "choice",
+  "box": "debug",
   "jp": "封神画面",
   "en": ""
  },
  {
   "id": "SED.55d7",
-  "box": "choice",
+  "box": "debug",
   "jp": "章別タイトル画面",
   "en": ""
  },
  {
   "id": "SED.55e9",
-  "box": "choice",
+  "box": "debug",
   "jp": "セーブ画面",
   "en": ""
  },
  {
   "id": "SED.55f5",
-  "box": "choice",
+  "box": "debug",
   "jp": "ロード画面",
   "en": ""
  },
  {
   "id": "SED.5601",
-  "box": "choice",
+  "box": "debug",
   "jp": "ネームエントリー",
   "en": ""
  },
  {
   "id": "SED.5613",
-  "box": "choice",
+  "box": "debug",
   "jp": "パスワード画面",
   "en": ""
  },
  {
   "id": "SED.5623",
-  "box": "choice",
+  "box": "debug",
   "jp": "キャラセレ画面",
   "en": ""
  },
  {
   "id": "SED.5633",
-  "box": "choice",
+  "box": "debug",
   "jp": "スタッフロール",
   "en": ""
  },
  {
   "id": "SED.5643",
-  "box": "choice",
+  "box": "debug",
   "jp": "ＥＸＩＴ",
   "en": ""
  },
  {
   "id": "SED.56a8",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼入力１回目▼▲▼",
   "en": ""
  },
  {
   "id": "SED.5730",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ばかもの、一回目から失敗か！",
   "en": ""
  },
  {
   "id": "SED.575c",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "一回目入力成功！！",
   "en": ""
  },
  {
   "id": "SED.5783",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "[07 000000]▼▲▼入力２回目▼▲▼",
   "en": ""
  },
  {
   "id": "SED.57e2",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "残念、失敗です！",
   "en": ""
  },
  {
   "id": "SED.5801",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "やった！[0a 0100000000]をＧＥＴしました",
   "en": ""
  },
  {
   "id": "SED.58b9",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■■　封神之書テスト　■■■",
   "en": ""
  },
  {
   "id": "SED.58f2",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＳＥＬＥＣＴ：終了",
   "en": ""
  },
  {
   "id": "SED.59ba",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "バトルＩＤ＃＝",
   "en": ""
  },
  {
   "id": "SED.59fd",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■■　章別タイトルテスト　■■■",
   "en": ""
  },
  {
   "id": "SED.5a3a",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＳＥＬＥＣＴ：終了",
   "en": ""
  },
  {
   "id": "SED.5b02",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "タイトル＃＝",
   "en": ""
  },
  {
   "id": "SED.72d8",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■（裏）ＴＶムービーテスト■■",
   "en": ""
  },
  {
   "id": "SED.730e",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
   "en": ""
  },
  {
   "id": "SED.7363",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
   "en": ""
  },
  {
   "id": "SED.738b",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ゲームを再開します",
   "en": ""
  },
  {
   "id": "SED.7478",
-  "box": "win0e_0",
+  "box": "debug",
   "jp": "ＭＯＶ＃＝",
   "en": ""
  }

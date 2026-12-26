@@ -7,9 +7,14 @@ the host scene's script (tools/debug/warp.lua), so build trees show their own te
     python -X utf8 tools/debug/view.py av10_003                       # list the script's string ids
     python -X utf8 tools/debug/view.py av10_003 all                   # show them; shots in work/qa/view
     python -X utf8 tools/debug/view.py main_08:0x106 av50_002:0x79    # any mix of ids
-        [--rom build/senkai_en.cue] [--tree DIR] [--host av10_003] [--out DIR]
+    python -X utf8 tools/debug/view.py AV01_02.0a.0a5a EXE.0054a4     # ids of script/: the English, else the Japanese
+    python -X utf8 tools/debug/view.py "=Any text[nl]in script notation" "@Speaker=with a name box"
+        [--rom build/senkai_en.cue] [--tree DIR] [--host av10_003] [--out DIR] [--fast]
+
+--fast starts from tour.py's saved walk of the same build instead of a cold boot.
 """
 import argparse
+import json
 import re
 import struct
 import subprocess
@@ -18,11 +23,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "tools"))
+import insert  # noqa: E402
 import scripts  # noqa: E402
+import textfmt  # noqa: E402
 
 ROM = "rom/Senkai Taisen - TV Animation Senkaiden Houshin Engi yori (Japan).cue"
 SCENE = re.compile(r"(av\d\d_\d\d\d|main_\d\d)$")
-ROOM = 0x3000  # bytes of the host's script buffer the strings may take in one boot
+PAGE = b"\x1b\x01\x1b\x04"  # wait for the button, clear: scripts do this with instructions after the text
+ROOM = 0x3000 # bytes of the host's script buffer the strings may take in one boot
 
 
 def chunk(scene, tree):
@@ -50,6 +58,14 @@ def text_ops(data):
 
 def text(ident, tree):
     """The string of one id, ending in 1B 00."""
+    if ident[0] in "=@":
+        return textfmt.encode(ident.partition("=")[2]) + PAGE + b"\x1b\x00"
+    if ":" not in ident:
+        for path in textfmt.SCRIPT.rglob(f"{ident.split('.')[0]}.json"):
+            for e in json.loads(path.read_text(encoding="utf-8")):
+                if e["id"] == ident:
+                    return textfmt.encode(e["en"] or e["jp"]) + PAGE + b"\x1b\x00"
+        raise SystemExit(f"no entry {ident} in script/")
     name, offset = ident.rsplit(":", 1)
     offset = int(offset, 16)
     if SCENE.match(name):
@@ -61,6 +77,14 @@ def text(ident, tree):
     end = min(ends)
     end = end - 1 if data[end - 1:end + 1] == b"\x1b\x00" else end
     return data[offset:end] + b"\x1b\x00"
+
+
+def speaker(ident):
+    """The Lua field for the name box of an "@Name=text" id."""
+    if ident[0] != "@":
+        return ""
+    name = ident[1:].partition("=")[0]
+    return f', "{(PAGE[2:] + textfmt.encode(name)).hex()}1b00", {insert.name_cells(name)}'
 
 
 def batches(items):
@@ -75,9 +99,14 @@ def batches(items):
         yield batch
 
 
-def view(idents, rom=ROM, tree=ROOT / "work" / "tree", host="av10_003", out=None):
-    """Show the strings, one cold boot per ROOM bytes. Returns (ids shown, output directory)."""
+def view(idents, rom=ROM, tree=ROOT / "work" / "tree", host="av10_003", out=None, fast=False):
+    """Show the strings, one boot per ROOM bytes. Returns (ids shown, output directory)."""
     out = Path(out or ROOT / "work" / "qa" / "view")
+    start, frames = [], 12000
+    if fast:
+        import tour
+        state = tour.base_state(Path(rom).stem.replace(" ", "_")[:24], rom)
+        start, frames = ["--state-in", str(state), "--var", "WALK=0", "--var", "FROM_STATE=1"], 2500
     shown = []
     for n, batch in enumerate(batches([(i, text(i, tree)) for i in idents])):
         run = out / f"run{n:03d}"
@@ -85,15 +114,15 @@ def view(idents, rom=ROM, tree=ROOT / "work" / "tree", host="av10_003", out=None
         (run / "log.txt").unlink(missing_ok=True)
         for old in run.glob("view_*.png"):
             old.unlink()
-        names = {i: re.sub(r"[^\w]", "_", i) for i, _ in batch}
+        names = {i: f"text{k}" if i[0] in "=@" else re.sub(r"[^\w]", "_", i) for k, (i, _) in enumerate(batch)}
         data = run / "strings.lua"
-        data.write_text("VIEW = {\n" + "".join(f'{{"{names[i]}", "{raw.hex()}"}},\n' for i, raw in batch) + "}\n",
-                        encoding="utf-8")
+        data.write_text("VIEW = {\n" + "".join(f'{{"{names[i]}", "{raw.hex()}"{speaker(i)}}},\n' for i, raw in batch)
+                        + "}\n", encoding="utf-8")
         rc = subprocess.run(
             [sys.executable, "-X", "utf8", str(ROOT / "tools" / "skill.py"), "emu.py", rom, "--out", str(run),
              "--script", str(data), "--script", "tools/debug/warp.lua", "--var", f"SCENE='{host}'", "--debugger",
              "--var", "VIEW_WAIT=240",  # a three-line box takes longer than 90 frames to type out
-             "--frames", str(12000 + 900 * len(batch))],
+             *start, "--frames", str(frames + 900 * len(batch))],
             cwd=ROOT).returncode
         if rc:
             raise SystemExit(f"emu.py exit {rc}, see {run / 'log.txt'}")
@@ -110,6 +139,7 @@ def main(argv=None):
     ap.add_argument("--tree", default=str(ROOT / "work" / "tree"))
     ap.add_argument("--host", default="av10_003")
     ap.add_argument("--out")
+    ap.add_argument("--fast", action="store_true")
     a = ap.parse_args(argv)
     idents = a.ids
     if SCENE.match(idents[0]):
@@ -118,7 +148,7 @@ def main(argv=None):
             print(f"{len(found)} strings:", " ".join(found))
             return 0
         idents = found
-    shown, out = view(idents, a.rom, a.tree, a.host, a.out)
+    shown, out = view(idents, a.rom, a.tree, a.host, a.out, a.fast)
     print(f"{len(shown)}/{len(idents)} shown, shots in {out}")
     missed = [i for i in idents if i not in shown]
     if missed:

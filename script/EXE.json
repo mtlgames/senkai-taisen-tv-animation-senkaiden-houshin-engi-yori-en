@@ -3468,776 +3468,770 @@
   "en": ""
  },
  {
-  "id": "EXE.084229",
-  "box": "program",
-  "jp": "針f諞",
-  "en": ""
- },
- {
   "id": "EXE.084242",
-  "box": "program",
+  "box": "record",
   "jp": "太公望",
   "en": ""
  },
  {
   "id": "EXE.084282",
-  "box": "program",
+  "box": "record",
   "jp": "楊喘",
   "en": ""
  },
  {
   "id": "EXE.0842c2",
-  "box": "program",
+  "box": "record",
   "jp": "削除",
   "en": ""
  },
  {
   "id": "EXE.084302",
-  "box": "program",
+  "box": "record",
   "jp": "拿澤",
   "en": ""
  },
  {
-  "id": "EXE.084341",
-  "box": "program",
-  "jp": "[n]黄飛虎",
+  "id": "EXE.084342",
+  "box": "record",
+  "jp": "黄飛虎",
   "en": ""
  },
  {
   "id": "EXE.084382",
-  "box": "program",
+  "box": "record",
   "jp": "蒼尚さんよ",
   "en": ""
  },
  {
   "id": "EXE.0843c2",
-  "box": "program",
+  "box": "record",
   "jp": "削除",
   "en": ""
  },
  {
   "id": "EXE.084402",
-  "box": "program",
+  "box": "record",
   "jp": "雷震子",
   "en": ""
  },
  {
   "id": "EXE.084442",
-  "box": "program",
+  "box": "record",
   "jp": "武吉",
   "en": ""
  },
  {
   "id": "EXE.084482",
-  "box": "program",
+  "box": "record",
   "jp": "崇黒虎",
   "en": ""
  },
  {
-  "id": "EXE.0844c0",
-  "box": "program",
-  "jp": "[n][n]土行孫",
+  "id": "EXE.0844c2",
+  "box": "record",
+  "jp": "土行孫",
   "en": ""
  },
  {
   "id": "EXE.084502",
-  "box": "program",
+  "box": "record",
   "jp": "鄧筅玉",
   "en": ""
  },
  {
   "id": "EXE.084542",
-  "box": "program",
+  "box": "record",
   "jp": "韋護",
   "en": ""
  },
  {
   "id": "EXE.084582",
-  "box": "program",
+  "box": "record",
   "jp": "金澤",
   "en": ""
  },
  {
   "id": "EXE.0845c2",
-  "box": "program",
+  "box": "record",
   "jp": "木澤",
   "en": ""
  },
  {
-  "id": "EXE.084601",
-  "box": "program",
-  "jp": "[n]黄天化",
+  "id": "EXE.084602",
+  "box": "record",
+  "jp": "黄天化",
   "en": ""
  },
  {
   "id": "EXE.084642",
-  "box": "program",
+  "box": "record",
   "jp": "黄天祥",
   "en": ""
  },
  {
-  "id": "EXE.084681",
-  "box": "program",
-  "jp": "[n]雲霄三姉妹",
+  "id": "EXE.084682",
+  "box": "record",
+  "jp": "雲霄三姉妹",
   "en": ""
  },
  {
   "id": "EXE.0846c2",
-  "box": "program",
+  "box": "record",
   "jp": "陳桐",
   "en": ""
  },
  {
   "id": "EXE.084702",
-  "box": "program",
+  "box": "record",
   "jp": "高丙",
   "en": ""
  },
  {
   "id": "EXE.084742",
-  "box": "program",
+  "box": "record",
   "jp": "太公望",
   "en": ""
  },
  {
   "id": "EXE.084782",
-  "box": "program",
+  "box": "record",
   "jp": "雷震子",
   "en": ""
  },
  {
   "id": "EXE.0847c2",
-  "box": "program",
+  "box": "record",
   "jp": "黄倉",
   "en": ""
  },
  {
   "id": "EXE.084802",
-  "box": "program",
+  "box": "record",
   "jp": "方弼",
   "en": ""
  },
  {
   "id": "EXE.084842",
-  "box": "program",
+  "box": "record",
   "jp": "高継能",
   "en": ""
  },
  {
   "id": "EXE.084882",
-  "box": "program",
+  "box": "record",
   "jp": "劉環",
   "en": ""
  },
  {
   "id": "EXE.0848c2",
-  "box": "program",
+  "box": "record",
   "jp": "陳桐",
   "en": ""
  },
  {
   "id": "EXE.084902",
-  "box": "program",
+  "box": "record",
   "jp": "方弼",
   "en": ""
  },
  {
   "id": "EXE.084942",
-  "box": "program",
+  "box": "record",
   "jp": "方相",
   "en": ""
  },
  {
   "id": "EXE.084982",
-  "box": "program",
+  "box": "record",
   "jp": "黄倉",
   "en": ""
  },
  {
   "id": "EXE.0849c2",
-  "box": "program",
+  "box": "record",
   "jp": "高丙",
   "en": ""
  },
  {
   "id": "EXE.084a02",
-  "box": "program",
+  "box": "record",
   "jp": "高丙",
   "en": ""
  },
  {
   "id": "EXE.084a42",
-  "box": "program",
+  "box": "record",
   "jp": "張桂芳",
   "en": ""
  },
  {
   "id": "EXE.084a82",
-  "box": "program",
+  "box": "record",
   "jp": "風林",
   "en": ""
  },
  {
   "id": "EXE.084ac2",
-  "box": "program",
+  "box": "record",
   "jp": "丘引",
   "en": ""
  },
  {
   "id": "EXE.084b02",
-  "box": "program",
+  "box": "record",
   "jp": "陳奇",
   "en": ""
  },
  {
   "id": "EXE.084b42",
-  "box": "program",
+  "box": "record",
   "jp": "高継能",
   "en": ""
  },
  {
   "id": "EXE.084b82",
-  "box": "program",
+  "box": "record",
   "jp": "楊任",
   "en": ""
  },
  {
   "id": "EXE.084bc2",
-  "box": "program",
+  "box": "record",
   "jp": "劉環",
   "en": ""
  },
  {
   "id": "EXE.084c02",
-  "box": "program",
+  "box": "record",
   "jp": "余化",
   "en": ""
  },
  {
   "id": "EXE.084c42",
-  "box": "program",
+  "box": "record",
   "jp": "魔礼海",
   "en": ""
  },
  {
   "id": "EXE.084c82",
-  "box": "program",
+  "box": "record",
   "jp": "魔礼紅",
   "en": ""
  },
  {
   "id": "EXE.084cc2",
-  "box": "program",
+  "box": "record",
   "jp": "張桂芳",
   "en": ""
  },
  {
   "id": "EXE.084d02",
-  "box": "program",
+  "box": "record",
   "jp": "魔礼寿",
   "en": ""
  },
  {
   "id": "EXE.084d42",
-  "box": "program",
+  "box": "record",
   "jp": "魔礼青",
   "en": ""
  },
  {
   "id": "EXE.084d82",
-  "box": "program",
+  "box": "record",
   "jp": "王魔",
   "en": ""
  },
  {
   "id": "EXE.084dc2",
-  "box": "program",
+  "box": "record",
   "jp": "王魔",
   "en": ""
  },
  {
   "id": "EXE.084e02",
-  "box": "program",
+  "box": "record",
   "jp": "高友乾",
   "en": ""
  },
  {
   "id": "EXE.084e42",
-  "box": "program",
+  "box": "record",
   "jp": "高友乾",
   "en": ""
  },
  {
   "id": "EXE.084e82",
-  "box": "program",
+  "box": "record",
   "jp": "楊森",
   "en": ""
  },
  {
   "id": "EXE.084ec2",
-  "box": "program",
+  "box": "record",
   "jp": "楊森",
   "en": ""
  },
  {
   "id": "EXE.084f02",
-  "box": "program",
+  "box": "record",
   "jp": "李興覇",
   "en": ""
  },
  {
   "id": "EXE.084f42",
-  "box": "program",
+  "box": "record",
   "jp": "李興覇",
   "en": ""
  },
  {
   "id": "EXE.084f82",
-  "box": "program",
+  "box": "record",
   "jp": "袁天君",
   "en": ""
  },
  {
   "id": "EXE.084fc2",
-  "box": "program",
+  "box": "record",
   "jp": "王天君",
   "en": ""
  },
  {
   "id": "EXE.085002",
-  "box": "program",
+  "box": "record",
   "jp": "金光聖母",
   "en": ""
  },
  {
   "id": "EXE.085042",
-  "box": "program",
+  "box": "record",
   "jp": "董天君",
   "en": ""
  },
  {
   "id": "EXE.085082",
-  "box": "program",
+  "box": "record",
   "jp": "張天君",
   "en": ""
  },
  {
   "id": "EXE.0850c2",
-  "box": "program",
+  "box": "record",
   "jp": "姚天君",
   "en": ""
  },
  {
   "id": "EXE.085102",
-  "box": "program",
+  "box": "record",
   "jp": "風林",
   "en": ""
  },
  {
   "id": "EXE.085142",
-  "box": "program",
+  "box": "record",
   "jp": "趙公明",
   "en": ""
  },
  {
   "id": "EXE.085182",
-  "box": "program",
+  "box": "record",
   "jp": "趙公明",
   "en": ""
  },
  {
   "id": "EXE.0851c2",
-  "box": "program",
+  "box": "record",
   "jp": "サトル",
   "en": ""
  },
  {
   "id": "EXE.085202",
-  "box": "program",
+  "box": "record",
   "jp": "聞仲",
   "en": ""
  },
  {
   "id": "EXE.085242",
-  "box": "program",
+  "box": "record",
   "jp": "申公豹",
   "en": ""
  },
  {
   "id": "EXE.085282",
-  "box": "program",
+  "box": "record",
   "jp": "削除",
   "en": ""
  },
  {
   "id": "EXE.0852c2",
-  "box": "program",
+  "box": "record",
   "jp": "胡喜媚",
   "en": ""
  },
  {
   "id": "EXE.085302",
-  "box": "program",
+  "box": "record",
   "jp": "王貴人",
   "en": ""
  },
  {
   "id": "EXE.085342",
-  "box": "program",
+  "box": "record",
   "jp": "妲己",
   "en": ""
  },
  {
   "id": "EXE.085382",
-  "box": "program",
+  "box": "record",
   "jp": "馬元",
   "en": ""
  },
  {
   "id": "EXE.0853c2",
-  "box": "program",
+  "box": "record",
   "jp": "魔家四将",
   "en": ""
  },
  {
   "id": "EXE.085402",
-  "box": "program",
+  "box": "record",
   "jp": "半妖趙公明",
   "en": ""
  },
  {
   "id": "EXE.085442",
-  "box": "program",
+  "box": "record",
   "jp": "妲己",
   "en": ""
  },
  {
   "id": "EXE.085482",
-  "box": "program",
+  "box": "record",
   "jp": "幻影",
   "en": ""
  },
  {
   "id": "EXE.0854c2",
-  "box": "program",
+  "box": "record",
   "jp": "幻影",
   "en": ""
  },
  {
   "id": "EXE.085502",
-  "box": "program",
+  "box": "record",
   "jp": "キント兵",
   "en": ""
  },
  {
   "id": "EXE.085542",
-  "box": "program",
+  "box": "record",
   "jp": "キント兵",
   "en": ""
  },
  {
   "id": "EXE.085582",
-  "box": "program",
+  "box": "record",
   "jp": "カラス兵",
   "en": ""
  },
  {
   "id": "EXE.0855c2",
-  "box": "program",
+  "box": "record",
   "jp": "金光陣の影",
   "en": ""
  },
  {
   "id": "EXE.085602",
-  "box": "program",
+  "box": "record",
   "jp": "金光陣の影",
   "en": ""
  },
  {
   "id": "EXE.085642",
-  "box": "program",
+  "box": "record",
   "jp": "金光陣の影",
   "en": ""
  },
  {
   "id": "EXE.085682",
-  "box": "program",
+  "box": "record",
   "jp": "余化",
   "en": ""
  },
  {
   "id": "EXE.0856c2",
-  "box": "program",
+  "box": "record",
   "jp": "削除",
   "en": ""
  },
  {
   "id": "EXE.085702",
-  "box": "program",
+  "box": "record",
   "jp": "魔礼青",
   "en": ""
  },
  {
   "id": "EXE.085742",
-  "box": "program",
+  "box": "record",
   "jp": "妲己",
   "en": ""
  },
  {
   "id": "EXE.085782",
-  "box": "program",
+  "box": "record",
   "jp": "妲己",
   "en": ""
  },
  {
   "id": "EXE.0857c2",
-  "box": "program",
+  "box": "record",
   "jp": "聞仲",
   "en": ""
  },
  {
   "id": "EXE.085802",
-  "box": "program",
+  "box": "record",
   "jp": "方弼",
   "en": ""
  },
  {
   "id": "EXE.085842",
-  "box": "program",
+  "box": "record",
   "jp": "方相",
   "en": ""
  },
  {
   "id": "EXE.085882",
-  "box": "program",
+  "box": "record",
   "jp": "魔礼青",
   "en": ""
  },
  {
   "id": "EXE.0858c2",
-  "box": "program",
+  "box": "record",
   "jp": "キント兵",
   "en": ""
  },
  {
   "id": "EXE.085902",
-  "box": "program",
+  "box": "record",
   "jp": "キント兵",
   "en": ""
  },
  {
   "id": "EXE.085942",
-  "box": "program",
+  "box": "record",
   "jp": "キント兵",
   "en": ""
  },
  {
   "id": "EXE.085982",
-  "box": "program",
+  "box": "record",
   "jp": "キント兵",
   "en": ""
  },
  {
   "id": "EXE.0859c2",
-  "box": "program",
+  "box": "record",
   "jp": "キント兵",
   "en": ""
  },
  {
   "id": "EXE.085a02",
-  "box": "program",
+  "box": "record",
   "jp": "キント兵",
   "en": ""
  },
  {
   "id": "EXE.085a42",
-  "box": "program",
+  "box": "record",
   "jp": "キント兵",
   "en": ""
  },
  {
   "id": "EXE.085a82",
-  "box": "program",
+  "box": "record",
   "jp": "キント兵",
   "en": ""
  },
  {
   "id": "EXE.085ac2",
-  "box": "program",
+  "box": "record",
   "jp": "キント兵",
   "en": ""
  },
  {
   "id": "EXE.085b02",
-  "box": "program",
+  "box": "record",
   "jp": "キント兵",
   "en": ""
  },
  {
   "id": "EXE.085b42",
-  "box": "program",
+  "box": "record",
   "jp": "キント兵",
   "en": ""
  },
  {
   "id": "EXE.085b82",
-  "box": "program",
+  "box": "record",
   "jp": "キント兵",
   "en": ""
  },
  {
   "id": "EXE.085bc2",
-  "box": "program",
+  "box": "record",
   "jp": "カラス兵",
   "en": ""
  },
  {
   "id": "EXE.085c02",
-  "box": "program",
+  "box": "record",
   "jp": "カラス兵",
   "en": ""
  },
  {
   "id": "EXE.085c42",
-  "box": "program",
+  "box": "record",
   "jp": "カラス兵",
   "en": ""
  },
  {
   "id": "EXE.085c82",
-  "box": "program",
+  "box": "record",
   "jp": "カラス兵",
   "en": ""
  },
  {
   "id": "EXE.085cc2",
-  "box": "program",
+  "box": "record",
   "jp": "カラス兵",
   "en": ""
  },
  {
   "id": "EXE.085d02",
-  "box": "program",
+  "box": "record",
   "jp": "カラス兵",
   "en": ""
  },
  {
   "id": "EXE.085d42",
-  "box": "program",
+  "box": "record",
   "jp": "カラス兵",
   "en": ""
  },
  {
   "id": "EXE.085d82",
-  "box": "program",
+  "box": "record",
   "jp": "削除",
   "en": ""
  },
  {
   "id": "EXE.085dc2",
-  "box": "program",
+  "box": "record",
   "jp": "魔礼寿",
   "en": ""
  },
  {
   "id": "EXE.085e02",
-  "box": "program",
+  "box": "record",
   "jp": "趙公明",
   "en": ""
  },
  {
   "id": "EXE.085e42",
-  "box": "program",
+  "box": "record",
   "jp": "削除",
   "en": ""
  },
  {
   "id": "EXE.085e82",
-  "box": "program",
+  "box": "record",
   "jp": "妲己１",
   "en": ""
  },
  {
   "id": "EXE.085ec2",
-  "box": "program",
+  "box": "record",
   "jp": "太公望",
   "en": ""
  },
  {
   "id": "EXE.085f02",
-  "box": "program",
+  "box": "record",
   "jp": "陳桐",
   "en": ""
  },
  {
   "id": "EXE.085f42",
-  "box": "program",
+  "box": "record",
   "jp": "雷震子",
   "en": ""
  },
  {
   "id": "EXE.085f82",
-  "box": "program",
+  "box": "record",
   "jp": "魔礼寿",
   "en": ""
  },
  {
   "id": "EXE.085fc2",
-  "box": "program",
+  "box": "record",
   "jp": "拿澤",
   "en": ""
  },
  {
   "id": "EXE.086002",
-  "box": "program",
+  "box": "record",
   "jp": "聞仲",
   "en": ""
  },
  {
   "id": "EXE.086042",
-  "box": "program",
+  "box": "record",
   "jp": "申公豹",
   "en": ""
  },
  {
   "id": "EXE.086082",
-  "box": "program",
+  "box": "record",
   "jp": "妲己２",
   "en": ""
  },
  {
   "id": "EXE.0860c2",
-  "box": "program",
+  "box": "record",
   "jp": "王魔",
   "en": ""
  },
  {
   "id": "EXE.086102",
-  "box": "program",
+  "box": "record",
   "jp": "魔礼青",
   "en": ""
  },
  {
   "id": "EXE.086142",
-  "box": "program",
+  "box": "record",
   "jp": "劉環",
   "en": ""
  },
  {
   "id": "EXE.086182",
-  "box": "program",
+  "box": "record",
   "jp": "妲己",
   "en": ""
  },
  {
   "id": "EXE.0861c2",
-  "box": "program",
+  "box": "record",
   "jp": "聞仲",
   "en": ""
  },
  {
   "id": "EXE.086202",
-  "box": "program",
+  "box": "record",
   "jp": "姚天君",
   "en": ""
  },

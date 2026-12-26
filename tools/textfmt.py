@@ -13,6 +13,7 @@ import json
 import re
 import struct
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import scripts
@@ -25,7 +26,9 @@ EXE = "SLPS_027.36"
 EXE_BASE = 0x8000F800  # address of file offset 0
 PRINTF = 0x80081524
 # where the program keeps its strings (file offsets): constants, character records, short names
-EXE_RANGES = ((0x800, 0x8A00), (0x84200, 0x86240), (0xBF2C0, 0xBFA00))
+EXE_RANGES = ((0x800, 0x8A00), (0x84240, 0x86240), (0xBF2C0, 0xBFA00))
+RECORDS = EXE_RANGES[1]  # character records: stride 0x40, number, class, then the name in 12 bytes with its NUL
+RECORD_SIZE, RECORD_NAME = 0x40, 12
 OVERLAYS = {  # where each minigame overlay keeps its strings (file offsets); elsewhere is code, TIM and sound data
     "MINIHK": ((0x10E00, 0x11720),),
     "MINIKT": ((0x2C0, 0x490), (0x23A0, 0x23C0)),
@@ -33,6 +36,7 @@ OVERLAYS = {  # where each minigame overlay keeps its strings (file offsets); el
     "MINIYZ": ((0x2C0, 0x400), (0xC40, 0xC90), (0x19C0, 0x1A80), (0x2340, 0x23C0)),
 }
 TABLE_FILES = ("S11", "S12", "S14")  # SCP/MAIN files with strings outside the bytecode
+TEST_MENUS = ("SED", "S01")  # SED boots the game and opens its test menu only with a debug flag; S01 is reached from it
 JAPANESE = re.compile("[぀-ヿ㐀-鿿々]")
 TOKEN = re.compile(r"\[[^\]\n]*\]")
 LOG = re.compile(r"[A-Za-z]{3,}|=%d|%d[,:]")
@@ -206,7 +210,7 @@ def script_entries(b, ident, main=False):
         if not chars:
             continue
         taken[start:end] = b"\x01" * (end - start)
-        entry = {"id": f"{ident}.{start:04x}", "box": where.get(start, "text")}
+        entry = {"id": f"{ident}.{start:04x}", "box": "debug" if ident in TEST_MENUS else where.get(start, "unused")}
         if entry["box"] == "name":
             speaker = TOKEN.sub("", jp)
         elif entry["box"] == "say" and speaker:
@@ -249,6 +253,13 @@ def program_entries(path, ident, ranges, skip=frozenset(), logs_end=False):
     taken = bytearray(len(b))
     out = []
     for lo, hi in ranges:
+        if (lo, hi) == RECORDS:
+            for start in range(lo + 2, hi, RECORD_SIZE):
+                end = b.index(b"\0", start)
+                if end > start:
+                    jp = "".join(char(b[p:p + 2]) for p in range(start, end, 2))
+                    out.append((start, end, {"id": f"{ident}.{start:06x}", "box": "record", "jp": jp}))
+            continue
         for start, end, jp in data_strings(b, taken, lo=lo, hi=hi):
             # a log: only ever printed, or written like one (identifiers and name=value, which game text never has)
             log = EXE_BASE + start in skip or LOG.search(TOKEN.sub("", jp)) or (logs_end and jp.endswith("[n]"))
@@ -259,11 +270,15 @@ def program_entries(path, ident, ranges, skip=frozenset(), logs_end=False):
 
 # ---- all sources ----
 
+def scenario(f):
+    parts = [(f"{f.stem}.{i:02x}", data[4:]) for i, _, data, _ in scripts.chunks(f)]
+    return f"AV/{f.stem}.json", [(n, b, script_entries(b, n)) for n, b in parts]
+
+
 def sources(tree=TREE):
     """(output file under script/, [(name, buffer, spans)]) where spans is [(start, end, entry)] within buffer."""
-    for f in scripts.files(tree):
-        parts = [(f"{f.stem}.{i:02x}", data[4:]) for i, _, data, _ in scripts.chunks(f)]
-        yield f"AV/{f.stem}.json", [(n, b, script_entries(b, n)) for n, b in parts]
+    with ProcessPoolExecutor(8) as pool:  # half a minute of disassembly on one core
+        yield from pool.map(scenario, scripts.files(tree))
     for f in sorted((tree / "SCP" / "MAIN").glob("S*.BIN")):
         d = f.read_bytes()
         b = d[4:4 + int.from_bytes(d[2:4], "big")]

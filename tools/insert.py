@@ -1,0 +1,267 @@
+"""Put the English of script/*.json back into the game's files (tools/build.py calls write_all).
+
+- Scenario chunks and the SCP/MAIN scripts that decode whole are rebuilt with every offset moved (tools/reloc.py), so
+  a line may have any length; an AV file grows by whole sectors when a chunk needs them.
+- SCP/MAIN files with data tables: the save menu (S11) appends longer strings and repoints its u16 table; the staff
+  roll (S14) and the test menu (SED) keep their layout, so their strings have a byte limit.
+- Program strings: in place when they fit, else moved into the font's rarest kanji, with every reference repointed.
+  Names inside the character records keep their field.
+"""
+import json
+import re
+import struct
+from concurrent.futures import ProcessPoolExecutor
+from functools import partial
+
+import font
+import reloc
+import scripts
+import textfmt
+import vm
+
+SECTOR = scripts.SECTOR
+BODY_MAX = 0x7000  # opcode 0A builds its strings at body + 0x7000
+RELOCATED = ("S01", "S07", "S08", "S09", "S13")  # S07 is over BODY_MAX already: its total may not grow
+END = b"\x1b\x00"
+# glyphs of the codes 9340..9872: the rarest kanji the font has, free once no Japanese is drawn
+POOL = (0x800BEB08, 0x800C33D0)
+
+
+class Report:
+    """What did not fit, as (id, bytes needed, bytes there)."""
+
+    def __init__(self):
+        self.long = []
+
+    def add(self, ident, need, room):
+        self.long.append((ident, need, room))
+
+
+def load(script=textfmt.SCRIPT):
+    """{id: entry} of every text the player can see."""
+    out = {}
+    for path in sorted(script.rglob("*.json")):
+        for e in json.loads(path.read_text(encoding="utf-8")):
+            if e["box"] not in ("debug", "namegrid", "unused"):
+                out[e["id"]] = e
+    return out
+
+
+def name_cells(text):
+    """The argument of opcode 95 (name box width, 2..8 characters): a box of n has 14 + 12n clean pixels."""
+    if font.width(text) == font.CELL * len(textfmt.TOKEN.sub("", text)):  # Japanese: as the game does it
+        return len(textfmt.TOKEN.sub("", text))
+    return min(8, max(2, -((14 - font.width(text)) // 12)))
+
+
+def chunk_body(b, ident, texts, main=False):
+    """The script body with the texts {id: English} in it, every offset moved."""
+    new = {}
+    b = bytearray(b)
+    for start, _, entry in textfmt.script_entries(b, ident, main):
+        if texts.get(entry["id"]):
+            new[start] = textfmt.encode(texts[entry["id"]]) + END
+            if entry["box"] == "name" and b[start - 11:start - 8] == b"\x95\0\0":  # 95 <mask> n, 0F <mask> 4 <offset>
+                b[start - 8] = name_cells(texts[entry["id"]])
+    return reloc.rebuild(bytes(b), new)
+
+
+def av_file(path, texts):
+    """The AV file with its chunks rebuilt: (bytes, ids of chunks over the size limit)."""
+    buf = path.read_bytes()
+    table = list(struct.unpack("<512I", buf[:SECTOR]))
+    out = bytearray(buf[:SECTOR])
+    over = []
+    starts = [(n, table[n], table[n + 1]) for n in range(0, 512, 2)
+              if table[n] and table[n] * SECTOR < len(buf) and table[n + 1] > table[n]]
+    if not starts:
+        return buf, over
+    moved = {}  # old sector -> new sector, for both ends of every chunk
+    bodies = {i: data for i, _, data, _ in scripts.chunks(path)}
+    first = min(s for _, s, _ in starts)
+    out += buf[SECTOR:first * SECTOR]
+    for k, (n, start, end) in enumerate(starts):
+        ident = f"{path.stem}.{n // 2:02x}"
+        body = chunk_body(bodies[n // 2][4:], ident, texts)
+        if len(body) > BODY_MAX:
+            over.append((ident, len(body), BODY_MAX))
+            body = body[:BODY_MAX]
+        data = bodies[n // 2][:2] + len(body).to_bytes(2, "big") + body
+        if body == bodies[n // 2][4:]:
+            data = buf[start * SECTOR:end * SECTOR]
+        else:
+            data += bytes(max((end - start) * SECTOR - len(data), -len(data) % SECTOR))
+        moved[start] = len(out) // SECTOR
+        out += data
+        moved[end] = len(out) // SECTOR
+        following = starts[k + 1][1] if k + 1 < len(starts) else len(buf) // SECTOR
+        out += buf[end * SECTOR:following * SECTOR]  # the scene's image archive
+    for n in range(512):
+        if table[n] in moved:
+            table[n] = moved[table[n]]
+        elif table[n]:
+            table[n] += (len(out) - len(buf)) // SECTOR if table[n] * SECTOR >= len(buf) else 0
+    out[:SECTOR] = struct.pack("<512I", *table)
+    return bytes(out), over
+
+
+def av_job(texts, path):
+    ids = {k: v for k, v in texts.items() if k.startswith(path.stem + ".")}
+    return path, (*av_file(path, ids),) if ids else (None, [])
+
+
+def fixed(b, spans, texts, report):
+    """Write each English string over its Japanese, padded: spaces before a 1B 00 (code follows it), else NULs."""
+    b = bytearray(b)
+    for start, end, entry in spans:
+        en = texts.get(entry["id"])
+        if not en:
+            continue
+        code = b[end - 2:end] == END
+        room = end - start - 2 * code
+        raw = textfmt.encode(en)
+        if len(raw) > room:
+            report.add(entry["id"], len(raw), room)
+            continue
+        b[start:start + room] = raw + (b" " if code else b"\0") * (room - len(raw))
+    return bytes(b)
+
+
+def save_menu(b, spans, texts, report):
+    """S11: the strings outside the bytecode each have one u16 pointer; a longer one goes to the end of the file."""
+    covered = vm.covered(b, vm.disasm(b)[0])
+    new = bytearray(b)
+    for start, end, entry in spans:
+        en = texts.get(entry["id"])
+        if not en:
+            continue
+        raw = textfmt.encode(en)
+        room = end - start
+        if b[end - 2:end] == END:
+            raw += END
+        if len(raw) <= room:
+            new[start:end] = raw + bytes(room - len(raw))
+            continue
+        needle = start.to_bytes(2, "little")
+        at = [m.start() for m in re.finditer(b"(?=" + re.escape(needle) + b")", b)]
+        free = [p for p in at if not covered[p]] or at
+        if len(free) != 1:
+            report.add(entry["id"], len(raw), room)
+            continue
+        new += bytes(len(new) % 2)
+        new[free[0]:free[0] + 2] = len(new).to_bytes(2, "little")
+        new += raw + b"\0"
+    return bytes(new)
+
+
+def main_file(path, texts, report):
+    d = path.read_bytes()
+    size = 4 + int.from_bytes(d[2:4], "big")
+    b = d[4:size]
+    name = path.stem
+    if name in RELOCATED:
+        body = chunk_body(b, name, texts, main=True)
+    else:
+        spans = textfmt.script_entries(b, name, main=True)
+        body = (save_menu if name == "S11" else fixed)(b, spans, texts, report)
+    if len(body) > max(BODY_MAX, len(b)):
+        report.add(name, len(body), BODY_MAX)
+    return d[:2] + len(body).to_bytes(2, "big") + body + d[size:]
+
+
+def references(exe):
+    """{address: [(kind, file offset)]}: pointer words, and lui + addiu pairs (offsets of both)."""
+    out = {}
+    base = textfmt.EXE_BASE
+    words = struct.unpack_from(f"<{(len(exe) - 0x800) // 4}I", exe, 0x800)
+    code_end = (0xAE000 - 0x800) // 4
+    for i, w in enumerate(words):
+        if 0x80010000 <= w < 0x800D0000:
+            out.setdefault(w, []).append(("word", 0x800 + 4 * i))
+        if i >= code_end or w >> 26 != 0x0F:
+            continue
+        reg, high = w >> 16 & 31, (w & 0xFFFF) << 16
+        for j in range(i + 1, min(i + 16, code_end)):
+            x = words[j]
+            if x >> 26 == 0x09 and x >> 21 & 31 == reg:
+                low = x & 0xFFFF
+                address = high + (low - 0x10000 if low & 0x8000 else low)
+                out.setdefault(address, []).append(("pair", 0x800 + 4 * i, 0x800 + 4 * j))
+            elif x >> 26 == 0x0F and x >> 16 & 31 == reg:
+                break
+    return out
+
+
+def program(exe, texts, report):
+    """The program with its strings replaced (before or after the renderer patch: the ranges do not overlap)."""
+    new = bytearray(exe)
+    refs = references(exe)
+    base = textfmt.EXE_BASE
+    pool, limit = POOL
+    skip = textfmt.printf_only(exe)
+    for start, end, entry in textfmt.program_entries(textfmt.TREE / textfmt.EXE, "EXE", textfmt.EXE_RANGES, skip):
+        en = texts.get(entry["id"])
+        if not en or entry["box"] == "debug":
+            continue
+        raw = textfmt.encode(en)
+        if entry["box"] == "record":
+            room = textfmt.RECORD_NAME - 1
+            if len(raw) > room:
+                report.add(entry["id"], len(raw), room)
+            else:
+                new[start:start + room] = raw + bytes(room - len(raw))
+            continue
+        assert exe[end] == 0, f"{entry['id']} has no NUL"
+        room = end - start + 1
+        while exe[start + room] == 0 and (start + room) % 4:  # the padding up to the next word
+            room += 1
+        if len(raw) < room:
+            new[start:start + room] = raw + bytes(room - len(raw))
+            continue
+        found = refs.get(base + start, [])
+        if not found or pool + len(raw) + 1 > limit:
+            report.add(entry["id"], len(raw), room - 1)
+            continue
+        new[pool - base:pool - base + len(raw) + 1] = raw + b"\0"
+        for kind, at, *second in found:
+            if kind == "word":
+                struct.pack_into("<I", new, at, pool)
+            else:
+                struct.pack_into("<H", new, at, (pool + 0x8000) >> 16)
+                struct.pack_into("<H", new, second[0], pool & 0xFFFF)
+        pool += -(-(len(raw) + 1) // 4) * 4
+    return bytes(new), pool - POOL[0]
+
+
+def overlay(path, texts, report):
+    name = path.stem
+    b = path.read_bytes()
+    spans = textfmt.program_entries(path, name, textfmt.OVERLAYS[name], logs_end=True)
+    return fixed(b, spans, texts, report)
+
+
+def write_all(out, texts, exe):
+    """Write every file that changes into out (same relative paths as the disc). exe = the patched program's bytes.
+    Returns (changed relative paths, report, bytes used of the string pool)."""
+    report = Report()
+    done = {}
+    with ProcessPoolExecutor(8) as pool:
+        for path, (data, over) in pool.map(partial(av_job, texts), scripts.files(textfmt.TREE)):
+            for item in over:
+                report.add(*item)
+            if data is not None:
+                done[path.relative_to(textfmt.TREE)] = data
+    for path in sorted((textfmt.TREE / "SCP" / "MAIN").glob("S*.BIN")):
+        if any(k.startswith(path.stem + ".") for k in texts):
+            done[path.relative_to(textfmt.TREE)] = main_file(path, texts, report)
+    for name in textfmt.OVERLAYS:
+        path = textfmt.TREE / name / f"{name}.BIN"
+        if any(k.startswith(name + ".") for k in texts):
+            done[path.relative_to(textfmt.TREE)] = overlay(path, texts, report)
+    exe, used = program(exe, texts, report)
+    done[(textfmt.TREE / textfmt.EXE).relative_to(textfmt.TREE)] = exe
+    for rel, data in done.items():
+        target = out / rel
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+    return sorted(done), report, used

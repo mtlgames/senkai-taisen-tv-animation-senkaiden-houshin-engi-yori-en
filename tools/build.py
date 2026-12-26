@@ -1,14 +1,21 @@
 """build.py: pack the disc into build/senkai_en.cue with "(Track 1).bin" and "(Track 2).bin" beside it.
 
-    python -X utf8 tools/build.py [--pristine]
+    python -X utf8 tools/build.py                 the English build
+    python -X utf8 tools/build.py --text marker   build/senkai_marker.cue: every string shows its id
+    python -X utf8 tools/build.py --text stress   build/senkai_stress.cue: strings of twice the Japanese length
+    python -X utf8 tools/build.py --text jp       build/senkai_jp.cue: the renderer patch with the original text
+    python -X utf8 tools/build.py --pristine      the untouched tree, to work/identity/ (as the identity test does)
 
 The dump is checked against rom.sha1, unpacked once to work/tree with dumpsxiso (paths in layout.xml stay relative,
-so a copy of the layout can pack a different tree), then packed with mkpsxiso. mkpsxiso writes one image; it is cut
-at the data track's length, because the release patch applies to the player's Track 1 file only.
---pristine packs the untouched tree to work/identity/ (the identity test does the same)."""
+so a copy of the layout can pack a different tree), then packed with mkpsxiso. Changed files go to work/en (or
+work/<text>) and a copy of the layout points at them; files that grow eat the filler at the end of the data track.
+mkpsxiso writes one image; it is cut at the data track's length, because the release patch applies to the player's
+Track 1 file only."""
 import argparse
+import shutil
 import subprocess
 import sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import check_rom
@@ -16,15 +23,18 @@ import check_rom
 ROOT = Path(__file__).resolve().parents[1]
 ROM = ROOT / "rom"
 NAME = "Senkai Taisen - TV Animation Senkaiden Houshin Engi yori (Japan)"
-LAYOUT = ROOT / "work" / "layout.xml"
+WORK = ROOT / "work"
+TREE = WORK / "tree"
+LAYOUT = WORK / "layout.xml"
 TRACK2 = ROM / f"{NAME} (Track 2).bin"
 CHUNK = 1 << 24
+SECTOR = 2048
 
 
-def tool(name):
-    hits = [p for p in (ROOT / "tools" / "mkpsxiso").rglob(f"{name}*") if p.stem == name and p.is_file()]
+def tool(name, folder="mkpsxiso"):
+    hits = [p for p in (ROOT / "tools" / folder).rglob(f"{name}*") if p.stem == name and p.is_file()]
     if not hits:
-        sys.exit(f"{name} not found: run fetch_emu.py mkpsxiso (see AGENTS.md)")
+        sys.exit(f"{name} not found: run fetch_emu.py {folder} (see AGENTS.md)")
     return hits[0]
 
 
@@ -76,17 +86,67 @@ def pack(layout, out_dir, stem):
     return cue
 
 
+def renderer(out):
+    """The program with the proportional renderer (asm/vwf.asm); returns its bytes."""
+    import font
+    out.mkdir(parents=True, exist_ok=True)
+    font.write(out)
+    run([tool("armips", "armips"), "asm/vwf.asm", "-erroronwarning", "-root", ROOT])
+    return (out / "SLPS_027.36").read_bytes()
+
+
+def layout_for(changed, files):
+    """A copy of the layout that takes the changed files (relative paths) from the folder `files`."""
+    tree = ET.parse(LAYOUT)
+    directory = tree.getroot().find("track/directory_tree")
+    grown = 0
+    for rel in changed:
+        node = directory
+        for part in rel.parts[:-1]:
+            node = next(d for d in node.findall("dir") if d.get("name") == part)
+        node = next(f for f in node.findall("file") if f.get("name") == rel.name)
+        node.set("source", (files / rel).relative_to(WORK).as_posix())
+        old, new = ((base / rel).stat().st_size for base in (TREE, files))
+        grown += -(-new // SECTOR) + (-old // SECTOR)
+    filler = max(directory.iter("dummy"), key=lambda d: int(d.get("sectors")))
+    filler.set("sectors", str(max(0, int(filler.get("sectors")) - grown)))
+    path = WORK / f"layout_{files.name}.xml"
+    tree.write(path, encoding="utf-8")
+    return path, grown
+
+
+def build(kind):
+    import insert
+    import marker
+    files = WORK / kind
+    if files.is_dir():
+        shutil.rmtree(files)  # only this script writes there
+    exe = renderer(WORK / "gen")
+    if kind == "en":
+        texts = {i: e["en"] for i, e in insert.load().items() if e["en"]}
+    else:
+        texts = {} if kind == "jp" else marker.texts(kind)
+    changed, report, used = insert.write_all(files, texts, exe)
+    layout, grown = layout_for(changed, files)
+    print(f"{len(texts)} strings, {len(changed)} files changed, {grown} sectors grown, string pool {used} bytes")
+    for ident, need, room in report.long:
+        print(f"TOO LONG {ident}: {need} bytes, room for {room}")
+    print(pack(layout, ROOT / "build", f"senkai_{kind}"))
+    return 1 if report.long and kind == "en" else 0
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--pristine", action="store_true")
+    ap.add_argument("--text", choices=("en", "jp", "marker", "stress"), default="en")
     a = ap.parse_args()
     check_rom.check()
     unpack()
     if a.pristine:
-        print(pack(LAYOUT, ROOT / "work" / "identity", "identity"))
-    else:  # no translated files yet: phases 5-7 patch a copy of the tree here
-        print(pack(LAYOUT, ROOT / "build", "senkai_en"))
+        print(pack(LAYOUT, WORK / "identity", "identity"))
+        return 0
+    return build(a.text)
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

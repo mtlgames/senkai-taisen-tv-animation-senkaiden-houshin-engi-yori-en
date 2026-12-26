@@ -47,6 +47,47 @@ if target and WALK ~= 0 then
   end
 end
 
+-- WALK=0 with FROM_STATE=1 (tools/debug/tour.py): the run starts from a state of the same build saved during that walk.
+if target and FROM_STATE then
+  L.on_frame(function(f)
+    if not warped and f % 60 == 0 and L.route_done() then L.press("circle", 6) end
+  end)
+end
+
+-- MENU = "600 down;60 circle;90 -" drives the scene: wait that many frames (the first count starts at the warp), save
+-- the shot keyNN, press the button. Stops at the end.
+if target and MENU then
+  local steps, n, due = {}, 1, nil
+  for wait, button in MENU:gmatch("(%d+) ([%w%-]+)") do steps[#steps + 1] = { tonumber(wait), button } end
+  L.on_frame(function(f)
+    if not warped then return end
+    due = due or f + steps[1][1]
+    if f < due then return end
+    L.shot(string.format("key%02d", n))
+    if steps[n][2] ~= "-" then L.press(steps[n][2], 6) end
+    n = n + 1
+    if steps[n] then due = f + steps[n][1] else L.stop() end
+  end)
+end
+
+-- POKE = "300 800E93C8 000102;..." writes bytes, that many frames after the warp (the example: items in the inventory).
+if target and POKE then
+  local start
+  L.on_frame(function(f)
+    if not warped then return end
+    start = start or f
+    for wait, address, bytes in POKE:gmatch("(%d+) (%x+) (%x+)") do
+      if f == start + tonumber(wait) then
+        local at = tonumber(address, 16) % 0x200000
+        for h in bytes:gmatch("%x%x") do
+          mem()[at] = tonumber(h, 16)
+          at = at + 1
+        end
+      end
+    end
+  end)
+end
+
 -- String viewer (tools/debug/view.py): VIEW = { {id, hex bytes of the string up to and with 1B 00}, ... }. At the host
 -- scene's next text op, the strings are written over the script as inline text ops, so the game shows each in its
 -- own box; mash circle to page through them.
@@ -60,9 +101,16 @@ local function inject(pc)
   local function put(b) m[at % 0x200000] = b; at = at + 1 end
   for i = 1, #VIEW + 1 do  -- the last op is only an end mark: reaching it means every page was read
     ops[at] = i
-    local text = at + 7 - base  -- arg 1 = the text's offset from the chunk base: it follows, so no call
-    for _, b in ipairs({ 0x0F, 0x05, 0x00, 0x01, 0x00, text % 256, math.floor(text / 256) }) do put(b) end
-    for h in (VIEW[i] and VIEW[i][2] or "1b00"):gmatch("%x%x") do put(tonumber(h, 16)) end
+    local function op(window, hex)
+      local text = at + 7 - base  -- arg 1 = the text's offset from the chunk base: it follows, so no call
+      for _, b in ipairs({ 0x0F, 0x05, 0x00, window, 0x00, text % 256, math.floor(text / 256) }) do put(b) end
+      for h in hex:gmatch("%x%x") do put(tonumber(h, 16)) end
+    end
+    if VIEW[i] and VIEW[i][3] then  -- the speaker's name, in a box of VIEW[i][4] characters
+      for _, b in ipairs({ 0x95, 0x00, 0x00, VIEW[i][4] }) do put(b) end
+      op(4, VIEW[i][3])
+    end
+    op(1, VIEW[i] and VIEW[i][2] or "1b00")
   end
 end
 
