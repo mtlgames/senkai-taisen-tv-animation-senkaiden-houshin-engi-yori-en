@@ -8,7 +8,7 @@ the host scene's script (tools/debug/warp.lua), so build trees show their own te
     python -X utf8 tools/debug/view.py av10_003 all                   # show them; shots in work/qa/view
     python -X utf8 tools/debug/view.py main_08:0x106 av50_002:0x79    # any mix of ids
     python -X utf8 tools/debug/view.py AV01_02.0a.0a5a EXE.0054a4     # ids of script/: the English, else the Japanese
-    python -X utf8 tools/debug/view.py "=Any text[nl]in script notation" "@Speaker=with a name box"
+    python -X utf8 tools/debug/view.py "=Any text[nl]in script notation" "@Speaker=with a name box" "2=in window 2"
         [--rom build/senkai_en.cue] [--tree DIR] [--host av10_003] [--out DIR] [--fast]
 
 --fast starts from tour.py's saved walk of the same build instead of a cold boot.
@@ -29,6 +29,7 @@ import textfmt  # noqa: E402
 
 ROM = "rom/Senkai Taisen - TV Animation Senkaiden Houshin Engi yori (Japan).cue"
 SCENE = re.compile(r"(av\d\d_\d\d\d|main_\d\d)$")
+TYPED = re.compile(r"(\d|@[^=]*)?=")  # the text itself, not an id
 PAGE = b"\x1b\x01\x1b\x04"  # wait for the button, clear: scripts do this with instructions after the text
 ROOM = 0x3000 # bytes of the host's script buffer the strings may take in one boot
 
@@ -56,16 +57,32 @@ def text_ops(data):
     return found
 
 
+def entry(ident):
+    """The entry of script/ with this id."""
+    for path in textfmt.SCRIPT.rglob(f"{ident.split('.')[0]}.json"):
+        for e in json.loads(path.read_text(encoding="utf-8")):
+            if e["id"] == ident:
+                return e
+    raise SystemExit(f"no entry {ident} in script/")
+
+
+def window(ident):
+    """The Lua field for a string outside the dialogue box (window 1)."""
+    if re.match(r"\d=", ident):
+        return f", window={ident[0]}"
+    if TYPED.match(ident) or ":" in ident:
+        return ""
+    found = re.match(r"win0[ef]_(\d)", entry(ident)["box"])
+    return f", window={found[1]}" if found else ""
+
+
 def text(ident, tree):
     """The string of one id, ending in 1B 00."""
-    if ident[0] in "=@":
+    if TYPED.match(ident):
         return textfmt.encode(ident.partition("=")[2]) + PAGE + b"\x1b\x00"
     if ":" not in ident:
-        for path in textfmt.SCRIPT.rglob(f"{ident.split('.')[0]}.json"):
-            for e in json.loads(path.read_text(encoding="utf-8")):
-                if e["id"] == ident:
-                    return textfmt.encode(e["en"] or e["jp"]) + PAGE + b"\x1b\x00"
-        raise SystemExit(f"no entry {ident} in script/")
+        e = entry(ident)
+        return textfmt.encode(e["en"] or e["jp"]) + PAGE + b"\x1b\x00"
     name, offset = ident.rsplit(":", 1)
     offset = int(offset, 16)
     if SCENE.match(name):
@@ -114,9 +131,9 @@ def view(idents, rom=ROM, tree=ROOT / "work" / "tree", host="av10_003", out=None
         (run / "log.txt").unlink(missing_ok=True)
         for old in run.glob("view_*.png"):
             old.unlink()
-        names = {i: f"text{k}" if i[0] in "=@" else re.sub(r"[^\w]", "_", i) for k, (i, _) in enumerate(batch)}
+        names = {i: f"text{k}" if TYPED.match(i) else re.sub(r"[^\w]", "_", i) for k, (i, _) in enumerate(batch)}
         data = run / "strings.lua"
-        data.write_text("VIEW = {\n" + "".join(f'{{"{names[i]}", "{raw.hex()}"{speaker(i)}}},\n' for i, raw in batch)
+        data.write_text("VIEW = {\n" + "".join(f'{{"{names[i]}", "{raw.hex()}"{speaker(i)}{window(i)}}},\n' for i, raw in batch)
                         + "}\n", encoding="utf-8")
         rc = subprocess.run(
             [sys.executable, "-X", "utf8", str(ROOT / "tools" / "skill.py"), "emu.py", rom, "--out", str(run),

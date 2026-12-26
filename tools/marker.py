@@ -2,6 +2,7 @@
 
     marker   the id, then filler to about the Japanese length; codes and line breaks stay where they were
     stress   twice the Japanese bytes (buffers sized for the Japanese show up as damage)
+    wide     like marker, but short program strings are rulers, 22 characters long: a shot shows where a field ends
 
 A string too short for its id gets a two-character code: tools/marker.py code CODE finds the entry again.
 
@@ -46,10 +47,18 @@ def text(entry, number, factor=1.0):
     return "".join(out)
 
 
+def ruler(entry, number):
+    """Two characters of code, then digits: the last digit drawn whole tells the width of the field."""
+    return (short(number) + "01234567890123456789")[:11 if entry["box"] == "record" else 22]
+
+
 def texts(kind):
-    factor = {"marker": 1.0, "stress": 2.0}[kind]
+    factor = {"marker": 1.0, "wide": 1.0, "stress": 2.0}[kind]
     out = {}
     for n, (ident, entry) in enumerate(insert.load().items()):
+        if kind == "wide" and entry["box"] in ("program", "record") and len(entry["jp"]) <= 8:
+            out[ident] = ruler(entry, n)
+            continue
         # the staff roll, records and minigames have a fixed layout; S07 may not grow
         rigid = ident.startswith(("S14", "S07", "MINI")) or entry["box"] == "record"
         out[ident] = text(entry, n, 1.0 if rigid else factor)

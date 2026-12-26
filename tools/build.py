@@ -138,7 +138,7 @@ def build(kind):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--pristine", action="store_true")
-    ap.add_argument("--text", choices=("en", "jp", "marker", "stress"), default="en")
+    ap.add_argument("--text", choices=("en", "jp", "marker", "stress", "wide"), default="en")
     a = ap.parse_args()
     check_rom.check()
     unpack()

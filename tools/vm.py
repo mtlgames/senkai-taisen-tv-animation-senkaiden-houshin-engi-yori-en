@@ -66,8 +66,10 @@ def decode(b, p, op):
             if not flag:  # text offset, then where picking it goes
                 targets += [(u16(b, p + 1), "text"), (u16(b, p + 3), "code")]
             p += 1 + (CHOICE_SIZE[flag] if op != 0x97 else (0 if flag else 4))
-    elif op == 0x2C:
-        p += 3 * args[0][1]
+    elif op == 0x2C:  # wait for a button: (button, target) entries
+        for _ in range(args[0][1]):
+            targets.append((u16(b, p + 1), "code"))
+            p += 3
     elif op in (0x22, 0x23):  # (value, target) pairs up to a target of FFFF
         while True:
             target = u16(b, p + 2)

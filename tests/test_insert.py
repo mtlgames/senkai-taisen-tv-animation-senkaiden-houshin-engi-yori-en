@@ -72,8 +72,50 @@ def check_file(path):
     return bad
 
 
+def main_body(name):
+    d = (TREE / "SCP" / "MAIN" / f"{name}.BIN").read_bytes()
+    return d[4:4 + int.from_bytes(d[2:4], "big")]
+
+
+def loose_words(b):
+    """{(opcode, position in it): [words, words that hit the start of an instruction]} of the words pointers() skips."""
+    seen, _ = vm.disasm(b)
+    starts = {start for start, _ in seen}
+    out = {}
+    for (start, mode), (end, kind, op, _) in seen.items():
+        if kind != "op":
+            continue
+        first = start + (2 if mode == "text" else 1)
+        known = {at + i for at, _ in reloc.pointers(b, start, mode) for i in (-1, 0, 1)}
+        for at in range(first + 2 * bool(vm.ARGS[op]), end - 1):
+            if at not in known and at - first < 40:
+                count = out.setdefault((op, at - first), [0, 0])
+                count[0] += 1
+                count[1] += vm.u16(b, at) > 0x40 and vm.u16(b, at) in starts
+    return out
+
+
+def check_main(name):
+    b, new = main_body(name), None
+    entries = [e for _, _, e in textfmt.script_entries(b, name, main=True) if e["box"] != "unused"]
+    new = insert.chunk_body(b, name, {e["id"]: marker.text(e, 7, 0.4) for e in entries}, main=True)
+    return [] if outline(new) == outline(b) else [f"{name}: the structure changed"]
+
+
 @unittest.skipUnless((TREE / textfmt.EXE).is_file(), "no unpacked disc: run tools/build.py first")
 class Insert(unittest.TestCase):
+    def test_main_scripts(self):
+        self.assertEqual([p for name in insert.RELOCATED for p in check_main(name)], [])
+
+    def test_no_offset_is_overlooked(self):
+        """An operand that hits an instruction's start nearly every time is an offset pointers() must move."""
+        total = {}
+        for name in insert.RELOCATED:
+            for key, (n, hits) in loose_words(main_body(name)).items():
+                count = total.setdefault(key, [0, 0])
+                count[0] += n
+                count[1] += hits
+        self.assertEqual([f"{op:02X}+{at}" for (op, at), (n, hits) in total.items() if n > 3 and hits > 0.8 * n], [])
     def test_scenarios(self):
         with ProcessPoolExecutor(8) as pool:
             bad = [b for found in pool.map(check_file, scripts.files(TREE)) for b in found]

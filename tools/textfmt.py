@@ -36,7 +36,8 @@ OVERLAYS = {  # where each minigame overlay keeps its strings (file offsets); el
     "MINIYZ": ((0x2C0, 0x400), (0xC40, 0xC90), (0x19C0, 0x1A80), (0x2340, 0x23C0)),
 }
 TABLE_FILES = ("S11", "S12", "S14")  # SCP/MAIN files with strings outside the bytecode
-TEST_MENUS = ("SED", "S01")  # SED boots the game and opens its test menu only with a debug flag; S01 is reached from it
+# SED boots the game and opens its test menu only with a debug flag; nothing else reaches S01 and S09 (window test)
+TEST_MENUS = ("SED", "S01", "S09")
 JAPANESE = re.compile("[぀-ヿ㐀-鿿々]")
 TOKEN = re.compile(r"\[[^\]\n]*\]")
 LOG = re.compile(r"[A-Za-z]{3,}|=%d|%d[,:]")

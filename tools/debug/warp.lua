@@ -110,7 +110,7 @@ local function inject(pc)
       for _, b in ipairs({ 0x95, 0x00, 0x00, VIEW[i][4] }) do put(b) end
       op(4, VIEW[i][3])
     end
-    op(1, VIEW[i] and VIEW[i][2] or "1b00")
+    op(VIEW[i] and VIEW[i].window or 1, VIEW[i] and VIEW[i][2] or "1b00")
   end
 end
 

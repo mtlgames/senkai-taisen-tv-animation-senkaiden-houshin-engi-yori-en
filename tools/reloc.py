@@ -53,6 +53,10 @@ def pointers(b, start, mode):
             if not flag:
                 out += [(p + 1, vm.u16(b, p + 1)), (p + 3, vm.u16(b, p + 3))]
             p += 1 + (vm.CHOICE_SIZE[flag] if op != 0x97 else (0 if flag else 4))
+    elif op == 0x2C:
+        for _ in range(value(0)):
+            out.append((p + 1, vm.u16(b, p + 1)))
+            p += 3
     elif op in (0x22, 0x23):
         while vm.u16(b, p + 2) != 0xFFFF:
             out.append((p + 2, vm.u16(b, p + 2)))
