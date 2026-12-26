@@ -87,6 +87,8 @@ Script facts found on the way:
   between, 98 is the world map.
 - Screen 19 (a stone-throwing game, `EXE.00087c` to `0009a4`) and `main_01` (developers' test menu, reached only from the
   test menu `main_18`) cannot be reached by a player; they are not drawn, or stay Japanese.
+- `av90_001`, a written prologue ("This is a tale of ancient China"), is a leftover: New Game plays the movie `STR/B/01` in its
+  place and loads chapter 1, and a warp there shows a grey screen with the waiting cursor on the original disc as well.
 - Fighter records: 64 bytes; behind the name at `0x80093A42` (Taikobo) HP, SP, then the skill slots at `0x80093A67`. The skill
   table has 32 bytes a skill, name pointer first, skill 10 at `0x80095B84`; attacks 0 to 219. An attack loads three
   models from `HMD0`/`HMD1` (`MODEL` lines of the log), other ones for the other side.

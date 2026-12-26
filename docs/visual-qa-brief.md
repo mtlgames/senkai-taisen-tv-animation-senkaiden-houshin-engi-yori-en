@@ -82,6 +82,15 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
     the battle or quiz window understands (seen filled in on `menus/*`);
   - a name stands at the left of its plate, and the hero's plate has a fixed width for the longest name; the title menu and
     the hidden "Movie Test" page are aligned to the left edge the original gives them;
+  - the contest poster on the wall is scribbled over ("Lovely", "LOVE", "The best!") across its title and date, as in the
+    original; a clean copy of it is on another picture;
+  - "C. Komei" is Chokomei's pen name (Ｃ．公明); Hotengyo's "Boss" is あんさん, his "Master" is another word;
+  - `text/av20_*`: a visit to one shop may have an empty plate after a choice, and both shops there use the plate "Bun
+    Seller", as in the original script;
+  - `text/view_224` and `view_225`: the written prologue ("This is a tale of ancient China", scene `av90_001`) is a leftover
+    that a player never sees: the movie took its place, and the original disc shows a grey screen without text there. The
+    viewer draws these lines at the plate, cut off;
+  - the space between "!!" or a heart and the next word is 3 pixels wide: zoom in before calling it missing;
   - "Yo Zen" is Yozen's alias in the contest, "look-alike contest" a looser word than the "body double contest" there;
     quiz examples may hold all answers in one line, "Hakutsuru" alone is how his friends call Hakutsuru Doji;
   - white text over a flash of light, and small vertical signs on the painted world map, are as readable as the original's;

@@ -7,6 +7,7 @@ Large pictures: the pixels the redraw changed are looked up in every shot at the
 shots go to work/qa/sheets/pictures/ (large_*, words_*). Pictures no run can show are in docs/pictures_unshown.tsv.
 """
 import argparse
+import hashlib
 import sys
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -30,6 +31,7 @@ QUICK = (197,)  # flies past in a few frames
 TIGHT = (15, 16, 64, 65, 69)  # sheets of the minigames: words that the game places apart stand close together
 WORD = 0.7  # correlation that counts as found, for the words of small pictures
 WAIVED = ROOT / "docs/pictures_unshown.tsv"  # id, reason: looked at in the render only
+DONE = ROOT / "work/qa/pictures_seen.txt"  # the last search that found all: a hash of its shots and redraws, its result
 
 
 def grey(rgb):
@@ -190,6 +192,30 @@ def main():
     rows = [line.split("\t") for line in gfx.SURVEY.read_text(encoding="utf-8").splitlines()[1:]]
     if a.show:
         show(a, [int(r[0]) for r in rows if int(r[0]) in gfx.REDRAWS and r[3].startswith("SCP/")])
+    key = inputs()
+    if not a.list and DONE.is_file() and DONE.read_text(encoding="utf-8").split("\n", 1)[0] == key:
+        print(DONE.read_text(encoding="utf-8").split("\n", 1)[1].strip(), "(same shots and redraws as in the last search)")
+        return 0
+    code, summary = search(a, rows)
+    if code == 0:
+        DONE.write_text(f"{key}\n{summary}\n", encoding="utf-8")
+    return code
+
+
+def inputs():
+    """A hash of all that decides the answer: every shot (path, size, time) and the files the redraws are made from."""
+    sha = hashlib.sha1()
+    for path in (p for run in qa.all_runs() for p in sorted(run.glob("*.png"))):
+        stat = path.stat()
+        sha.update(f"{path} {stat.st_size} {stat.st_mtime_ns}\n".encode())
+    for path in [Path(__file__), ROOT / "tools/gfx.py", gfx.SURVEY, WAIVED, *sorted((ROOT / "graphics").glob("*.py")),
+                 *sorted(p for p in gfx.FONTS.rglob("*") if p.is_file())]:
+        sha.update(path.read_bytes())
+    return sha.hexdigest()
+
+
+def search(a, rows):
+    """(exit code, summary line): prints what no shot has."""
     names, screens = shots()
     big = [r for r in rows if int(r[0]) in gfx.REDRAWS and int(r[5].split("x")[0]) >= 300]
     small = [r for r in rows if int(r[0]) in gfx.REDRAWS and r not in big]
@@ -207,12 +233,13 @@ def main():
                   else "-", r[3], r[7][:60], sep="  ")
     qa.pack(OUT, "large", [Image.open(names[found[r[0]][1]]).convert("RGB").resize((640, 480), Image.NEAREST)
                            for r in big if found[r[0]][0] >= ENOUGH], 2, 3)
-    print(f"{len(big) - missing} of {len(big)} large pictures seen in {len(names)} shots")
+    summary = f"{len(big) - missing} of {len(big)} large pictures seen in {len(names)} shots"
+    print(summary)
     unseen = small_pictures(a, small, names, screens)
     unseen = [r for r in unseen if r[0] not in waived]
     for r in unseen:
         print("NO WORD SEEN", r[0], r[3], r[7][:60], sep="  ")
-    return 1 if missing or unseen else 0
+    return (1 if missing or unseen else 0), summary
 
 
 if __name__ == "__main__":
