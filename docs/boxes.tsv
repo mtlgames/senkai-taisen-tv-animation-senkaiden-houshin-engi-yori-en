@@ -37,4 +37,4 @@ save	px	250	work/qa/shots/boxes/save_wide.png	two centred lines, one string each
 save_list	px	252	work/qa/shots/boxes/save_wide.png	list row
 save_place	px	84	work/qa/shots/boxes/save_wide.png	place in a list row
 staff_roll	px	250	work/qa/shots/boxes/staff_roll.png	centred, one line per string
-minigame	px	224	work/qa/shots/boxes/minigame.png	own renderer, 12 px per byte pair until the overlay is patched (docs/re/font.md)
+minigame	px	224	work/qa/shots/boxes/minigame.png	own renderer, patched to our font (asm/miniyz.asm); box width from the Japanese strings; tests/test_miniyz.py runs it

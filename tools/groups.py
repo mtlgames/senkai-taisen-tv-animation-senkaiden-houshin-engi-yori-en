@@ -62,9 +62,8 @@ BOX = {
     "save_list": Box(252),
     "save_place": Box(84),
     "staff_roll": Box(250, 3),
-    "minigame": Box(224),        # its own renderer: MINIGAME_STEP per letter once the overlay is patched
+    "minigame": Box(224),        # its own renderer, patched to our font (asm/miniyz.asm)
 }
-MINIGAME_STEP = 8
 # the program's strings by file offset
 EXE = (
     (0x0087C, 0x009A4, "battle_quote"), (0x00A98, 0x00AB0, "class"), (0x00ABC, 0x03F74, "skill"),
@@ -151,7 +150,7 @@ def problems(entry, en):
         for n, line in enumerate(page):
             room = box.last if box.last and n == box.lines - 1 else box.px
             plain = textfmt.TOKEN.sub("", line)
-            px = MINIGAME_STEP * len(plain) if name == "minigame" else width(line)
+            px = width(line)
             if name == "save_list" and line.count("%s") == len(SAVE_ROW):
                 px += sum(SAVE_ROW) - PRINTF["%s"] * len(SAVE_ROW)
             if px > room:

@@ -333,11 +333,19 @@ def program(exe, texts, report):
     return bytes(new), pool - POOL[0]
 
 
+OVERLAY_BASE = 0x80134480
+YZ_RENDERER, YZ_TEXT = 0x80149FB0, 0x800BE000  # the panel game's rules renderer and ours (asm/miniyz.asm)
+
+
 def overlay(path, texts, report):
     name = path.stem
     b = path.read_bytes()
     spans = textfmt.program_entries(path, name, textfmt.OVERLAYS[name], logs_end=True)
-    return fixed(b, spans, texts, report)
+    b = bytearray(fixed(b, spans, texts, report))
+    if name == "MINIYZ":
+        at = YZ_RENDERER - OVERLAY_BASE
+        assert b[at:at + 4] == bytes.fromhex("d8ffbd27"), "MINIYZ renderer moved"
+        b[at:at + 8] = struct.pack("<II", 2 << 26 | (YZ_TEXT & 0x0FFFFFFF) >> 2, 0)  # j; nop    return bytes(b)
 
 
 def write_all(out, texts, exe):
