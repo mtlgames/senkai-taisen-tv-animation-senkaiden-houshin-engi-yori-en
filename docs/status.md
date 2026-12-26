@@ -3,8 +3,8 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release done (all phases 0-9 passed, 2026-12-27). `release/Senkai_Taisen_Houshin_Engi_EN_v1.0.zip`
-  (xdelta patch + player README, gitignored) is built and verified, **not published**. `build/senkai_en.cue` is the whole
-  game in English.
+  (xdelta patch + player README, gitignored) is built, verified and **published** as GitHub release `v1.0` (D33).
+  `tools/build.py` makes `build/senkai_en.cue`, the whole game in English.
 - **Release:** `python -X utf8 tools/release.py --version 1.0 --force` (needs a current QA round of the build). Player
   README: `docs/release/README.md`. Screenshots: `docs/screenshots/`. Playtest findings and their rulings: `docs/bugs.md`;
   the playtesters did not reach the end of any chapter by playing (the warps and QA runs cover every scene).
@@ -33,5 +33,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking. Decided without an answer, open to change: D10 to D32 in `docs/decisions.md`
   (movie subtitles, what stays as art, names, icon pictograms, readings of staff names, terms, passwords, taller text
-  sprites, version 1.0, "Jail Isle"). Publishing the zip is the owner's step. Someone who
+  sprites, version 1.0, "Jail Isle"). Someone who
   understands spoken Japanese could listen to the movies against `docs/re/movies.tsv`; the lines with a note first.

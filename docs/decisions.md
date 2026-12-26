@@ -37,4 +37,5 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D29 | 2026-12-27 | Movie `STR/B/15`: a card and the voice say the same line at once | both, one | One: the voice line below; the card is skipped (`tools/subs.py`). |
 | D30 | 2026-12-27 | g, j, y cut off in menus, labels and place signs (found by the playtest) | redraw the letters, more sprite rows | One row more for the 142 text sprites (`tools/textheight.py`); the font stays. |
 | D32 | 2026-12-27 | 牢獄島 labels overlapped ("Prison Isle 4" ran into "Prison Isle 2") | overlap, shorter word | "Jail Isle 1" to "10": as wide as the Japanese, map labels only (follows D21). |
-| D31 | 2026-12-27 | Release version and the zip's README | - | 1.0, `release/Senkai_Taisen_Houshin_Engi_EN_v1.0.zip`; its README is `docs/release/README.md`. Not published (D9). |
+| D31 | 2026-12-27 | Release version and the zip's README | - | 1.0, `release/Senkai_Taisen_Houshin_Engi_EN_v1.0.zip`; its README is `docs/release/README.md`. Published by D33. |
+| D33 | 2026-12-27 | Publish 1.0 | - | The user asked for it ("publish then clean up"): repo public, GitHub release `v1.0` with the zip. Replaces D9 for this release; a later one needs a new go-ahead. |
