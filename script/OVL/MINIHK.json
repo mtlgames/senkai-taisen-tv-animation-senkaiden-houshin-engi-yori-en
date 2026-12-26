@@ -7,7 +7,7 @@
  },
  {
   "id": "MINIHK.010e48",
-  "box": "program",
+  "box": "debug",
   "jp": "ここに来た",
   "en": ""
  },
@@ -49,7 +49,7 @@
  },
  {
   "id": "MINIHK.0116d0",
-  "box": "program",
+  "box": "debug",
   "jp": "ゲームを進める",
   "en": ""
  },
@@ -61,7 +61,7 @@
  },
  {
   "id": "MINIHK.0116fc",
-  "box": "program",
+  "box": "debug",
   "jp": "終わり",
   "en": ""
  }

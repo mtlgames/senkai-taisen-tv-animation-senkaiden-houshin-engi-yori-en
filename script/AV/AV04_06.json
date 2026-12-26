@@ -1,25 +1,25 @@
 [
  {
   "id": "AV04_06.01.0063",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV04_06.01.0069",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
  {
   "id": "AV04_06.01.006f",
-  "box": "choice",
+  "box": "plaque",
   "jp": "進む",
   "en": ""
  },
  {
   "id": "AV04_06.01.0075",
-  "box": "choice",
+  "box": "plaque",
   "jp": "戻る",
   "en": ""
  },
@@ -68,25 +68,25 @@
  },
  {
   "id": "AV04_06.02.0063",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV04_06.02.0069",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
  {
   "id": "AV04_06.02.006f",
-  "box": "choice",
+  "box": "plaque",
   "jp": "進む",
   "en": ""
  },
  {
   "id": "AV04_06.02.0075",
-  "box": "choice",
+  "box": "plaque",
   "jp": "戻る",
   "en": ""
  },
@@ -490,13 +490,13 @@
  },
  {
   "id": "AV04_06.05.006e",
-  "box": "choice",
+  "box": "plaque",
   "jp": "はい",
   "en": ""
  },
  {
   "id": "AV04_06.05.0074",
-  "box": "choice",
+  "box": "plaque",
   "jp": "いいえ",
   "en": ""
  },

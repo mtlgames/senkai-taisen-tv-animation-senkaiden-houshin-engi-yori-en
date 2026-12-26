@@ -2887,7 +2887,7 @@
  },
  {
   "id": "EXE.006264",
-  "box": "program",
+  "box": "savekey",
   "jp": "金ごう島３　",
   "en": ""
  },
@@ -2899,7 +2899,7 @@
  },
  {
   "id": "EXE.006280",
-  "box": "program",
+  "box": "savekey",
   "jp": "金ごう島２　",
   "en": ""
  },
@@ -2911,19 +2911,19 @@
  },
  {
   "id": "EXE.00629c",
-  "box": "program",
+  "box": "savekey",
   "jp": "金ごう島１　",
   "en": ""
  },
  {
   "id": "EXE.0062ac",
-  "box": "program",
+  "box": "savekey",
   "jp": "九龍川　　　",
   "en": ""
  },
  {
   "id": "EXE.0062bc",
-  "box": "program",
+  "box": "savekey",
   "jp": "西岐　　　　",
   "en": ""
  },
@@ -2935,7 +2935,7 @@
  },
  {
   "id": "EXE.0062d8",
-  "box": "program",
+  "box": "savekey",
   "jp": "し水関　　　",
   "en": ""
  },
@@ -2947,31 +2947,31 @@
  },
  {
   "id": "EXE.0062f4",
-  "box": "program",
+  "box": "savekey",
   "jp": "メン池城　　",
   "en": ""
  },
  {
   "id": "EXE.006304",
-  "box": "program",
+  "box": "savekey",
   "jp": "穿雲関　　　",
   "en": ""
  },
  {
   "id": "EXE.006314",
-  "box": "program",
+  "box": "savekey",
   "jp": "睡蓮村　　　",
   "en": ""
  },
  {
   "id": "EXE.006324",
-  "box": "program",
+  "box": "savekey",
   "jp": "羅漢村　　　",
   "en": ""
  },
  {
   "id": "EXE.006334",
-  "box": "program",
+  "box": "savekey",
   "jp": "界牌関　　　",
   "en": ""
  },
@@ -2983,25 +2983,25 @@
  },
  {
   "id": "EXE.006350",
-  "box": "program",
+  "box": "savekey",
   "jp": "臨とう関　　",
   "en": ""
  },
  {
   "id": "EXE.006360",
-  "box": "program",
+  "box": "savekey",
   "jp": "陳塘関　　　",
   "en": ""
  },
  {
   "id": "EXE.006370",
-  "box": "program",
+  "box": "savekey",
   "jp": "きょう族の村",
   "en": ""
  },
  {
   "id": "EXE.006380",
-  "box": "program",
+  "box": "savekey",
   "jp": "朝歌　　　　",
   "en": ""
  },
@@ -3061,7 +3061,7 @@
  },
  {
   "id": "EXE.0064d4",
-  "box": "program",
+  "box": "debug",
   "jp": "名前じゃけん",
   "en": ""
  },
@@ -3103,73 +3103,73 @@
  },
  {
   "id": "EXE.0067b0",
-  "box": "program",
+  "box": "savekey",
   "jp": "仙界大戦",
   "en": ""
  },
  {
   "id": "EXE.0067bc",
-  "box": "program",
+  "box": "savekey",
   "jp": "合流編　",
   "en": ""
  },
  {
   "id": "EXE.0067c8",
-  "box": "program",
+  "box": "savekey",
   "jp": "蒼尚　　",
   "en": ""
  },
  {
   "id": "EXE.0067d4",
-  "box": "program",
+  "box": "savekey",
   "jp": "黄飛虎　",
   "en": ""
  },
  {
   "id": "EXE.0067e0",
-  "box": "program",
+  "box": "savekey",
   "jp": "ナタク　",
   "en": ""
  },
  {
   "id": "EXE.0067ec",
-  "box": "program",
+  "box": "savekey",
   "jp": "拿澤　　",
   "en": ""
  },
  {
   "id": "EXE.0067f8",
-  "box": "program",
+  "box": "savekey",
   "jp": "楊ゼン　",
   "en": ""
  },
  {
   "id": "EXE.006804",
-  "box": "program",
+  "box": "savekey",
   "jp": "楊喘　　",
   "en": ""
  },
  {
   "id": "EXE.006810",
-  "box": "program",
+  "box": "savekey",
   "jp": "太公望　",
   "en": ""
  },
  {
   "id": "EXE.00681c",
-  "box": "program",
+  "box": "savekey",
   "jp": "なんか変",
   "en": ""
  },
  {
   "id": "EXE.006834",
-  "box": "program",
+  "box": "savekey",
   "jp": "小合流　",
   "en": ""
  },
  {
   "id": "EXE.00684c",
-  "box": "program",
+  "box": "savekey",
   "jp": "仙界大戦%s　第%s章　%s　%s：%s　%s",
   "en": ""
  },
@@ -3181,7 +3181,7 @@
  },
  {
   "id": "EXE.0068fc",
-  "box": "program",
+  "box": "debug",
   "jp": "旧ヘッダ",
   "en": ""
  },
@@ -3355,7 +3355,7 @@
  },
  {
   "id": "EXE.007fdc",
-  "box": "program",
+  "box": "debug",
   "jp": "シークコマンド発効:%d[n]",
   "en": ""
  },
@@ -4884,6 +4884,12 @@
   "en": ""
  },
  {
+  "id": "EXE.0bf660",
+  "box": "program",
+  "jp": "Ｌｖ．",
+  "en": ""
+ },
+ {
   "id": "EXE.0bf668",
   "box": "program",
   "jp": "生命",
@@ -5041,49 +5047,49 @@
  },
  {
   "id": "EXE.0bf98c",
-  "box": "program",
+  "box": "debug",
   "jp": "バイト[x1c]",
   "en": ""
  },
  {
   "id": "EXE.0bf994",
-  "box": "program",
+  "box": "savekey",
   "jp": "七",
   "en": ""
  },
  {
   "id": "EXE.0bf998",
-  "box": "program",
+  "box": "savekey",
   "jp": "六",
   "en": ""
  },
  {
   "id": "EXE.0bf99c",
-  "box": "program",
+  "box": "savekey",
   "jp": "五",
   "en": ""
  },
  {
   "id": "EXE.0bf9a0",
-  "box": "program",
+  "box": "savekey",
   "jp": "四",
   "en": ""
  },
  {
   "id": "EXE.0bf9a4",
-  "box": "program",
+  "box": "savekey",
   "jp": "三",
   "en": ""
  },
  {
   "id": "EXE.0bf9a8",
-  "box": "program",
+  "box": "savekey",
   "jp": "二",
   "en": ""
  },
  {
   "id": "EXE.0bf9ac",
-  "box": "program",
+  "box": "savekey",
   "jp": "一",
   "en": ""
  }

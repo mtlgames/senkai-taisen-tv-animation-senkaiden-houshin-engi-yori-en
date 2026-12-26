@@ -480,6 +480,19 @@ type_char:
     jr      ra
     addiu   sp, sp, 0x20
 
+; Code 1B 00: drawing it clears KERN and SHIFT. At the end of a name that code 1B 0A put into a line (0x56A = 1: the
+; text was called), the line goes on, and the pen has to stay where it is.
+text_end:
+    lh      v0, 0x56a(s0)
+    li      v1, 1
+    beq     v0, v1, @@inserted
+    nop
+    j       draw_char
+    nop
+@@inserted:
+    jr      ra
+    nop
+
 ; The centred-line collector (0x80040498) dropped single bytes: s0 = the character, append it.
 collect_ascii:
     lw      v0, 0x76c(gp)
@@ -635,6 +648,8 @@ draw_string_at:
     jal     type_char
 .org 0x80040638
     beqz    v0, collect_ascii
+.org 0x8005062c
+    jal     text_end
 
 ; Battle messages keep a count of pairs and one of single bytes.
 .org 0x800198cc

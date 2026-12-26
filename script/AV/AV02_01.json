@@ -14,13 +14,13 @@
  },
  {
   "id": "AV02_01.01.00b3",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.01.00b9",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -78,13 +78,13 @@
  },
  {
   "id": "AV02_01.01.0319",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.01.031f",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -204,13 +204,13 @@
  },
  {
   "id": "AV02_01.02.00bb",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.02.00c1",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -268,13 +268,13 @@
  },
  {
   "id": "AV02_01.02.0321",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.02.0327",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -401,13 +401,13 @@
  },
  {
   "id": "AV02_01.03.00c2",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.03.00c8",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -465,13 +465,13 @@
  },
  {
   "id": "AV02_01.03.0330",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.03.0336",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -503,13 +503,13 @@
  },
  {
   "id": "AV02_01.03.041b",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.03.0421",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -793,13 +793,13 @@
  },
  {
   "id": "AV02_01.03.111c",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.03.1122",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -887,13 +887,13 @@
  },
  {
   "id": "AV02_01.04.00cb",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.04.00d1",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -951,13 +951,13 @@
  },
  {
   "id": "AV02_01.04.0331",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.04.0337",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -989,25 +989,25 @@
  },
  {
   "id": "AV02_01.04.0434",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.04.043a",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
  {
   "id": "AV02_01.04.0440",
-  "box": "choice",
+  "box": "plaque",
   "jp": "トンネル",
   "en": ""
  },
  {
   "id": "AV02_01.04.044a",
-  "box": "choice",
+  "box": "plaque",
   "jp": "離れる",
   "en": ""
  },
@@ -1104,25 +1104,25 @@
  },
  {
   "id": "AV02_01.04.08b4",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.04.08ba",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
  {
   "id": "AV02_01.04.08c0",
-  "box": "choice",
+  "box": "plaque",
   "jp": "トンネル",
   "en": ""
  },
  {
   "id": "AV02_01.04.08ca",
-  "box": "choice",
+  "box": "plaque",
   "jp": "離れる",
   "en": ""
  },
@@ -1197,25 +1197,25 @@
  },
  {
   "id": "AV02_01.05.00cc",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.05.00d2",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
  {
   "id": "AV02_01.05.00d8",
-  "box": "choice",
+  "box": "plaque",
   "jp": "トンネル",
   "en": ""
  },
  {
   "id": "AV02_01.05.00e2",
-  "box": "choice",
+  "box": "plaque",
   "jp": "離れる",
   "en": ""
  },
@@ -1854,37 +1854,37 @@
  },
  {
   "id": "AV02_01.06.0110",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.06.0116",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
  {
   "id": "AV02_01.06.011c",
-  "box": "choice",
+  "box": "plaque",
   "jp": "記録",
   "en": ""
  },
  {
   "id": "AV02_01.06.0122",
-  "box": "choice",
+  "box": "plaque",
   "jp": "ひみつ",
   "en": ""
  },
  {
   "id": "AV02_01.06.012a",
-  "box": "choice",
+  "box": "plaque",
   "jp": "セーブ",
   "en": ""
  },
  {
   "id": "AV02_01.06.0132",
-  "box": "choice",
+  "box": "plaque",
   "jp": "ロード",
   "en": ""
  },
@@ -1992,13 +1992,13 @@
  },
  {
   "id": "AV02_01.07.00d3",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.07.00d9",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -2056,13 +2056,13 @@
  },
  {
   "id": "AV02_01.07.0339",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.07.033f",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -2094,13 +2094,13 @@
  },
  {
   "id": "AV02_01.07.0423",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.07.0429",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -2204,13 +2204,13 @@
  },
  {
   "id": "AV02_01.07.0a89",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.07.0a8f",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -2464,13 +2464,13 @@
  },
  {
   "id": "AV02_01.07.1513",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.07.1519",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -2545,19 +2545,19 @@
  },
  {
   "id": "AV02_01.08.011f",
-  "box": "choice",
+  "box": "plaque",
   "jp": "修行開始",
   "en": ""
  },
  {
   "id": "AV02_01.08.0129",
-  "box": "choice",
+  "box": "plaque",
   "jp": "説明",
   "en": ""
  },
  {
   "id": "AV02_01.08.012f",
-  "box": "choice",
+  "box": "plaque",
   "jp": "修行終了",
   "en": ""
  },
@@ -2788,13 +2788,13 @@
  },
  {
   "id": "AV02_01.08.0bdb",
-  "box": "choice",
+  "box": "plaque",
   "jp": "修行開始",
   "en": ""
  },
  {
   "id": "AV02_01.08.0be5",
-  "box": "choice",
+  "box": "plaque",
   "jp": "説明",
   "en": ""
  },
@@ -3038,19 +3038,19 @@
  },
  {
   "id": "AV02_01.08.16f4",
-  "box": "choice",
+  "box": "plaque",
   "jp": "修行開始",
   "en": ""
  },
  {
   "id": "AV02_01.08.16fe",
-  "box": "choice",
+  "box": "plaque",
   "jp": "説明",
   "en": ""
  },
  {
   "id": "AV02_01.08.1704",
-  "box": "choice",
+  "box": "plaque",
   "jp": "修行終了",
   "en": ""
  },
@@ -3298,13 +3298,13 @@
  },
  {
   "id": "AV02_01.09.009b",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.09.00a1",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -3362,13 +3362,13 @@
  },
  {
   "id": "AV02_01.09.0301",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV02_01.09.0307",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },

@@ -11,8 +11,9 @@
 
 ## Survey: every image with Japanese - `graphics.tsv`
 
-133 distinct images (`id` is timscan's; `copies` counts identical placements: patch them all). Kinds:
-`ui` 68, `title` 20, `sign-in-background` 15, `sfx` 5, `poster` 4, `other` 21. All 1,236 images were looked at.
+134 distinct images (`id` is timscan's; `copies` counts identical placements: patch them all). Kinds:
+`ui` 69, `title` 20, `sign-in-background` 15, `sfx` 5, `poster` 4, `other` 21. All 1,236 images were looked at, the
+4-bit ones a second time by pixel index (phase 5): timscan draws the first palette only, and 00090 is nearly black in it.
 Readings come from small art and some are partial: re-read the zoomed PNG before redrawing.
 
 The main groups:

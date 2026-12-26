@@ -14,6 +14,7 @@ import re
 import struct
 import sys
 from concurrent.futures import ProcessPoolExecutor
+from functools import lru_cache
 from pathlib import Path
 
 import scripts
@@ -29,6 +30,7 @@ PRINTF = 0x80081524
 EXE_RANGES = ((0x800, 0x8A00), (0x84240, 0x86240), (0xBF2C0, 0xBFA00))
 RECORDS = EXE_RANGES[1]  # character records: stride 0x40, number, class, then the name in 12 bytes with its NUL
 RECORD_SIZE, RECORD_NAME = 0x40, 12
+LEVEL = 0xBF660  # "Ｌｖ．": the one label in full-width letters only, which the search for Japanese passes over
 OVERLAYS = {  # where each minigame overlay keeps its strings (file offsets); elsewhere is code, TIM and sound data
     "MINIHK": ((0x10E00, 0x11720),),
     "MINIKT": ((0x2C0, 0x490), (0x23A0, 0x23C0)),
@@ -38,6 +40,17 @@ OVERLAYS = {  # where each minigame overlay keeps its strings (file offsets); el
 TABLE_FILES = ("S11", "S12", "S14")  # SCP/MAIN files with strings outside the bytecode
 # SED boots the game and opens its test menu only with a debug flag; nothing else reaches S01 and S09 (window test)
 TEST_MENUS = ("SED", "S01", "S09")
+# Parts of the memory-card title, which the load menu reads back by position: they stay Japanese, or old saves and the
+# game's own list break (docs/re/text.md, "Save titles"). Place names, chapter numbers, hero names, the format.
+SAVE_KEYS = {f"EXE.{at:06x}" for at in (
+    0x6264, 0x6280, 0x629C, 0x62AC, 0x62BC, 0x62D8, 0x62F4, 0x6304, 0x6314, 0x6324, 0x6334, 0x6350, 0x6360, 0x6370,
+    0x6380, *range(0x67B0, 0x6850), 0xBF994, 0xBF998, 0xBF99C, 0xBF9A0, 0xBF9A4, 0xBF9A8, 0xBF9AC)}
+# Developer text the log rules miss: only printf shows it, or nothing refers to it
+LOGS = {"EXE.0064d4", "EXE.0068fc", "EXE.007fdc", "EXE.0bf98c", "MINIHK.010e48", "MINIHK.0116d0", "MINIHK.0116fc",
+        "MINIYZ.0002d4", "MINIYZ.0002f8", "MINIYZ.0019d4", "MINIYZ.00235c"}
+MAPS = Path("SCP/MAIN/AMAP.BIN")  # the walkable maps (scripts.maps)
+# a place on a map: a record of 60 bytes, 26 of them the name, padded with full-width spaces, before its x and y
+PLACE = re.compile(rb"(?<=\x00)(?:[\x81-\x9f\xe0-\xfc][\x40-\x7e\x80-\xfc]){13}(?=[\x00-\xff][\x00\x80])")
 JAPANESE = re.compile("[぀-ヿ㐀-鿿々]")
 TOKEN = re.compile(r"\[[^\]\n]*\]")
 LOG = re.compile(r"[A-Za-z]{3,}|=%d|%d[,:]")
@@ -163,8 +176,8 @@ def boxes(b, seen):
         elif op in vm.CHOICES or op == 0x97:
             # read the entries again: decode() only returns where they point
             for target, what in vm.decode(b, start + (2 if mode == "text" else 1), op)[1]:
-                if what == "text":
-                    out[target] = "choice"
+                if what == "text":  # the last argument is the look: 1 = lines in the dialogue box, others = small plaques
+                    out[target] = "plaque" if op in vm.CHOICES and args[-1][1] != 1 else "choice"
     return out
 
 
@@ -198,9 +211,32 @@ def data_strings(b, taken, lo=0, hi=None, least=1):
             yield start, end, jp
 
 
-def script_entries(b, ident, main=False):
+@lru_cache(maxsize=None)  # the sweep takes half a second, and each map is read several times
+def map_code(b):
+    """vm.disasm for a map: the sweep also reads data as code there, so it may only add to what the entry reaches."""
+    sure = {}
+    vm.walk(b, sure, 0)
+    mark = vm.covered(b, sure)
+    return {k: v for k, v in vm.disasm(b)[0].items() if k in sure or not any(mark[k[0]:v[0]])}
+
+
+def map_entries(b, ident):
+    """Entries of one walkable map: its script's texts, the yes/no line of opcode B8 and the names of its places."""
+    seen = map_code(b)
+    out = script_entries(b, ident, main=True, seen=seen)
+    for (start, mode), (end, kind, op, args) in seen.items():
+        if kind == "op" and op == 0xB8 and mode != "text":  # B8 table, number, column, row, centred
+            at = vm.u16(b, args[0][1] + 2 * args[1][1])
+            out.append((at, b.index(b"\0", at), {"id": f"{ident}.{at:04x}", "box": "yesno"}))
+    out += [(*m.span(), {"id": f"{ident}.{m.start():04x}", "box": "place"}) for m in PLACE.finditer(b)]
+    for start, end, entry in out:
+        entry.setdefault("jp", "".join(char(b[p:p + 2]) for p in range(start, end, 2)))
+    return sorted(out, key=lambda e: e[0])
+
+
+def script_entries(b, ident, main=False, seen=None):
     """Entries of one script body b (from its base), each with its byte span."""
-    seen, _ = vm.disasm(b)
+    seen = seen or vm.disasm(b)[0]
     where = boxes(b, seen)
     taken = bytearray(len(b))
     out, speaker = [], ""
@@ -261,11 +297,16 @@ def program_entries(path, ident, ranges, skip=frozenset(), logs_end=False):
                     jp = "".join(char(b[p:p + 2]) for p in range(start, end, 2))
                     out.append((start, end, {"id": f"{ident}.{start:06x}", "box": "record", "jp": jp}))
             continue
-        for start, end, jp in data_strings(b, taken, lo=lo, hi=hi):
+        found = data_strings(b, taken, lo=lo, hi=hi)
+        if ident == "EXE" and lo <= LEVEL < hi:
+            end = b.index(b"\0", LEVEL)
+            found = sorted([*found, (LEVEL, end, b[LEVEL:end].decode("cp932"))])
+        for start, end, jp in found:
             # a log: only ever printed, or written like one (identifiers and name=value, which game text never has)
             log = EXE_BASE + start in skip or LOG.search(TOKEN.sub("", jp)) or (logs_end and jp.endswith("[n]"))
-            box = "debug" if log else "program"
-            out.append((start, end, {"id": f"{ident}.{start:06x}", "box": box, "jp": jp}))
+            name = f"{ident}.{start:06x}"
+            box = "savekey" if name in SAVE_KEYS else "debug" if log or name in LOGS else "program"
+            out.append((start, end, {"id": name, "box": box, "jp": jp}))
     return out
 
 
@@ -284,6 +325,9 @@ def sources(tree=TREE):
         d = f.read_bytes()
         b = d[4:4 + int.from_bytes(d[2:4], "big")]
         yield f"MAIN/{f.stem}.json", [(f.stem, b, script_entries(b, f.stem, main=True))]
+    names, bodies = zip(*((f"AMAP.{n:02x}", data[4:]) for n, _, data, _ in scripts.maps(tree / MAPS)))
+    with ProcessPoolExecutor(8) as pool:
+        yield "MAIN/AMAP.json", list(zip(names, bodies, pool.map(map_entries, bodies, names)))
     exe = (tree / EXE).read_bytes()
     yield "EXE.json", [("EXE", exe, program_entries(tree / EXE, "EXE", EXE_RANGES, printf_only(exe)))]
     for name, ranges in OVERLAYS.items():

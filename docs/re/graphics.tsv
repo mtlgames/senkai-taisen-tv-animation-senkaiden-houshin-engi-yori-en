@@ -14,6 +14,7 @@ id	kind	text	file	offset	size	copies
 00065	ui	参 弐 壱 / 開始!	MINISP/TIM/SYS01.BIN	0x0:1+0x0	256x256	3
 00066	ui	時刻	MINISP/TIM/SYS01.BIN	0x0:2+0x0	48x48	3
 00069	ui	到着 / 再挑戦? はい いいえ / 制覇! 完璧! / 生命力のMAX / 仙力のMAX	MINISP/TIM/SYS03.BIN	0x0:0+0x0	256x256	1
+00090	ui	時間 / 正解枚数 (panel game; nearly black in its first palette)	MINIYZ/TIM/SYSTEM/MGP_YZ.TIM	0x0	256x256	1
 00126	sign-in-background	gate plaque	SCP/1/AV01_00.BIN	0xad000:0+0x0	320x240	6
 00153	sign-in-background	gate plaque	SCP/1/AV01_00.BIN	0x1e8000:0+0x0	320x240	3
 00168	sign-in-background	shop signs	SCP/1/AV01_00.BIN	0x2f4000:0+0x0	320x240	1

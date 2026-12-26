@@ -15,6 +15,7 @@ import argparse
 import shutil
 import subprocess
 import sys
+import time
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -87,12 +88,25 @@ def pack(layout, out_dir, stem):
 
 
 def renderer(out):
-    """The program with the proportional renderer (asm/vwf.asm); returns its bytes."""
+    """The program with the proportional renderer (asm/vwf.asm); returns its bytes. Builds of several kinds may run
+    side by side, but the paths in vwf.asm are fixed: one at a time through this step."""
     import font
     out.mkdir(parents=True, exist_ok=True)
-    font.write(out)
-    run([tool("armips", "armips"), "asm/vwf.asm", "-erroronwarning", "-root", ROOT])
-    return (out / "SLPS_027.36").read_bytes()
+    lock = out / "lock"
+    for _ in range(600):
+        try:
+            lock.touch(exist_ok=False)
+            break
+        except (FileExistsError, PermissionError):  # Windows refuses while the other build deletes it
+            time.sleep(0.1)
+    else:
+        sys.exit(f"{lock} stays: no other build running? Delete it.")
+    try:
+        font.write(out)
+        run([tool("armips", "armips"), "asm/vwf.asm", "-erroronwarning", "-root", ROOT])
+        return (out / "SLPS_027.36").read_bytes()
+    finally:
+        lock.unlink()
 
 
 def layout_for(changed, files):

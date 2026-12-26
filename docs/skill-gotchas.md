@@ -1,3 +1,11 @@
 - references/emulator-qa.md: `scene_states.py` takes no input route, so a warp that needs a New Game first has to queue its presses in warp.lua with `L.press(buttons, frames)`; `L.route_done()` says when more can be queued.
 - references/pipeline.md §Extract: for text inline in bytecode, walk from the entry, then sweep every unreached region the same way and demand 0 bytes left and 0 overlapping instructions. It caught a wrong chunk length (the header's u16 did not count the header) and proves the opcode lengths.
 - references/pipeline.md §Identity: a harness can run checks with no valid stdin handle, where `subprocess.run(capture_output=True)` dies with `WinError 6` on Windows; pass `stdin=subprocess.DEVNULL` in every captured call.
+- references/pipeline.md §Marker: a marker tour is also an extraction test. Japanese on a marker screen meant a whole container (35 maps in one file) had been written off as data in recon because its header differed. Scan every file for text before calling one "no text".
+- references/graphics.md §Survey: contact sheets drawn with a TIM's first palette hide text that is nearly black in it. Look at 4-bit images a second time by pixel index.
+- references/platform-ps1.md: PCSX-Redux's recompiler ignores Lua pokes to code that already ran: poke right after the overlay loads, before its first run.
+- references/platform-ps1.md: armips opens its input file exclusively, so two builds at once fail; hold a lock around that step.
+- references/platform-ps1.md: some strings are cut by byte count, not by line break (descriptions every 32 bytes): the inserter has to pad each English line to that count.
+- references/platform-ps1.md: memory-card titles can be parsed back by the load menu by byte position. Check before translating them.
+- references/emulator-qa.md: the driver uses the Lua global KEYS itself: name a warp script's own variable differently.
+- assets/batches.py: scripts with name plates and shared scenes repeat a lot (5,959 distinct of 19,640 here): give translators the first copy of each (box group, JP) and let merge fill the rest.

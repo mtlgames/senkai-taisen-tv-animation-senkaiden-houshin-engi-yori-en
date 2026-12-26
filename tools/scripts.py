@@ -24,3 +24,17 @@ def chunks(path):
 
 def files(tree):
     return sorted(Path(tree).glob("SCP/[0-9]/AV*.BIN"))
+
+
+MAPS = 100  # entries of the sector table of SCP/MAIN/AMAP.BIN; one more gives the end of the last map
+
+
+def maps(path):
+    """Yield (map number, byte_offset, script_bytes, room) for the walkable maps in SCP/MAIN/AMAP.BIN: chunks like the
+    ones above, found through a table of u32 first sectors where a map ends where the next one starts."""
+    buf = Path(path).read_bytes()
+    table = struct.unpack(f"<{MAPS + 1}I", buf[:4 * (MAPS + 1)])
+    for n in range(MAPS):
+        if table[n + 1] > table[n]:
+            data = buf[table[n] * SECTOR:table[n + 1] * SECTOR]
+            yield n, table[n] * SECTOR, data[:4 + int.from_bytes(data[2:4], "big")], len(data)

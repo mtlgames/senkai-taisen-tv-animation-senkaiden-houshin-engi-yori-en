@@ -1,0 +1,7028 @@
+[
+ {
+  "id": "AMAP.00.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.1d8e",
+  "box": "place",
+  "jp": "朝歌・城門　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.1dca",
+  "box": "place",
+  "jp": "西の繁華街　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.1e06",
+  "box": "place",
+  "jp": "東の繁華街　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.1e42",
+  "box": "place",
+  "jp": "西の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.1e7e",
+  "box": "place",
+  "jp": "東の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.1eba",
+  "box": "place",
+  "jp": "住宅街　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.1ef6",
+  "box": "place",
+  "jp": "禁城・城門　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.1f32",
+  "box": "place",
+  "jp": "黄飛虎の屋敷　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.1f6e",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.1faa",
+  "box": "place",
+  "jp": "東の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.1fe6",
+  "box": "place",
+  "jp": "食堂　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.00.2022",
+  "box": "place",
+  "jp": "朝歌郊外　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.1b36",
+  "box": "place",
+  "jp": "小山　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.1b72",
+  "box": "place",
+  "jp": "村長の家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.1bae",
+  "box": "place",
+  "jp": "村の広場　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.1bea",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.1c26",
+  "box": "place",
+  "jp": "宿屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.1c62",
+  "box": "place",
+  "jp": "村人の家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.01.1c9e",
+  "box": "place",
+  "jp": "牧地　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1c64",
+  "box": "place",
+  "jp": "陳塘関・城門　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1ca0",
+  "box": "place",
+  "jp": "住宅街　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1cdc",
+  "box": "place",
+  "jp": "李靖の屋敷　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1d18",
+  "box": "place",
+  "jp": "市場　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1d54",
+  "box": "place",
+  "jp": "薬屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1d90",
+  "box": "place",
+  "jp": "居酒屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1dcc",
+  "box": "place",
+  "jp": "宿屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1e08",
+  "box": "place",
+  "jp": "稲妻ヶ岳・ふもと　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1e44",
+  "box": "place",
+  "jp": "稲妻ヶ岳・山頂　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1e80",
+  "box": "place",
+  "jp": "九龍川の橋　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1ebc",
+  "box": "place",
+  "jp": "九龍川の滝　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1ef8",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.02.1f34",
+  "box": "place",
+  "jp": "薬屋の地下　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1c18",
+  "box": "place",
+  "jp": "荒野　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1c54",
+  "box": "place",
+  "jp": "臨潼関・城門　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1c90",
+  "box": "place",
+  "jp": "広場　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1ccc",
+  "box": "place",
+  "jp": "西の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1d08",
+  "box": "place",
+  "jp": "東の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1d44",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1d80",
+  "box": "place",
+  "jp": "靴屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1dbc",
+  "box": "place",
+  "jp": "民家　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1df8",
+  "box": "place",
+  "jp": "張鳳の屋敷　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1e34",
+  "box": "place",
+  "jp": "食堂　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1e70",
+  "box": "place",
+  "jp": "スポーツ店　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.03.1eac",
+  "box": "place",
+  "jp": "玄武ヶ原　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.1a86",
+  "box": "place",
+  "jp": "喫茶店　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.1ac2",
+  "box": "place",
+  "jp": "広場　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.1afe",
+  "box": "place",
+  "jp": "本屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.1b3a",
+  "box": "place",
+  "jp": "食堂　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.1b76",
+  "box": "place",
+  "jp": "学習塾　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.1bb2",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.1bee",
+  "box": "place",
+  "jp": "町外れの一軒家　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.1c2a",
+  "box": "place",
+  "jp": "ＱＪⅡ世号　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.04.1c66",
+  "box": "place",
+  "jp": "川岸　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.1c90",
+  "box": "place",
+  "jp": "村の外れ　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.1ccc",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.1d08",
+  "box": "place",
+  "jp": "長老の家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.1d44",
+  "box": "place",
+  "jp": "西の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.1d80",
+  "box": "place",
+  "jp": "お屋敷　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.1dbc",
+  "box": "place",
+  "jp": "村の中心　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.1df8",
+  "box": "place",
+  "jp": "村の西　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.1e34",
+  "box": "place",
+  "jp": "東の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.05.1e70",
+  "box": "place",
+  "jp": "祈りの泉　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.1a86",
+  "box": "place",
+  "jp": "村の入口　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.1ac2",
+  "box": "place",
+  "jp": "村の広場　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.1afe",
+  "box": "place",
+  "jp": "川岸　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.1b3a",
+  "box": "place",
+  "jp": "トンネル東口　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.1b76",
+  "box": "place",
+  "jp": "トンネル西口　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.1bb2",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.1bee",
+  "box": "place",
+  "jp": "南の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.1c2a",
+  "box": "place",
+  "jp": "北の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.06.1c66",
+  "box": "place",
+  "jp": "集会所　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1bd2",
+  "box": "place",
+  "jp": "荒野　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1c0e",
+  "box": "place",
+  "jp": "臨潼関・城門　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1c4a",
+  "box": "place",
+  "jp": "広場　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1c86",
+  "box": "place",
+  "jp": "西の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1cc2",
+  "box": "place",
+  "jp": "東の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1cfe",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1d3a",
+  "box": "place",
+  "jp": "靴屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1d76",
+  "box": "place",
+  "jp": "コンテスト事務局　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1db2",
+  "box": "place",
+  "jp": "張鳳の屋敷　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1dee",
+  "box": "place",
+  "jp": "食堂　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1e2a",
+  "box": "place",
+  "jp": "スポーツ店　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1e66",
+  "box": "place",
+  "jp": "玄武ヶ原　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.07.1ea2",
+  "box": "place",
+  "jp": "コンテスト会場　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.1b76",
+  "box": "place",
+  "jp": "穿雲関・城門　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.1bb2",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.1bee",
+  "box": "place",
+  "jp": "東の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.1c2a",
+  "box": "place",
+  "jp": "下町　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.1c66",
+  "box": "place",
+  "jp": "繁華街　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.1ca2",
+  "box": "place",
+  "jp": "廃寺　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.1cde",
+  "box": "place",
+  "jp": "廃寺堂内　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.1d1a",
+  "box": "place",
+  "jp": "大富豪の屋敷　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.1d56",
+  "box": "place",
+  "jp": "裏庭　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.1d92",
+  "box": "place",
+  "jp": "薬屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.08.1dce",
+  "box": "place",
+  "jp": "穿雲荒野　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1ad8",
+  "box": "place",
+  "jp": "陳塘関・城門　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1b14",
+  "box": "place",
+  "jp": "住宅街　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1b50",
+  "box": "place",
+  "jp": "李靖の屋敷　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1b8c",
+  "box": "place",
+  "jp": "市場　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1bc8",
+  "box": "place",
+  "jp": "薬屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1c04",
+  "box": "place",
+  "jp": "居酒屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1c40",
+  "box": "place",
+  "jp": "宿屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1c7c",
+  "box": "place",
+  "jp": "稲妻ヶ岳・ふもと　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1cb8",
+  "box": "place",
+  "jp": "稲妻ヶ岳・山頂　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1cf4",
+  "box": "place",
+  "jp": "九龍川の橋　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1d30",
+  "box": "place",
+  "jp": "九龍川の滝　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1d6c",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.09.1da8",
+  "box": "place",
+  "jp": "薬屋の地下　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1ad8",
+  "box": "place",
+  "jp": "荒野　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1b14",
+  "box": "place",
+  "jp": "臨潼関・城門　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1b50",
+  "box": "place",
+  "jp": "広場　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1b8c",
+  "box": "place",
+  "jp": "西の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1bc8",
+  "box": "place",
+  "jp": "東の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1c04",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1c40",
+  "box": "place",
+  "jp": "靴屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1c7c",
+  "box": "place",
+  "jp": "コンテスト事務局　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1cb8",
+  "box": "place",
+  "jp": "張鳳の屋敷　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1cf4",
+  "box": "place",
+  "jp": "食堂　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1d30",
+  "box": "place",
+  "jp": "スポーツ店　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1d6c",
+  "box": "place",
+  "jp": "玄武ヶ原　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0a.1da8",
+  "box": "place",
+  "jp": "コンテスト会場　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1a9a",
+  "box": "place",
+  "jp": "荒野　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1ad6",
+  "box": "place",
+  "jp": "臨潼関・城門　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1b12",
+  "box": "place",
+  "jp": "広場　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1b4e",
+  "box": "place",
+  "jp": "西の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1b8a",
+  "box": "place",
+  "jp": "東の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1bc6",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1c02",
+  "box": "place",
+  "jp": "靴屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1c3e",
+  "box": "place",
+  "jp": "コンテスト事務局　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1c7a",
+  "box": "place",
+  "jp": "張鳳の屋敷　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1cb6",
+  "box": "place",
+  "jp": "食堂　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1cf2",
+  "box": "place",
+  "jp": "スポーツ店　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1d2e",
+  "box": "place",
+  "jp": "玄武ヶ原　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0b.1d6a",
+  "box": "place",
+  "jp": "コンテスト会場　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.1bca",
+  "box": "place",
+  "jp": "穿雲関・城門　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.1c06",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.1c42",
+  "box": "place",
+  "jp": "東の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.1c7e",
+  "box": "place",
+  "jp": "下町　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.1cba",
+  "box": "place",
+  "jp": "繁華街　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.1cf6",
+  "box": "place",
+  "jp": "廃寺　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.1d32",
+  "box": "place",
+  "jp": "廃寺堂内　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.1d6e",
+  "box": "place",
+  "jp": "大富豪の屋敷　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.1daa",
+  "box": "place",
+  "jp": "裏庭　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.1de6",
+  "box": "place",
+  "jp": "薬屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0c.1e22",
+  "box": "place",
+  "jp": "穿雲荒野　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1b9a",
+  "box": "place",
+  "jp": "朝歌・城門　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1bd6",
+  "box": "place",
+  "jp": "西の繁華街　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1c12",
+  "box": "place",
+  "jp": "東の繁華街　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1c4e",
+  "box": "place",
+  "jp": "西の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1c8a",
+  "box": "place",
+  "jp": "東の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1cc6",
+  "box": "place",
+  "jp": "住宅街　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1d02",
+  "box": "place",
+  "jp": "禁城・城門　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1d3e",
+  "box": "place",
+  "jp": "黄飛虎の屋敷　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1d7a",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1db6",
+  "box": "place",
+  "jp": "東の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1df2",
+  "box": "place",
+  "jp": "食堂　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0d.1e2e",
+  "box": "place",
+  "jp": "朝歌郊外　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.1c96",
+  "box": "place",
+  "jp": "痲池城・城門　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.1cd2",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.1d0e",
+  "box": "place",
+  "jp": "修行場　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.1d4a",
+  "box": "place",
+  "jp": "城内１　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.1d86",
+  "box": "place",
+  "jp": "城内２　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.1dc2",
+  "box": "place",
+  "jp": "城内３　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.1dfe",
+  "box": "place",
+  "jp": "城内４　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0e.1e3a",
+  "box": "place",
+  "jp": "城内５　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.2326",
+  "box": "place",
+  "jp": "陳塘関・城門　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.2362",
+  "box": "place",
+  "jp": "住宅街　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.239e",
+  "box": "place",
+  "jp": "李靖の屋敷　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.23da",
+  "box": "place",
+  "jp": "市場　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.2416",
+  "box": "place",
+  "jp": "薬屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.2452",
+  "box": "place",
+  "jp": "食堂　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.248e",
+  "box": "place",
+  "jp": "宿屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.24ca",
+  "box": "place",
+  "jp": "稲妻ヶ岳・ふもと　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.2506",
+  "box": "place",
+  "jp": "稲妻ヶ岳・山頂　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.2542",
+  "box": "place",
+  "jp": "九龍川の橋　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.257e",
+  "box": "place",
+  "jp": "九龍川の滝　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.0f.25ba",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.20e0",
+  "box": "place",
+  "jp": "荒野　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.211c",
+  "box": "place",
+  "jp": "臨潼関・城門　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.2158",
+  "box": "place",
+  "jp": "広場　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.2194",
+  "box": "place",
+  "jp": "西の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.21d0",
+  "box": "place",
+  "jp": "東の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.220c",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.2248",
+  "box": "place",
+  "jp": "靴屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.2284",
+  "box": "place",
+  "jp": "コンテスト事務局　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.22c0",
+  "box": "place",
+  "jp": "張鳳の屋敷　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.22fc",
+  "box": "place",
+  "jp": "食堂　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.2338",
+  "box": "place",
+  "jp": "スポーツ店　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.2374",
+  "box": "place",
+  "jp": "玄武ヶ原　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.10.23b0",
+  "box": "place",
+  "jp": "コンテスト会場　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1c2e",
+  "box": "place",
+  "jp": "穿雲関・城門　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1c6a",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1ca6",
+  "box": "place",
+  "jp": "東の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1ce2",
+  "box": "place",
+  "jp": "下町　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1d1e",
+  "box": "place",
+  "jp": "繁華街　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1d5a",
+  "box": "place",
+  "jp": "廃寺　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1d96",
+  "box": "place",
+  "jp": "廃寺堂内　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1dd2",
+  "box": "place",
+  "jp": "大富豪の屋敷　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1e0e",
+  "box": "place",
+  "jp": "裏庭　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1e4a",
+  "box": "place",
+  "jp": "薬屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1e86",
+  "box": "place",
+  "jp": "北の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1ec2",
+  "box": "place",
+  "jp": "西の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1efe",
+  "box": "place",
+  "jp": "宿屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1f3a",
+  "box": "place",
+  "jp": "裏門　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.11.1f76",
+  "box": "place",
+  "jp": "穿雲荒野　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1ab8",
+  "box": "place",
+  "jp": "穿雲関・城門　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1af4",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1b30",
+  "box": "place",
+  "jp": "東の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1b6c",
+  "box": "place",
+  "jp": "下町　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1ba8",
+  "box": "place",
+  "jp": "繁華街　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1be4",
+  "box": "place",
+  "jp": "廃寺　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1c20",
+  "box": "place",
+  "jp": "廃寺堂内　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1c5c",
+  "box": "place",
+  "jp": "大富豪の屋敷　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1c98",
+  "box": "place",
+  "jp": "裏庭　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1cd4",
+  "box": "place",
+  "jp": "薬屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1d10",
+  "box": "place",
+  "jp": "北の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1d4c",
+  "box": "place",
+  "jp": "西の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1d88",
+  "box": "place",
+  "jp": "宿屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1dc4",
+  "box": "place",
+  "jp": "裏門　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.13.1e00",
+  "box": "place",
+  "jp": "穿雲荒野　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1c52",
+  "box": "place",
+  "jp": "朝歌・城門　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1c8e",
+  "box": "place",
+  "jp": "西の繁華街　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1cca",
+  "box": "place",
+  "jp": "東の繁華街　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1d06",
+  "box": "place",
+  "jp": "西の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1d42",
+  "box": "place",
+  "jp": "東の下町　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1d7e",
+  "box": "place",
+  "jp": "住宅街　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1dba",
+  "box": "place",
+  "jp": "禁城・城門　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1df6",
+  "box": "place",
+  "jp": "黄飛虎の屋敷　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1e32",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1e6e",
+  "box": "place",
+  "jp": "東の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1eaa",
+  "box": "place",
+  "jp": "食堂　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.14.1ee6",
+  "box": "place",
+  "jp": "朝歌郊外　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.1d6e",
+  "box": "place",
+  "jp": "侵入口　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.1daa",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.1de6",
+  "box": "place",
+  "jp": "修行場　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.1e22",
+  "box": "place",
+  "jp": "検問所　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.1e5e",
+  "box": "place",
+  "jp": "九竜島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.1e9a",
+  "box": "place",
+  "jp": "聞仲の島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.1ed6",
+  "box": "place",
+  "jp": "一妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.1f12",
+  "box": "place",
+  "jp": "三妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.1f4e",
+  "box": "place",
+  "jp": "六妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.1f8a",
+  "box": "place",
+  "jp": "二妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.1fc6",
+  "box": "place",
+  "jp": "四妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.2002",
+  "box": "place",
+  "jp": "五妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.203e",
+  "box": "place",
+  "jp": "牢獄島六　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.207a",
+  "box": "place",
+  "jp": "牢獄島一　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.20b6",
+  "box": "place",
+  "jp": "牢獄島五　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.20f2",
+  "box": "place",
+  "jp": "牢獄島九　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.212e",
+  "box": "place",
+  "jp": "牢獄島七　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.216a",
+  "box": "place",
+  "jp": "牢獄島四　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.21a6",
+  "box": "place",
+  "jp": "牢獄島八　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.21e2",
+  "box": "place",
+  "jp": "牢獄島二　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.221e",
+  "box": "place",
+  "jp": "牢獄島十　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.225a",
+  "box": "place",
+  "jp": "牢獄島三　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.15.2296",
+  "box": "place",
+  "jp": "記録島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.1d36",
+  "box": "place",
+  "jp": "村の入口　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.1d72",
+  "box": "place",
+  "jp": "村の広場　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.1dae",
+  "box": "place",
+  "jp": "川岸　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.1dea",
+  "box": "place",
+  "jp": "トンネル東口　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.1e26",
+  "box": "place",
+  "jp": "トンネル西口　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.1e62",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.1e9e",
+  "box": "place",
+  "jp": "南の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.1eda",
+  "box": "place",
+  "jp": "北の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.16.1f16",
+  "box": "place",
+  "jp": "集会所　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1b6a",
+  "box": "place",
+  "jp": "侵入口　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1ba6",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1be2",
+  "box": "place",
+  "jp": "修行場　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1c1e",
+  "box": "place",
+  "jp": "検問所　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1c5a",
+  "box": "place",
+  "jp": "九竜島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1c96",
+  "box": "place",
+  "jp": "聞仲の島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1cd2",
+  "box": "place",
+  "jp": "一妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1d0e",
+  "box": "place",
+  "jp": "三妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1d4a",
+  "box": "place",
+  "jp": "六妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1d86",
+  "box": "place",
+  "jp": "二妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1dc2",
+  "box": "place",
+  "jp": "四妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1dfe",
+  "box": "place",
+  "jp": "五妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1e3a",
+  "box": "place",
+  "jp": "牢獄島六　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1e76",
+  "box": "place",
+  "jp": "牢獄島一　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1eb2",
+  "box": "place",
+  "jp": "牢獄島五　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1eee",
+  "box": "place",
+  "jp": "牢獄島九　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1f2a",
+  "box": "place",
+  "jp": "牢獄島七　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1f66",
+  "box": "place",
+  "jp": "牢獄島四　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1fa2",
+  "box": "place",
+  "jp": "牢獄島八　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.1fde",
+  "box": "place",
+  "jp": "牢獄島二　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.201a",
+  "box": "place",
+  "jp": "牢獄島十　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.2056",
+  "box": "place",
+  "jp": "牢獄島三　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.17.2092",
+  "box": "place",
+  "jp": "記録島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.1a40",
+  "box": "place",
+  "jp": "汜水関・城門　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.1a7c",
+  "box": "place",
+  "jp": "南市街　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.1ab8",
+  "box": "place",
+  "jp": "北市街　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.1af4",
+  "box": "place",
+  "jp": "広場　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.1b30",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.1b6c",
+  "box": "place",
+  "jp": "汜水楼　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.18.1ba8",
+  "box": "place",
+  "jp": "荒野　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1d36",
+  "box": "place",
+  "jp": "出入口島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1d72",
+  "box": "place",
+  "jp": "一妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1dae",
+  "box": "place",
+  "jp": "二妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1dea",
+  "box": "place",
+  "jp": "三妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1e26",
+  "box": "place",
+  "jp": "四妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1e62",
+  "box": "place",
+  "jp": "五妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1e9e",
+  "box": "place",
+  "jp": "六妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1eda",
+  "box": "place",
+  "jp": "記録島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1f16",
+  "box": "place",
+  "jp": "修行島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1f52",
+  "box": "place",
+  "jp": "七妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1f8e",
+  "box": "place",
+  "jp": "八妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.1fca",
+  "box": "place",
+  "jp": "九妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.2006",
+  "box": "place",
+  "jp": "十妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.2042",
+  "box": "place",
+  "jp": "十一妖島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.207e",
+  "box": "place",
+  "jp": "記録島２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.20ba",
+  "box": "place",
+  "jp": "十二妖島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.20f6",
+  "box": "place",
+  "jp": "？？？　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.2132",
+  "box": "place",
+  "jp": "十三妖島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.216e",
+  "box": "place",
+  "jp": "十天君の島　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.21aa",
+  "box": "place",
+  "jp": "十四妖島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.21e6",
+  "box": "place",
+  "jp": "控えの島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.2222",
+  "box": "place",
+  "jp": "通天教主の島　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.19.225e",
+  "box": "place",
+  "jp": "隠れ島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1d22",
+  "box": "place",
+  "jp": "出入口島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1d5e",
+  "box": "place",
+  "jp": "一妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1d9a",
+  "box": "place",
+  "jp": "二妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1dd6",
+  "box": "place",
+  "jp": "三妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1e12",
+  "box": "place",
+  "jp": "四妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1e4e",
+  "box": "place",
+  "jp": "五妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1e8a",
+  "box": "place",
+  "jp": "六妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1ec6",
+  "box": "place",
+  "jp": "修行島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1f02",
+  "box": "place",
+  "jp": "七妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1f3e",
+  "box": "place",
+  "jp": "八妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1f7a",
+  "box": "place",
+  "jp": "九妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1fb6",
+  "box": "place",
+  "jp": "十妖島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.1ff2",
+  "box": "place",
+  "jp": "隠れ島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.202e",
+  "box": "place",
+  "jp": "記録島１　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.206a",
+  "box": "place",
+  "jp": "十一妖島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.20a6",
+  "box": "place",
+  "jp": "十二妖島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.20e2",
+  "box": "place",
+  "jp": "十三妖島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.211e",
+  "box": "place",
+  "jp": "記録島２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.215a",
+  "box": "place",
+  "jp": "十四妖島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.2196",
+  "box": "place",
+  "jp": "十五妖島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.21d2",
+  "box": "place",
+  "jp": "十六妖島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.220e",
+  "box": "place",
+  "jp": "中枢部入口　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.224a",
+  "box": "place",
+  "jp": "金鰲島中枢部　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.2286",
+  "box": "place",
+  "jp": "非常口島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.22c2",
+  "box": "place",
+  "jp": "十七妖島　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.22fe",
+  "box": "place",
+  "jp": "王天君の島　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1a.233a",
+  "box": "place",
+  "jp": "脱出島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.1f36",
+  "box": "place",
+  "jp": "砦の表門　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.1f72",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.1fae",
+  "box": "place",
+  "jp": "修行場　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.1fea",
+  "box": "place",
+  "jp": "砦の裏門　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.2026",
+  "box": "place",
+  "jp": "西岐の丘　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.2062",
+  "box": "place",
+  "jp": "豊邑・城門　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.209e",
+  "box": "place",
+  "jp": "西の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.20da",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.2116",
+  "box": "place",
+  "jp": "西の市街　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.2152",
+  "box": "place",
+  "jp": "東の民家　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.218e",
+  "box": "place",
+  "jp": "広場　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.21ca",
+  "box": "place",
+  "jp": "下町　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.2206",
+  "box": "place",
+  "jp": "薬屋　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.2242",
+  "box": "place",
+  "jp": "東の市街　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.227e",
+  "box": "place",
+  "jp": "豊邑城前　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.22ba",
+  "box": "place",
+  "jp": "記録屋　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1b.22f6",
+  "box": "place",
+  "jp": "？？？　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.1a64",
+  "box": "place",
+  "jp": "出口　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.1aa0",
+  "box": "place",
+  "jp": "分れ道　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.1adc",
+  "box": "place",
+  "jp": "行き止まり　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.1b18",
+  "box": "place",
+  "jp": "洞窟内１　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.1b54",
+  "box": "place",
+  "jp": "？？？　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.1b90",
+  "box": "place",
+  "jp": "洞窟内２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.1bcc",
+  "box": "place",
+  "jp": "洞窟内３　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1c.1c08",
+  "box": "place",
+  "jp": "宝箱　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.1a6e",
+  "box": "place",
+  "jp": "洞窟内１　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.1aaa",
+  "box": "place",
+  "jp": "洞窟内２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.1ae6",
+  "box": "place",
+  "jp": "洞窟内３　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.1b22",
+  "box": "place",
+  "jp": "洞窟内４　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.1b5e",
+  "box": "place",
+  "jp": "土行孫の寝ぐら　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1d.1b9a",
+  "box": "place",
+  "jp": "宝箱　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.1a66",
+  "box": "place",
+  "jp": "出口　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.1aa2",
+  "box": "place",
+  "jp": "洞窟内１　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.1ade",
+  "box": "place",
+  "jp": "洞窟内２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1e.1b1a",
+  "box": "place",
+  "jp": "洞窟内３　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.1a92",
+  "box": "place",
+  "jp": "洞窟内２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.1ace",
+  "box": "place",
+  "jp": "洞窟内３　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.1b0a",
+  "box": "place",
+  "jp": "洞窟内４　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.1b46",
+  "box": "place",
+  "jp": "洞窟内５　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.1b82",
+  "box": "place",
+  "jp": "洞窟内６　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.1bbe",
+  "box": "place",
+  "jp": "宝箱　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.1f.1bfa",
+  "box": "place",
+  "jp": "宝箱　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.1a9c",
+  "box": "place",
+  "jp": "洞窟内５　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.1ad8",
+  "box": "place",
+  "jp": "洞窟内６　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.1b14",
+  "box": "place",
+  "jp": "洞窟内７　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.1b50",
+  "box": "place",
+  "jp": "洞窟内のヒミツ　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.20.1b8c",
+  "box": "place",
+  "jp": "宝箱　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.1ab4",
+  "box": "place",
+  "jp": "出口　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.1af0",
+  "box": "place",
+  "jp": "分れ道　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.1b2c",
+  "box": "place",
+  "jp": "行き止まり　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.1b68",
+  "box": "place",
+  "jp": "洞窟内１　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.1ba4",
+  "box": "place",
+  "jp": "宝箱　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.1be0",
+  "box": "place",
+  "jp": "洞窟内２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.1c1c",
+  "box": "place",
+  "jp": "洞窟内３　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.21.1c58",
+  "box": "place",
+  "jp": "宝箱　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0141",
+  "box": "win0f_3",
+  "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0841",
+  "box": "say",
+  "jp": "[nl]　　　これまでの封神計画を記録しますか？",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0894",
+  "box": "yesno",
+  "jp": "はい　いいえ",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0993",
+  "box": "plaque",
+  "jp": "装備閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.099d",
+  "box": "plaque",
+  "jp": "効具閲覧",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.09a7",
+  "box": "plaque",
+  "jp": "閉じる",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0af9",
+  "box": "unused",
+  "jp": "蒼尚蒼尚",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0b12",
+  "box": "plaque",
+  "jp": "太公望",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0b29",
+  "box": "plaque",
+  "jp": "楊喘",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0b3e",
+  "box": "plaque",
+  "jp": "拿澤",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0b53",
+  "box": "plaque",
+  "jp": "黄飛虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0b6a",
+  "box": "unused",
+  "jp": "雷震子",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0b81",
+  "box": "unused",
+  "jp": "武吉",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0b96",
+  "box": "unused",
+  "jp": "崇黒虎",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0bad",
+  "box": "unused",
+  "jp": "土行孫",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0c1a",
+  "box": "unused",
+  "jp": "黄天化",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.0c31",
+  "box": "unused",
+  "jp": "黄天祥",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.1770",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.17a6",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.17fb",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.1823",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.1910",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.1a46",
+  "box": "place",
+  "jp": "洞窟内１　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.1a82",
+  "box": "place",
+  "jp": "洞窟内２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.1abe",
+  "box": "place",
+  "jp": "洞窟内３　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.1afa",
+  "box": "place",
+  "jp": "洞窟内４　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.1b36",
+  "box": "place",
+  "jp": "土行孫の寝ぐら　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.22.1b72",
+  "box": "place",
+  "jp": "宝箱　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.0a73",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＴＶムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.0aa9",
+  "box": "win0e_0",
+  "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.0afe",
+  "box": "win0e_0",
+  "jp": "ＳＥＬＥＣＴボタンを押すと",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.0b26",
+  "box": "win0e_0",
+  "jp": "ゲームを再開します",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.0c13",
+  "box": "win0e_0",
+  "jp": "ＭＯＶ＃＝",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.160c",
+  "box": "place",
+  "jp": "崑崙山　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.1648",
+  "box": "place",
+  "jp": "朝歌　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.1684",
+  "box": "place",
+  "jp": "羌族の村　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.16c0",
+  "box": "place",
+  "jp": "陳塘関　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.16fc",
+  "box": "place",
+  "jp": "臨潼関　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.1738",
+  "box": "place",
+  "jp": "界牌関　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.1774",
+  "box": "place",
+  "jp": "羅漢村　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.17b0",
+  "box": "place",
+  "jp": "睡蓮村　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.17ec",
+  "box": "place",
+  "jp": "穿雲関　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.1828",
+  "box": "place",
+  "jp": "痲池城　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.1864",
+  "box": "place",
+  "jp": "金鰲島　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.18a0",
+  "box": "place",
+  "jp": "汜水関　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "AMAP.62.18dc",
+  "box": "place",
+  "jp": "西岐　　　　　　　　　　　",
+  "en": ""
+ }
+]

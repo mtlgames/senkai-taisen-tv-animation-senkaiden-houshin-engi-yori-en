@@ -267,19 +267,19 @@
  },
  {
   "id": "AV09_00.02.034b",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV09_00.02.0351",
-  "box": "choice",
+  "box": "plaque",
   "jp": "聞く",
   "en": ""
  },
  {
   "id": "AV09_00.02.0357",
-  "box": "choice",
+  "box": "plaque",
   "jp": "見る",
   "en": ""
  },
@@ -838,43 +838,43 @@
  },
  {
   "id": "AV09_00.05.0326",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV09_00.05.032c",
-  "box": "choice",
+  "box": "plaque",
   "jp": "聞く",
   "en": ""
  },
  {
   "id": "AV09_00.05.0332",
-  "box": "choice",
+  "box": "plaque",
   "jp": "見る",
   "en": ""
  },
  {
   "id": "AV09_00.05.0338",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話すのサブ１",
   "en": ""
  },
  {
   "id": "AV09_00.05.0346",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話すのサブ２",
   "en": ""
  },
  {
   "id": "AV09_00.05.0354",
-  "box": "choice",
+  "box": "plaque",
   "jp": "聞くのサブ１",
   "en": ""
  },
  {
   "id": "AV09_00.05.0362",
-  "box": "choice",
+  "box": "plaque",
   "jp": "聞くのサブ２",
   "en": ""
  },
@@ -1092,19 +1092,19 @@
  },
  {
   "id": "AV09_00.06.048c",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV09_00.06.0492",
-  "box": "choice",
+  "box": "plaque",
   "jp": "聞く",
   "en": ""
  },
  {
   "id": "AV09_00.06.0498",
-  "box": "choice",
+  "box": "plaque",
   "jp": "見る",
   "en": ""
  },

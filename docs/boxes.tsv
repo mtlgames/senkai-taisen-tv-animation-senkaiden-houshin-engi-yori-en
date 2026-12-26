@@ -1,0 +1,40 @@
+# Text boxes, measured in game (phase 5). Sizes in pixels and lines live in tools/groups.py (BOX); this file has the proof.
+# group	wrap	line_max	shot	note
+say	px	264	work/qa/shots/boxes/say.png	3 lines of 264; the third ends before the button cursor, 248. Inserted names and rewards (0A) count
+name	px	110	work/qa/shots/boxes/say.png	name plate, grows with the text
+choice	px	264	work/qa/shots/boxes/choice.png	answers as lines inside the dialogue box
+plaque	px	62	work/qa/shots/boxes/choice_plaque.png	answers and place lists on small plaques; also the map menu (map_menu.png)
+caption	px	264	work/qa/shots/boxes/caption.png	short text from column 4 on; the inserter centres it again by width
+narration	px	264	work/qa/shots/boxes/narration.png	from column 1; up to 12 rows
+window2	px	264	work/qa/shots/boxes/window2.png	dialogue without a frame, 3 lines
+photo	px	264	work/qa/shots/boxes/photo_caption.png	captions of the CG browser and its list (photo_menu.png)
+pause	px	264	work/qa/shots/boxes/pause.png	pause and movie test lines
+map_help	px	264	work/qa/shots/boxes/map_help.png	3 lines, the third 248
+yesno	px	78	work/qa/shots/boxes/yesno.png	two halves of about 40 px: the second answer starts at 36; map field of 12 bytes
+place	px	116	work/qa/shots/boxes/place.png	sign on the maps: at most 21 bytes (frame of 4 segments)
+map_prompt	px	74	work/qa/shots/boxes/map_prompt.png	place name and question on one centred line of 190
+record	px	60	work/qa/shots/boxes/equipment.png	hero names in battle and menus: at most 11 bytes
+battle_quote	px	264	work/qa/shots/boxes/battle_quote.png	dialogue box
+class	px	57	work/qa/shots/boxes/battle_ability_wide.png	beside the level
+skill_name	px	60	work/qa/shots/boxes/battle_menu.png	battle menu and equipment list
+skill_desc	px	192	work/qa/shots/boxes/equipment2.png	cut every 32 bytes, 3 lines: the inserter pads the lines
+item_name	px	82	work/qa/shots/boxes/battle_items_wide.png	list in battle
+item_desc	px	96	work/qa/shots/boxes/battle_items.png	cut every 16 bytes, 2 lines: the inserter pads the lines
+battle_command	px	62	work/qa/shots/boxes/battle_menu.png	battle menu
+battle_banner	px	192	work/qa/shots/boxes/battle_banner.png	frame follows the byte length
+battle_label	px	60	work/qa/shots/boxes/battle_label.png	above a fighter
+stat	px	24	work/qa/shots/boxes/equipment.png	before the number
+equip_head	px	60	work/qa/shots/boxes/equipment2.png	headers and empty slots
+equip_list	px	72	work/qa/shots/boxes/equipment2.png	header of the third column
+equip_help	px	252	work/qa/shots/boxes/equipment.png	help line at the bottom
+quiz	px	264	work/qa/shots/boxes/quiz_question.png	questions on top (2 lines), answers and comments in the dialogue box (quiz_answer.png)
+no_items	px	190	work/qa/shots/boxes/no_items.png	the panel draws two columns: a 12 px gap follows the first 36 px, as in the original
+entry_title	px	250	work/qa/shots/boxes/name_entry.png	centred
+entry_box	px	118	work/qa/shots/boxes/name_entry2.png	entered name and question on one centred line of 190
+entry_side	px	24	work/qa/shots/boxes/name_entry.png	side buttons
+reward	px	110	work/qa/shots/boxes/say.png	inserted into a dialogue line by code 0A
+save	px	250	work/qa/shots/boxes/save_wide.png	two centred lines, one string each
+save_list	px	252	work/qa/shots/boxes/save_wide.png	list row
+save_place	px	84	work/qa/shots/boxes/save_wide.png	place in a list row
+staff_roll	px	250	work/qa/shots/boxes/staff_roll.png	centred, one line per string
+minigame	px	224	work/qa/shots/boxes/minigame.png	own renderer, 12 px per byte pair until the overlay is patched (docs/re/font.md)

@@ -14,6 +14,7 @@ from concurrent.futures import ProcessPoolExecutor
 from functools import partial
 
 import font
+import groups
 import reloc
 import scripts
 import textfmt
@@ -42,7 +43,7 @@ def load(script=textfmt.SCRIPT):
     out = {}
     for path in sorted(script.rglob("*.json")):
         for e in json.loads(path.read_text(encoding="utf-8")):
-            if e["box"] not in ("debug", "namegrid", "unused"):
+            if e["box"] not in ("debug", "namegrid", "unused", "savekey"):
                 out[e["id"]] = e
     return out
 
@@ -169,6 +170,69 @@ def main_file(path, texts, report):
     return d[:2] + len(body).to_bytes(2, "big") + body + d[size:]
 
 
+def map_body(b, ident, texts, report):
+    """A walkable map with its texts. Its data tables hold offsets nobody mapped, so nothing moves: a text that is too
+    long goes to the end of the body, and the instructions that show it point there."""
+    seen = textfmt.map_code(b)
+    shown = {}  # text offset -> [(position of its u16, the text follows that instruction)]
+    for (start, mode), (end, kind, op, _) in seen.items():
+        if kind == "op" and mode != "text" and (op in (0x0E, 0x0F) or op in vm.CHOICES):
+            try:
+                found = reloc.pointers(b, start, mode)
+            except reloc.Unknown:  # data the sweep took for code
+                continue
+            for at, target in found:
+                shown.setdefault(target, []).append((at, target == end))
+    new = bytearray(b)
+    for start, end, entry in textfmt.map_entries(b, ident):
+        en = texts.get(entry["id"])
+        if not en:
+            continue
+        raw = textfmt.encode(en)
+        if entry["box"] in ("place", "yesno"):  # fixed fields
+            room, pad = end - start, "　".encode("cp932") if entry["box"] == "place" else b" "
+            if len(raw) > room:
+                report.add(entry["id"], len(raw), room)
+                continue
+            raw += b" " * ((room - len(raw)) % len(pad))
+            new[start:end] = raw + pad * ((room - len(raw)) // len(pad))
+            continue
+        raw += END
+        users = shown.get(start, [])
+        inline = any(follows for _, follows in users)
+        if len(raw) == end - start or len(raw) < end - start and not inline:
+            new[start:start + len(raw)] = raw
+            continue
+        if not users:
+            report.add(entry["id"], len(raw), end - start)
+            continue
+        for at, _ in users:
+            new[at:at + 2] = len(new).to_bytes(2, "little")
+        if inline:  # the text is now called, and what comes back lands here: go on behind the old text
+            new[start:start + 5] = b"\x2a\x01\x00" + end.to_bytes(2, "little")
+        new += raw
+    return bytes(new)
+
+
+def map_file(path, texts, report):
+    """AMAP.BIN with its maps rebuilt; a map that outgrows its sectors moves the ones behind it."""
+    buf = path.read_bytes()
+    count = scripts.MAPS + 1
+    table = struct.unpack(f"<{count}I", buf[:4 * count])
+    out, moved = bytearray(buf[:table[0] * SECTOR]), {table[0]: table[0]}
+    for n, at, data, room in scripts.maps(path):
+        body = map_body(data[4:], f"AMAP.{n:02x}", texts, report)
+        if len(body) > BODY_MAX:
+            report.add(f"AMAP.{n:02x}", len(body), BODY_MAX)
+        new = data[:2] + len(body).to_bytes(2, "big") + body
+        rest = buf[at + len(data):at + room]
+        assert not any(rest), f"AMAP.BIN map {n}: data behind the script"
+        out += new + bytes(max(room - len(new), -len(new) % SECTOR))
+        moved[table[n + 1]] = len(out) // SECTOR
+    out[:4 * count] = struct.pack(f"<{count}I", *(moved[s] for s in table))
+    return bytes(out)
+
+
 def references(exe):
     """{address: [(kind, file offset)]}: pointer words, and lui + addiu pairs (offsets of both)."""
     out = {}
@@ -245,6 +309,8 @@ def write_all(out, texts, exe):
     Returns (changed relative paths, report, bytes used of the string pool)."""
     report = Report()
     done = {}
+    entries = load()
+    texts = {k: groups.layout(entries[k], v) for k, v in texts.items()}
     with ProcessPoolExecutor(8) as pool:
         for path, (data, over) in pool.map(partial(av_job, texts), scripts.files(textfmt.TREE)):
             for item in over:
@@ -254,6 +320,8 @@ def write_all(out, texts, exe):
     for path in sorted((textfmt.TREE / "SCP" / "MAIN").glob("S*.BIN")):
         if any(k.startswith(path.stem + ".") for k in texts):
             done[path.relative_to(textfmt.TREE)] = main_file(path, texts, report)
+    if any(k.startswith("AMAP.") for k in texts):
+        done[textfmt.MAPS] = map_file(textfmt.TREE / textfmt.MAPS, texts, report)
     for name in textfmt.OVERLAYS:
         path = textfmt.TREE / name / f"{name}.BIN"
         if any(k.startswith(name + ".") for k in texts):

@@ -1,25 +1,25 @@
 [
  {
   "id": "AV05_05.01.0063",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV05_05.01.0069",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
  {
   "id": "AV05_05.01.006f",
-  "box": "choice",
+  "box": "plaque",
   "jp": "進む",
   "en": ""
  },
  {
   "id": "AV05_05.01.0075",
-  "box": "choice",
+  "box": "plaque",
   "jp": "戻る",
   "en": ""
  },
@@ -61,25 +61,25 @@
  },
  {
   "id": "AV05_05.02.0063",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV05_05.02.0069",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
  {
   "id": "AV05_05.02.006f",
-  "box": "choice",
+  "box": "plaque",
   "jp": "進む",
   "en": ""
  },
  {
   "id": "AV05_05.02.0075",
-  "box": "choice",
+  "box": "plaque",
   "jp": "戻る",
   "en": ""
  },
@@ -121,25 +121,25 @@
  },
  {
   "id": "AV05_05.03.0063",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV05_05.03.0069",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
  {
   "id": "AV05_05.03.006f",
-  "box": "choice",
+  "box": "plaque",
   "jp": "進む",
   "en": ""
  },
  {
   "id": "AV05_05.03.0075",
-  "box": "choice",
+  "box": "plaque",
   "jp": "戻る",
   "en": ""
  },
@@ -181,25 +181,25 @@
  },
  {
   "id": "AV05_05.04.0063",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV05_05.04.0069",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
  {
   "id": "AV05_05.04.006f",
-  "box": "choice",
+  "box": "plaque",
   "jp": "奥へ進む",
   "en": ""
  },
  {
   "id": "AV05_05.04.0079",
-  "box": "choice",
+  "box": "plaque",
   "jp": "外へ出る",
   "en": ""
  },
@@ -241,13 +241,13 @@
  },
  {
   "id": "AV05_05.05.004a",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV05_05.05.0050",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
@@ -295,13 +295,13 @@
  },
  {
   "id": "AV05_05.06.006e",
-  "box": "choice",
+  "box": "plaque",
   "jp": "はい",
   "en": ""
  },
  {
   "id": "AV05_05.06.0074",
-  "box": "choice",
+  "box": "plaque",
   "jp": "いいえ",
   "en": ""
  },

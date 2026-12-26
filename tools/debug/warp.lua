@@ -1,6 +1,7 @@
 -- Debug warp: swap one script load for the scene to reach. Needs emu.py --debugger (exec hook).
 --   --var "SCENE='av10_003'"   AV chunk 3 of kind 10 (SCP/1/AV01_00.BIN); kind = BU*10 + NO
 --   --var "SCENE='main_14'"    SCP/MAIN/S14.BIN (kind 0, id 14)
+--   --var "SCENE='map_01'"     town or world map (kind 1, id 1)
 -- Loads go through 0x80041D24(a0 = kind | id<<16); the current one is at 0x800CF67C. See docs/re/debug.md.
 --   AT=n            swap the n-th script load after boot (default 1)
 -- scene_states.py passes SCENE_FLAG/SCENE_VAL; 0x800C6A05 (free EXE space) turns 1 once the target script is current.
@@ -16,6 +17,7 @@ local target
 if SCENE and SCENE ~= "" then
   local kind, id = SCENE:match("^av(%d%d)_(%d%d%d)$")
   if not kind then kind, id = 0, SCENE:match("^main_(%d%d)$") end
+  if not id then kind, id = 1, SCENE:match("^map_(%d%d)$") end
   if not id then error("warp.lua: no scene " .. SCENE) end
   target = tonumber(kind) + tonumber(id) * 65536
 end
@@ -70,15 +72,18 @@ if target and MENU then
   end)
 end
 
+local BASE = 0x800CF684  -- u32: where the running script lies (0xC34(gp)); its offsets count from there
+
 -- POKE = "300 800E93C8 000102;..." writes bytes, that many frames after the warp (the example: items in the inventory).
+-- An address @OFFSET lies in the running script: "900 @dd 2a01003a08" makes a map jump to its save question.
 if target and POKE then
   local start
   L.on_frame(function(f)
     if not warped then return end
     start = start or f
-    for wait, address, bytes in POKE:gmatch("(%d+) (%x+) (%x+)") do
+    for wait, inside, address, bytes in POKE:gmatch("(%d+) (@?)(%x+) (%x+)") do
       if f == start + tonumber(wait) then
-        local at = tonumber(address, 16) % 0x200000
+        local at = (tonumber(address, 16) + (inside == "@" and u32(BASE) or 0)) % 0x200000
         for h in bytes:gmatch("%x%x") do
           mem()[at] = tonumber(h, 16)
           at = at + 1
@@ -91,7 +96,7 @@ end
 -- String viewer (tools/debug/view.py): VIEW = { {id, hex bytes of the string up to and with 1B 00}, ... }. At the host
 -- scene's next text op, the strings are written over the script as inline text ops, so the game shows each in its
 -- own box; mash circle to page through them.
-local FETCH, BASE = 0x800409C4, 0x800CF684  -- opcode fetch (v0 = pc); u32 chunk base (0xC34(gp))
+local FETCH = 0x800409C4  -- opcode fetch (v0 = pc)
 local ops, shot_at, shot_name, page = nil, nil, nil, 1
 local last, reached = nil, false
 
@@ -130,6 +135,22 @@ if VIEW and target then
     end
     shot_at, shot_name, page = L.frame + (VIEW_WAIT or 90), VIEW[i][1], 1
     L.log(string.format("VIEW %s frame %d", shot_name, L.frame))
+  end)
+end
+
+-- INJECT = "3c 01 00 18 00 01 ..." writes script instructions over the target's next text op, once: starts a program
+-- module (3C n) or any other instruction a scene reaches only with story flags.
+if INJECT and target then
+  local done = false
+  L.on_exec(FETCH, function()
+    local pc = PCSX.getRegisters().GPR.n.v0 % 0x200000
+    if done or not reached or u32(CUR) ~= target or mem()[pc] ~= 0x0F then return end
+    done = true
+    for h in INJECT:gmatch("%x%x") do
+      mem()[pc] = tonumber(h, 16)
+      pc = pc + 1
+    end
+    L.log("INJECT frame " .. L.frame)
   end)
 end
 

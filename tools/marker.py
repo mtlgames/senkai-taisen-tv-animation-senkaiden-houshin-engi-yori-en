@@ -11,6 +11,7 @@ A string too short for its id gets a two-character code: tools/marker.py code CO
 import re
 import sys
 
+import groups
 import insert
 import textfmt
 
@@ -58,6 +59,16 @@ def texts(kind):
     for n, (ident, entry) in enumerate(insert.load().items()):
         if kind == "wide" and entry["box"] in ("program", "record") and len(entry["jp"]) <= 8:
             out[ident] = ruler(entry, n)
+            continue
+        if entry["box"] == "yesno":
+            out[ident] = f"{short(n)}yes No"  # three letters more, or its padding outgrows the field
+            continue
+        if kind == "marker" and groups.group(entry) in ("skill_desc", "item_desc"):  # the build pads these lines
+            head = [f"#{ident[4:]}", short(n) + " second", "third"]
+            out[ident] = "[n]".join(head[:groups.BOX[groups.group(entry)].lines])
+            continue
+        if entry["box"] == "place":  # a sign fits 21 bytes, no id: a code, then 8 to 20 characters
+            out[ident] = f"{short(n)} {FILL}"[:8 + n % 13].rstrip()
             continue
         # the staff roll, records and minigames have a fixed layout; S07 may not grow
         rigid = ident.startswith(("S14", "S07", "MINI")) or entry["box"] == "record"

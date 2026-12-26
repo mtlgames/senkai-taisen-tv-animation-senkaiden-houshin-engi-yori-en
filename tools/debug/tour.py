@@ -61,6 +61,8 @@ def one(job):
         args[args.index("--shot-every") + 1] = "100000"
     if a.poke:
         args += ["--var", f"POKE='{a.poke}'"]
+    if a.inject:
+        args += ["--var", f"INJECT='{a.inject}'"]
     if a.sav:
         args += ["--sav", a.sav]
     if a.mash:
@@ -94,6 +96,7 @@ def main():
     ap.add_argument("--mash", type=int, default=0)
     ap.add_argument("--keys", default="", help='menu presses, "600 down;60 circle;60 -": see warp.lua')
     ap.add_argument("--poke", default="", help='bytes to write, "300 800E93C8 000102": see warp.lua')
+    ap.add_argument("--inject", default="", help='script instructions to run, "3c0100180001": see warp.lua')
     ap.add_argument("--sav", default="", help="memory card for the run")
     ap.add_argument("--jobs", type=int, default=6)
     ap.add_argument("--sheet", type=int, default=0)

@@ -1,0 +1,233 @@
+"""Text groups: the box each string of script/ is drawn in, and how much fits (docs/boxes.tsv has the proof shots).
+
+    python -X utf8 tools/groups.py check          width gate: every group has a box and a shot, every English line fits
+    python -X utf8 tools/groups.py list           strings per group
+    python -X utf8 tools/groups.py widest GROUP   the longest English lines of a group, in pixels
+
+group(entry) names the group, problems(entry, en) is the pixel lint tools/batches.py uses, too. Pixels are those of
+the font (tools/font.py); tokens in brackets draw nothing, except the names code 0A inserts.
+"""
+import json
+import re
+import subprocess
+import sys
+from collections import namedtuple
+from pathlib import Path
+
+import font
+import textfmt
+
+ROOT = Path(__file__).resolve().parents[1]
+BOXES = ROOT / "docs" / "boxes.tsv"
+PLAIN = ("debug", "unused", "namegrid", "savekey")  # nothing to translate
+
+# px: the widest line; lines: per page; size: bytes per line (a fixed field) or None; last: px of the last line when
+# the button cursor stands in it
+Box = namedtuple("Box", "px lines size last", defaults=(1, None, None))
+BOX = {
+    "say": Box(264, 3, last=248),
+    "name": Box(110),
+    "choice": Box(264),
+    "plaque": Box(62),
+    "caption": Box(264, 3),
+    "narration": Box(264, 12),
+    "window2": Box(264, 3, last=248),
+    "photo": Box(264, 3),
+    "pause": Box(264, 4),
+    "map_help": Box(264, 3, last=248),
+    "yesno": Box(78, size=12),
+    "place": Box(116, size=21),
+    "map_prompt": Box(74),       # after the place name: 190 in all
+    "record": Box(60, size=11),
+    "battle_quote": Box(264, 3, last=248),
+    "class": Box(57),
+    "skill_name": Box(60),
+    "skill_desc": Box(192, 3, 32),
+    "item_name": Box(82),
+    "item_desc": Box(96, 2, 16),
+    "battle_command": Box(62),
+    "battle_banner": Box(192, size=32),
+    "battle_label": Box(60),
+    "stat": Box(24),
+    "equip_head": Box(60),
+    "equip_list": Box(72),
+    "equip_help": Box(252),
+    "quiz": Box(264, 3, last=248),
+    "no_items": Box(190),        # the panel leaves a 12 px gap behind the first 36 px, in the original, too
+    "entry_title": Box(250),
+    "entry_box": Box(118),       # with the entered name in front: 190 in all
+    "entry_side": Box(24),
+    "reward": Box(110),
+    "save": Box(250),
+    "save_list": Box(252),
+    "save_place": Box(84),
+    "staff_roll": Box(250, 3),
+    "minigame": Box(224),        # its own renderer: MINIGAME_STEP per letter once the overlay is patched
+}
+MINIGAME_STEP = 8
+# the program's strings by file offset
+EXE = (
+    (0x0087C, 0x009A4, "battle_quote"), (0x00A98, 0x00AB0, "class"), (0x00ABC, 0x03F74, "skill"),
+    (0x03FB4, 0x0454C, "item"), (0x045D4, 0x045EC, "battle_command"), (0x04B34, 0x04B50, "battle_banner"),
+    (0x04B68, 0x04B68, "battle_label"), (0x05004, 0x05078, "equip_help"), (0x050DC, 0x050E8, "equip_head"),
+    (0x050F4, 0x05104, "equip_list"), (0x05114, 0x05120, "equip_head"), (0x0519C, 0x0590C, "quiz"),
+    (0x05944, 0x05944, "save_place"), (0x05960, 0x05960, "map_prompt"), (0x05974, 0x05974, "yesno"),
+    (0x05AF8, 0x05AF8, "no_items"), (0x05B0C, 0x05B24, "entry_title"), (0x05B44, 0x05B5C, "entry_box"),
+    (0x05B74, 0x05B74, "yesno"), (0x05B84, 0x05C0C, "reward"), (0x05DFC, 0x05DFC, "reward"),
+    (0x06250, 0x06380, "save_place"), (0x06908, 0x06924, "save_list"), (0xBF2C0, 0xBF2E0, "class"),
+    (0xBF2E8, 0xBF5E4, "skill"), (0xBF5EC, 0xBF614, "item"), (0xBF660, 0xBF690, "stat"),
+    (0xBF6F8, 0xBF750, "save_place"), (0xBF75C, 0xBF75C, "record"), (0xBF764, 0xBF784, "entry_side"),
+    (0xBF790, 0xBF790, "reward"),
+)
+WINDOWS = {"win0e_0": "pause", "win0f_2": "window2", "win0f_3": "map_help"}
+INSERTED = {"[0a 0100050000]": 60, "[0a 0100000000]": 110}  # the widest hero name and reward
+PRINTF = {"%s": 60, "%d": 18}
+PAGE = "[04]"  # clears the box
+YESNO_SECOND = 36  # where the second answer starts: the highlight covers one half
+
+
+def group(entry):
+    """The group of a script entry, None for what is not translated."""
+    box, ident = entry["box"], entry["id"]
+    if box in PLAIN:
+        return None
+    if box in WINDOWS:
+        return WINDOWS[box]
+    if box == "win0f_0":
+        if ident.startswith("S07"):
+            return "photo"
+        at = re.search(r"\[06 0500(..)00", entry["jp"])
+        return "caption" if at and int(at.group(1), 16) >= 4 else "narration"
+    if box == "table":
+        if ident.startswith("S14"):
+            return "staff_roll"
+        return "yesno" if ident == "S11.0946" else "save"
+    if box != "program":
+        return box
+    if ident.startswith("MINI"):
+        return "minigame"
+    at = int(ident.split(".")[1], 16)
+    name = next((n for lo, hi, n in EXE if lo <= at <= hi), None)
+    size = len(textfmt.TOKEN.sub("", entry["jp"]))
+    if name == "skill":
+        return "skill_desc" if size >= 17 else "skill_name"
+    if name == "item":
+        return "item_desc" if size >= 12 else "item_name"
+    return name
+
+
+def width(line):
+    """Pixels of one line of English or marker text, codes included."""
+    px = sum(INSERTED.get(t, 0) for t in textfmt.TOKEN.findall(line))
+    line = textfmt.TOKEN.sub("", line)
+    for code, room in PRINTF.items():
+        px += room * line.count(code)
+        line = line.replace(code, "")
+    return px + font.width(line)
+
+
+def pages(en):
+    """[[line, ...], ...] as the box shows them."""
+    return [p.replace("[n]", "[nl]").split("[nl]") for p in en.split(PAGE) if textfmt.TOKEN.sub("", p).strip()]
+
+
+def problems(entry, en):
+    """What does not fit, as sentences."""
+    name = group(entry)
+    if name is None:
+        return []
+    box, out = BOX[name], []
+    if name in ("map_prompt", "entry_box"):
+        en = en.replace("%s", "")
+    if name == "yesno" and en:
+        first, *rest = en.split()
+        if len(rest) != 1 or font.width(first + " ") > YESNO_SECOND:
+            return [f"needs two short words, one per half of {YESNO_SECOND} px"]
+        en = layout(entry, en)
+    for page in pages(en):
+        if len(page) > box.lines:
+            out.append(f"{len(page)} lines on a page, {name} has {box.lines}")
+        for n, line in enumerate(page):
+            room = box.last if box.last and n == box.lines - 1 else box.px
+            plain = textfmt.TOKEN.sub("", line)
+            px = MINIGAME_STEP * len(plain) if name == "minigame" else width(line)
+            if px > room:
+                out.append(f"{px} px, {name} has {room}: {plain[:40]}")
+            if box.size and len(textfmt.encode(line.replace("[nl]", ""))) > box.size:
+                out.append(f"{len(textfmt.encode(line))} bytes, {name} has {box.size}: {line[:40]}")
+    return out
+
+
+def layout(entry, en):
+    """The text as the inserter stores it: captions centred by their width, the second of two answers moved into its
+    half, description lines padded to the bytes at which the game cuts them."""
+    name = group(entry)
+    if name == "yesno" and len(en.split()) == 2:
+        first, second = en.split()
+        while font.width(first) < YESNO_SECOND:
+            first += " "
+        return first + second
+    if name == "caption":
+        widest = max((width(line) for page in pages(en) for line in page), default=0)
+        column = max(0, round((23 - widest / font.CELL) / 2))
+        return re.sub(r"\[06 0500..00", f"[06 0500{column:02x}00", en, count=1)
+    if name in ("skill_desc", "item_desc") and "[n]" in en:
+        size = BOX[name].size
+        *lines, last = en.split("[n]")
+        return "".join(x + " " * (size - len(textfmt.encode(x))) for x in lines) + last
+    return en
+
+
+def entries():
+    for path in sorted(textfmt.SCRIPT.rglob("*.json")):
+        yield from json.loads(path.read_text(encoding="utf-8"))
+
+
+def check():
+    """boxes.py on every group (row and shot), then the pixel lint on the English."""
+    rows, bad = [], []
+    for e in entries():
+        name = group(e)
+        if name is None:
+            if e["box"] == "program":
+                bad.append(f"{e['id']}: no group in tools/groups.py")
+            continue
+        if name not in BOX:
+            bad.append(f"{e['id']}: group {name} has no size")
+            continue
+        plain = [textfmt.TOKEN.sub("", x.replace("[nl]", "\\n").replace("[n]", "\\n")).replace("\t", " ")
+                 for x in (e["jp"], e.get("en") or "")]
+        rows.append("\t".join((e["id"], name, *plain)))
+        bad += [f"{e['id']}: {p}" for p in problems(e, e.get("en") or "")]
+    out = ROOT / "work" / "boxes" / "TEXT.tsv"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
+    print(f"{len(rows)} strings in {len({r.split(chr(9))[1] for r in rows})} groups, {len(bad)} pixel problems")
+    for line in bad[:40]:
+        print(" ", line)
+    gate = subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / "skill.py"), "boxes.py", str(out),
+                           str(BOXES), "--root", str(ROOT)], stdin=subprocess.DEVNULL)
+    return 1 if bad or gate.returncode else 0
+
+
+def main(args):
+    if args == ["check"]:
+        return check()
+    if args == ["list"]:
+        count = {}
+        for e in entries():
+            count[group(e)] = count.get(group(e), 0) + 1
+        for name, n in sorted(count.items(), key=str):
+            print(f"{name or '(not translated)':18s} {n:6d}  {BOX[name] if name in BOX else ''}")
+        return 0
+    if len(args) == 2 and args[0] == "widest":
+        found = [(width(line), e["id"], line) for e in entries() if group(e) == args[1] and e.get("en")
+                 for page in pages(e["en"]) for line in page]
+        for row in sorted(found, reverse=True)[:20]:
+            print(*row)
+        return 0
+    sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

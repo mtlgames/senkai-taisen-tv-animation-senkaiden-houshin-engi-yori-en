@@ -1,6 +1,7 @@
 """Text insertion: moving a script keeps its structure, unchanged text gives unchanged files, nothing is lost."""
 import struct
 import sys
+import tempfile
 import unittest
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -116,6 +117,57 @@ class Insert(unittest.TestCase):
                 count[0] += n
                 count[1] += hits
         self.assertEqual([f"{op:02X}+{at}" for (op, at), (n, hits) in total.items() if n > 3 and hits > 0.8 * n], [])
+
+    def test_maps(self):
+        """The walkable maps: their own text changes nothing; new text comes out whole and moves no instruction."""
+        path = TREE / textfmt.MAPS
+        entries = {k: e for k, e in insert.load().items() if k.startswith("AMAP.")}
+        self.assertEqual(insert.map_file(path, {k: e["jp"] for k, e in entries.items()}, insert.Report()),
+                         path.read_bytes())
+        texts = {k: "Yes No" if e["box"] == "yesno" else "The far bank" if e["box"] == "place" else marker.text(e, 7, 2.0)
+                 for k, e in entries.items()}
+        report = insert.Report()
+        with tempfile.TemporaryDirectory() as folder:
+            new = Path(folder) / path.name
+            new.write_bytes(insert.map_file(path, texts, report))
+            self.assertEqual(report.long, [])
+            pairs = list(zip(scripts.maps(path), scripts.maps(new), strict=True))
+            for (n, _, old, _), (m, _, data, room) in pairs:
+                self.assertEqual(n, m)
+                self.assertLessEqual(len(data), room)
+                self.assert_map(old[4:], data[4:], f"AMAP.{n:02x}", texts)
+
+    def assert_map(self, a, b, ident, texts):
+        """b is the map a with the texts in it: every instruction that shows a text finds the new one, a text that
+        followed its instruction is skipped or runs up to the same byte, and all other bytes are as they were."""
+        spans = {start: (end, e) for start, end, e in textfmt.map_entries(a, ident) if e["id"] in texts}
+        same, found = bytearray(b"\1" * len(a)), set()
+        for start, (end, e) in spans.items():
+            same[start:end] = bytes(end - start)
+            if e["box"] in ("place", "yesno"):
+                found.add(start)
+                self.assertEqual(b[start:end].decode("cp932").rstrip("　 "), texts[e["id"]], e["id"])
+        for (start, mode), (end, kind, op, args) in textfmt.map_code(a).items():
+            if kind != "op" or mode == "text" or op not in (0x0E, 0x0F, *vm.CHOICES):
+                continue
+            targets = [t for t, what in vm.decode(a, start + 1, op)[1] if what == "text" and t in spans]
+            if not targets:
+                continue
+            for at, target in reloc.pointers(a, start, mode):
+                if target not in spans:
+                    continue
+                found.add(target)
+                same[at:at + 2] = b"\0\0"
+                new, stop = vm.u16(b, at), spans[target][0]
+                want = textfmt.encode(texts[spans[target][1]["id"]]) + insert.END
+                self.assertEqual(b[new:new + len(want)], want, spans[target][1]["id"])
+                if target == end and new == target:
+                    self.assertEqual(new + len(want), stop)
+                elif target == end:
+                    self.assertEqual(b[end:end + 5], b"\x2a\x01\x00" + stop.to_bytes(2, "little"))
+        self.assertEqual(found, set(spans), ident)
+        self.assertEqual([i for i in range(len(a)) if same[i] and a[i] != b[i]], [], ident)
+
     def test_scenarios(self):
         with ProcessPoolExecutor(8) as pool:
             bad = [b for found in pool.map(check_file, scripts.files(TREE)) for b in found]

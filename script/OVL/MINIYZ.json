@@ -1,13 +1,13 @@
 [
  {
   "id": "MINIYZ.0002d4",
-  "box": "program",
+  "box": "debug",
   "jp": "成功",
   "en": ""
  },
  {
   "id": "MINIYZ.0002f8",
-  "box": "program",
+  "box": "debug",
   "jp": "失敗",
   "en": ""
  },
@@ -55,7 +55,7 @@
  },
  {
   "id": "MINIYZ.0019d4",
-  "box": "program",
+  "box": "debug",
   "jp": "おわりでごんす",
   "en": ""
  },
@@ -115,7 +115,7 @@
  },
  {
   "id": "MINIYZ.00235c",
-  "box": "program",
+  "box": "debug",
   "jp": "タイムオーバーで終わり",
   "en": ""
  },

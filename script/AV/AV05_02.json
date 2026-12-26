@@ -295,25 +295,25 @@
  },
  {
   "id": "AV05_02.01.147f",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV05_02.01.1485",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
  {
   "id": "AV05_02.01.148b",
-  "box": "choice",
+  "box": "plaque",
   "jp": "雲霄",
   "en": ""
  },
  {
   "id": "AV05_02.01.1491",
-  "box": "choice",
+  "box": "plaque",
   "jp": "玉虚宮",
   "en": ""
  },
@@ -475,37 +475,37 @@
  },
  {
   "id": "AV05_02.02.00f8",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV05_02.02.00fe",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },
  {
   "id": "AV05_02.02.0104",
-  "box": "choice",
+  "box": "plaque",
   "jp": "記録",
   "en": ""
  },
  {
   "id": "AV05_02.02.010a",
-  "box": "choice",
+  "box": "plaque",
   "jp": "ひみつ",
   "en": ""
  },
  {
   "id": "AV05_02.02.0112",
-  "box": "choice",
+  "box": "plaque",
   "jp": "セーブ",
   "en": ""
  },
  {
   "id": "AV05_02.02.011a",
-  "box": "choice",
+  "box": "plaque",
   "jp": "ロード",
   "en": ""
  },
@@ -722,19 +722,19 @@
  },
  {
   "id": "AV05_02.04.014d",
-  "box": "choice",
+  "box": "plaque",
   "jp": "修行開始",
   "en": ""
  },
  {
   "id": "AV05_02.04.0157",
-  "box": "choice",
+  "box": "plaque",
   "jp": "説明",
   "en": ""
  },
  {
   "id": "AV05_02.04.015d",
-  "box": "choice",
+  "box": "plaque",
   "jp": "修行終了",
   "en": ""
  },
@@ -855,19 +855,19 @@
  },
  {
   "id": "AV05_02.04.08bf",
-  "box": "choice",
+  "box": "plaque",
   "jp": "修行開始",
   "en": ""
  },
  {
   "id": "AV05_02.04.08c9",
-  "box": "choice",
+  "box": "plaque",
   "jp": "説明",
   "en": ""
  },
  {
   "id": "AV05_02.04.08cf",
-  "box": "choice",
+  "box": "plaque",
   "jp": "修行終了",
   "en": ""
  },
@@ -1004,13 +1004,13 @@
  },
  {
   "id": "AV05_02.05.00c9",
-  "box": "choice",
+  "box": "plaque",
   "jp": "話す",
   "en": ""
  },
  {
   "id": "AV05_02.05.00cf",
-  "box": "choice",
+  "box": "plaque",
   "jp": "移動",
   "en": ""
  },

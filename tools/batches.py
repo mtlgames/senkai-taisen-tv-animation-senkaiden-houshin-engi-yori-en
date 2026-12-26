@@ -20,8 +20,8 @@
                                                           --id: that entry's limit and every check, as check runs them
     python -X utf8 tools/batches.py terms                 names and term families in 2+ batches missing from glossary.md
 
-Copied from the skill's assets/batches.py. Fit the ADAPTER section to this game's text format; the rest is shared.
---selftest exercises the shipped ADAPTER's format ([n], [var], max): refit its fixture or drop it once you fit yours.
+From the skill's assets/batches.py with this game's ADAPTER section (tests/test_batches.py): boxes and pixels come from
+tools/groups.py, a text that repeats is translated once and merge fills the copies.
 Batch TSV: id, speaker, form, limit, JP. Output: work/tl/bNNN.out.tsv, id<TAB>English, every id once, same order
 (or bNNN.out.json, one {"id": "English"} object in the same order).
 """
@@ -32,6 +32,8 @@ import re
 import sys
 from collections import Counter
 from pathlib import Path
+
+import groups
 
 ROOT = Path(__file__).resolve().parents[1]
 TL = ROOT / "work/tl"
@@ -45,12 +47,14 @@ BLANK = " 　"
 # ---- ADAPTER: this game's text format ----
 TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
 FREE = {"[n]"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
-VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th"
+PAGE = "[01][04]"  # wait for the button, clear the box: English may add or drop pages of dialogue
+PAGED = ("say", "window2")  # groups (tools/groups.py) where it may
+UNPADDED = ("place", "program", "yesno")  # the Japanese is padded to a field, the build pads the English
+VARIABLE = r"\[0a [^\]]*\]"  # a name or reward the game inserts
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
 HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
-NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
+NEWLINE = "[nl]"  # how the script writes a line break inside en; "[n]" in program strings
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
-WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
 LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
 # script/*.csv and *.tsv: this game's header name for each field; a file without the id and jp columns
 # (a name map, a lookup table) is not script and is skipped.
@@ -60,6 +64,36 @@ ENTRIES = "entries"  # script/*.json: a list of entries, or an object holding it
 
 _KEY = {}  # id(entry) -> (entry, its key): id, or file:id when the id repeats across script files; holding the
 # entry keeps its id from being reused by another dict
+_FIRST = {}  # id(entry) -> the first entry with the same group and Japanese (itself, too)
+_SPEAKER = {}  # id(entry) -> the Japanese on the name plate before a line of dialogue
+
+
+def relate(loaded):
+    """Two thirds of the script repeats (name plates, scenes shared by several heroes): only the first copy of a text
+    goes to a translator, merge gives its English to the rest."""
+    first = {}
+    for _, _, entries in loaded:
+        speaker = ""
+        for e in entries:
+            name = groups.group(e)
+            if name == "name":
+                speaker = TOKEN.sub("", e["jp"])
+            if name in ("say", "window2"):
+                _SPEAKER[id(e)] = speaker
+            if name:
+                _FIRST[id(e)] = first.setdefault((name, e["jp"]), e)
+
+
+def spread(new):
+    """{key: English} with the copies: a copy follows its first entry unless its own English was changed since."""
+    out = dict(new)
+    for e in index().values():
+        first = _FIRST.get(id(e))
+        if first is None or first is e or entry_key(e) in new or entry_key(first) not in new:
+            continue
+        if not e.get("en") or e["en"] == first.get("en"):
+            out[entry_key(e)] = new[entry_key(first)]
+    return out
 
 
 def docs():
@@ -91,6 +125,7 @@ def docs():
     for path, doc, entries in loaded:
         for e in entries:
             _KEY[id(e)] = (e, f"{path.stem}:{e['id']}" if files[e["id"]] > 1 else e["id"])
+    relate(loaded)
     yield from loaded
 
 
@@ -111,9 +146,10 @@ def write_doc(path, doc):
 
 
 def needs_english(entry):
-    """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
-    already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
-    return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
+    """Text a player sees that has a character outside ASCII: full-width letters and "……" count, their glyphs are the
+    Japanese font's. Log strings, unused text and save keys have no group."""
+    text = TOKEN.sub("", entry.get("jp") or "").strip(BLANK)
+    return bool(groups.group(entry)) and not text.isascii() and not entry.get("en")
 
 
 def group_of(entry):
@@ -130,24 +166,27 @@ def entry_key(entry):
 
 
 def limit_label(entry):
-    return f"{entry['max']}" if entry.get("max") else ""
+    """Pixels, lines per page and bytes of the box ("264px x3", "116px x1 21b"); docs/boxes.tsv has the shots."""
+    name = groups.group(entry)
+    if not name:
+        return ""
+    box = groups.BOX[name]
+    return f"{box.px}px x{box.lines}" + (f" {box.size}b" if box.size else "")
 
 
 def lines(en):
     """The English as the box shows it, one string per line."""
-    return TOKEN.sub("", en.replace(NEWLINE, "\n")).split("\n")
+    return TOKEN.sub("", en.replace(PAGE, "\n").replace(NEWLINE, "\n").replace("[n]", "\n")).split("\n")
 
 
 def width(line, entry):
-    """One line's width: replace with pixel widths from the measured font for VWF text (per entry["box"])."""
-    return len(line.encode()) if WIDTH_UNIT == "bytes" else len(line)
+    """One line's width in pixels of the game's font."""
+    return groups.width(line)
 
 
 def width_problems(entry, en):
-    """Over the box's real limit; add lines per page here when boxes have a page limit."""
-    if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
-        return [f"over the {entry['max']} limit"]
-    return []
+    """Over the box's pixels, lines per page or bytes (tools/groups.py)."""
+    return groups.problems(entry, en)
 
 
 def story(synopsis):
@@ -240,6 +279,8 @@ def problems(entry, en, terms):
     padded = [TOKEN.sub(lambda m: " " if m[0] in PADS else m[0], t) for t in (jp, en)]
     # PADS count only as leading: a centring pad code; trailing pads of a fixed-width field are the build's job
     for side, cut, (j, e) in (("leading", str.lstrip, padded), ("trailing", str.rstrip, (jp, en))):
+        if side == "trailing" and entry.get("box") in UNPADDED:
+            continue
         if cut(j, BLANK) != j and cut(e, BLANK) == e:  # a pad the layout needs was lost; an added one centres
             out.append(f"{side} blank differs from the JP")
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
@@ -247,8 +288,9 @@ def problems(entry, en, terms):
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
     if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
-    want = Counter(t.lower() for t in TOKEN.findall(jp) if not free(t))  # [color 0f] == [color 0F]
-    have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
+    paged = groups.group(entry) in PAGED
+    want, have = (Counter(t.lower() for t in TOKEN.findall(x.replace(PAGE, "") if paged else x) if not free(t))
+                  for x in (jp, en))  # [color 0f] == [color 0F]
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)
@@ -326,13 +368,13 @@ def split(size):
     (ROOT / "build").mkdir(exist_ok=True)
     taken = {r[0] for p in existing() for r in read_tsv(p)}
     n = max((int(p.stem[1:]) for p in existing()), default=0)
-    groups = {}
+    together = {}
     for _, _, entries in docs():
         for e in entries:
-            if needs_english(e) and entry_key(e) not in taken:
-                groups.setdefault(group_of(e), []).append(e)
+            if needs_english(e) and _FIRST[id(e)] is e and entry_key(e) not in taken:
+                together.setdefault(group_of(e), []).append(e)
     batches, cur, chars = [], [], 0
-    for group in groups.values():
+    for group in together.values():
         c = sum(len(TOKEN.sub("", e["jp"])) for e in group)
         if cur and (chars + c > size or len(cur) + len(group) > MAX_ENTRIES):
             batches.append(cur)
@@ -348,7 +390,7 @@ def split(size):
         path = TL / f"{name}.tsv"
         if path.exists():
             sys.exit(f"{path} already exists")
-        rows = [f"{entry_key(e)}\t{e.get('speaker', '')}\t{e.get('box', '')}\t{limit_label(e)}\t{e['jp']}" for e in batch]
+        rows = [f"{entry_key(e)}\t{_SPEAKER.get(id(e), '')}\t{groups.group(e)}\t{limit_label(e)}\t{e['jp']}" for e in batch]
         path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
         jps = " ".join(TOKEN.sub("", e["jp"]) for e in batch)
         used = [(j, ens[0]) for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
@@ -391,6 +433,7 @@ def check_batch(batch, entries, terms):
 
 def merge(new, overwrite):
     """Refuses to replace different English unless told to, before anything is written."""
+    new = spread(new)
     if not overwrite:
         for _, _, entries in docs():
             for e in entries:
@@ -503,7 +546,8 @@ def chapters(synopsis, out):
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
+        rows = [f">> {entry_key(e)} | {_SPEAKER.get(id(e), '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries
+                if groups.group(e) not in (None, "name")]
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
@@ -520,13 +564,13 @@ def chapters(synopsis, out):
 def fit(text, box=None, key=None):
     """Dry run for translators: width per line against the limit of an entry in that box; with key, that entry's
     own limit and every check problems() runs (codes, glossary, stub against its JP), as check would see it."""
-    entry = index().get(key) if key else next((e for e in index().values() if e.get("box") == box), None) if box else {}
+    entry = index().get(key) if key else next((e for e in index().values() if groups.group(e) == box), None)
     if entry is None:
         sys.exit(f"no entry {key!r}" if key else f"no entry has box {box!r}")
     for line in lines(text):
         print(f"{width(line, entry):5}  {line}")
     bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)
-    print(f"limit {entry.get('max') or 'none'}: " + ("; ".join(bad) or "OK"))
+    print(f"limit {limit_label(entry)}: " + ("; ".join(bad) or "OK"))
     return 1 if bad else 0
 
 
@@ -630,71 +674,6 @@ def main(argv):
     return 1 if failed else 0
 
 
-def _selftest():
-    import tempfile
-    global ROOT, TL, SCRIPT, GLOSSARY
-    with tempfile.TemporaryDirectory() as d:
-        ROOT = Path(d)
-        TL, SCRIPT, GLOSSARY = ROOT / "work/tl", ROOT / "script", ROOT / "glossary.md"
-        SCRIPT.mkdir()
-        GLOSSARY.write_text("| JP | EN | max | notes | Avoid |\n|---|---|---|---|---|\n| ミン | Min | | | Mynn, Minn |\n", encoding="utf-8")
-        script = [{"id": "a", "jp": "ミンが来た[n]", "en": "", "max": 20}, {"id": "b", "jp": "タイミング", "en": ""},
-                  {"id": "c", "jp": "", "en": ""}, {"id": "d", "jp": "[var]番", "en": "", "max": 8}]
-        (SCRIPT / "s.json").write_text(json.dumps(script), encoding="utf-8")
-        assert main(["split"]) is None
-        assert [r[0] for r in read_tsv(TL / "b001.tsv")] == ["a", "b", "d"]  # c has no JP
-        assert "ミン\tMin" in (ROOT / "build/terms_b001.txt").read_text(encoding="utf-8")
-        split(3500)
-        assert len(existing()) == 1  # a repeat run makes no duplicate batch
-        out = TL / "b001.out.tsv"
-        out.write_text("a\tHe came\nb\tTiming\n", encoding="utf-8")
-        assert main(["check", "b001"]) == 1  # d missing, a lacks the glossary term
-        out.write_text("a\tMin came\nb\tTiming\nd\t[var]th\n", encoding="utf-8")
-        assert main(["merge", "b001"]) == 1  # ordinal after a variable: nothing written
-        assert index()["a"]["en"] == ""
-        out.write_text("a\tMinn and Min came\nb\tTiming\nd\tNo. [var]\n", encoding="utf-8")
-        assert main(["check", "b001"]) == 1  # the Avoid spelling
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        assert main(["merge", "b001"]) == 0 and index()["b"]["en"] == "The timing" and "status" not in index()["b"]
-        assert main(["check"]) == 0
-        assert main(["check", "--overflow-out", "work/over.tsv"]) == 0 and not (ROOT / "work/over.tsv").read_text()
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNumber [var] of many\n", encoding="utf-8")
-        assert main(["check", "b001", "--overflow-out", "work/over.tsv"]) == 1
-        assert (ROOT / "work/over.tsv").read_text(encoding="utf-8").startswith("d\t8\tover the 8 limit\t")
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        out.write_text("a\tMin arrived\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        try:
-            main(["merge", "b001"])
-            raise AssertionError("merge replaced English")
-        except SystemExit:
-            pass
-        assert main(["merge", "b001", "--overwrite"]) == 0 and index()["a"]["en"] == "Min arrived"
-        assert main(["pairs", "b001", "--out", "work/review/b001.txt"]) == 0
-        (ROOT / "edit.tsv").write_text("b\tThe right timing\n", encoding="utf-8")
-        assert main(["fix", "edit.tsv"]) == 0  # someone edits b after the review
-        (ROOT / "review.tsv").write_text("a\tMin came back\nb\tTiming!\n", encoding="utf-8")
-        assert main(["fix", "review.tsv", "--since", "work/review/b001.txt"]) == 0
-        assert index()["a"]["en"] == "Min came back" and index()["b"]["en"] == "The right timing"  # b skipped
-        assert reviewed("work/tl/fix_b001.tsv") == "work/review/b001.txt"
-        assert not any(map(reviewed, ("story/ch1.fix.tsv", "fix_b0012.tsv", "fix_b001-004.tsv")))
-        (ROOT / "fix_b001.tsv").write_text("a\tMin came back\nb\tTiming!\n", encoding="utf-8")
-        assert not stale([("a", "Min came back")], "work/review/b001.txt")[0]  # already applied: nothing to review
-        assert main(["fix", "fix_b001.tsv"]) == 0 and index()["b"]["en"] == "The right timing"  # by name, no --since
-        assert main(["fix", "fix_b001.tsv", "--since", "none"]) == 0 and index()["b"]["en"] == "Timing!"
-        # a phrasing ruling from play (humanqa.py rule): any line, any case, never read as a name row
-        GLOSSARY.write_text(GLOSSARY.read_text(encoding="utf-8") + "\n## Phrasing (from play)\n\n"
-                            "| Avoid | Prefer | why | from |\n|---|---|---|---|\n"
-                            "| thou art / ye | you are | plain modern speech | human QA 003 |\n", encoding="utf-8")
-        t = glossary()
-        assert ([], ["you are"], ["thou art", "ye"]) in t and not any("Avoid" in j for j, _, _ in t)
-        assert problems({"jp": "タイミング"}, "Thou art late", t) == ["phrasing Avoid: thou art (prefer you are)"]
-        assert problems({"jp": "タイミング"}, "Yes, you are late", t) == []  # 'ye' only as a word
-    print("selftest ok")
-
-
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    if sys.argv[1:] == ["--selftest"]:
-        _selftest()
-    else:
-        sys.exit(main(sys.argv[1:]))
+    sys.exit(main(sys.argv[1:]))
