@@ -441,5 +441,6 @@ cues:       .incbin "work/gen/subs.bin"
 
 .align 4
 .include "asm/savelist.asm"
+.include "asm/nameentry.asm"
 .include "asm/miniyz.asm"
 .endarea

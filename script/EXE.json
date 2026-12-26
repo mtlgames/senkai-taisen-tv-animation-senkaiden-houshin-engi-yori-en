@@ -2781,31 +2781,31 @@
   "id": "EXE.005b84",
   "box": "program",
   "jp": "流星のかけら",
-  "en": "Meteor Fragment"
+  "en": "Meteor"
  },
  {
   "id": "EXE.005b94",
   "box": "program",
   "jp": "黄家の紋章",
-  "en": "Ko Family Crest"
+  "en": "Crest"
  },
  {
   "id": "EXE.005ba0",
   "box": "program",
   "jp": "蓮の花ビラ",
-  "en": "Lotus Petal"
+  "en": "Lotus"
  },
  {
   "id": "EXE.005bac",
   "box": "program",
   "jp": "友好の証し",
-  "en": "Proof of Friendship"
+  "en": "Amity"
  },
  {
   "id": "EXE.005bb8",
   "box": "program",
   "jp": "羊飼いの杖",
-  "en": "Shepherd's Staff"
+  "en": "Staff"
  },
  {
   "id": "EXE.005bc4",
@@ -5013,7 +5013,7 @@
   "id": "EXE.0bf764",
   "box": "program",
   "jp": "初期",
-  "en": "Init"
+  "en": "Reset"
  },
  {
   "id": "EXE.0bf76c",

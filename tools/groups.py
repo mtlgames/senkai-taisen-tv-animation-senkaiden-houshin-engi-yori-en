@@ -56,7 +56,7 @@ BOX = {
     "no_items": Box(190),        # the panel leaves a 12 px gap behind the first 36 px, in the original, too
     "entry_title": Box(250),
     "entry_box": Box(118),       # with the entered name in front: 190 in all
-    "entry_side": Box(24),
+    "entry_side": Box(28),
     "reward": Box(110),
     "save": Box(250),
     "save_list": Box(252),

@@ -191,6 +191,39 @@ def staff_roll(b, spans, texts, report):
     return bytes(out + new + bytes(2))
 
 
+def fullwidth(text, room=None):
+    """Latin letters and digits as two-byte Shift-JIS, a space as the full-width one, padded to room cells."""
+    wide = "".join(chr(ord(c) + 0xFEE0) if "!" <= c <= "~" else "\u3000" for c in text)
+    return (wide + "\u3000" * (room - len(wide) if room else 0)).encode("cp932")
+
+
+# The entry screen's pages: 7 rows of 17 cells, in blocks of 5 (asm/nameentry.asm)
+NAME_PAGES = (
+    ("abcde fghij klmno", "pqrst uvwxy z", "", "01234 56789", "!?.-"),
+    ("ABCDE FGHIJ KLMNO", "PQRST UVWXY Z", "", "01234 56789", "!?.-"),
+)
+# names the hero may not take: the original's list, as far as 6 letters allow (NUL pair after each, two after all)
+NAMES_TAKEN = ("Taiko", "KoHiko", "Hiko", "Dokoso", "Doko", "Tenko", "Shinko", "Dakki", "Daji")
+NAMES_AT = 0x25AC
+
+
+def name_entry(b):
+    """S12's body with Latin pages for the two kana pages and digits for the first kanji group."""
+    b = bytearray(b)
+    for start, rows in zip((0xB12, 0xC00), NAME_PAGES):
+        assert b[start:start + 2] in ("あ".encode("cp932"), "ア".encode("cp932")), "name grid moved"
+        page = b"".join(fullwidth(row, 17) for row in rows + ("",) * (7 - len(rows)))
+        b[start:start + len(page)] = page
+    b[0xCEE:0xCF6] = fullwidth("0000")  # the group's label
+    b[0xE82:0xED4] = fullwidth("0123456789!?.-", (0xED4 - 0xE82) // 2)
+    assert b[NAMES_AT:NAMES_AT + 6] == "太公望".encode("cp932"), "name list moved"
+    room = b.index(b"\0\0\0\0", NAMES_AT) + 4 - NAMES_AT
+    names = b"".join(fullwidth(n) + b"\0\0" for n in NAMES_TAKEN) + b"\0\0"
+    assert len(names) <= room, f"reserved names: {len(names)} bytes, {room} free"
+    b[NAMES_AT:NAMES_AT + len(names)] = names
+    return bytes(b)
+
+
 def main_file(path, texts, report):
     d = path.read_bytes()
     size = 4 + int.from_bytes(d[2:4], "big")
@@ -201,6 +234,8 @@ def main_file(path, texts, report):
     else:
         spans = textfmt.script_entries(b, name, main=True)
         body = {"S11": save_menu, "S14": staff_roll}.get(name, fixed)(b, spans, texts, report)
+        if name == "S12":
+            body = name_entry(body)
     if len(body) > max(BODY_MAX, len(b)):
         report.add(name, len(body), BODY_MAX)
     return d[:2] + len(body).to_bytes(2, "big") + body + d[size:]
@@ -292,6 +327,10 @@ def references(exe):
     return out
 
 
+# the save shop's passwords (pointer table 0x800AD564); the entry screen takes 6 letters
+PASSWORDS = {f"EXE.{at:06x}" for at in (0x5B84, 0x5B94, 0x5BA0, 0x5BAC, 0x5BB8)}
+
+
 def program(exe, texts, report):
     """The program with its strings replaced (before or after the renderer patch: the ranges do not overlap)."""
     new = bytearray(exe)
@@ -303,7 +342,8 @@ def program(exe, texts, report):
         en = texts.get(entry["id"])
         if not en or entry["box"] == "debug":
             continue
-        raw = textfmt.encode(en)
+        # a password is compared with what the entry screen builds: two bytes a letter
+        raw = fullwidth(en) if entry["id"] in PASSWORDS and en.isascii() else textfmt.encode(en)
         if entry["box"] == "record":
             room = textfmt.RECORD_NAME - 1
             if len(raw) > room:
@@ -363,7 +403,7 @@ def write_all(out, texts, exe):
             if data is not None:
                 done[path.relative_to(textfmt.TREE)] = data
     for path in sorted((textfmt.TREE / "SCP" / "MAIN").glob("S*.BIN")):
-        if any(k.startswith(path.stem + ".") for k in texts):
+        if path.stem == "S12" or any(k.startswith(path.stem + ".") for k in texts):
             done[path.relative_to(textfmt.TREE)] = main_file(path, texts, report)
     if any(k.startswith("AMAP.") for k in texts):
         done[textfmt.MAPS] = map_file(textfmt.TREE / textfmt.MAPS, texts, report)
