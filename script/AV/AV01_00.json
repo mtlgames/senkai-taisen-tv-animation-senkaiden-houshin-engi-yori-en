@@ -3,6392 +3,6392 @@
   "id": "AV01_00.00.001f",
   "box": "win0f_0",
   "jp": "[07 000005][06 050009000500]霊穴付近の小川[02 01009600]",
-  "en": ""
+  "en": "[07 000005][06 050009000500]A stream near the Spirit Vent[02 01009600]"
  },
  {
   "id": "AV01_00.00.008d",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.00.00a0",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "何を釣ってるのかな？",
-  "en": ""
+  "en": "What are you fishing for?"
  },
  {
   "id": "AV01_00.00.00dd",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.00ee",
   "box": "say",
   "speaker": "太公望",
   "jp": "普賢か……意外な大モノが釣れたのう……",
-  "en": ""
+  "en": "Fugen, is it? My, I've landed an unexpectedly big[nl]one..."
  },
  {
   "id": "AV01_00.00.0138",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.00.014b",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "相変わらずだね、望ちゃん。",
-  "en": ""
+  "en": "You never change, do you, Bo-chan?"
  },
  {
   "id": "AV01_00.00.0189",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.019a",
   "box": "say",
   "speaker": "太公望",
   "jp": "おぬしも相変わらずガラクタ集めか。",
-  "en": ""
+  "en": "Nor do you. Still collecting junk, I see."
  },
  {
   "id": "AV01_00.00.01e0",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.00.01f3",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "ガラクタはヒドイなぁ。[nl]大事な研究の材料なんだよ、こう見えても。",
-  "en": ""
+  "en": "Junk? That's mean. These are important research[nl]materials, you know. Even if they don't look it."
  },
  {
   "id": "AV01_00.00.0257",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.0268",
   "box": "say",
   "speaker": "太公望",
   "jp": "研究か……それに比べて、わしは情けないのう。[nl]修行をサボっては、こうして魚釣りをする毎日。",
-  "en": ""
+  "en": "Research, hmm? What a sorry sight I am by[nl]comparison. I skip my training and spend every day[nl]fishing like this."
  },
  {
   "id": "AV01_00.00.02e6",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.00.02f9",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "望ちゃんは考え事をするために、[nl]釣りをしてるんだよね。僕は知ってるんだ……",
-  "en": ""
+  "en": "You fish so you can think, don't you, Bo-chan? I know[nl]you do..."
  },
  {
   "id": "AV01_00.00.0367",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.0378",
   "box": "say",
   "speaker": "太公望",
   "jp": "どんな魚が釣れるかしか考えておらんよ。",
-  "en": ""
+  "en": "All I think about is what sort of fish I'll catch."
  },
  {
   "id": "AV01_00.00.03cf",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.00.03e2",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "………",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV01_00.00.040c",
   "box": "name",
   "jp": "[04]白鶴童子",
-  "en": ""
+  "en": "[04]Hakutsuru Doji"
  },
  {
   "id": "AV01_00.00.041f",
   "box": "say",
   "speaker": "白鶴童子",
   "jp": "……師叔（スース）……太公望師叔～！",
-  "en": ""
+  "en": "...Susu... Taikobo Susuuu!"
  },
  {
   "id": "AV01_00.00.0467",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.0478",
   "box": "say",
   "speaker": "太公望",
   "jp": "おお、白鶴童子ではないか。何事か？",
-  "en": ""
+  "en": "Oh, if it isn't Hakutsuru Doji. What's the matter?"
  },
  {
   "id": "AV01_00.00.04be",
   "box": "name",
   "jp": "[04]白鶴童子",
-  "en": ""
+  "en": "[04]Hakutsuru Doji"
  },
  {
   "id": "AV01_00.00.04d1",
   "box": "say",
   "speaker": "白鶴童子",
   "jp": "元始天尊（げんしてんそん）さまがお呼びです。",
-  "en": ""
+  "en": "Genshi Tenson-sama is asking for you."
  },
  {
   "id": "AV01_00.00.0521",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.0532",
   "box": "say",
   "speaker": "太公望",
   "jp": "はて、また何かやらかしてしまったかのう？[nl]身におぼえはないのだが……",
-  "en": ""
+  "en": "Hmm, have I gone and done something again? I don't[nl]recall a thing..."
  },
  {
   "id": "AV01_00.00.059a",
   "box": "name",
   "jp": "[04]白鶴童子",
-  "en": ""
+  "en": "[04]Hakutsuru Doji"
  },
  {
   "id": "AV01_00.00.05ad",
   "box": "say",
   "speaker": "白鶴童子",
   "jp": "お説教ではありませんよ。[nl]何か、大事なお話があるとのことです。",
-  "en": ""
+  "en": "It isn't a lecture this time. He says he has something[nl]important to discuss."
  },
  {
   "id": "AV01_00.00.060f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.0620",
   "box": "say",
   "speaker": "太公望",
   "jp": "ううむ、なんだかいやーな予感がするのう。",
-  "en": ""
+  "en": "Hmmm. I have a baaad feeling about this."
  },
  {
   "id": "AV01_00.00.066c",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.00.067f",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "そうかな。僕には、望ちゃんがやるべき時が[nl]来た。そんな予感がするよ……",
-  "en": ""
+  "en": "Do you? My feeling is that the time has come for you[nl]to do what you're meant to do, Bo-chan..."
  },
  {
   "id": "AV01_00.00.06e9",
   "box": "name",
   "jp": "[04]白鶴童子",
-  "en": ""
+  "en": "[04]Hakutsuru Doji"
  },
  {
   "id": "AV01_00.00.06fc",
   "box": "say",
   "speaker": "白鶴童子",
   "jp": "普賢真人さまの言う通りです。釣りばかりしてる場合ではありませんよ、師叔。",
-  "en": ""
+  "en": "Fugen Shinjin-sama is right. This is no time to be[nl]fishing, Susu."
  },
  {
   "id": "AV01_00.00.0768",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.00.077b",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "がんばって、望ちゃん。",
-  "en": ""
+  "en": "Good luck, Bo-chan."
  },
  {
   "id": "AV01_00.00.07b5",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.07c6",
   "box": "say",
   "speaker": "太公望",
   "jp": "釣り遊びも潮時かもしれぬな。参ろう。",
-  "en": ""
+  "en": "Perhaps the tide has gone out on my fishing days. Let[nl]us be off."
  },
  {
   "id": "AV01_00.00.084b",
   "box": "win0f_0",
   "jp": "[07 000005][06 050009000500]崑崙山　玉虚宮[02 01009600]",
-  "en": ""
+  "en": "[07 000005][06 050009000500]Kongrong Mountains, Gyokukyo Palace[02 01009600]"
  },
  {
   "id": "AV01_00.00.08c9",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.08da",
   "box": "say",
   "speaker": "太公望",
   "jp": "ぎゃっ！　妖怪仙人！！",
-  "en": ""
+  "en": "Gyah! A yokai sennin!!"
  },
  {
   "id": "AV01_00.00.0936",
   "box": "say",
   "speaker": "太公望",
   "jp": "……かと思ったら、元始天尊さまでしたか。[nl]もう、驚かせないでくださいよー！！",
-  "en": ""
+  "en": "...Oh, it's only you, Genshi Tenson-sama. Really now,[nl]don't scare me like that!!"
  },
  {
   "id": "AV01_00.00.0994",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV01_00.00.09a7",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "誰が妖怪仙人じゃ？　仙界の重鎮たるわしを[nl]つかまえて、よくそういうことが言えるのう？[01][04]それより、どうじゃ？[nl]修行ははかどっておるか？",
-  "en": ""
+  "en": "Who's a yokai sennin? I am a pillar of the Sennin[nl]World, and you dare say that to my face, hmm?[01][04]Never mind that. How goes it? Is your training coming[nl]along?"
  },
  {
   "id": "AV01_00.00.0a4e",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.0a5f",
   "box": "say",
   "speaker": "太公望",
   "jp": "え？　え、ええ……[nl]著しく良い成果が出ております。[nl]自分の才能が恐ろしい……ふふふ……",
-  "en": ""
+  "en": "Huh? Y-Yes, well... I'm getting remarkable results. My[nl]own talent frightens me... Heh heh heh..."
  },
  {
   "id": "AV01_00.00.0ad5",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV01_00.00.0ae8",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "ウソをこくでなーい！！[nl]おまえはいつも瞑想するフリをしながら、[nl]居眠りばかりしておるではないか！[01][04]よほど、通常の修行が向いておらぬようじゃな。[nl]説教するのももう飽きた。[nl]よって、わしは特別メニューを用意した。",
-  "en": ""
+  "en": "Don't you lie to meee!! You only pretend to meditate.[nl]You're always fast asleep![01][04]Ordinary training clearly doesn't suit you, and I'm tired[nl]of lecturing. So I have prepared a special training[nl]program for you."
  },
  {
   "id": "AV01_00.00.0bda",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.0beb",
   "box": "say",
   "speaker": "太公望",
   "jp": "特別メニュー？",
-  "en": ""
+  "en": "A special training program?"
  },
  {
   "id": "AV01_00.00.0c1e",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV01_00.00.0c31",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "これをおまえに預ける……[nl]『封神の書』じゃ。",
-  "en": ""
+  "en": "I entrust this to you... The 'Hoshin List'."
  },
  {
   "id": "AV01_00.00.0c81",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.0c92",
   "box": "say",
   "speaker": "太公望",
   "jp": "『封神の書』……",
-  "en": ""
+  "en": "The 'Hoshin List'..."
  },
  {
   "id": "AV01_00.00.0cc6",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV01_00.00.0cd9",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "おまえも知っての通り……人間界はいま、金鰲島[nl]（きんごうとう）出身の仙女、妲己（だっき）の[nl]手に落ち、乱れに乱れておる。[01][04]殷（いん）を食い物にし、好き放題の妲己をこの[nl]まま放っておくわけにはいかぬ。[nl]そこで、わしは、ある計画を思いついた。",
-  "en": ""
+  "en": "As you know, the human world has fallen into the[nl]hands of Dakki, a sennin from Kingo Island, and it is in[nl]utter chaos.[01][04]She feeds on Yin and does as she pleases. We cannot[nl]leave her be. And so I have come up with a certain[nl]project."
  },
  {
   "id": "AV01_00.00.0de9",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.0dfa",
   "box": "say",
   "speaker": "太公望",
   "jp": "ある計画……？[nl]それは一体……",
-  "en": ""
+  "en": "A certain project...? What in the world is it...?"
  },
  {
   "id": "AV01_00.00.0e38",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV01_00.00.0e4b",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "ヤツらを人間界から追放し、新たに作った『神界[nl]（しんかい）』に封印する計画……名づけて、[nl]『封神計画』！",
-  "en": ""
+  "en": "To banish her kind from the human world and seal[nl]them in a newly made 'Divine World'... I call it the[nl]'Hoshin Project'!"
  },
  {
   "id": "AV01_00.00.0ec5",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV01_00.00.0ed8",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "その書には、神界行きの者どもが書かれておる。[nl]そして、リストにある妖怪仙人たちを倒す！[nl]それを、おまえの新しい修行とする！！",
-  "en": ""
+  "en": "That list names those bound for the Divine World. You[nl]will defeat the yokai sennin on it! That is your new[nl]training!!"
  },
  {
   "id": "AV01_00.00.0f74",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.0f85",
   "box": "say",
   "speaker": "太公望",
   "jp": "そ、そんなぁ……あれ？[nl]でも、仙人や道士に殺しは御法度のはずでは！？",
-  "en": ""
+  "en": "Wh-What!? Hold on... Aren't sennin and doshi strictly[nl]forbidden to kill!?"
  },
  {
   "id": "AV01_00.00.0fea",
   "box": "name",
   "jp": "[04]白鶴童子",
-  "en": ""
+  "en": "[04]Hakutsuru Doji"
  },
  {
   "id": "AV01_00.00.0ffd",
   "box": "say",
   "speaker": "白鶴童子",
   "jp": "心配には及びません。[nl]アレを見てください。",
-  "en": ""
+  "en": "There's no need to worry. Please look over there."
  },
  {
   "id": "AV01_00.00.105a",
   "box": "name",
   "jp": "[04]白鶴童子",
-  "en": ""
+  "en": "[04]Hakutsuru Doji"
  },
  {
   "id": "AV01_00.00.106d",
   "box": "say",
   "speaker": "白鶴童子",
   "jp": "アレは封神台というものです。人間界で倒された[nl]仙道の魂を封印する装置です。魂さえ生きていれ[nl]ば仙道は再生できます。殺生にはなりません。",
-  "en": ""
+  "en": "That is the Hoshindai. It seals the souls of sendo who[nl]are defeated in the human world. As long as the soul[nl]lives, a sendo can be restored, so it isn't killing."
  },
  {
   "id": "AV01_00.00.112b",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV01_00.00.113e",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "……というわけじゃ。頼んだぞ。[nl]まさか、断る気ではあるまいな？？",
-  "en": ""
+  "en": "...And there you have it. I'm counting on you. Surely[nl]you don't mean to refuse, hmm??"
  },
  {
   "id": "AV01_00.00.11a8",
   "box": "choice",
   "jp": "……わしにおまかせくだされ！",
-  "en": ""
+  "en": "...Leave it to me, sir!"
  },
  {
   "id": "AV01_00.00.11c6",
   "box": "choice",
   "jp": "イヤじゃ！　わしはやりませぬ！",
-  "en": ""
+  "en": "No way! I won't do it!"
  },
  {
   "id": "AV01_00.00.11f4",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "まだそんなコトを言うか、うぬぬ……[nl]も……もう１回だけ言うぞ。[nl]封神計画はまかせたぞ、太公望！",
-  "en": ""
+  "en": "Still talking like that, are you? Grrr... I-I'll say it just[nl]once more. The Hoshin Project is in your hands,[nl]Taikobo!"
  },
  {
   "id": "AV01_00.00.127c",
   "box": "choice",
   "jp": "やりますよ……やりますとも！",
-  "en": ""
+  "en": "I'll do it... Fine, I'll do it!"
  },
  {
   "id": "AV01_00.00.129a",
   "box": "choice",
   "jp": "あんたがやれ！！",
-  "en": ""
+  "en": "Do it yourself!!"
  },
  {
   "id": "AV01_00.00.12c2",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "このたわけ者！　わしが動けば金鰲島との戦争に[nl]発展しかねん。どうしてもやらぬと言うのなら、[nl]太公望よ、おまえは破門じゃ！！",
-  "en": ""
+  "en": "You fool! If I made a move, it could mean war with[nl]Kingo Island. If you absolutely refuse, Taikobo, then[nl]you are expelled!!"
  },
  {
   "id": "AV01_00.00.135d",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.136e",
   "box": "say",
   "speaker": "太公望",
   "jp": "は、破門～～～！？　そんなぁ……ズル～い！！[nl]わかりましたよ……やります！！[nl]やればいいんでしょ、やれば！！",
-  "en": ""
+  "en": "E-Expelled!? Oh, come on... That's not faaair!! All right,[nl]all right... I'll do it!! I just have to do it, don't I!?"
  },
  {
   "id": "AV01_00.00.13fa",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV01_00.00.140d",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "よく言った！　それでこそ、わしの弟子じゃ。[nl]では、これをおまえに授けよう……",
-  "en": ""
+  "en": "Well said! That's my disciple. Now then, I bestow this[nl]upon you..."
  },
  {
   "id": "AV01_00.00.146e",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "大気を操る宝貝（ぱおぺえ）……[nl]……『打神鞭（だしんべん）』じゃ！",
-  "en": ""
+  "en": "A paope that commands the very air... 'Dashinben'!"
  },
  {
   "id": "AV01_00.00.14d0",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.14e1",
   "box": "say",
   "speaker": "太公望",
   "jp": "パ……宝貝！！[nl]仙人の力を増幅させる必殺兵器！！[nl]ううん、なんだかやる気が湧いてきたぞ。",
-  "en": ""
+  "en": "A p-paope!! The deadly weapon that amplifies a[nl]sennin's power!! Ooh, I do believe I'm getting[nl]motivated."
  },
  {
   "id": "AV01_00.00.155f",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV01_00.00.1572",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "それともうひとつ……",
-  "en": ""
+  "en": "And one more thing..."
  },
  {
   "id": "AV01_00.00.15b4",
   "box": "name",
   "jp": "[04]白鶴童子",
-  "en": ""
+  "en": "[04]Hakutsuru Doji"
  },
  {
   "id": "AV01_00.00.15c7",
   "box": "say",
   "speaker": "白鶴童子",
   "jp": "霊獣『四不象（すーぷーしゃん）』です。[nl]乗り物としてお使いください。",
-  "en": ""
+  "en": "This is the spirit beast 'Supushan'. Please use him as[nl]your mount."
  },
  {
   "id": "AV01_00.00.162a",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.00.163b",
   "box": "say",
   "speaker": "四不象",
   "jp": "太公望さんっスね？　ボクは四不象っス。[nl]スープーと呼んでくださいっス。",
-  "en": ""
+  "en": "You're Taikobo-san, right? I'm Supushan. Just call me[nl]Supu, okay?"
  },
  {
   "id": "AV01_00.00.16a1",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.16b2",
   "box": "say",
   "speaker": "太公望",
   "jp": "おお、よろしく頼むぞ、スープーよ。[nl]あぁ……やる気全開バリバリだ！！",
-  "en": ""
+  "en": "Ah, I look forward to working with you, Supu. Ohhh...[nl]I'm all fired up and raring to go!!"
  },
  {
   "id": "AV01_00.00.1711",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.1722",
   "box": "say",
   "speaker": "太公望",
   "jp": "で、あとは何をくれるんです、元始天尊さまぁ？",
-  "en": ""
+  "en": "So, what else do I get, Genshi Tenson-samaaa?"
  },
  {
   "id": "AV01_00.00.176e",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV01_00.00.1781",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "おまえというヤツは……[nl]とっとと行ってしまえ～～～！！",
-  "en": ""
+  "en": "Why, you... Get out of here this instaaant!!"
  },
  {
   "id": "AV01_00.00.17dc",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.00.17ed",
   "box": "say",
   "speaker": "太公望",
   "jp": "い、行って参りま～す！！",
-  "en": ""
+  "en": "I-I'm on my waaay!!"
  },
  {
   "id": "AV01_00.00.18a0",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.00.18b1",
   "box": "say",
   "speaker": "申公豹",
   "jp": "『封神計画』……[nl]面白いことを聞いてしまいましたね。",
-  "en": ""
+  "en": "The 'Hoshin Project'... My, what an interesting thing to[nl]overhear."
  },
  {
   "id": "AV01_00.00.1901",
   "box": "name",
   "jp": "[04]黒点虎",
-  "en": ""
+  "en": "[04]Kokutenko"
  },
  {
   "id": "AV01_00.00.1912",
   "box": "say",
   "speaker": "黒点虎",
   "jp": "どうする？　妲己ちゃんに報告する？",
-  "en": ""
+  "en": "What now? Gonna tell Dakki-chan?"
  },
  {
   "id": "AV01_00.00.1950",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.00.1961",
   "box": "say",
   "speaker": "申公豹",
   "jp": "もちろんですよ！　私も妲己同様、[nl]甘い汁を吸っている身ですからね。",
-  "en": ""
+  "en": "But of course! I am living off the fat of the land, after[nl]all, just as Dakki is."
  },
  {
   "id": "AV01_00.00.19d8",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.00.19e9",
   "box": "say",
   "speaker": "申公豹",
   "jp": "もっとも、太公望とかいう道士が[nl]妲己を倒せるとは思いませんが……",
-  "en": ""
+  "en": "Although I hardly think some doshi named Taikobo is[nl]capable of defeating Dakki..."
  },
  {
   "id": "AV01_00.00.22c9",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.00.22ff",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.00.2354",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.00.237c",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.00.2469",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.01.0075",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.01.007b",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.01.0094",
   "box": "name",
   "jp": "[04]門番",
-  "en": ""
+  "en": "[04]Gatekeeper"
  },
  {
   "id": "AV01_00.01.00a3",
   "box": "say",
   "speaker": "門番",
   "jp": "ここは殷の都・朝歌だ。[01][04]禁城なら、この門をまっすぐ行った突き当りだが[nl]おまえのような者が簡単には入れんぞ。[nl]記念撮影でもして、帰るんだな。",
-  "en": ""
+  "en": "This is Choka, capital of Yin.[01][04]The Forbidden Palace is straight ahead through this[nl]gate, but the likes of you won't get in easily. Take a[nl]souvenir photo and go home."
  },
  {
   "id": "AV01_00.01.017c",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.01.018d",
   "box": "say",
   "speaker": "四不象",
   "jp": "御主人、着いたっスよ。[nl]ボスの妲己をいきなり倒すって言ってましたけど[nl]何か秘策でもあるっスか？",
-  "en": ""
+  "en": "We're here, Master! You said we're gonna go for the[nl]head and take out Dakki first, but have you got some[nl]kinda secret plan?"
  },
  {
   "id": "AV01_00.01.020b",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.01.021c",
   "box": "say",
   "speaker": "太公望",
   "jp": "秘策など必要ない。直接禁城に乗り込むのだ。[nl]案外、真っ向勝負が有効だったりするもの。[nl]ダメならダメでその時考えれば良い。",
-  "en": ""
+  "en": "No secret plan needed. We march straight into the[nl]Forbidden Palace. A frontal attack can work[nl]surprisingly well.[01][04]If it fails, it fails, and we'll think of something then."
  },
  {
   "id": "AV01_00.01.02be",
   "box": "name",
   "jp": "[04]門番",
-  "en": ""
+  "en": "[04]Gatekeeper"
  },
  {
   "id": "AV01_00.01.02cd",
   "box": "say",
   "speaker": "門番",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV01_00.01.0306",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.01.030c",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.01.0325",
   "box": "name",
   "jp": "[04]門番",
-  "en": ""
+  "en": "[04]Gatekeeper"
  },
  {
   "id": "AV01_00.01.0334",
   "box": "say",
   "speaker": "門番",
   "jp": "ここは殷の都・朝歌だ。[01][04]禁城なら、この門をまっすぐ行った突き当りだが[nl]おまえのような者が簡単には入れんぞ。[nl]記念撮影でもして、帰るんだな。",
-  "en": ""
+  "en": "This is Choka, capital of Yin.[01][04]The Forbidden Palace is straight ahead through this[nl]gate, but the likes of you won't get in easily. Take a[nl]souvenir photo and go home."
  },
  {
   "id": "AV01_00.01.03f7",
   "box": "win0f_0",
   "jp": "[04][06 050007000600]そのころ、禁城……",
-  "en": ""
+  "en": "[04][06 050007000600]Meanwhile, in the Forbidden Palace..."
  },
  {
   "id": "AV01_00.01.0440",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.01.044f",
   "box": "say",
   "speaker": "妲己",
   "jp": "封神計画？　喜劇だわん鶚[nl]３００人以上もの仙人・道士を統括するわらわを[nl]太公望とかいう無名の道士が倒すですって？[01][04]わらわの権力、テンプテーションの前には、[nl]太公望などとるに足らない哀れな微生物……[nl]放っておいても問題ないでしょう？",
-  "en": ""
+  "en": "The Hoshin Project? How hilarious♥ I command over[nl]300 sennin and doshi, and some nameless doshi called[nl]Taikobo is going to defeat me?[01][04]Before my power, before Temptation, he's just a poor[nl]little microbe, not worth a thought... We can simply[nl]ignore him, can't we, darling?"
  },
  {
   "id": "AV01_00.01.0557",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.01.0568",
   "box": "say",
   "speaker": "申公豹",
   "jp": "確かにその通りですね。あなたは私の次くらいに[nl]強いですから……でも、私は少々気になるので、[nl]様子をうかがってみようと思います。",
-  "en": ""
+  "en": "You are quite right. You are, after all, the strongest[nl]there is, next to me... Still, I am a little curious, so I[nl]believe I shall go and see how he is doing."
  },
  {
   "id": "AV01_00.01.0606",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.01.0615",
   "box": "say",
   "speaker": "陳桐",
   "jp": "おい申公豹（しんこうひょう）！！[nl]妲己さまが放っとけと言ったんだ！！[nl]命令に反するつもりか！！",
-  "en": ""
+  "en": "Hey, Shinkohyo!! Dakki-sama said to ignore him!! Do[nl]you mean to defy her orders!?"
  },
  {
   "id": "AV01_00.01.0698",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.01.06a9",
   "box": "say",
   "speaker": "申公豹",
   "jp": "私は妲己の下僕ではなく、客としてここに[nl]いるのです。勘違いしては困りますね。[nl]陳桐将軍……",
-  "en": ""
+  "en": "I am here as a guest, not as Dakki's servant. I would[nl]hate for you to misunderstand that, General Chinto..."
  },
  {
   "id": "AV01_00.01.0723",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.01.0732",
   "box": "say",
   "speaker": "妲己",
   "jp": "そうなのよん、陳桐鶚　申公豹を怒らせたら[nl]大変よん鶚　ホント、怖いんだから。[nl]ねえん、申公豹？",
-  "en": ""
+  "en": "That's riiight, Chinto♥ It's just terrible when you make[nl]Shinkohyo angry♥ He's so verrry scary. Aren't you,[nl]Shinkohyo?"
  },
  {
   "id": "AV01_00.01.07b0",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.01.07c1",
   "box": "say",
   "speaker": "申公豹",
   "jp": "私は面白くなればそれでいいのです。[nl]では、失礼します。",
-  "en": ""
+  "en": "As long as things get interesting, I am content. Now, if[nl]you will excuse me."
  },
  {
   "id": "AV01_00.01.0817",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.01.0826",
   "box": "say",
   "speaker": "妲己",
   "jp": "封神計画……[02 01001e00]うふ鶚",
-  "en": ""
+  "en": "The Hoshin Project...[02 01001e00] Tee-hee♥"
  },
  {
   "id": "AV01_00.01.0886",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.01.0897",
   "box": "say",
   "speaker": "太公望",
   "jp": "西の羌族の村へ急ぐのだ。",
-  "en": ""
+  "en": "Make haste to Kyo Village in the west."
  },
  {
   "id": "AV01_00.01.08ee",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.01.08ff",
   "box": "say",
   "speaker": "四不象",
   "jp": "ラジャーッス、御主人！！",
-  "en": ""
+  "en": "Roger that, Master!!"
  },
  {
   "id": "AV01_00.01.11ad",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.01.11e3",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.01.1238",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.01.1260",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.01.134d",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.02.005d",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.02.0063",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.02.007c",
   "box": "name",
   "jp": "[04]おばあさん",
-  "en": ""
+  "en": "[04]Old Woman"
  },
  {
   "id": "AV01_00.02.0091",
   "box": "say",
   "speaker": "おばあさん",
   "jp": "朝歌と言えば、ここ、西の繁華街よ。[nl]でも、最近は不況でパッとしないのよね。[nl]紂王さまが遊んでばかりだから……",
-  "en": ""
+  "en": "When you say Choka, I think of the west market, right[nl]here! It's been dreary lately, though, what with the[nl]slump. King Chu-sama does nothing but play..."
  },
  {
   "id": "AV01_00.02.016c",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.02.0172",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.02.0178",
   "box": "plaque",
   "jp": "禁城",
-  "en": ""
+  "en": "Palace"
  },
  {
   "id": "AV01_00.02.017e",
   "box": "plaque",
   "jp": "春了",
-  "en": ""
+  "en": "Shunryo"
  },
  {
   "id": "AV01_00.02.0197",
   "box": "name",
   "jp": "[04]おばあさん",
-  "en": ""
+  "en": "[04]Old Woman"
  },
  {
   "id": "AV01_00.02.01ac",
   "box": "say",
   "speaker": "おばあさん",
   "jp": "禁城と言えば宴会。宴会と言えば食堂ね。[nl]お城への配達で、大もうけしてるって話よ。マス[nl]ターなら裏ルートでお城に入れてくれるかも。",
-  "en": ""
+  "en": "Say the Forbidden Palace, and I think of banquets.[nl]Say banquets, and I think of the diner! They say it's[nl]making a fortune delivering there.[01][04]The owner might be able to sneak you into the palace."
  },
  {
   "id": "AV01_00.02.024b",
   "box": "name",
   "jp": "[04]おばあさん",
-  "en": ""
+  "en": "[04]Old Woman"
  },
  {
   "id": "AV01_00.02.0260",
   "box": "say",
   "speaker": "おばあさん",
   "jp": "春了と言えば……[nl]春了と言えば……あら？[nl]知らないわ、ごめんなさい。",
-  "en": ""
+  "en": "Say Shunryo, and I think of... Say Shunryo, and I think[nl]of... Oh, dear. I don't know him. Sorry!"
  },
  {
   "id": "AV01_00.02.0b3f",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.02.0b75",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.02.0bca",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.02.0bf2",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.02.0cdf",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.03.005d",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.03.0063",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.03.007c",
   "box": "name",
   "jp": "[04]薪売り",
-  "en": ""
+  "en": "[04]Firewood Seller"
  },
  {
   "id": "AV01_00.03.008d",
   "box": "say",
   "speaker": "薪売り",
   "jp": "ここは、東の繁華街です。[nl]昔はもっと華やかだったんですよ……[nl]皇后・妲己のせいだ……[01][04]俺、そのうちに朝歌を出ようと思ってるんです。[nl]もうガマンできません……",
-  "en": ""
+  "en": "This is the east market. It used to be a lot livelier... It's[nl]all the fault of the Empress, Dakki...[01][04]I'm thinking of leaving Choka soon. I can't take any[nl]more of this..."
  },
  {
   "id": "AV01_00.03.019a",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.03.01a0",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.03.01a6",
   "box": "plaque",
   "jp": "禁城",
-  "en": ""
+  "en": "Palace"
  },
  {
   "id": "AV01_00.03.01ac",
   "box": "plaque",
   "jp": "春了",
-  "en": ""
+  "en": "Shunryo"
  },
  {
   "id": "AV01_00.03.01c5",
   "box": "name",
   "jp": "[04]薪売り",
-  "en": ""
+  "en": "[04]Firewood Seller"
  },
  {
   "id": "AV01_00.03.01d6",
   "box": "say",
   "speaker": "薪売り",
   "jp": "ウワサでは、城では毎日、大宴会が開かれてて、[nl]食堂から出前をとっているそうです。マスターが[nl]何か知ってるんじゃないですかね？",
-  "en": ""
+  "en": "Rumor has it there's a big banquet at the palace every[nl]day, and they order in from the diner. Maybe the[nl]owner knows something?"
  },
  {
   "id": "AV01_00.03.0271",
   "box": "name",
   "jp": "[04]薪売り",
-  "en": ""
+  "en": "[04]Firewood Seller"
  },
  {
   "id": "AV01_00.03.0282",
   "box": "say",
   "speaker": "薪売り",
   "jp": "春了……ですか。[nl]この街にも子供は大勢いますからねー。[nl]俺は心当たりないです。すいません。",
-  "en": ""
+  "en": "Shunryo, huh? Well, there are a lot of kids in this town.[nl]Doesn't ring a bell. Sorry."
  },
  {
   "id": "AV01_00.03.0b77",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.03.0bad",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.03.0c02",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.03.0c2a",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.03.0d17",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.04.005d",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.04.0063",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.04.007c",
   "box": "name",
   "jp": "[04]おじさん",
-  "en": ""
+  "en": "[04]Man"
  },
  {
   "id": "AV01_00.04.008f",
   "box": "say",
   "speaker": "おじさん",
   "jp": "ここは西の下町です。[nl]昔は私もここで薬屋をやっていたのですが……[nl]この国はどうなってしまったのか……",
-  "en": ""
+  "en": "These are the west backstreets. I used to run a[nl]medicine shop here myself... What has become of this[nl]country?"
  },
  {
   "id": "AV01_00.04.0162",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.04.0168",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.04.016e",
   "box": "plaque",
   "jp": "禁城",
-  "en": ""
+  "en": "Palace"
  },
  {
   "id": "AV01_00.04.0174",
   "box": "plaque",
   "jp": "春了",
-  "en": ""
+  "en": "Shunryo"
  },
  {
   "id": "AV01_00.04.018d",
   "box": "name",
   "jp": "[04]おじさん",
-  "en": ""
+  "en": "[04]Man"
  },
  {
   "id": "AV01_00.04.01a0",
   "box": "say",
   "speaker": "おじさん",
   "jp": "私も昔は薬を届けに城へ行ったものですが、[nl]店をたたんでからは、一度も……[01][04]今では、食堂ぐらいでしょうか。[nl]皇后は宴会好きですから……食堂へ行けば[nl]何かよい方法が見つかるかもしれません。",
-  "en": ""
+  "en": "I used to deliver medicine to the palace, but since I[nl]closed my shop, I haven't been there once...[01][04]These days it's probably just the diner. The Empress[nl]does love her banquets... Go to the diner, and you[nl]may find some way in."
  },
  {
   "id": "AV01_00.04.0279",
   "box": "name",
   "jp": "[04]おじさん",
-  "en": ""
+  "en": "[04]Man"
  },
  {
   "id": "AV01_00.04.028c",
   "box": "say",
   "speaker": "おじさん",
   "jp": "……ああ、春海さんの息子さんですね。[nl]あの方は立派な人だった……[01][04]でも、春了くんが仇をとろうとするのは危険すぎ[nl]ます。道士さま、どうか春了くんを止めてあげて[nl]ください。お願いします……",
-  "en": ""
+  "en": "...Ah, Shunkai-san's son. Now there was a fine man...[01][04]But it's far too dangerous for Shunryo-kun to seek[nl]revenge. Please, doshi-sama, stop him. I beg of you..."
  },
  {
   "id": "AV01_00.04.0be1",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.04.0c17",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.04.0c6c",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.04.0c94",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.04.0d81",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.05.0057",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.05.0068",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.05.00b3",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.05.00b9",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.05.00d2",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.05.00e3",
   "box": "say",
   "speaker": "太公望",
   "jp": "ここには、誰もおらんようだのう。",
-  "en": ""
+  "en": "There doesn't seem to be anyone here."
  },
  {
   "id": "AV01_00.05.011d",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.05.012e",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.05.017c",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.05.018d",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.05.01d8",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.05.01de",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.05.01f7",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.05.0208",
   "box": "say",
   "speaker": "太公望",
   "jp": "ここには、誰もおらんようだのう。",
-  "en": ""
+  "en": "There doesn't seem to be anyone here."
  },
  {
   "id": "AV01_00.05.0242",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.05.0253",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.05.02a1",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.05.02b2",
   "box": "say",
   "speaker": "太公望",
   "jp": "……あの少年は、一体どこに住んでるのだ？[nl]申公豹はこの辺りに住んでいると言っていたが。[nl]どこにいるんだ、春了よ……",
-  "en": ""
+  "en": "...Where in the world does that boy live? Shinkohyo[nl]said it was somewhere around here. Where are you,[nl]Shunryo...?"
  },
  {
   "id": "AV01_00.05.0344",
   "box": "name",
   "jp": "[04]春了",
-  "en": ""
+  "en": "[04]Shunryo"
  },
  {
   "id": "AV01_00.05.0353",
   "box": "say",
   "speaker": "春了",
   "jp": "あんたたち、おいらに何の用だい？[nl]妲己の仲間のバケモノ仙道か！[nl]でも、そんなに強そうじゃないしな……",
-  "en": ""
+  "en": "Hey, what do you guys want with me? You're monster[nl]sendo, aren't you? Dakki's pals! But you don't look all[nl]that strong..."
  },
  {
   "id": "AV01_00.05.03d7",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.05.03e8",
   "box": "say",
   "speaker": "太公望",
   "jp": "ううむ、そう見えるか……だが、これでも少しは[nl]名の知れた道士なんだが。それより少年、父上の[nl]話は聞いた。だが、仙道と戦うのは危険だ。[01][04]そういうのはわしにまかせるのだ……[nl]わしの持っている必殺宝貝・打神鞭があれば、[nl]やつらもイチコロよ！！",
-  "en": ""
+  "en": "Hmm, is that how I look? I'll have you know I'm a doshi[nl]of some small renown. But listen, my boy. I heard[nl]about your father. Fighting sendo is dangerous.[01][04]Leave that sort of thing to me... With my deadly[nl]paope, Dashinben, I'll knock them flat in one blow!!"
  },
  {
   "id": "AV01_00.05.04f6",
   "box": "name",
   "jp": "[04]春了",
-  "en": ""
+  "en": "[04]Shunryo"
  },
  {
   "id": "AV01_00.05.0505",
   "box": "say",
   "speaker": "春了",
   "jp": "本当に？[02 01000f00]　本当に陳桐や妲己を倒してくれるの？おいらも、今から禁城に行くところだったんだ！[01][04]一緒に禁城に行って、あいつらを倒そうよ！[nl]お願いだよ、道士さま！！",
-  "en": ""
+  "en": "Really?[02 01000f00] You'll really beat Chinto and Dakki for me? I[nl]was just on my way to the Forbidden Palace![01][04]Let's go there together and beat 'em! Please,[nl]doshi-sama!!"
  },
  {
   "id": "AV01_00.05.05c9",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.05.05da",
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ、だが、闇雲に戦いを挑んでも勝てぬ。[nl]チャンスを見計らって、わしが行く。[nl]おぬしはここで待っているのだ。",
-  "en": ""
+  "en": "Hmm, but we can't win by charging in blindly. I'll watch[nl]for my chance, and then I'll go. You wait here."
  },
  {
   "id": "AV01_00.05.0666",
   "box": "name",
   "jp": "[04]春了",
-  "en": ""
+  "en": "[04]Shunryo"
  },
  {
   "id": "AV01_00.05.0675",
   "box": "say",
   "speaker": "春了",
   "jp": "チャンスなんて関係ないよ！　妲己たちは、[nl]いつも酒ばかり飲んで、酔っ払ってるんだから！[nl]それにおいらは待ってるなんてイヤだ！！[01][04]あんた、ホントは怖いんだろ！！[nl]もういい！[02 01000f00]　やっぱり、おいらが一人で妲己を倒してやるんだ！！",
-  "en": ""
+  "en": "Who cares about chances!? Dakki and her pals are[nl]always drinking. They're drunk all the time! And I don't[nl]wanna wait!![01][04]You're just scared, aren't you!? Forget it![02 01000f00] I'll go beat[nl]Dakki all by myself!!"
  },
  {
   "id": "AV01_00.05.0779",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.05.078a",
   "box": "say",
   "speaker": "太公望",
   "jp": "う、うわっ！！　待て、待つんだ春了！！[nl]……マズイな……このままでは春了が殺される。[nl]先に禁城に入らねば……禁城へ行くぞ！！",
-  "en": ""
+  "en": "Wh-Whoa!! Wait! Wait, Shunryo!! ...This is bad. At this[nl]rate he'll be killed. I must get into the Forbidden[nl]Palace before he does... To the palace!!"
  },
  {
   "id": "AV01_00.05.10a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.05.10dc",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.05.1131",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.05.1159",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.05.1246",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.06.005d",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.06.0063",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.06.007c",
   "box": "name",
   "jp": "[04]若い娘",
-  "en": ""
+  "en": "[04]Young Woman"
  },
  {
   "id": "AV01_00.06.008d",
   "box": "say",
   "speaker": "若い娘",
   "jp": "ここは朝歌の市民が多く住む住宅街よ。[nl]前はもっとにぎやかだったんだけど、生活が[nl]苦しくて、みんな引っ越していったのよ……[01][04]いつから、こんな風になっちゃったのかしらね。[nl]私も引っ越そうかしらね……",
-  "en": ""
+  "en": "This is the residential district, where a lot of Choka's[nl]people live. It used to be busier, but life got so hard[nl]that everyone moved away...[01][04]I wonder when it got like this. Maybe I should move,[nl]too..."
  },
  {
   "id": "AV01_00.06.01c0",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.06.01c6",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.06.01cc",
   "box": "plaque",
   "jp": "禁城",
-  "en": ""
+  "en": "Palace"
  },
  {
   "id": "AV01_00.06.01d2",
   "box": "plaque",
   "jp": "春了",
-  "en": ""
+  "en": "Shunryo"
  },
  {
   "id": "AV01_00.06.01eb",
   "box": "name",
   "jp": "[04]若い娘",
-  "en": ""
+  "en": "[04]Young Woman"
  },
  {
   "id": "AV01_00.06.01fc",
   "box": "say",
   "speaker": "若い娘",
   "jp": "禁城では、毎日宴会が開かれてるみたいよ。[nl]食堂のマスターはしょっちゅう配達に行ってる[nl]わよ。アルバイトすればお城に入れるかもね。",
-  "en": ""
+  "en": "Sounds like there's a banquet at the Forbidden Palace[nl]every day. The diner's owner is always out delivering[nl]there.[01][04]Take a part-time job with him and you might get in."
  },
  {
   "id": "AV01_00.06.029b",
   "box": "name",
   "jp": "[04]若い娘",
-  "en": ""
+  "en": "[04]Young Woman"
  },
  {
   "id": "AV01_00.06.02ac",
   "box": "say",
   "speaker": "若い娘",
   "jp": "ええ、知ってるわ。お父さんの仇を討つために[nl]この街に来たんですって……詳しい事情はよく[nl]わからないけど、小さいのにかわいそう……",
-  "en": ""
+  "en": "Yes, I know him. They say he came to this city to[nl]avenge his father... I don't really know the details, but[nl]he's so little, the poor thing..."
  },
  {
   "id": "AV01_00.06.0bc7",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.06.0bfd",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.06.0c52",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.06.0c7a",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.06.0d67",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.07.0075",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.07.007b",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.07.0094",
   "box": "name",
   "jp": "[04]門番",
-  "en": ""
+  "en": "[04]Gatekeeper"
  },
  {
   "id": "AV01_00.07.00a3",
   "box": "say",
   "speaker": "門番",
   "jp": "皇后さまに接見したいのか？[nl]しかし、順番待ちになるぞ。[nl]……えーと２ヶ月後だな。",
-  "en": ""
+  "en": "You want an audience with the Empress? There's a[nl]waiting list, you know. ...Let's see, that'll be two[nl]months from now."
  },
  {
   "id": "AV01_00.07.012b",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.013c",
   "box": "say",
   "speaker": "太公望",
   "jp": "見よ、四不象。[nl]これが敵の本拠地・禁城だ。[nl]さあ、物語はいよいよクライマックスだ！",
-  "en": ""
+  "en": "Behold, Supushan. This is the enemy stronghold, the[nl]Forbidden Palace. At last, our tale reaches its climax!"
  },
  {
   "id": "AV01_00.07.01c3",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.07.01d4",
   "box": "say",
   "speaker": "四不象",
   "jp": "思えばこれまでイロイロあったっスね……[nl]……って、早い！　３倍くらい早いっスよ！！[nl]まだ、物語が始まったばかりっス！！",
-  "en": ""
+  "en": "Looking back, we sure have been through a lot, huh...[nl]Wait, too soon! Like, three times too soon!! The story's[nl]only just started, Master!!"
  },
  {
   "id": "AV01_00.07.026a",
   "box": "name",
   "jp": "[04]門番",
-  "en": ""
+  "en": "[04]Gatekeeper"
  },
  {
   "id": "AV01_00.07.0279",
   "box": "say",
   "speaker": "門番",
   "jp": "おい、そこでなにをしている？　ここは、朝歌の[nl]中心、禁城だ。おまえたちのような民間人が来る[nl]場所ではない。さっさと帰れ。",
-  "en": ""
+  "en": "Hey, what are you doing there? This is the Forbidden[nl]Palace, the heart of Choka. It's no place for civilians[nl]like you. Go on home."
  },
  {
   "id": "AV01_00.07.0311",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.0322",
   "box": "say",
   "speaker": "太公望",
   "jp": "（……さすがは禁城だ。[nl]　簡単には入らせてくれないか……[nl]　何か方法を考えねばならぬのう……）",
-  "en": ""
+  "en": "(...The Forbidden Palace, all right. They won't let me in[nl]that easily... I must think of some way...)"
  },
  {
   "id": "AV01_00.07.039a",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.03ab",
   "box": "say",
   "speaker": "太公望",
   "jp": "わかりました。出直します。",
-  "en": ""
+  "en": "I understand. I'll come back another time."
  },
  {
   "id": "AV01_00.07.03eb",
   "box": "name",
   "jp": "[04]春了",
-  "en": ""
+  "en": "[04]Shunryo"
  },
  {
   "id": "AV01_00.07.03fa",
   "box": "say",
   "speaker": "春了",
   "jp": "やい、妲己の手下め！[nl]おいらを妲己に会わせろ！！　あいつは悪いヤツ[nl]なんだ！　父ちゃんを返せー！！",
-  "en": ""
+  "en": "Hey, you! Dakki's flunky! Let me see Dakki!! She's a bad[nl]person! Give me back my dad!!"
  },
  {
   "id": "AV01_00.07.047c",
   "box": "name",
   "jp": "[04]門番",
-  "en": ""
+  "en": "[04]Gatekeeper"
  },
  {
   "id": "AV01_00.07.048b",
   "box": "say",
   "speaker": "門番",
   "jp": "春了（しゅんりょう）！　またおまえか！！[nl]妲己さまにはむかう者は、たとえ子供といえども[nl]容赦せんぞ！　２度と来るなと言っただろう！",
-  "en": ""
+  "en": "Shunryo! You again!? Anyone who defies Dakki-sama[nl]gets no mercy, not even a child! I told you never to[nl]come back!"
  },
  {
   "id": "AV01_00.07.052d",
   "box": "name",
   "jp": "[04]春了",
-  "en": ""
+  "en": "[04]Shunryo"
  },
  {
   "id": "AV01_00.07.053c",
   "box": "say",
   "speaker": "春了",
   "jp": "うるさいやい！　おいらは知ってるんだ！！[nl]妲己たちが父ちゃんを……父ちゃんを……[nl]クソッ！！　いつか仇をとってやるからな！",
-  "en": ""
+  "en": "Shut up! I know what you did!! Dakki and her pals... My[nl]dad... What you did to my dad... Damn it!! Someday I'll[nl]make you pay!"
  },
  {
   "id": "AV01_00.07.05e6",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.05f7",
   "box": "say",
   "speaker": "太公望",
   "jp": "（春了……あの少年は一体……？[nl]　とにかく、情報を集めるしかないようだのう。[nl]　まずは、城に入るのが先か……）[01][04]（繁華街へでも行って、聞いてみるとしよう）",
-  "en": ""
+  "en": "(Shunryo... Who is that boy...? In any case, it seems I[nl]must gather information. Or is getting into the palace[nl]the first step...?)[01][04](I'll try the market and ask around.)"
  },
  {
   "id": "AV01_00.07.06c6",
   "box": "name",
   "jp": "[04]門番",
-  "en": ""
+  "en": "[04]Gatekeeper"
  },
  {
   "id": "AV01_00.07.06d5",
   "box": "say",
   "speaker": "門番",
   "jp": "何？　おまえは芸人だったのか……そう言えば、[nl]最近、面白い芸人がいないって陳桐将軍が嘆いて[nl]いたな……よし、呼んで来るから待ってろ。",
-  "en": ""
+  "en": "What? You're an entertainer? Come to think of it,[nl]General Chinto was just complaining that there are no[nl]good acts lately... All right, wait here.[01][04]I'll go get him."
  },
  {
   "id": "AV01_00.07.0779",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.07.0788",
   "box": "say",
   "speaker": "陳桐",
   "jp": "私がここを仕切っている陳桐だ。[nl]おまえ、妲己さまの前で披露したい芸があると[nl]聞いたが……一緒にいる白いカバを使うのか？",
-  "en": ""
+  "en": "I am Chinto, and I'm in charge here. I hear you have[nl]an act you wish to perform for Dakki-sama... Does it[nl]use that white hippo you have with you?"
  },
  {
   "id": "AV01_00.07.081e",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.082f",
   "box": "say",
   "speaker": "太公望",
   "jp": "さすがは陳桐将軍、わしはしがない旅のカバ芸人[nl]です。これは言葉を話す珍しいカバなのですが、[nl]いまひとつパッとしませんで……[01][04]ここは、ひとつ、妲己さまに喜んでいただき、[nl]ハクをつけたいと思っております。[nl]なあ、カバッチくん！",
-  "en": ""
+  "en": "How perceptive, General Chinto. I'm but a humble[nl]traveling hippo showman. This is a rare talking hippo,[nl]but we just can't seem to hit the big time...[01][04]So we're hoping to please Dakki-sama and make a[nl]name for ourselves. Right, Kabacchi-kun?"
  },
  {
   "id": "AV01_00.07.092f",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.07.0940",
   "box": "say",
   "speaker": "四不象",
   "jp": "ボク……カバですぅ。[nl]将軍さま、おねがいします。[nl]か、かばぁぁぁぁぁぁん……",
-  "en": ""
+  "en": "I'm... a hippo, sir. Pretty please, General-sama.[nl]H-Hippooooooo..."
  },
  {
   "id": "AV01_00.07.09ac",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.07.09bb",
   "box": "say",
   "speaker": "陳桐",
   "jp": "ほう、しゃべるカバか……面白そうだな。[nl]最近、おやじの手品や、ヘタくそな演歌ショー[nl]ばかりで飽き飽きしていたところだ。[01][04]入城を許可しよう。[nl]宴会の準備が整うまで、中庭で待つがよい。",
-  "en": ""
+  "en": "Oh? A talking hippo... Sounds amusing. We've had[nl]nothing lately but old men's magic tricks and awful[nl]enka shows, and I was sick to death of it.[01][04]You may enter the palace. Wait in the courtyard until[nl]the banquet is ready."
  },
  {
   "id": "AV01_00.07.0a9b",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.0aac",
   "box": "say",
   "speaker": "太公望",
   "jp": "ははぁ……ありがたき、幸せ！！",
-  "en": ""
+  "en": "Ohhh... I am most humbly grateful!!"
  },
  {
   "id": "AV01_00.07.0ae4",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.0af5",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.07.0b40",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.07.0b46",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.07.0b5f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.0b70",
   "box": "say",
   "speaker": "太公望",
   "jp": "中庭か……",
-  "en": ""
+  "en": "The courtyard, hmm..."
  },
  {
   "id": "AV01_00.07.0b94",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.0ba5",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.07.0beb",
   "box": "plaque",
   "jp": "中庭",
-  "en": ""
+  "en": "Courtyard"
  },
  {
   "id": "AV01_00.07.0c04",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.0c15",
   "box": "say",
   "speaker": "太公望",
   "jp": "では、中庭に向かうとするか。",
-  "en": ""
+  "en": "Well then, off to the courtyard we go."
  },
  {
   "id": "AV01_00.07.0c63",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.07.0c74",
   "box": "say",
   "speaker": "四不象",
   "jp": "とうとう禁城に入っちゃったっスね……ひき返す[nl]なら今っスよ。ボクらだけで、敵の本拠地に飛び[nl]込むなんてムチャっス……死に急ぐだけっス！",
-  "en": ""
+  "en": "We're really inside the Forbidden Palace now, huh... If[nl]we're gonna turn back, it's now or never. Just the two[nl]of us, jumping into the enemy stronghold?[01][04]It's crazy... We're just rushing to our deaths!"
  },
  {
   "id": "AV01_00.07.0d1a",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.0d2b",
   "box": "say",
   "speaker": "太公望",
   "jp": "虎穴に入らずんば虎子を得ずだ。妲己を倒せば[nl]妖術によって操られている仙道も正気に戻る。[nl]春了だって助けられる……",
-  "en": ""
+  "en": "Nothing ventured, nothing gained. If we defeat Dakki,[nl]the sendo under her spell will come to their senses.[nl]We can save Shunryo, too..."
  },
  {
   "id": "AV01_00.07.0dbb",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.07.0dcc",
   "box": "say",
   "speaker": "四不象",
   "jp": "前に言ってた「頭を狙う戦法」っスね……[nl]でも、でも……",
-  "en": ""
+  "en": "That's the \"go for the head\" strategy you were talking[nl]about, huh... But, but..."
  },
  {
   "id": "AV01_00.07.0e22",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV01_00.07.0e33",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "俺ぁ、鎮国武成王・黄飛虎（こうひこ）だ！[nl]オメーら、何者だ……ん、白い霊獣？[nl]……ってことは、オメー、仙人だな？[01][04]オメー、皇后のところに行くつもりか？[nl]皇后に会ってどうする気だ？",
-  "en": ""
+  "en": "I'm Hiko Ko, the Chinkoku Buseio! Who're you two...?[nl]Hm, a white spirit beast? ...Then you're a sennin,[nl]ain't ya?[01][04]You headin' to see the Empress? What're you gonna[nl]do when you meet her?"
  },
  {
   "id": "AV01_00.07.0f07",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.0f18",
   "box": "say",
   "speaker": "太公望",
   "jp": "……[02 01002d00]わしは崑崙山の道士・太公望。[nl]妲己はわしが倒す！",
-  "en": ""
+  "en": "...[02 01002d00]I am Taikobo, a doshi of the Kongrong Mountains.[nl]And I am going to defeat Dakki!"
  },
  {
   "id": "AV01_00.07.0f72",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV01_00.07.0f83",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "……ばっははははは！！　いやぁ、わりわり！[nl]皇后の手下になりに来る奴が多いもんでよ！[nl]そうだったら斬るつもりだった！！",
-  "en": ""
+  "en": "...Bwahahahaha!! Aw, sorry, sorry! We get a lotta folks[nl]comin' to be the Empress's flunkies, see! If you'd been[nl]one of 'em, I was gonna cut you down!!"
  },
  {
   "id": "AV01_00.07.1019",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.102a",
   "box": "say",
   "speaker": "太公望",
   "jp": "もしや、おぬし……妲己のテンプテーションに[nl]かかっておらぬようだな？",
-  "en": ""
+  "en": "Can it be... You aren't under Dakki's Temptation,[nl]are you?"
  },
  {
   "id": "AV01_00.07.108e",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV01_00.07.109f",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "ばっはははは！！[nl]あんな妖術、気合で跳ね返してやったぜ！！",
-  "en": ""
+  "en": "Bwahahaha!! That witchcraft? I shook it off with sheer[nl]guts!!"
  },
  {
   "id": "AV01_00.07.10f3",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV01_00.07.1104",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "手を貸してぇのはヤマヤマだが……陛下が皇后と[nl]遊んでばかりいるから、俺たちが仕事をしねぇと[nl]国がつぶれる。[01][04]まっ、ヤバくなったら俺ん所に逃げて来い。[nl]力になるぜ！　じゃな！",
-  "en": ""
+  "en": "I'd love to lend you a hand, but... His Majesty does[nl]nothin' but play with the Empress, so if we don't do[nl]our jobs, the country'll go under.[01][04]Well, if things get hairy, come runnin' to my place. I'll[nl]help ya out! See ya!"
  },
  {
   "id": "AV01_00.07.11d2",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.07.11e3",
   "box": "say",
   "speaker": "四不象",
   "jp": "あんなコト言ってたっスけど、[nl]ボクたちを試してたんじゃないっスかね？[nl]あのヒトを信用できるんスか……？",
-  "en": ""
+  "en": "He says that, but don't you think he was just testing[nl]us? Can we really trust that guy...?"
  },
  {
   "id": "AV01_00.07.1269",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.127a",
   "box": "say",
   "speaker": "太公望",
   "jp": "できるのではないか？[nl]なかなかの人物ではないか。",
-  "en": ""
+  "en": "I should think so. He strikes me as quite a man."
  },
  {
   "id": "AV01_00.07.12c4",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.12d5",
   "box": "say",
   "speaker": "太公望",
   "jp": "おっ、今度こそ、お待ちかねの陳桐将軍が[nl]来たようだ……",
-  "en": ""
+  "en": "Oh, here comes General Chinto at last, the man we've[nl]been waiting for..."
  },
  {
   "id": "AV01_00.07.1335",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.07.1344",
   "box": "say",
   "speaker": "陳桐",
   "jp": "準備が整った。[nl]まずは、紂王陛下へのあいさつだ。[nl]玉座の間へ来い。",
-  "en": ""
+  "en": "The preparations are complete. First you'll pay your[nl]respects to His Majesty King Chu. Come to the[nl]Throne Hall."
  },
  {
   "id": "AV01_00.07.13a6",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.13b7",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.07.1402",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.07.1408",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.07.1421",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.1432",
   "box": "say",
   "speaker": "太公望",
   "jp": "玉座の間か……",
-  "en": ""
+  "en": "The Throne Hall, hmm..."
  },
  {
   "id": "AV01_00.07.145a",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.146b",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.07.14b1",
   "box": "plaque",
   "jp": "玉座の間",
-  "en": ""
+  "en": "Throne Hall"
  },
  {
   "id": "AV01_00.07.14ce",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.07.14df",
   "box": "say",
   "speaker": "太公望",
   "jp": "では、まいるとするか。",
-  "en": ""
+  "en": "Well then, let us be going."
  },
  {
   "id": "AV01_00.07.1da9",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.07.1ddf",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.07.1e34",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.07.1e5c",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.07.1f49",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.08.005f",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.0072",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "あ、望ちゃん。よく来たね。[nl]どうする、また修行をして行くかい？",
-  "en": ""
+  "en": "Oh, Bo-chan. I'm glad you came. What'll it be, a little[nl]more training?"
  },
  {
   "id": "AV01_00.08.00ea",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV01_00.08.00f4",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV01_00.08.00fa",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV01_00.08.011d",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.012e",
   "box": "say",
   "speaker": "太公望",
   "jp": "よし！　準備ＯＫだ。[nl]始めよう。いつでも来い！",
-  "en": ""
+  "en": "All right! I'm ready. Let's begin. Bring it on!"
  },
  {
   "id": "AV01_00.08.01b2",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.01c3",
   "box": "say",
   "speaker": "太公望",
   "jp": "おっと、そうだ……[nl]修行方法を詳しく教えてくれんかのう？",
-  "en": ""
+  "en": "Oh, that's right... Could you explain the training to me[nl]in detail?"
  },
  {
   "id": "AV01_00.08.021b",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.022e",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "じゃあ、説明するから、よく聞いてね。[nl]方向キーの上下左右で四不象を動かして、[nl]前から飛んで来る障害物をよけるんだ。[01][04]障害物に当たるごとに、体力を示す魂魄が[nl]１つ減るから気をつけて。すべての魂魄が[nl]なくなったら、ゲームオーバーだよ。[01][04]飛んで来る仙桃をゲットすると体力が[nl]回復するから、見逃さないようにね。[01][04]ゴールに着いたときに魂魄が残っていれば[nl]修行ステージクリアだよ。",
-  "en": ""
+  "en": "All right, I'll explain, so listen closely, okay?[01][04]Use up, down, left and right on the directional buttons[nl]to move Supushan and dodge the obstacles that come[nl]flying at you.[01][04]Each time you hit one, you lose one of the souls that[nl]show your stamina, so be careful. When all your souls[nl]are gone, it's game over.[01][04]If you catch a flying Sento, you get stamina back, so[nl]don't miss them.[01][04]If you still have a soul left when you reach the goal,[nl]you clear the training stage."
  },
  {
   "id": "AV01_00.08.03c4",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.03d5",
   "box": "say",
   "speaker": "太公望",
   "jp": "要するにゴールまで行けば良いのだな？",
-  "en": ""
+  "en": "In short, I just have to reach the goal, right?"
  },
  {
   "id": "AV01_00.08.0419",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.042c",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "うん、その通り。[nl]あとは望ちゃんのガンバリ次第だよ！",
-  "en": ""
+  "en": "Yes, that's right. The rest is up to you, Bo-chan!"
  },
  {
   "id": "AV01_00.08.0485",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.0496",
   "box": "say",
   "speaker": "太公望",
   "jp": "いや、やっぱりやめておくよ。[nl]またの機会によろしく頼む。",
-  "en": ""
+  "en": "No, I think I'll pass after all. Another time, my friend."
  },
  {
   "id": "AV01_00.08.05e0",
   "box": "say",
   "speaker": "太公望",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_00.08.062a",
   "box": "say",
   "speaker": "太公望",
   "jp": "宝貝「番天印」を入手！",
-  "en": ""
+  "en": "Obtained the paope Bantenin!"
  },
  {
   "id": "AV01_00.08.0674",
   "box": "say",
   "speaker": "太公望",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_00.08.06be",
   "box": "say",
   "speaker": "太公望",
   "jp": "宝貝「水火鋒」を入手！",
-  "en": ""
+  "en": "Obtained the paope Suikaho!"
  },
  {
   "id": "AV01_00.08.0708",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV01_00.08.0754",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「月餅」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Mooncake\"!"
  },
  {
   "id": "AV01_00.08.07a0",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV01_00.08.07ec",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV01_00.08.0841",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.0854",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "さすが、望ちゃん。[nl]やったね、クリアだよ！",
-  "en": ""
+  "en": "That's our Bo-chan. You did it, all clear!"
  },
  {
   "id": "AV01_00.08.08b7",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.08ca",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "うーん、惜しかったね……[nl]望ちゃん、もういちどやってみる？",
-  "en": ""
+  "en": "Hmm, that was so close... Bo-chan, do you want to try[nl]once more?"
  },
  {
   "id": "AV01_00.08.0938",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.0949",
   "box": "say",
   "speaker": "太公望",
   "jp": "おお、普賢ではないか。[nl]こんなところで何をしておるのだ？",
-  "en": ""
+  "en": "Oh, if it isn't Fugen. What are you doing in a place[nl]like this?"
  },
  {
   "id": "AV01_00.08.09ab",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.09be",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "元始天尊さまから言いつかったんだ。[nl]望ちゃんの手助けをしなさいってね。",
-  "en": ""
+  "en": "Genshi Tenson-sama asked me to come. He told me to[nl]give you a hand, Bo-chan."
  },
  {
   "id": "AV01_00.08.0a2e",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.0a3f",
   "box": "say",
   "speaker": "太公望",
   "jp": "わしの手伝い？",
-  "en": ""
+  "en": "To help me?"
  },
  {
   "id": "AV01_00.08.0a77",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.0a8a",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "うん。やっぱり一人での修行には限界もあるし、[nl]甘さも出ちゃうもんね。",
-  "en": ""
+  "en": "Yes. There's only so much you can do training by[nl]yourself, and it's easy to go soft, isn't it?"
  },
  {
   "id": "AV01_00.08.0af2",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.0b05",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "僕たち十二仙も、それぞれ情報収集のために、[nl]あちこちの街へ散っているんだよ。",
-  "en": ""
+  "en": "We Twelve Sennin have also spread out to towns all[nl]over to gather information."
  },
  {
   "id": "AV01_00.08.0b7b",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.0b8c",
   "box": "say",
   "speaker": "太公望",
   "jp": "そうか……おぬしにはアレコレ苦労かけるのう。",
-  "en": ""
+  "en": "I see... I put you to all sorts of trouble, don't I?"
  },
  {
   "id": "AV01_00.08.0be2",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.0bf5",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "ううん、僕も何か望ちゃんの力に[nl]なれないかなって思ってたから。[nl]良かったらいちどやってみて。ね、望ちゃん！",
-  "en": ""
+  "en": "Not at all. I was hoping there was something I could[nl]do to help you, Bo-chan. Why not give it a try? Okay,[nl]Bo-chan?"
  },
  {
   "id": "AV01_00.08.0c89",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.0c9a",
   "box": "say",
   "speaker": "太公望",
   "jp": "おぬしにはかなわんのう……",
-  "en": ""
+  "en": "I'm no match for you, my friend..."
  },
  {
   "id": "AV01_00.08.0cf3",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV01_00.08.0cfd",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV01_00.08.0d16",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.0d27",
   "box": "say",
   "speaker": "太公望",
   "jp": "よし！　準備ＯＫだ。[nl]始めよう。いつでも来い！",
-  "en": ""
+  "en": "All right! I'm ready. Let's begin. Bring it on!"
  },
  {
   "id": "AV01_00.08.0da5",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.0db6",
   "box": "say",
   "speaker": "太公望",
   "jp": "おっと、そうだ……[nl]修行方法を詳しく教えてくれんかのう？",
-  "en": ""
+  "en": "Oh, that's right... Could you explain the training to me[nl]in detail?"
  },
  {
   "id": "AV01_00.08.0e0e",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.0e21",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "じゃあ、説明するから、よく聞いてね。[nl]方向キーの上下左右で四不象を動かして、[nl]前から飛んで来る障害物をよけるんだ。[01][04]障害物に当たるごとに、体力を示す魂魄が[nl]１つ減るから気をつけて。すべての魂魄が[nl]なくなったら、ゲームオーバーだよ。[01][04]飛んで来る仙桃をゲットすると体力が[nl]回復するから、見逃さないようにね。[01][04]ゴールに着いたときに魂魄が残っていれば[nl]修行ステージクリアだよ。",
-  "en": ""
+  "en": "All right, I'll explain, so listen closely, okay?[01][04]Use up, down, left and right on the directional buttons[nl]to move Supushan and dodge the obstacles that come[nl]flying at you.[01][04]Each time you hit one, you lose one of the souls that[nl]show your stamina, so be careful. When all your souls[nl]are gone, it's game over.[01][04]If you catch a flying Sento, you get stamina back, so[nl]don't miss them.[01][04]If you still have a soul left when you reach the goal,[nl]you clear the training stage."
  },
  {
   "id": "AV01_00.08.0fb7",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.0fc8",
   "box": "say",
   "speaker": "太公望",
   "jp": "要するにゴールまで行けば良いのだな？",
-  "en": ""
+  "en": "In short, I just have to reach the goal, right?"
  },
  {
   "id": "AV01_00.08.100c",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.101f",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "うん、その通り。[nl]あとは望ちゃんのガンバリ次第だよ！",
-  "en": ""
+  "en": "Yes, that's right. The rest is up to you, Bo-chan!"
  },
  {
   "id": "AV01_00.08.1160",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_00.08.11aa",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "宝貝「番天印」を入手！",
-  "en": ""
+  "en": "Obtained the paope Bantenin!"
  },
  {
   "id": "AV01_00.08.11f4",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_00.08.123e",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "宝貝「水火鋒」を入手！",
-  "en": ""
+  "en": "Obtained the paope Suikaho!"
  },
  {
   "id": "AV01_00.08.1288",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV01_00.08.12d4",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "アイテム「月餅」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Mooncake\"!"
  },
  {
   "id": "AV01_00.08.1320",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV01_00.08.136c",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV01_00.08.13d6",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.08.13e7",
   "box": "say",
   "speaker": "四不象",
   "jp": "さ～っすが、御主人！！　お見事ッス！！[nl]クリアッス～！！　最高ッス～！！",
-  "en": ""
+  "en": "Now THAT's my Master!! That was awesome!! All[nl]cleared!! You're the best ever!!"
  },
  {
   "id": "AV01_00.08.144f",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.1462",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "おめでとう、望ちゃん！！[nl]さすが望ちゃんだ、やったね！！",
-  "en": ""
+  "en": "Congratulations, Bo-chan!! I knew you could do it,[nl]Bo-chan!!"
  },
  {
   "id": "AV01_00.08.14ba",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.14cb",
   "box": "say",
   "speaker": "太公望",
   "jp": "ふふ、驚いたか、２人とも。[nl]わしが本気を出せば、ざっとこんなものよ！[nl]わははははははは……",
-  "en": ""
+  "en": "Heh heh, surprised, you two? This is what happens[nl]when I get serious! Wahahahahaha..."
  },
  {
   "id": "AV01_00.08.153f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.1550",
   "box": "say",
   "speaker": "太公望",
   "jp": "ところで普賢よ、よくこんな役目を引き受けた[nl]のう？　元始天尊さまに脅迫されて、イヤイヤ[nl]やらされておるのではないのか？",
-  "en": ""
+  "en": "Still, Fugen, I'm amazed you took this job. Genshi[nl]Tenson-sama didn't threaten you into it, did he?"
  },
  {
   "id": "AV01_00.08.15e6",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.15f9",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "ううん、フツウに頼まれただけだよ。[nl]望ちゃんの修行の手伝いをしてくれないか？[nl]……って。",
-  "en": ""
+  "en": "No, he just asked me, that's all. He wanted to know if[nl]I'd help you with your training, Bo-chan."
  },
  {
   "id": "AV01_00.08.1671",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.1682",
   "box": "say",
   "speaker": "太公望",
   "jp": "あのご長寿仙人め……普賢とわしが仲の良いのを[nl]利用して、おぬしまでこの計画に巻き込むとは！[nl]あ、そうだ！　ちゃんとギャラはもらったか？",
-  "en": ""
+  "en": "That old fossil of a sennin... Dragging you into this[nl]project, too, Fugen, just because he knows we're good[nl]friends! Oh, wait! Did he at least pay you?"
  },
  {
   "id": "AV01_00.08.1732",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.1745",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "いいんだよ、望ちゃん……お金なんていらない。[nl]僕は望ちゃんの力になりたかっただけなんだよ。[nl]……無償ってすばらしいと思わない？[01][04]それに、望ちゃんの方がずっと大変だってこと、[nl]僕は知ってるんだからね。だから、これからも[nl]遠慮せず、修行したい時はいつで来てよね。[01][04]それから、春了くんのことだけど……一度、村長[nl]さんに会って、事情を話した方がいいと思うよ。[nl]……がんばって、望ちゃん。",
-  "en": ""
+  "en": "It's all right, Bo-chan... I don't need money. I only[nl]wanted to be of help to you. ...Don't you think doing[nl]things for free is wonderful?[01][04]Besides, I know you have it a lot harder than I do,[nl]Bo-chan. So don't be shy. Come by whenever you[nl]want to train, okay?[01][04]Oh, and about Shunryo-kun... I think you should go[nl]see the village head and explain what happened.[nl]...Good luck, Bo-chan."
  },
  {
   "id": "AV01_00.08.1911",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.08.1922",
   "box": "say",
   "speaker": "四不象",
   "jp": "御主人……ゲームオーバーッスよ。[nl]ボクは情けないッス、最低っス。[nl]それでも主人公なんスか！？　御主人～！！",
-  "en": ""
+  "en": "Master... It's game over. I'm so ashamed! This is the[nl]absolute pits! And you call yourself the hero!?[nl]Masterrr!!"
  },
  {
   "id": "AV01_00.08.19ac",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.19bd",
   "box": "say",
   "speaker": "太公望",
   "jp": "わしとしたことが、ぬかったわ……！！[nl]こんなハズではなかったのにぃ……",
-  "en": ""
+  "en": "Of all the blunders, and by me, no less...!! It wasn't[nl]supposed to go like thiiis..."
  },
  {
   "id": "AV01_00.08.1a23",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.1a36",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "望ちゃん、落ちこまないで。[nl]誰にだって失敗はあるよ。[nl]次は、障害物をよく見てがんばってね。",
-  "en": ""
+  "en": "Don't be down, Bo-chan. Everybody fails sometimes.[nl]Next time, watch the obstacles closely and do your[nl]best, okay?"
  },
  {
   "id": "AV01_00.08.1ab0",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.1ac1",
   "box": "say",
   "speaker": "太公望",
   "jp": "ところで普賢よ、よくこんな役目を引き受けた[nl]のう？　元始天尊さまに脅迫されて、イヤイヤ[nl]やらされておるのではないのか？",
-  "en": ""
+  "en": "Still, Fugen, I'm amazed you took this job. Genshi[nl]Tenson-sama didn't threaten you into it, did he?"
  },
  {
   "id": "AV01_00.08.1b57",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.1b6a",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "ううん、フツウに頼まれただけだよ。[nl]望ちゃんの修行の手伝いをしてくれないか？[nl]……って。",
-  "en": ""
+  "en": "No, he just asked me, that's all. He wanted to know if[nl]I'd help you with your training, Bo-chan."
  },
  {
   "id": "AV01_00.08.1be2",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.1bf3",
   "box": "say",
   "speaker": "太公望",
   "jp": "あのご長寿仙人め……普賢とわしが仲の良いのを[nl]利用して、おぬしまでこの計画に巻き込むとは！[nl]あ、そうだ！　ちゃんとギャラはもらったか？",
-  "en": ""
+  "en": "That old fossil of a sennin... Dragging you into this[nl]project, too, Fugen, just because he knows we're good[nl]friends! Oh, wait! Did he at least pay you?"
  },
  {
   "id": "AV01_00.08.1ca3",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.1cb6",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "いいんだよ、望ちゃん……お金なんていらない。[nl]僕は望ちゃんの力になりたかっただけなんだよ。[nl]……無償ってすばらしいと思わない？[01][04]それに、望ちゃんの方がずっと大変だってこと、[nl]僕は知ってるんだからね。だから、これからも[nl]遠慮せず、修行したい時はいつで来てよね。[01][04]それから、春了くんのことだけど……一度、村長[nl]さんに会って、事情を話した方がいいと思うよ。[nl]……がんばって、望ちゃん。",
-  "en": ""
+  "en": "It's all right, Bo-chan... I don't need money. I only[nl]wanted to be of help to you. ...Don't you think doing[nl]things for free is wonderful?[01][04]Besides, I know you have it a lot harder than I do,[nl]Bo-chan. So don't be shy. Come by whenever you[nl]want to train, okay?[01][04]Oh, and about Shunryo-kun... I think you should go[nl]see the village head and explain what happened.[nl]...Good luck, Bo-chan."
  },
  {
   "id": "AV01_00.08.1e67",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.1e78",
   "box": "say",
   "speaker": "太公望",
   "jp": "ううっ、わしとしたことが、不覚をとった……",
-  "en": ""
+  "en": "Ugh, caught off guard... Me, of all people..."
  },
  {
   "id": "AV01_00.08.1ec2",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.1ed5",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "望ちゃん、きっとまだ修行が必要なんだよ。[nl]さあ、もういちど、がんばって！",
-  "en": ""
+  "en": "I'm sure you just need a bit more training, Bo-chan.[nl]Come on, try once more!"
  },
  {
   "id": "AV01_00.08.1f37",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.1f4a",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "どうする、さっそく始めるかい？",
-  "en": ""
+  "en": "What do you say, shall we start right away?"
  },
  {
   "id": "AV01_00.08.1fa2",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV01_00.08.1fac",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV01_00.08.1fb2",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV01_00.08.1fd5",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.1fe6",
   "box": "say",
   "speaker": "太公望",
   "jp": "よし！　準備ＯＫだ。[nl]始めよう。いつでも来い！",
-  "en": ""
+  "en": "All right! I'm ready. Let's begin. Bring it on!"
  },
  {
   "id": "AV01_00.08.206a",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.207b",
   "box": "say",
   "speaker": "太公望",
   "jp": "おっと、そうだ……[nl]修行方法を詳しく教えてくれんかのう？",
-  "en": ""
+  "en": "Oh, that's right... Could you explain the training to me[nl]in detail?"
  },
  {
   "id": "AV01_00.08.20d3",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.20e6",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "じゃあ、説明するから、よく聞いてね。[nl]方向キーの上下左右で四不象を動かして、[nl]前から飛んで来る障害物をよけるんだ。[01][04]障害物に当たるごとに、体力を示す魂魄が[nl]１つ減るから気をつけて。すべての魂魄が[nl]なくなったら、ゲームオーバーだよ。[01][04]飛んで来る仙桃をゲットすると体力が[nl]回復するから、見逃さないようにね。[01][04]ゴールに着いたときに魂魄が残っていれば[nl]修行ステージクリアだよ。",
-  "en": ""
+  "en": "All right, I'll explain, so listen closely, okay?[01][04]Use up, down, left and right on the directional buttons[nl]to move Supushan and dodge the obstacles that come[nl]flying at you.[01][04]Each time you hit one, you lose one of the souls that[nl]show your stamina, so be careful. When all your souls[nl]are gone, it's game over.[01][04]If you catch a flying Sento, you get stamina back, so[nl]don't miss them.[01][04]If you still have a soul left when you reach the goal,[nl]you clear the training stage."
  },
  {
   "id": "AV01_00.08.227c",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.228d",
   "box": "say",
   "speaker": "太公望",
   "jp": "要するにゴールまで行けば良いのだな？",
-  "en": ""
+  "en": "In short, I just have to reach the goal, right?"
  },
  {
   "id": "AV01_00.08.22d1",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.22e4",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "うん、その通り。[nl]あとは望ちゃんのガンバリ次第だよ！",
-  "en": ""
+  "en": "Yes, that's right. The rest is up to you, Bo-chan!"
  },
  {
   "id": "AV01_00.08.233d",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.234e",
   "box": "say",
   "speaker": "太公望",
   "jp": "いや、やっぱりやめておくよ。[nl]またの機会によろしく頼む。",
-  "en": ""
+  "en": "No, I think I'll pass after all. Another time, my friend."
  },
  {
   "id": "AV01_00.08.2498",
   "box": "say",
   "speaker": "太公望",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_00.08.24e2",
   "box": "say",
   "speaker": "太公望",
   "jp": "宝貝「番天印」を入手！",
-  "en": ""
+  "en": "Obtained the paope Bantenin!"
  },
  {
   "id": "AV01_00.08.252c",
   "box": "say",
   "speaker": "太公望",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_00.08.2576",
   "box": "say",
   "speaker": "太公望",
   "jp": "宝貝「水火鋒」を入手！",
-  "en": ""
+  "en": "Obtained the paope Suikaho!"
  },
  {
   "id": "AV01_00.08.25c0",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV01_00.08.260c",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「月餅」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Mooncake\"!"
  },
  {
   "id": "AV01_00.08.2658",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV01_00.08.26a4",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV01_00.08.26f9",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.270c",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "さすが、望ちゃん。[nl]やったね、クリアだよ！",
-  "en": ""
+  "en": "That's our Bo-chan. You did it, all clear!"
  },
  {
   "id": "AV01_00.08.2756",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.08.2767",
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ、今度こそ陳桐のヤツを……",
-  "en": ""
+  "en": "Right. This time I'll get that Chinto..."
  },
  {
   "id": "AV01_00.08.27be",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_00.08.27d1",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "うーん、惜しかったね……[nl]望ちゃん、もういちどやってみる？",
-  "en": ""
+  "en": "Hmm, that was so close... Bo-chan, do you want to try[nl]once more?"
  },
  {
   "id": "AV01_00.08.309c",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.08.30d2",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.08.3127",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.08.314f",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.08.323c",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.09.0075",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.09.007b",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.09.0094",
   "box": "name",
   "jp": "[04]村長",
-  "en": ""
+  "en": "[04]Village Head"
  },
  {
   "id": "AV01_00.09.00a3",
   "box": "say",
   "speaker": "村長",
   "jp": "太公望さま、陳桐の目星はつきましたか？",
-  "en": ""
+  "en": "Taikobo-sama, have you figured out which one is[nl]Chinto?"
  },
  {
   "id": "AV01_00.09.0101",
   "box": "name",
   "jp": "[04]村長",
-  "en": ""
+  "en": "[04]Village Head"
  },
  {
   "id": "AV01_00.09.0110",
   "box": "say",
   "speaker": "村長",
   "jp": "……あなたが、太公望さまでしたか……[nl]都では、春了がお世話になりました。[nl]あの子なら、無事に村に戻っております。[01][04]あなたが助けてくださらなかったら、[nl]あの子は今ごろ……",
-  "en": ""
+  "en": "...So you are Taikobo-sama... Thank you for looking[nl]after Shunryo in the capital. The boy is safely back in[nl]the village.[01][04]If you hadn't saved him, by now he would be..."
  },
  {
   "id": "AV01_00.09.01da",
   "box": "name",
   "jp": "[04]春了",
-  "en": ""
+  "en": "[04]Shunryo"
  },
  {
   "id": "AV01_00.09.01e9",
   "box": "say",
   "speaker": "春了",
   "jp": "ちがうやい！　おいら、そんな弱虫に助けて[nl]もらってなんかないやい！！　おまえなんか、[nl]顔も見たくないよ！！　ばかやろー！！",
-  "en": ""
+  "en": "No way! I didn't get saved by some weakling like him!![nl]I don't even wanna see your face!! You big jerk!!"
  },
  {
   "id": "AV01_00.09.0283",
   "box": "name",
   "jp": "[04]村長",
-  "en": ""
+  "en": "[04]Village Head"
  },
  {
   "id": "AV01_00.09.0292",
   "box": "say",
   "speaker": "村長",
   "jp": "申し訳ありません。村に戻ってから、ずっとあの[nl]調子なのです。道士さまには何か考えがあっての[nl]ことだと、何度も言い聞かせたのですが……",
-  "en": ""
+  "en": "I'm so sorry. He has been like that ever since he came[nl]back. I've told him over and over that you must have[nl]had your reasons, doshi-sama..."
  },
  {
   "id": "AV01_00.09.0336",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.09.0347",
   "box": "say",
   "speaker": "太公望",
   "jp": "……いいのです。それより、妲己の命令で、[nl]陳桐がこの村に向かってます。わしをおびき出す[nl]ために、春了を捕まえると……[01][04]幸いにも、春了は無事のようですし、陳桐も[nl]まだ村には来ておらぬようだ。このまま村長の[nl]家から出さぬようにしてくだされ。[01][04]おそらく、陳桐は変装して来ます。村人以外の[nl]誰かが来たら、必ずわしに教えてください。[nl]正体を暴き倒します！！",
-  "en": ""
+  "en": "...It's all right. More importantly, Chinto is on his way[nl]to this village on Dakki's orders. He means to seize[nl]Shunryo to lure me out...[01][04]Luckily, Shunryo seems to be safe, and Chinto hasn't[nl]reached the village yet. Please don't let the boy leave[nl]your house.[01][04]Chinto will most likely come in disguise. If anyone from[nl]outside the village turns up, be sure to tell me. I'll[nl]expose him and defeat him!!"
  },
  {
   "id": "AV01_00.09.04ec",
   "box": "win0f_0",
   "jp": "[04][06 050007000600]同じころ……",
-  "en": ""
+  "en": "[04][06 050007000600]Around that time..."
  },
  {
   "id": "AV01_00.09.052f",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.09.053e",
   "box": "say",
   "speaker": "陳桐",
   "jp": "チッ、一足遅かったか……仕方あるまい……[nl]姿を変え、村に潜り込むしかないな……",
-  "en": ""
+  "en": "Tch, one step too late... No choice, then... I'll have to[nl]change my appearance and slip into the village..."
  },
  {
   "id": "AV01_00.09.05bf",
   "box": "name",
   "jp": "[04]村長",
-  "en": ""
+  "en": "[04]Village Head"
  },
  {
   "id": "AV01_00.09.05ce",
   "box": "say",
   "speaker": "村長",
   "jp": "……そうですか。やはり、３人の行商人の中に、[nl]陳桐が紛れ込んでいたのですね。[nl]それで、一体誰なんですか？",
-  "en": ""
+  "en": "...I see. So Chinto really was hiding among those three[nl]peddlers. Then which one is he?"
  },
  {
   "id": "AV01_00.09.0656",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.09.0667",
   "box": "say",
   "speaker": "太公望",
   "jp": "それなんだがのう……いきなり『おまえだ！』と[nl]言っても、正体を現わすとは思えんのだ。[nl]そこで、あやつをワナにかけようと思う。[01][04]村長さん、あの３人と村の人たちを牧地に[nl]集めてください。それと、広場で売ってた、[nl]饅頭を３つ買って来て欲しいのです。",
-  "en": ""
+  "en": "About that... I doubt he'd show his true form if I just[nl]said, \"It's you!\" So I intend to set a trap for him.[01][04]Village head, please gather those three and the[nl]villagers in the pasture. And I'd like you to buy me[nl]three of the buns they sell in the square."
  },
  {
   "id": "AV01_00.09.077b",
   "box": "name",
   "jp": "[04]村長",
-  "en": ""
+  "en": "[04]Village Head"
  },
  {
   "id": "AV01_00.09.078a",
   "box": "say",
   "speaker": "村長",
   "jp": "わかりました。早速、村の者に伝えます。[nl]饅頭を３つ持って、あの３人とともに牧地へ[nl]行けばいいのですね。では、私は準備に……",
-  "en": ""
+  "en": "Very well. I'll tell the villagers at once. I'm to bring[nl]three buns and those three men to the pasture, yes?[nl]Then I'll go and get ready..."
  },
  {
   "id": "AV01_00.09.0841",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.09.0852",
   "box": "say",
   "speaker": "太公望",
   "jp": "えー、やはり陳桐は変装して、村に来おった。[nl]間違いなく、あの３人の中に陳桐が隠れておる。[01][04]本人は、うまく変装したつもりなのだろうが[nl]化かし合いでわしに挑むのは１０年早い……[nl]あやつは、重大なミスを犯したのだ。[01][04]今から、ひとつ仕掛けをして、[nl]陳桐に尻尾を出させようと思う。[01][04]ヒントは……アタマ隠して、言葉隠さず。[nl]プレイヤー諸君、もうおわかりかな。",
-  "en": ""
+  "en": "Ahem. As I thought, Chinto has come to the village in[nl]disguise. Without a doubt, he is hiding among those[nl]three.[01][04]He must think it's a fine disguise, but he's ten years[nl]too early to challenge me to a battle of wits... For he[nl]has made one grave mistake.[01][04]I shall now set a little trap to make the fox show[nl]his tail.[01][04]Here is your hint... He hid his face, but not his words.[nl]Have you worked it out, dear players?"
  },
  {
   "id": "AV01_00.09.09cc",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.09.09dd",
   "box": "say",
   "speaker": "太公望",
   "jp": "そう、いちども教えていないハズの、[nl]わしの名前を知っていたヤツが陳桐なのだ。[nl]これでわかったかのう？[01][04]元始天尊が一番弟子、太公望でした……",
-  "en": ""
+  "en": "That's right. The one who knew my name, though I[nl]never once gave it, is Chinto. Do you see now?[01][04]This has been Taikobo, first disciple of Genshi Tenson..."
  },
  {
   "id": "AV01_00.09.1309",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.09.133f",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.09.1394",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.09.13bc",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.09.14a9",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.0a.003f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.0050",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、誰と話してみるかのう？",
-  "en": ""
+  "en": "Now then, whom shall I talk to?"
  },
  {
   "id": "AV01_00.0a.00ba",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.0a.00c0",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.0a.00c6",
   "box": "plaque",
   "jp": "丼村屋",
-  "en": ""
+  "en": "Donmuraya"
  },
  {
   "id": "AV01_00.0a.00ce",
   "box": "plaque",
   "jp": "行商人Ａ",
-  "en": ""
+  "en": "Peddler A"
  },
  {
   "id": "AV01_00.0a.00f1",
   "box": "name",
   "jp": "[04]丼村屋",
-  "en": ""
+  "en": "[04]Donmuraya"
  },
  {
   "id": "AV01_00.0a.0102",
   "box": "say",
   "speaker": "丼村屋",
   "jp": "これはこれは道士さま……うちのロシアン饅頭は[nl]いかがですか？　３つのうち、どれか１つが激辛[nl]になっている、スリリングな饅頭です。",
-  "en": ""
+  "en": "Well, well, doshi-sama... How about one of our Russian[nl]Roulette Buns? One of the three is super spicy. It's a[nl]real thrill of a bun!"
  },
  {
   "id": "AV01_00.0a.01a2",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.01b3",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.0a.01fe",
   "box": "choice",
   "jp": "では、ひとついただくとしよう。",
-  "en": ""
+  "en": "Then I believe I'll have one."
  },
  {
   "id": "AV01_00.0a.021e",
   "box": "choice",
   "jp": "いや、いまはやめておきます。",
-  "en": ""
+  "en": "No, I'll pass for now."
  },
  {
   "id": "AV01_00.0a.024f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.0260",
   "box": "say",
   "speaker": "太公望",
   "jp": "では、ひとついただくとしよう。",
-  "en": ""
+  "en": "Then I believe I'll have one."
  },
  {
   "id": "AV01_00.0a.0298",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.02a9",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、ではどれにしようかな……[nl]ドキドキするのう。",
-  "en": ""
+  "en": "Now, which one shall I take...? My heart is pounding."
  },
  {
   "id": "AV01_00.0a.0304",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.0315",
   "box": "say",
   "speaker": "太公望",
   "jp": "いや、いまはやめておこう。",
-  "en": ""
+  "en": "No, I'll pass for now."
  },
  {
   "id": "AV01_00.0a.0369",
   "box": "choice",
   "jp": "左のおいしそうな黄色いのに５０００点！",
-  "en": ""
+  "en": "5,000 points on that tasty yellow bun on the left!"
  },
  {
   "id": "AV01_00.0a.0391",
   "box": "choice",
   "jp": "真ん中のいかにも辛そうな饅頭で勝負！",
-  "en": ""
+  "en": "I'll bet on the spicy-looking middle bun!"
  },
  {
   "id": "AV01_00.0a.03b7",
   "box": "choice",
   "jp": "右の平々凡々な白いのなら大丈夫！",
-  "en": ""
+  "en": "The plain white one on the right must be safe!"
  },
  {
   "id": "AV01_00.0a.03ec",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.03fd",
   "box": "say",
   "speaker": "太公望",
   "jp": "左のおいしそうな黄色いのに５０００点！[nl]ってコトで、いたただきま～す！！[nl]んぐ……もぐっ……ううっ……ああっ……！！[01][04]んまぁーい！！　やった、セーフだ！！[nl]スープーよ、わしは運命に勝ったのだ！！[nl]わはははは、正義は必ず勝つ！！",
-  "en": ""
+  "en": "5,000 points on that tasty yellow bun on the left! And[nl]with that, d-down the hatch!! Mmph... munch... Ugh...[nl]Aah...!![01][04]Deeelicious!! Yes, I'm safe!! Supu, I have triumphed[nl]over fate!! Wahahaha, justice always prevails!!"
  },
  {
   "id": "AV01_00.0a.0500",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.0511",
   "box": "say",
   "speaker": "太公望",
   "jp": "真ん中のいかにも辛そうな饅頭で勝負！[nl]ってコトで、いたただきま～す！！[nl]んぐ……もぐっ……ううっ……ああっ……！！[01][04]んまぁーい！！　ラッキー！！[nl]スープーよ、わしには天が味方しておる！！[nl]わはははは、常日頃の心がけが良い証拠だ！",
-  "en": ""
+  "en": "I'll bet on the spicy-looking middle bun! And with that,[nl]d-down the hatch!! Mmph... munch... Ugh... Aah...!![01][04]Deeelicious!! Lucky me!! Supu, the heavens are on my[nl]side!! Wahahaha, that's what I get for always being[nl]so good!"
  },
  {
   "id": "AV01_00.0a.0616",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.0627",
   "box": "say",
   "speaker": "太公望",
   "jp": "右の平々凡々な白いのなら大丈夫！[nl]ってコトで、いたただきま～す！！[nl]んぐ……もぐっ……ううっ……ああっ……！！",
-  "en": ""
+  "en": "The plain white one on the right must be safe! And[nl]with that, d-down the hatch!! Mmph... munch... Ugh...[nl]Aah...!!"
  },
  {
   "id": "AV01_00.0a.06af",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.06c0",
   "box": "say",
   "speaker": "太公望",
   "jp": "うぎゃらうぎゃぴぃ～～～！！[nl]熱っ！　口から火が出そうだぁ！！[nl]スープー！　水だ、水をくれい！！",
-  "en": ""
+  "en": "Ugyara-ugyapiiiii!! Hot! My mouth's on fire!! Supu![nl]Water, give me water!!"
  },
  {
   "id": "AV01_00.0a.0755",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.0a.0766",
   "box": "say",
   "speaker": "四不象",
   "jp": "うひゃひゃひゃひゃひゃ！！[nl]御主人、やったっスね！　大当たりっス！！[01][04]いつもヒトをだましてばかりいるから、[nl]こういう目にあうんスよ……ははははは！",
-  "en": ""
+  "en": "Uhyahyahyahyahya!! You did it, Master! Jackpot!![01][04]This is what you get for always tricking people...[nl]Hahahaha!"
  },
  {
   "id": "AV01_00.0a.081a",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.082b",
   "box": "say",
   "speaker": "太公望",
   "jp": "水をくれい……",
-  "en": ""
+  "en": "Give me water..."
  },
  {
   "id": "AV01_00.0a.085e",
   "box": "name",
   "jp": "[04]行商人Ａ",
-  "en": ""
+  "en": "[04]Peddler A"
  },
  {
   "id": "AV01_00.0a.0871",
   "box": "say",
   "speaker": "行商人Ａ",
   "jp": "どうも、こんにちは、道士さま。[nl]私は村から村、町から町へと渡り歩いて、[nl]本を売っている、しがない行商人です。[01][04]ベストセラーはしばしば出ているので、商売には[nl]困らないのですが……内容がイマイチでして。[nl]たとえば、どんな本があるかというと……[01][04]原作・Ｃ．公明、画・新藤崎竜のベストセラー[nl]『国立アンニュイ学園』ですとか、原作・趙公明[nl]『バラと接吻（せっぷん）』ですとか……",
-  "en": ""
+  "en": "Why, hello there, doshi-sama. I'm just a humble[nl]peddler who goes from village to village and town to[nl]town selling books.[01][04]We get plenty of bestsellers, so business is fine, but...[nl]the contents leave something to be desired. As for[nl]what sort of books I have...[01][04]There's the bestseller 'National Ennui Academy', story[nl]by C. Komei, art by Ryu Shinfujisaki. Or 'Roses and[nl]Kisses', story by Chokomei..."
  },
  {
   "id": "AV01_00.0a.09ff",
   "box": "name",
   "jp": "[04]行商人Ａ",
-  "en": ""
+  "en": "[04]Peddler A"
  },
  {
   "id": "AV01_00.0a.0a12",
   "box": "say",
   "speaker": "行商人Ａ",
   "jp": "もっと文学的に優れた作品が出てくることを[nl]祈ってます……いえ、私が書いてみせますよ。[01][04]正義の仙人と悪の仙道が戦う壮大なスペクタクル[nl]ロマンを……そして、２０００年後にはマンガ化[nl]されるような物語を、いつかこの手で……",
-  "en": ""
+  "en": "I pray that something with more literary merit comes[nl]along... No, I'll write it myself![01][04]A grand, sweeping epic in which good sennin battle evil[nl]sendo...[01][04]Someday, with these very hands, I'll write a tale[nl]they'll make into a manga 2,000 years from now..."
  },
  {
   "id": "AV01_00.0a.0b16",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.0b27",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.0a.0b96",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.0ba7",
   "box": "say",
   "speaker": "太公望",
   "jp": "……よし、これで情報は十分だ。",
-  "en": ""
+  "en": "...Good, that's all the information I need."
  },
  {
   "id": "AV01_00.0a.0bfa",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.0a.0c0b",
   "box": "say",
   "speaker": "四不象",
   "jp": "えっ、もう大丈夫なんですか、御主人？[nl]だって、普通の会話しかしてないっスよ？",
-  "en": ""
+  "en": "Huh, that's enough already, Master? But all you did[nl]was make small talk, y'know?"
  },
  {
   "id": "AV01_00.0a.0c77",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.0c88",
   "box": "say",
   "speaker": "太公望",
   "jp": "大丈夫。[nl]村長のところに報告に行こう。",
-  "en": ""
+  "en": "It's enough. Let's go report to the village head."
  },
  {
   "id": "AV01_00.0a.0ceb",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.0cfc",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、誰と話してみるかのう？",
-  "en": ""
+  "en": "Now then, whom shall I talk to?"
  },
  {
   "id": "AV01_00.0a.0d4d",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.0a.0d53",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.0a.0d72",
   "box": "name",
   "jp": "[04]行商人Ａ",
-  "en": ""
+  "en": "[04]Peddler A"
  },
  {
   "id": "AV01_00.0a.0d85",
   "box": "say",
   "speaker": "行商人Ａ",
   "jp": "ああ、道士さま。村の人から聞きました。[nl]牧地で何か集まりがあるそうで。[01][04]すいません、荷物の整理に手間取ってしまって。[nl]すぐに行きますから、お先に行っててください。",
-  "en": ""
+  "en": "Ah, doshi-sama. The villagers told me there's some[nl]kind of gathering in the pasture.[01][04]I'm sorry, it's taking me a while to sort out my goods.[nl]I'll be right there, so please go on ahead."
  },
  {
   "id": "AV01_00.0a.0e49",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0a.0e5a",
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ。よろしく頼む。",
-  "en": ""
+  "en": "Very well. We'll be expecting you."
  },
  {
   "id": "AV01_00.0a.1709",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.0a.173f",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.0a.1794",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.0a.17bc",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.0a.18a9",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.0b.0027",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_00.0b.0038",
   "box": "say",
   "speaker": "赤精子",
   "jp": "よく来たな。ここは見てのとおり、記録屋だ。[nl]崑崙と直結して、ここまでの結果を保存できる[nl]ようにしておいたゼ。利用してやってくれ。",
-  "en": ""
+  "en": "Glad you made it. As you can see, this is the Record[nl]Keeper's place. I've got it hooked up straight to[nl]Kongrong, so you can save how far you've come.[01][04]Make good use of it, yeah?"
  },
  {
   "id": "AV01_00.0b.0116",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.0b.011c",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.0b.0122",
   "box": "plaque",
   "jp": "記録",
-  "en": ""
+  "en": "Record"
  },
  {
   "id": "AV01_00.0b.0128",
   "box": "plaque",
   "jp": "ひみつ",
-  "en": ""
+  "en": "Secret"
  },
  {
   "id": "AV01_00.0b.0130",
   "box": "plaque",
   "jp": "セーブ",
-  "en": ""
+  "en": "Save"
  },
  {
   "id": "AV01_00.0b.0138",
   "box": "plaque",
   "jp": "ロード",
-  "en": ""
+  "en": "Load"
  },
  {
   "id": "AV01_00.0b.0153",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_00.0b.0164",
   "box": "say",
   "speaker": "赤精子",
   "jp": "がんばれよ、太公望。おまえならきっと妲己も[nl]倒せるゼ。がんばれよ！！　オレも物陰から[nl]密かに応援してるゼ！！",
-  "en": ""
+  "en": "Hang in there, Taikobo. I just know you can beat Dakki,[nl]yeah? Go for it!! I'll be cheering you on in secret from[nl]the shadows!!"
  },
  {
   "id": "AV01_00.0b.022a",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_00.0b.023b",
   "box": "say",
   "speaker": "赤精子",
   "jp": "『ひみつ』だな……わかった。[nl]早速、挑戦してみな。おまえの仕入れた[nl]パスワードをよく思い出すんだゼ！！",
-  "en": ""
+  "en": "A 'Secret', huh... Got it. Go on, give it a shot. Think back[nl]hard on that password you picked up, yeah?"
  },
  {
   "id": "AV01_00.0b.02e6",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_00.0b.02f7",
   "box": "say",
   "speaker": "赤精子",
   "jp": "その通りだゼ！！　よくやったな。[nl]よっしゃ、例のブツを出すか……これだ！！",
-  "en": ""
+  "en": "You got it!! Nice going. All right, time to bring out the[nl]goods... Here!!"
  },
  {
   "id": "AV01_00.0b.035a",
   "box": "say",
   "speaker": "赤精子",
   "jp": "[0a 0100000000]を手に入れた!",
-  "en": ""
+  "en": "Obtained [0a 0100000000]!"
  },
  {
   "id": "AV01_00.0b.039c",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_00.0b.03ad",
   "box": "say",
   "speaker": "赤精子",
   "jp": "……間違いだゼ。これじゃあ、ちょーっと、[nl]例のブツを渡すワケには行かないゼ。[nl]もう一度パスワードをよく思い出せ！！",
-  "en": ""
+  "en": "...Wrong, pal. I juuust can't hand over the goods for[nl]that. Think back hard on that password one more[nl]time!!"
  },
  {
   "id": "AV01_00.0b.0cb0",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.0b.0ce6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.0b.0d3b",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.0b.0d63",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.0b.0e50",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.0c.003f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0c.0050",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、誰と話してみるかのう？",
-  "en": ""
+  "en": "Now then, whom shall I talk to?"
  },
  {
   "id": "AV01_00.0c.00ba",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.0c.00c0",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.0c.00c6",
   "box": "plaque",
   "jp": "村人",
-  "en": ""
+  "en": "Villager"
  },
  {
   "id": "AV01_00.0c.00cc",
   "box": "plaque",
   "jp": "行商人Ｂ",
-  "en": ""
+  "en": "Peddler B"
  },
  {
   "id": "AV01_00.0c.00ef",
   "box": "name",
   "jp": "[04]村人",
-  "en": ""
+  "en": "[04]Villager"
  },
  {
   "id": "AV01_00.0c.00fe",
   "box": "say",
   "speaker": "村人",
   "jp": "おやおや、道士さま、おつとめご苦労さまです。[nl]ウチは、宿屋もやってましてねぇ。昨日の晩に、[nl]１人お客様がいらっしゃったんですよ。[01][04]なんだか元気のいい方ですよ。[nl]あちらにいますから、お話してくださいな。",
-  "en": ""
+  "en": "Well, well, doshi-sama, thank you for all your hard[nl]work. We run an inn here, too, you see. A guest came[nl]in last night.[01][04]Quite a lively fellow, he is. He's right over there, so do[nl]go and have a chat with him."
  },
  {
   "id": "AV01_00.0c.01e8",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0c.01f9",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.0c.0234",
   "box": "name",
   "jp": "[04]行商人Ｂ",
-  "en": ""
+  "en": "[04]Peddler B"
  },
  {
   "id": "AV01_00.0c.0247",
   "box": "say",
   "speaker": "行商人Ｂ",
   "jp": "なんです？　そんなビックリした顔して。[nl]私の顔に何かついてますか？　それとも、[nl]どこかでお会いしましたか……[01][04]まあいいでしょう。それより、あなたが連れて[nl]いるのは、霊獣ですね？　私、ちょっと霊獣には[nl]詳しいんです……まあ、イロイロありましてね。[01][04]元々、仙界で修行していたのですが、挫折して、[nl]その後、太上老君さまの家の池で、魚の世話係を[nl]してたんです……今は、薬売りですが。[01][04]ケガや病気になったら、言ってください。[nl]よく効く薬、たくさん持ってますから。",
-  "en": ""
+  "en": "What is it? You look so startled. Is there something on[nl]my face? Or have we met somewhere before...?[01][04]Well, never mind. More to the point, that's a spirit[nl]beast you have there, isn't it? I know a thing or two[nl]about spirit beasts... Let's just say I have a past.[01][04]I used to train in the Sennin World, but I washed out.[nl]After that, I looked after the fish in Taijo[nl]Rokun-sama's pond...[01][04]These days I sell medicine, though.[01][04]If you get hurt or fall ill, just say the word. I carry[nl]plenty of medicine that works wonders."
  },
  {
   "id": "AV01_00.0c.043b",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0c.044c",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.0c.04bb",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0c.04cc",
   "box": "say",
   "speaker": "太公望",
   "jp": "……よし、これで情報は十分だ。",
-  "en": ""
+  "en": "...Good, that's all the information I need."
  },
  {
   "id": "AV01_00.0c.051f",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.0c.0530",
   "box": "say",
   "speaker": "四不象",
   "jp": "えっ、もう大丈夫なんですか、御主人？[nl]だって、普通の会話しかしてないっスよ？",
-  "en": ""
+  "en": "Huh, that's enough already, Master? But all you did[nl]was make small talk, y'know?"
  },
  {
   "id": "AV01_00.0c.059c",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0c.05ad",
   "box": "say",
   "speaker": "太公望",
   "jp": "大丈夫。[nl]村長のところに報告に行こう。",
-  "en": ""
+  "en": "It's enough. Let's go report to the village head."
  },
  {
   "id": "AV01_00.0c.0610",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0c.0621",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、誰と話してみるかのう？",
-  "en": ""
+  "en": "Now then, whom shall I talk to?"
  },
  {
   "id": "AV01_00.0c.0672",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.0c.0678",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.0c.0697",
   "box": "name",
   "jp": "[04]行商人Ｂ",
-  "en": ""
+  "en": "[04]Peddler B"
  },
  {
   "id": "AV01_00.0c.06aa",
   "box": "say",
   "speaker": "行商人Ｂ",
   "jp": "道士さま……牧地で集会があるんでしたね？[nl]そこでも商売しようかと思って、準備してたら[nl]時間かかってしまって……すぐに行きます。",
-  "en": ""
+  "en": "Doshi-sama... There's a gathering in the pasture,[nl]right? I thought I'd do some business there, too, and[nl]it's taking me a while to get ready...[01][04]I'll be right along."
  },
  {
   "id": "AV01_00.0c.0748",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0c.0759",
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ。よろしく頼む。",
-  "en": ""
+  "en": "Very well. We'll be expecting you."
  },
  {
   "id": "AV01_00.0c.1008",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.0c.103e",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.0c.1093",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.0c.10bb",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.0c.11a8",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.0d.003f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0d.0050",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、誰と話してみるかのう？",
-  "en": ""
+  "en": "Now then, whom shall I talk to?"
  },
  {
   "id": "AV01_00.0d.00ba",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.0d.00c0",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.0d.00c6",
   "box": "plaque",
   "jp": "村人",
-  "en": ""
+  "en": "Villager"
  },
  {
   "id": "AV01_00.0d.00cc",
   "box": "plaque",
   "jp": "行商人Ｃ",
-  "en": ""
+  "en": "Peddler C"
  },
  {
   "id": "AV01_00.0d.00ef",
   "box": "name",
   "jp": "[04]村人",
-  "en": ""
+  "en": "[04]Villager"
  },
  {
   "id": "AV01_00.0d.00fe",
   "box": "say",
   "speaker": "村人",
   "jp": "いらっしゃいませ、道士さま。[nl]ウチは羌族料理のお店をやってます。[nl]見た目はふつうの家ですけど……[01][04]お仕事が終わったら食べに来てくださいね。[nl]肉料理なんて、遠くから、わざわざ食べに来る[nl]お客さんもいるんですよ。",
-  "en": ""
+  "en": "Welcome, doshi-sama. We run a restaurant here that[nl]serves Kyo tribe cooking. I know it looks like an[nl]ordinary house...[01][04]Please come and eat with us when your work is done.[nl]Some customers come from far away just for our meat[nl]dishes."
  },
  {
   "id": "AV01_00.0d.01f0",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0d.0201",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.0d.023c",
   "box": "name",
   "jp": "[04]行商人Ｃ",
-  "en": ""
+  "en": "[04]Peddler C"
  },
  {
   "id": "AV01_00.0d.024f",
   "box": "say",
   "speaker": "行商人Ｃ",
   "jp": "どうも、太公望さま。[nl]私は、陶器や皿を売り歩いている、[nl]旅の行商人です。[01][04]太公望さまも、このお店の肉料理を[nl]食べにいらっしゃったんですか？[nl]私はここの料理が大好物でして。[01][04]商売でこっちに来るたびに、寄り道して[nl]ここの料理を食べて行くんです。[nl]太公望さまも、いちど食べた方がいいですよ。",
-  "en": ""
+  "en": "Hello there, Taikobo-sama. I am a traveling peddler. I[nl]go around selling pottery and dishes.[01][04]Did you come for this place's meat dishes, too,[nl]Taikobo-sama? I simply love the food here.[01][04]Whenever business brings me this way, I stop by for a[nl]meal. You really should try it once, Taikobo-sama."
  },
  {
   "id": "AV01_00.0d.0399",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0d.03aa",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.0d.0419",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0d.042a",
   "box": "say",
   "speaker": "太公望",
   "jp": "……よし、これで情報は十分だ。",
-  "en": ""
+  "en": "...Good, that's all the information I need."
  },
  {
   "id": "AV01_00.0d.047d",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.0d.048e",
   "box": "say",
   "speaker": "四不象",
   "jp": "えっ、もう大丈夫なんですか、御主人？[nl]だって、普通の会話しかしてないっスよ？",
-  "en": ""
+  "en": "Huh, that's enough already, Master? But all you did[nl]was make small talk, y'know?"
  },
  {
   "id": "AV01_00.0d.04fa",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0d.050b",
   "box": "say",
   "speaker": "太公望",
   "jp": "大丈夫。[nl]村長のところに報告に行こう。",
-  "en": ""
+  "en": "It's enough. Let's go report to the village head."
  },
  {
   "id": "AV01_00.0d.056e",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0d.057f",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、誰と話してみるかのう？",
-  "en": ""
+  "en": "Now then, whom shall I talk to?"
  },
  {
   "id": "AV01_00.0d.05d0",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.0d.05d6",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.0d.05f5",
   "box": "name",
   "jp": "[04]行商人Ｃ",
-  "en": ""
+  "en": "[04]Peddler C"
  },
  {
   "id": "AV01_00.0d.0608",
   "box": "say",
   "speaker": "行商人Ｃ",
   "jp": "太公望さま、すいません。[nl]お腹一杯になったら、眠くなってしまって……[nl]ぼんやりしてました。[01][04]すぐに、牧地に行きますので、[nl]先に行っててくださいませんか。",
-  "en": ""
+  "en": "I'm sorry, Taikobo-sama. I ate my fill, and then I got[nl]so sleepy... I was in a bit of a daze.[01][04]I'll come to the pasture right away, so would you[nl]please go on ahead?"
  },
  {
   "id": "AV01_00.0d.06c2",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0d.06d3",
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ。よろしく頼む。",
-  "en": ""
+  "en": "Very well. We'll be expecting you."
  },
  {
   "id": "AV01_00.0d.0f82",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.0d.0fb8",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.0d.100d",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.0d.1035",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.0d.1122",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.0e.0057",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.0068",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.0e.00b3",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.0e.00b9",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.0e.00d2",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.00e3",
   "box": "say",
   "speaker": "太公望",
   "jp": "誰もおらんようだのう。",
-  "en": ""
+  "en": "There doesn't seem to be anyone here."
  },
  {
   "id": "AV01_00.0e.012e",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.0e.013f",
   "box": "say",
   "speaker": "四不象",
   "jp": "御主人、ここは……",
-  "en": ""
+  "en": "Master, this place is..."
  },
  {
   "id": "AV01_00.0e.0171",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.0182",
   "box": "say",
   "speaker": "太公望",
   "jp": "スープーよ……この先の墓地には、わしの父上、[nl]母上……一族のみんなが眠っておる。[nl]６０年前、妲己の犠牲になったのだ……[01][04]そして今も、愚かな仙人や道士たちのせいで、[nl]人々が苦しんでおる……わしはそんな奴らの[nl]おらぬ安全な人間界を作ろう……",
-  "en": ""
+  "en": "Supu... In the graveyard up ahead lie my father, my[nl]mother... my whole clan. Sixty years ago, they fell[nl]victim to Dakki...[01][04]And even now, people suffer because of foolish sennin[nl]and doshi... I will make a safe human world, one[nl]without their kind..."
  },
  {
   "id": "AV01_00.0e.02a5",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.0e.02b6",
   "box": "say",
   "speaker": "四不象",
   "jp": "御主人……[nl]まずは陳桐を迎え撃つっスね。[nl]そして、春了クンを守りましょう！",
-  "en": ""
+  "en": "Master... First we've gotta be ready for Chinto. And[nl]let's protect Shunryo-kun!"
  },
  {
   "id": "AV01_00.0e.0320",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.0331",
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ。陳桐は間違いなく変装して[nl]この村に入ってくる。[nl]なんとしても見つけ出し倒すのだ！",
-  "en": ""
+  "en": "Yes. Chinto is certain to enter this village in disguise.[nl]We must find him and defeat him, whatever it takes!"
  },
  {
   "id": "AV01_00.0e.03bf",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.03d0",
   "box": "say",
   "speaker": "太公望",
   "jp": "……皆さん、おそろいのようだのう。[nl]では、今から、旅の行商人の３人の歓迎会を[nl]開催したいと思います。[01][04]それでは、今日のスペシャル料理です！[nl]ジャーン、カマキリ印の『幸せ饅頭』です！[nl]羌族秘伝の味を誇る、名物饅頭の登場だ！[01][04]さあ、それでは行商人の皆さん、[nl]どうぞ召し上がってください！！",
-  "en": ""
+  "en": "...It seems everyone is here. Then let us begin the[nl]welcome party for our three traveling peddlers.[01][04]And here is today's special dish! Ta-daa! Mantis Brand[nl]'Happiness Buns'! The famous buns that boast the[nl]secret flavor of the Kyo tribe![01][04]Now then, my peddler friends, please dig in!!"
  },
  {
   "id": "AV01_00.0e.0510",
   "box": "name",
   "jp": "[04]行商人Ａ",
-  "en": ""
+  "en": "[04]Peddler A"
  },
  {
   "id": "AV01_00.0e.0523",
   "box": "say",
   "speaker": "行商人Ａ",
   "jp": "おおっ、これは……！！[nl]まったりとしてコクがあるのに、[nl]サッパリさわやかな後味だ！[01][04]フルーティーでジューシーな肉汁が口の中に[nl]広がって……うーまーいーぞー！！",
-  "en": ""
+  "en": "Ohh, this is...!! So mellow and full-bodied, and yet the[nl]finish is so light and refreshing![01][04]The succulent, fruity juices of the meat flood my[nl]mouth... It's! So! Goooood!!"
  },
  {
   "id": "AV01_00.0e.05e3",
   "box": "name",
   "jp": "[04]行商人Ｂ",
-  "en": ""
+  "en": "[04]Peddler B"
  },
  {
   "id": "AV01_00.0e.05f6",
   "box": "say",
   "speaker": "行商人Ｂ",
   "jp": "お、おおっ、コ、コレは！！……か、辛い～！！[nl]ムチャクチャ辛いのに、後を引かない辛さが、[nl]毛細血管の血行を促進し、健康的な味だ！！[01][04]しかも、リンゴとハチミツがとろーり[nl]溶けあってほんのりした甘味もある！！[nl]これは、絶品ですぞぉぉぉ！！",
-  "en": ""
+  "en": "Oh, ohhh, th-this is!! ...S-Spicy!! Insanely spicy, yet the[nl]heat never lingers. It boosts circulation down to the[nl]tiniest capillary! What a healthy flavor!![01][04]And what's more, apples and honey melt together, oh[nl]so creamy, for just a hint of sweetness!! It's a[nl]masterpieeeece!!"
  },
  {
   "id": "AV01_00.0e.0702",
   "box": "name",
   "jp": "[04]行商人Ｃ",
-  "en": ""
+  "en": "[04]Peddler C"
  },
  {
   "id": "AV01_00.0e.0715",
   "box": "say",
   "speaker": "行商人Ｃ",
   "jp": "さすがは、太公望さまのオススメ饅頭！！[nl]これまでに食べた饅頭の中でも、至高にして[nl]究極の味です！！　これは美味しい！！[01][04]太公望さまに心から感謝を申し上げたいと[nl]思います！！",
-  "en": ""
+  "en": "A bun recommended by Taikobo-sama himself!! Of all[nl]the buns I have ever eaten, this is the supreme, the[nl]ultimate flavor!! It's delicious!![01][04]Taikobo-sama, I wish to thank you from the bottom of[nl]my heart!!"
  },
  {
   "id": "AV01_00.0e.07e3",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.07f4",
   "box": "say",
   "speaker": "太公望",
   "jp": "……みなさん、ご満足いただけましたかな？[nl]饅頭がしっかり胃の中におさまったところで[nl]本題に移ろうかのう……歓迎会は終了～！！[01][04]歓迎会などというのは真っ赤なウソ！[nl]『陳桐をダマせ！　本物は誰だ？　発表会』[nl]……これがこの集会の正式名称なのだ！[01][04]行商人に化けて、この村に忍び込んだ[nl]陳桐の正体を暴くために仕組んだワナなのだ。",
-  "en": ""
+  "en": "...Is everyone satisfied? Now that those buns are[nl]settled snugly in your stomachs, let us get to the real[nl]business... The welcome party is over!![01][04]The welcome party was a big fat lie! 'Fool Chinto! Will[nl]the Real Chinto Please Stand Up?'... That is this[nl]gathering's official name![01][04]It's a trap, set to unmask Chinto, who sneaked into this[nl]village disguised as a peddler."
  },
  {
   "id": "AV01_00.0e.0952",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.0963",
   "box": "say",
   "speaker": "太公望",
   "jp": "そう、おぬしたち３人に食べてもらったのは[nl]『幸せ饅頭』なんかではなく、わしが開発した[nl]『妖怪探知饅頭』なのだよ……[01][04]その饅頭は、人間が食べると普通に美味しい饅頭[nl]なのだが、妖怪が食べると、いくら変装しても、[nl]顔に『妖怪で～す』と浮き上がってくるのだ！",
-  "en": ""
+  "en": "That's right. What you three just ate were no[nl]'Happiness Buns'. They were 'Yokai Detector Buns',[nl]developed by yours truly...[01][04]To a human, they're just tasty buns. But when a yokai[nl]eats one, then no matter how good his disguise, the[nl]words 'I'm a yokaaai!' appear on his face!"
  },
  {
   "id": "AV01_00.0e.0a7f",
   "box": "name",
   "jp": "[04]行商人Ａ",
-  "en": ""
+  "en": "[04]Peddler A"
  },
  {
   "id": "AV01_00.0e.0a92",
   "box": "say",
   "speaker": "行商人Ａ",
   "jp": "妖怪探知饅頭……？？[nl]道士さま、一体何をおっしゃってるのですか？[nl]私にはサッパリなんのコトやら……",
-  "en": ""
+  "en": "Yokai Detector Buns...?? Doshi-sama, what on earth[nl]are you talking about? I can't make head or tail of it..."
  },
  {
   "id": "AV01_00.0e.0b14",
   "box": "name",
   "jp": "[04]行商人Ｂ",
-  "en": ""
+  "en": "[04]Peddler B"
  },
  {
   "id": "AV01_00.0e.0b27",
   "box": "say",
   "speaker": "行商人Ｂ",
   "jp": "何をバカなコト言ってるんですか？[nl]この中に妖怪なんているはずないですよ！[nl]少なくとも、私は妖怪ではありません！",
-  "en": ""
+  "en": "What kind of nonsense is that? There can't be a yokai[nl]among us! I, for one, am not a yokai!"
  },
  {
   "id": "AV01_00.0e.0bb5",
   "box": "name",
   "jp": "[04]行商人Ｃ",
-  "en": ""
+  "en": "[04]Peddler C"
  },
  {
   "id": "AV01_00.0e.0bc8",
   "box": "say",
   "speaker": "行商人Ｃ",
   "jp": "た、太公望さま……私たちを疑ってこんな[nl]イベントを開催したのですか！！[nl]いくら道士さまといえど、ヒドすぎます！！[01][04]そもそも、その『妖怪探知饅頭』を食べて、[nl]人間が平気という証拠がどこにあるのですか？[nl]副作用があったらどうしてくれるんです？[01][04]あなたを見そこないましたよ！[nl]太公望さま！！",
-  "en": ""
+  "en": "T-Taikobo-sama... You held this event because you[nl]suspected us!? Even a doshi like you has no right to[nl]treat us so cruelly!![01][04]And where is your proof that these 'Yokai Detector[nl]Buns' are safe for humans? What will you do if there[nl]are side effects?[01][04]I thought better of you, Taikobo-sama!!"
  },
  {
   "id": "AV01_00.0e.0d08",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.0d19",
   "box": "say",
   "speaker": "太公望",
   "jp": "……ふふふ。あるわけなかろう。[nl]そいつは、ただの『おいしい饅頭』なのだ。[nl]妖怪を識別できる饅頭なんかあるものか！[01][04]おぬしたちの反応を見るために、[nl]大ウソをついてみただけだ。[nl]おかげで、カンペキに誰が陳桐かわかったぞ。[01][04]陳桐が化けている行商人は……",
-  "en": ""
+  "en": "...Heh heh heh. Of course there's no such thing. Those[nl]are just plain 'tasty buns'. As if there were a bun that[nl]could spot a yokai![01][04]I told you a whopping lie just to see how you'd react.[nl]And thanks to that, I know perfectly well which[nl]peddler is Chinto.[01][04]And the one who's really Chinto is..."
  },
  {
   "id": "AV01_00.0e.0e57",
   "box": "choice",
   "jp": "本を売り歩いているおぬしだ！",
-  "en": ""
+  "en": "You, the one selling books!"
  },
  {
   "id": "AV01_00.0e.0e75",
   "box": "choice",
   "jp": "薬を売り歩いている陳桐そっくりのおぬしだ！",
-  "en": ""
+  "en": "You, the Chinto look-alike selling medicine!"
  },
  {
   "id": "AV01_00.0e.0ea1",
   "box": "choice",
   "jp": "陶器や皿を売っているおぬしだ！",
-  "en": ""
+  "en": "You, the one selling pottery and dishes!"
  },
  {
   "id": "AV01_00.0e.0ed4",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.0ee5",
   "box": "say",
   "speaker": "太公望",
   "jp": "本を売り歩いているおぬしだ！[nl]正体を現せ、陳桐めが！！",
-  "en": ""
+  "en": "You, the one selling books! Show your true form,[nl]Chinto, you scoundrel!!"
  },
  {
   "id": "AV01_00.0e.0f3b",
   "box": "name",
   "jp": "[04]行商人Ａ",
-  "en": ""
+  "en": "[04]Peddler A"
  },
  {
   "id": "AV01_00.0e.0f4e",
   "box": "say",
   "speaker": "行商人Ａ",
   "jp": "何をおっしゃいますか、道士さま。[nl]私にはさっぱり何のことやら……本当です！[nl]私はただ、本が大好きで……",
-  "en": ""
+  "en": "What are you saying, doshi-sama? I haven't the[nl]faintest idea what you mean... Honestly! I just love[nl]books, that's all..."
  },
  {
   "id": "AV01_00.0e.0fd4",
   "box": "name",
   "jp": "[04]行商人Ｃ",
-  "en": ""
+  "en": "[04]Peddler C"
  },
  {
   "id": "AV01_00.0e.0fe7",
   "box": "say",
   "speaker": "行商人Ｃ",
   "jp": "だよな……おまえが陳桐だったら、俺は誰だ？[nl]太公望よ、キサマ、意外とバカだな！！[nl]半妖態！！",
-  "en": ""
+  "en": "Yeah, right... If you're Chinto, then who am I? Taikobo,[nl]you're dumber than I thought!! Half-yokai form!!"
  },
  {
   "id": "AV01_00.0e.1063",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.0e.1072",
   "box": "say",
   "speaker": "陳桐",
   "jp": "食らえ！　太公望！！",
-  "en": ""
+  "en": "Take this, Taikobo!!"
  },
  {
   "id": "AV01_00.0e.10b1",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.10c2",
   "box": "say",
   "speaker": "太公望",
   "jp": "ぐわっ！！……し、しまった、推理ミスだぁ！[nl]でも、正体はわかったから、結果オーライか！[nl]勝負だ、陳桐！！",
-  "en": ""
+  "en": "Gwah!! ...D-Drat, I got the wrong man! But now I know[nl]who he is, so all's well that ends well! Have at you,[nl]Chinto!!"
  },
  {
   "id": "AV01_00.0e.1149",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.115a",
   "box": "say",
   "speaker": "太公望",
   "jp": "薬を売り歩いている陳桐そっくりのおぬしだ！[nl]いくら服装を変えたって、顔を変えねば正体など[nl]２秒でバレバレだ！！　観念せい！！",
-  "en": ""
+  "en": "You, the Chinto look-alike selling medicine! Change[nl]your clothes all you like. If you don't change your[nl]face, it takes two seconds to see through you!![01][04]Give it up!!"
  },
  {
   "id": "AV01_00.0e.11f6",
   "box": "name",
   "jp": "[04]行商人Ｂ",
-  "en": ""
+  "en": "[04]Peddler B"
  },
  {
   "id": "AV01_00.0e.1209",
   "box": "say",
   "speaker": "行商人Ｂ",
   "jp": "わけわかんねーよ！　言っただろ！　オレは、[nl]太上老君さまの霊獣のトップブリーダーだ！[nl]文句あるなら、問い合わせてみろ、コラ！",
-  "en": ""
+  "en": "You're not making any sense! I told you! I was Taijo[nl]Rokun-sama's top spirit beast breeder! Got a problem?[nl]Go ask him, punk!"
  },
  {
   "id": "AV01_00.0e.12a5",
   "box": "name",
   "jp": "[04]行商人Ｃ",
-  "en": ""
+  "en": "[04]Peddler C"
  },
  {
   "id": "AV01_00.0e.12b8",
   "box": "say",
   "speaker": "行商人Ｃ",
   "jp": "だよな……天下の陳桐将軍が、そんな[nl]しゃべり方するはずがないよな！　太公望よ、[nl]キサマ、思ったよりバカだな！　半妖態！！",
-  "en": ""
+  "en": "Yeah, right... As if the mighty General Chinto would[nl]ever talk like that! Taikobo, you're even dumber than I[nl]thought! Half-yokai form!!"
  },
  {
   "id": "AV01_00.0e.1350",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.0e.135f",
   "box": "say",
   "speaker": "陳桐",
   "jp": "食らえ！　太公望！！",
-  "en": ""
+  "en": "Take this, Taikobo!!"
  },
  {
   "id": "AV01_00.0e.139e",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.13af",
   "box": "say",
   "speaker": "太公望",
   "jp": "ぐわっ！！……し、しまった、推理ミスだぁ！[nl]でも、正体がわかったから、結果オーライか！[nl]勝負だ、陳桐！！",
-  "en": ""
+  "en": "Gwah!! ...D-Drat, I got the wrong man! But now I know[nl]who he is, so all's well that ends well! Have at you,[nl]Chinto!!"
  },
  {
   "id": "AV01_00.0e.1436",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.1447",
   "box": "say",
   "speaker": "太公望",
   "jp": "陶器や皿を売っているおぬしだ！　いくら顔を[nl]変え、見た目を取り繕ってみても、言葉までは[nl]気が回らなかったようだのう、陳桐！[01][04]一度も名乗ってないわしを、いきなり太公望と[nl]呼ぶとは、なんともアホなヤツ……おぬしには[nl]最初に会った時から目を付けておったのだ。[01][04]わしとバカし合いをやろうとは、１０年早いわ！",
-  "en": ""
+  "en": "You, the one selling pottery and dishes! You went to[nl]all that trouble to disguise yourself, but you never[nl]thought to watch your words, did you, Chinto!?[01][04]I never once gave my name, yet you called me[nl]Taikobo right off. What a dimwit... I've had my eye on[nl]you since the moment we met.[01][04]You want a battle of half-wits with me? You're ten[nl]years too early!"
  },
  {
   "id": "AV01_00.0e.1595",
   "box": "name",
   "jp": "[04]行商人Ｃ",
-  "en": ""
+  "en": "[04]Peddler C"
  },
  {
   "id": "AV01_00.0e.15a8",
   "box": "say",
   "speaker": "行商人Ｃ",
   "jp": "チッ……バレちゃあ仕方あるまい。こうなれば、[nl]キサマを倒し、その後でゆっくりとガキを連れて[nl]行くぜ！！　半妖態！！",
-  "en": ""
+  "en": "Tch... So the jig is up. Then I'll just beat you first and[nl]take my sweet time carrying off the brat!! Half-yokai[nl]form!!"
  },
  {
   "id": "AV01_00.0e.163a",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.0e.1649",
   "box": "say",
   "speaker": "陳桐",
   "jp": "勝負だ！　太公望！！",
-  "en": ""
+  "en": "Fight me, Taikobo!!"
  },
  {
   "id": "AV01_00.0e.16c8",
   "box": "say",
   "speaker": "陳桐",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_00.0e.16fe",
   "box": "say",
   "speaker": "陳桐",
   "jp": "宝貝「火竜雹」を入手！",
-  "en": ""
+  "en": "Obtained the paope Karyuhyo!"
  },
  {
   "id": "AV01_00.0e.1734",
   "box": "say",
   "speaker": "陳桐",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV01_00.0e.176c",
   "box": "say",
   "speaker": "陳桐",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV01_00.0e.17e1",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.0e.17f2",
   "box": "say",
   "speaker": "四不象",
   "jp": "やったやったぁ～～～！！[nl]やったっスよ、御主人！！[nl]初めての封神、大成功っス！！",
-  "en": ""
+  "en": "We did it, we did iiit!! We did it, Master!! Our very first[nl]hoshin, and it's a huge success!!"
  },
  {
   "id": "AV01_00.0e.1862",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.1873",
   "box": "say",
   "speaker": "太公望",
   "jp": "ふう……戦いはしんどいのう。[nl]しかし、あんな風に封神されるとは……[01][04]とにかく、村の人に被害が出る前に[nl]陳桐を倒すことができて良かった……",
-  "en": ""
+  "en": "Phew... Fighting is hard work. Still, so that is what it[nl]looks like when one is sealed...[01][04]At any rate, I'm glad we defeated Chinto before any[nl]of the villagers got hurt..."
  },
  {
   "id": "AV01_00.0e.191d",
   "box": "name",
   "jp": "[04]村長",
-  "en": ""
+  "en": "[04]Village Head"
  },
  {
   "id": "AV01_00.0e.192c",
   "box": "say",
   "speaker": "村長",
   "jp": "太公望さま！[nl]本当に……本当にありがとうございました！！[nl]おかげでわれわれの村も救われました……[01][04]春了には、よく言って聞かせます。[nl]いつかはわかってくれると思います。",
-  "en": ""
+  "en": "Taikobo-sama! Thank you... Thank you so very much!![nl]You have saved our village...[01][04]I'll have a good talk with Shunryo. I'm sure he'll[nl]understand one day."
  },
  {
   "id": "AV01_00.0e.19f4",
   "box": "name",
   "jp": "[04]春了",
-  "en": ""
+  "en": "[04]Shunryo"
  },
  {
   "id": "AV01_00.0e.1a03",
   "box": "say",
   "speaker": "春了",
   "jp": "太公望さま、ごめんなさい！　おいら……太公望[nl]さまがあんなに強いなんて！……それを弱虫とか[nl]言っちゃって……ごめんなさい！！",
-  "en": ""
+  "en": "Taikobo-sama, I'm sorry! I... I didn't know you were[nl]that strong, Taikobo-sama! ...And I called you a[nl]weakling and stuff... I'm sorry!!"
  },
  {
   "id": "AV01_00.0e.1a9f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.1ab0",
   "box": "say",
   "speaker": "太公望",
   "jp": "よしよし……[nl]それよりも……[01][04]おぬしは、父上の守ろうとしたこの村を守る[nl]のだ。それが、亡くなった父上の一番望んで[nl]いたことなのだから……",
-  "en": ""
+  "en": "There, there... What matters now is this...[01][04]You must protect this village, as your father tried to[nl]do. That is what he would have wanted most of all..."
  },
  {
   "id": "AV01_00.0e.1b5a",
   "box": "name",
   "jp": "[04]春了",
-  "en": ""
+  "en": "[04]Shunryo"
  },
  {
   "id": "AV01_00.0e.1b69",
   "box": "say",
   "speaker": "春了",
   "jp": "わかったよ……[nl]おいら、これからどんどん修行をして強くなる！[nl]そして、この村をずうーっと守って行くよ！",
-  "en": ""
+  "en": "Okay... I'm gonna train and train and get strong! And[nl]I'll protect this village forever and ever!"
  },
  {
   "id": "AV01_00.0e.1bef",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.1c00",
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ。[nl]父上も、きっと天より見守ってくれておる。[01][04]では、わしらはそろそろ行かねばならん。[nl]また会おう！　元気でな。[01][04]スープーよ、行こうか！",
-  "en": ""
+  "en": "Good. I'm sure your father is watching over you from[nl]the heavens, too.[01][04]Well, we must be on our way. Let us meet again![nl]Take care.[01][04]Come, Supu, let's go!"
  },
  {
   "id": "AV01_00.0e.1ccd",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.0e.1cde",
   "box": "say",
   "speaker": "四不象",
   "jp": "はい、御主人！！",
-  "en": ""
+  "en": "Yes, Master!!"
  },
  {
   "id": "AV01_00.0e.1d31",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.0e.1d40",
   "box": "say",
   "speaker": "陳桐",
   "jp": "はーっはははははー！[nl]弱い、弱すぎるぞ、太公望！[nl]アタマは良くても、戦いの腕はないようだな！[01][04]おい、村の人間ども！！　死にたくなかったら[nl]春了のガキをここに連れて来い！[nl]もたもたするなら、村を全滅させるぞ！！[01][04]急げよ！　ははははは……はははははは……",
-  "en": ""
+  "en": "Haaahahahaha! You're weak, Taikobo! Too weak! You[nl]may have brains, but you've got no skill in a fight![01][04]Listen up, you miserable villagers!! If you don't want[nl]to die, bring me that brat Shunryo! Drag your feet, and[nl]I'll wipe out the whole village!![01][04]Make it quick! Hahahaha... Hahahahaha..."
  },
  {
   "id": "AV01_00.0e.1e5e",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.1e6f",
   "box": "say",
   "speaker": "太公望",
   "jp": "くっ……修行が足りぬか……",
-  "en": ""
+  "en": "Kh... Did I not train enough...?"
  },
  {
   "id": "AV01_00.0e.1ec2",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.0e.1ed1",
   "box": "say",
   "speaker": "陳桐",
   "jp": "ガキかと思ったら、太公望か……[nl]キサマ、またやられに来たか！[nl]こざかしい、今度こそ息の根を止めてやる！",
-  "en": ""
+  "en": "I expected the brat, and it's Taikobo... Back for[nl]another beating, are you!? You little nuisance! This[nl]time I'll finish you off!"
  },
  {
   "id": "AV01_00.0e.1f92",
   "box": "say",
   "speaker": "陳桐",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_00.0e.1fc8",
   "box": "say",
   "speaker": "陳桐",
   "jp": "宝貝「火竜雹」を入手！",
-  "en": ""
+  "en": "Obtained the paope Karyuhyo!"
  },
  {
   "id": "AV01_00.0e.1ffe",
   "box": "say",
   "speaker": "陳桐",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV01_00.0e.2036",
   "box": "say",
   "speaker": "陳桐",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV01_00.0e.20ab",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.0e.20bc",
   "box": "say",
   "speaker": "四不象",
   "jp": "やったやったぁ～～～！！[nl]やったっスよ、御主人！！[nl]初めての封神、大成功っス！！",
-  "en": ""
+  "en": "We did it, we did iiit!! We did it, Master!! Our very first[nl]hoshin, and it's a huge success!!"
  },
  {
   "id": "AV01_00.0e.212c",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.213d",
   "box": "say",
   "speaker": "太公望",
   "jp": "ふう……戦いはしんどいのう。[nl]しかし、あんな風に封神されるとは……[01][04]とにかく、村の人に被害が出る前に[nl]陳桐を倒すことができて良かった……",
-  "en": ""
+  "en": "Phew... Fighting is hard work. Still, so that is what it[nl]looks like when one is sealed...[01][04]At any rate, I'm glad we defeated Chinto before any[nl]of the villagers got hurt..."
  },
  {
   "id": "AV01_00.0e.21e7",
   "box": "name",
   "jp": "[04]村長",
-  "en": ""
+  "en": "[04]Village Head"
  },
  {
   "id": "AV01_00.0e.21f6",
   "box": "say",
   "speaker": "村長",
   "jp": "太公望さま！[nl]本当に……本当にありがとうございました！！[nl]おかげでわれわれの村も救われました……[01][04]春了には、よく言って聞かせます。[nl]いつかはわかってくれると思います。",
-  "en": ""
+  "en": "Taikobo-sama! Thank you... Thank you so very much!![nl]You have saved our village...[01][04]I'll have a good talk with Shunryo. I'm sure he'll[nl]understand one day."
  },
  {
   "id": "AV01_00.0e.22be",
   "box": "name",
   "jp": "[04]春了",
-  "en": ""
+  "en": "[04]Shunryo"
  },
  {
   "id": "AV01_00.0e.22cd",
   "box": "say",
   "speaker": "春了",
   "jp": "太公望さま、ごめんなさい！　おいら……太公望[nl]さまがあんなに強いなんて！……それを弱虫とか[nl]言っちゃって……ごめんなさい！！",
-  "en": ""
+  "en": "Taikobo-sama, I'm sorry! I... I didn't know you were[nl]that strong, Taikobo-sama! ...And I called you a[nl]weakling and stuff... I'm sorry!!"
  },
  {
   "id": "AV01_00.0e.2369",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.237a",
   "box": "say",
   "speaker": "太公望",
   "jp": "よしよし……[nl]それよりも……[01][04]おぬしは、父上の守ろうとしたこの村を守る[nl]のだ。それが、亡くなった父上の一番望んで[nl]いたことなのだから……",
-  "en": ""
+  "en": "There, there... What matters now is this...[01][04]You must protect this village, as your father tried to[nl]do. That is what he would have wanted most of all..."
  },
  {
   "id": "AV01_00.0e.2424",
   "box": "name",
   "jp": "[04]春了",
-  "en": ""
+  "en": "[04]Shunryo"
  },
  {
   "id": "AV01_00.0e.2433",
   "box": "say",
   "speaker": "春了",
   "jp": "わかったよ……[nl]おいら、これからどんどん修行をして強くなる！[nl]そして、この村をずうーっと守って行くよ！",
-  "en": ""
+  "en": "Okay... I'm gonna train and train and get strong! And[nl]I'll protect this village forever and ever!"
  },
  {
   "id": "AV01_00.0e.24b9",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.24ca",
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ。[nl]父上も、きっと天より見守ってくれておる。[01][04]では、わしらはそろそろ行かねばならん。[nl]また会おう！　元気でな。[01][04]スープーよ、行こうか！",
-  "en": ""
+  "en": "Good. I'm sure your father is watching over you from[nl]the heavens, too.[01][04]Well, we must be on our way. Let us meet again![nl]Take care.[01][04]Come, Supu, let's go!"
  },
  {
   "id": "AV01_00.0e.2597",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.0e.25a8",
   "box": "say",
   "speaker": "四不象",
   "jp": "はい、御主人！！",
-  "en": ""
+  "en": "Yes, Master!!"
  },
  {
   "id": "AV01_00.0e.25fb",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.0e.260a",
   "box": "say",
   "speaker": "陳桐",
   "jp": "はーっはははははー！[nl]弱い、弱すぎるぞ、太公望！[nl]アタマは良くても、戦いの腕はないようだな！[01][04]おい、村の人間ども！！　死にたくなかったら[nl]春了のガキをここに連れて来い！[nl]もたもたするなら、村を全滅させるぞ！！[01][04]急げよ！　ははははは……はははははは……",
-  "en": ""
+  "en": "Haaahahahaha! You're weak, Taikobo! Too weak! You[nl]may have brains, but you've got no skill in a fight![01][04]Listen up, you miserable villagers!! If you don't want[nl]to die, bring me that brat Shunryo! Drag your feet, and[nl]I'll wipe out the whole village!![01][04]Make it quick! Hahahaha... Hahahahaha..."
  },
  {
   "id": "AV01_00.0e.2728",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0e.2739",
   "box": "say",
   "speaker": "太公望",
   "jp": "くっ……修行が足りぬか……",
-  "en": ""
+  "en": "Kh... Did I not train enough...?"
  },
  {
   "id": "AV01_00.0e.2fe9",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.0e.301f",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.0e.3074",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.0e.309c",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.0e.3189",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.0f.002d",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.0f.003c",
   "box": "say",
   "speaker": "妲己",
   "jp": "あらーん、みんな頭が高いわん。[nl]こちらにおわすお方こそ、畏れ多くも[nl]殷の若き名君、紂王さまよ～ん鶚",
-  "en": ""
+  "en": "Oh myyy, heads down, everyone. You stand before[nl]none other than the wise young ruler of Yin, His[nl]Awesome Majesty, King Chu-samaaa♥"
  },
  {
   "id": "AV01_00.0f.00c2",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.0f.00d1",
   "box": "say",
   "speaker": "妲己",
   "jp": "そして、わらわは、そのお妃さまの妲己ちゃん[nl]なのね～ん！！",
-  "en": ""
+  "en": "And I am his empress, little ol' Dakki-chan, mm-hmmm!!"
  },
  {
   "id": "AV01_00.0f.0135",
   "box": "name",
   "jp": "[04]紂王",
-  "en": ""
+  "en": "[04]King Chu"
  },
  {
   "id": "AV01_00.0f.0144",
   "box": "say",
   "speaker": "紂王",
   "jp": "余は殷国第３０代皇帝、紂王なるぞ。",
-  "en": ""
+  "en": "I am King Chu, the 30th emperor of Yin."
  },
  {
   "id": "AV01_00.0f.018a",
   "box": "name",
   "jp": "[04]紂王",
-  "en": ""
+  "en": "[04]King Chu"
  },
  {
   "id": "AV01_00.0f.0199",
   "box": "say",
   "speaker": "紂王",
   "jp": "おお、妲己……今日はまた一段と美しいのう。",
-  "en": ""
+  "en": "Ohh, Dakki... Today you are even more beautiful[nl]than ever."
  },
  {
   "id": "AV01_00.0f.01ed",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.0f.01fc",
   "box": "say",
   "speaker": "妲己",
   "jp": "あーん、紂王さまったら、ホントのコト[nl]言っちゃってぇ。そんな紂王さまなんて、[nl]そんな紂王さまなんて……好き好き～ん鶚",
-  "en": ""
+  "en": "Ahhn, King Chu-sama, you're only saying that because[nl]it's truuue. When you're like that, King Chu-sama,[nl]when you're like that...[01][04]I just love you, love youuu♥"
  },
  {
   "id": "AV01_00.0f.029a",
   "box": "name",
   "jp": "[04]紂王",
-  "en": ""
+  "en": "[04]King Chu"
  },
  {
   "id": "AV01_00.0f.02a9",
   "box": "say",
   "speaker": "紂王",
   "jp": "はっはっはっ、そうかそうか、可愛い奴……[nl]おまえの願いなら、何でも叶えてやるぞ。",
-  "en": ""
+  "en": "Hah hah hah, is that so, is that so? You adorable[nl]thing... If it is your wish, I shall grant it, whatever it[nl]may be."
  },
  {
   "id": "AV01_00.0f.0323",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0f.0334",
   "box": "say",
   "speaker": "太公望",
   "jp": "紂王さま、お目にかかれて光栄でございます。[nl]わたくしめは、旅のカバ使い芸人、ムツコボーで[nl]ございます。",
-  "en": ""
+  "en": "King Chu-sama, it is an honor to meet you. I am[nl]Mutsukobo, a traveling hippo showman, at your[nl]service."
  },
  {
   "id": "AV01_00.0f.03ba",
   "box": "name",
   "jp": "[04]紂王",
-  "en": ""
+  "en": "[04]King Chu"
  },
  {
   "id": "AV01_00.0f.03c9",
   "box": "say",
   "speaker": "紂王",
   "jp": "ムツコボー、苦しゅうない、顔をあげよ。[nl]おまえの連れのカバは、人の言葉を話すと[nl]聞いたが、それが本当なら珍しい……[01][04]どうするぅ、妲己ちゃん？[nl]妲己ちゃんが見たいんならＯＫしちゃうよ。",
-  "en": ""
+  "en": "Be at ease, Mutsukobo. Raise your head. I hear your[nl]hippo speaks the human tongue. If that is true, it is a[nl]rare thing...[01][04]Whatcha wanna do, Dakki-chan? If my Dakki-chan[nl]wants to see it, it's okey-dokey with me!"
  },
  {
   "id": "AV01_00.0f.04a1",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.0f.04b0",
   "box": "say",
   "speaker": "妲己",
   "jp": "あら～ん、紂王さま鶚　わらわは楽しい宴会が[nl]大好きなの鶚　盛り上げてくれるなら、何でも[nl]見たいわ～ん鶚　やって、やってぇ～ん鶚",
-  "en": ""
+  "en": "Ooh, King Chu-sama♥ I just love a fun banquet♥ If it[nl]livens things up, I'll watch anythiiing♥ Do it, do iiit♥"
  },
  {
   "id": "AV01_00.0f.054e",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0f.055f",
   "box": "say",
   "speaker": "太公望",
   "jp": "（……紂王は妲己の術に落ちているのか。[nl]　まるで操り人形だ……何とかせねば）",
-  "en": ""
+  "en": "(...So King Chu has fallen under Dakki's spell. He's like[nl]a puppet on strings... I must do something.)"
  },
  {
   "id": "AV01_00.0f.05c5",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0f.05d6",
   "box": "say",
   "speaker": "太公望",
   "jp": "では、さっそくですが、わしのカバ曲芸を[nl]始めさせていただきたいと思います。[01][04]さてさて、皆様お立会い！　ここにいます一匹の[nl]カバは、人の言葉を理解し、話すことができる、[nl]世にも珍しいカバなのでございます。[01][04]カバくん、皆様に自己紹介をしてください。",
-  "en": ""
+  "en": "Then, without further ado, allow me to begin my[nl]hippo act.[01][04]Step right up, ladies and gentlemen! The hippo you[nl]see here understands human speech and can even[nl]talk. There's hardly another like it in all the world![01][04]Hippo-kun, please introduce yourself to everyone."
  },
  {
   "id": "AV01_00.0f.06ee",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.0f.06ff",
   "box": "say",
   "speaker": "四不象",
   "jp": "ボクの名前はカバッチで～っス。[nl]御主人さまの言うことを何でもして[nl]ごらんにいれるっスよ～！！",
-  "en": ""
+  "en": "My name's Kabacchiii! I'll do anything my Master says,[nl]just you watch!!"
  },
  {
   "id": "AV01_00.0f.077b",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0f.078c",
   "box": "say",
   "speaker": "太公望",
   "jp": "では、早速だが、カバッチくん、[nl]得意の曲芸を皆様に披露しようじゃないか！[nl]準備はいいかな？　それでは行きますぞ……",
-  "en": ""
+  "en": "And now, Kabacchi-kun, let's show everyone that trick[nl]you do so well! Are you ready? Then here we go..."
  },
  {
   "id": "AV01_00.0f.081e",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0f.082f",
   "box": "say",
   "speaker": "太公望",
   "jp": "うわっ、な、なんだ？",
-  "en": ""
+  "en": "Whoa! Wh-What's this?"
  },
  {
   "id": "AV01_00.0f.0869",
   "box": "name",
   "jp": "[04]春了",
-  "en": ""
+  "en": "[04]Shunryo"
  },
  {
   "id": "AV01_00.0f.0878",
   "box": "say",
   "speaker": "春了",
   "jp": "やい、妲己！　陳桐！！[nl]おいらは、おまえたちに殺された春海の息子、[nl]春了だ！！[01][04]よくも父ちゃんを殺したな！！[nl]おいらが仇をとってやる！！",
-  "en": ""
+  "en": "Hey, you! Dakki! Chinto!! I'm Shunryo! You killed my[nl]dad, Shunkai!![01][04]How dare you kill my dad!! I'm gonna make you pay[nl]for it!!"
  },
  {
   "id": "AV01_00.0f.0922",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.0f.0931",
   "box": "say",
   "speaker": "妲己",
   "jp": "きゃぁー鶚",
-  "en": ""
+  "en": "Eeeek♥"
  },
  {
   "id": "AV01_00.0f.0987",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.0f.0996",
   "box": "say",
   "speaker": "妲己",
   "jp": "いったぁ～い、妲己、泣いちゃう～！！",
-  "en": ""
+  "en": "Owwwie! Dakki's gonna cryyy!!"
  },
  {
   "id": "AV01_00.0f.09da",
   "box": "name",
   "jp": "[04]紂王",
-  "en": ""
+  "en": "[04]King Chu"
  },
  {
   "id": "AV01_00.0f.09e9",
   "box": "say",
   "speaker": "紂王",
   "jp": "おのれ、子供め！！[nl]私の妲己ちゃんに何をする！[nl]陳桐よ、この無礼者を捕らえ、処刑せよ！！",
-  "en": ""
+  "en": "Curse you, child!! What have you done to my[nl]Dakki-chan!? Chinto, seize this insolent brat and[nl]execute him!!"
  },
  {
   "id": "AV01_00.0f.0a61",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.0f.0a70",
   "box": "say",
   "speaker": "陳桐",
   "jp": "ガキが……よくも妲己さまを！！[nl]なぶりころしてくれるわ！！",
-  "en": ""
+  "en": "You brat... How dare you do that to Dakki-sama!! I'll[nl]torture you to death!!"
  },
  {
   "id": "AV01_00.0f.0ac4",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.0f.0ad3",
   "box": "say",
   "speaker": "陳桐",
   "jp": "死ねぇっ！！",
-  "en": ""
+  "en": "Die!!"
  },
  {
   "id": "AV01_00.0f.0aff",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0f.0b10",
   "box": "say",
   "speaker": "太公望",
   "jp": "身を伏せろ、春了よ！！",
-  "en": ""
+  "en": "Get down, Shunryo!!"
  },
  {
   "id": "AV01_00.0f.0b78",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.0f.0b87",
   "box": "say",
   "speaker": "陳桐",
   "jp": "そ、それは宝貝……！？　キサマ、仙人だな？[nl]何が旅のカバ使い・ムツコボーだ？[nl]ふざけやがって、ガキもろとも殺してくれる！",
-  "en": ""
+  "en": "Th-That's a paope...!? So you're a sennin! Mutsukobo[nl]the traveling hippo showman, my foot! You dare mock[nl]me? I'll kill you along with the brat!"
  },
  {
   "id": "AV01_00.0f.0c1f",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.0f.0c2e",
   "box": "say",
   "speaker": "妲己",
   "jp": "待ってん、陳桐ちゃん鶚[nl]わらわが、この２人のお相手をしてあげるわん鶚[nl]手出しは無用よ。[01][04]わらわと遊びましょう鶚[nl]崑崙の道士・太公望ちゃんに、霊獣・四不象……[nl]うふっ鶚　おもしろくなりそうねん鶚",
-  "en": ""
+  "en": "Waaait, Chinto-chan♥ I'll play with these two[nl]myself♥ Don't you lift a finger.[01][04]Come and play with me♥ Taikobo-chan, the doshi[nl]from Kongrong, and the spirit beast Supushan...[nl]Tee-hee♥ This is going to be fuuun♥"
  },
  {
   "id": "AV01_00.0f.0d10",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0f.0d21",
   "box": "say",
   "speaker": "太公望",
   "jp": "ちぃっ……やはりバレておったか。[nl]仕方あるまい、行くぞ、妲己！！",
-  "en": ""
+  "en": "Tch... So you knew all along. Then I have no choice.[nl]Here I come, Dakki!!"
  },
  {
   "id": "AV01_00.0f.0db3",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0f.0dc4",
   "box": "say",
   "speaker": "太公望",
   "jp": "つ、強い……[nl]強すぎる……",
-  "en": ""
+  "en": "S-So strong... She's too strong..."
  },
  {
   "id": "AV01_00.0f.0dfe",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.0f.0e0d",
   "box": "say",
   "speaker": "妲己",
   "jp": "元始天尊の弟子だって聞いてたから、もっと[nl]強いのかと思ってたら、案外弱いのねん鶚[nl]つまんなかった罰よ、死になさい！！",
-  "en": ""
+  "en": "I heard you were Genshi Tenson's disciple, so I[nl]expected more, but you're kind of weak, aren't you,[nl]darling♥ Your punishment for boring me is death!!"
  },
  {
   "id": "AV01_00.0f.0ea1",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.0f.0eb2",
   "box": "say",
   "speaker": "四不象",
   "jp": "よけるっスよ、御主人！！[nl]まともに食らったら死んじゃうっス！",
-  "en": ""
+  "en": "Dodge it, Master!! If that hits you head-on,[nl]you're dead!"
  },
  {
   "id": "AV01_00.0f.0f0e",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0f.0f1f",
   "box": "say",
   "speaker": "太公望",
   "jp": "……！！[nl]い、いかん、かわすな！！[nl]目を閉じよ、四不象！！",
-  "en": ""
+  "en": "...!! N-No, don't dodge!! Close your eyes, Supushan!!"
  },
  {
   "id": "AV01_00.0f.0f73",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.0f.0f84",
   "box": "say",
   "speaker": "太公望",
   "jp": "打神鞭よ、耐えてくれっ！！",
-  "en": ""
+  "en": "Dashinben, hold out for me!!"
  },
  {
   "id": "AV01_00.0f.0ff8",
   "box": "name",
   "jp": "[04]紂王",
-  "en": ""
+  "en": "[04]King Chu"
  },
  {
   "id": "AV01_00.0f.1007",
   "box": "say",
   "speaker": "紂王",
   "jp": "……消滅、したのか……[nl]妲己ちゃん、ケガはないかい？",
-  "en": ""
+  "en": "...Is he... wiped out...? Dakki-chan, you didn't get hurt,[nl]did you?"
  },
  {
   "id": "AV01_00.0f.1065",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.0f.1074",
   "box": "say",
   "speaker": "妲己",
   "jp": "紂王さまん鶚　わらわなら大丈夫よん鶚[nl]あー、楽しかったわん鶚[nl]さあ、いつものように宴会をしましょう鶚[01][04]あははははは……ほほほほほほ……",
-  "en": ""
+  "en": "Ooh, King Chu-sama♥ I'm just fiiine♥ Ahh, that was[nl]fun♥ Now, let's have our banquet, same as always♥[01][04]Ahahahaha... Hohohohohoho..."
  },
  {
   "id": "AV01_00.0f.19a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.0f.19dc",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.0f.1a31",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.0f.1a59",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.0f.1b46",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.10.0027",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_00.10.0038",
   "box": "say",
   "speaker": "赤精子",
   "jp": "よく来たな。ここは見てのとおり、記録屋だ。[nl]崑崙と直結して、ここまでの結果を保存できる[nl]ようにしておいたゼ。利用してやってくれ。",
-  "en": ""
+  "en": "Glad you made it. As you can see, this is the Record[nl]Keeper's place. I've got it hooked up straight to[nl]Kongrong, so you can save how far you've come.[01][04]Make good use of it, yeah?"
  },
  {
   "id": "AV01_00.10.0116",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.10.011c",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.10.0122",
   "box": "plaque",
   "jp": "記録",
-  "en": ""
+  "en": "Record"
  },
  {
   "id": "AV01_00.10.0128",
   "box": "plaque",
   "jp": "ひみつ",
-  "en": ""
+  "en": "Secret"
  },
  {
   "id": "AV01_00.10.0130",
   "box": "plaque",
   "jp": "セーブ",
-  "en": ""
+  "en": "Save"
  },
  {
   "id": "AV01_00.10.0138",
   "box": "plaque",
   "jp": "ロード",
-  "en": ""
+  "en": "Load"
  },
  {
   "id": "AV01_00.10.0153",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_00.10.0164",
   "box": "say",
   "speaker": "赤精子",
   "jp": "がんばれよ、太公望。おまえならきっと妲己も[nl]倒せるゼ。がんばれよ！！　オレも物陰から[nl]密かに応援してるゼ！！",
-  "en": ""
+  "en": "Hang in there, Taikobo. I just know you can beat Dakki,[nl]yeah? Go for it!! I'll be cheering you on in secret from[nl]the shadows!!"
  },
  {
   "id": "AV01_00.10.022a",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_00.10.023b",
   "box": "say",
   "speaker": "赤精子",
   "jp": "『ひみつ』だな……わかった。[nl]早速、挑戦してみな。おまえの仕入れた[nl]パスワードをよく思い出すんだゼ！！",
-  "en": ""
+  "en": "A 'Secret', huh... Got it. Go on, give it a shot. Think back[nl]hard on that password you picked up, yeah?"
  },
  {
   "id": "AV01_00.10.02e6",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_00.10.02f7",
   "box": "say",
   "speaker": "赤精子",
   "jp": "その通りだゼ！！　よくやったな。[nl]よっしゃ、例のブツを出すか……これだ！！",
-  "en": ""
+  "en": "You got it!! Nice going. All right, time to bring out the[nl]goods... Here!!"
  },
  {
   "id": "AV01_00.10.035a",
   "box": "say",
   "speaker": "赤精子",
   "jp": "[0a 0100000000]を手に入れた!",
-  "en": ""
+  "en": "Obtained [0a 0100000000]!"
  },
  {
   "id": "AV01_00.10.039c",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_00.10.03ad",
   "box": "say",
   "speaker": "赤精子",
   "jp": "……間違いだゼ。これじゃあ、ちょーっと、[nl]例のブツを渡すワケには行かないゼ。[nl]もう一度パスワードをよく思い出せ！！",
-  "en": ""
+  "en": "...Wrong, pal. I juuust can't hand over the goods for[nl]that. Think back hard on that password one more[nl]time!!"
  },
  {
   "id": "AV01_00.10.0cb0",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.10.0ce6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.10.0d3b",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.10.0d63",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.10.0e50",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.11.0052",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.11.0063",
   "box": "say",
   "speaker": "申公豹",
   "jp": "見ましたか、黒点虎？[nl]あの太公望という道士、なかなか面白いですね。",
-  "en": ""
+  "en": "Did you see that, Kokutenko? That doshi, Taikobo, is[nl]really rather interesting."
  },
  {
   "id": "AV01_00.11.00b7",
   "box": "name",
   "jp": "[04]黒点虎",
-  "en": ""
+  "en": "[04]Kokutenko"
  },
  {
   "id": "AV01_00.11.00c8",
   "box": "say",
   "speaker": "黒点虎",
   "jp": "そうだね、申公豹。妲己ちゃんの最後の攻撃の時[nl]十分避けられたのに、自分の後ろにいた人間たち[nl]を守るために、あえて攻撃を受けてたもんね。",
-  "en": ""
+  "en": "Yeah, Shinkohyo. He could've dodged Dakki-chan's last[nl]attack, easy. But he took it on purpose, to protect the[nl]humans behind him."
  },
  {
   "id": "AV01_00.11.0160",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.11.0171",
   "box": "say",
   "speaker": "申公豹",
   "jp": "太公望……私は彼をライバルに決定します。[nl]骨のあるいい道士じゃありませんか。[nl]殺すには惜しい逸材です……",
-  "en": ""
+  "en": "Taikobo... I hereby declare him my rival. A fine doshi[nl]with real backbone, don't you think? It would be a[nl]shame to kill such a gifted young man..."
  },
  {
   "id": "AV01_00.11.0216",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV01_00.11.0227",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "気がついたか。良かった、皇后のあの攻撃を[nl]正面から受けて生きてるとは、大した男だな。[01][04]安心しな、ここは俺の屋敷だ。[nl]皇后にも見つかんねぇよ。第一、おめぇは[nl]皇后の攻撃を受けて消滅したことになってる。[01][04]礼を言う。オメーが捨て身で守った人間の中に、[nl]俺の女房がいた……ありがとう。",
-  "en": ""
+  "en": "You awake? Good. Takin' the Empress's attack[nl]head-on and livin' through it... You're quite a man, kid.[01][04]Relax, this here's my house. The Empress won't find[nl]ya. Besides, far as anybody knows, that attack of hers[nl]wiped you out.[01][04]I owe ya thanks. My wife was one of the folks you[nl]threw yourself in front of... Thank you."
  },
  {
   "id": "AV01_00.11.035f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.11.0370",
   "box": "say",
   "speaker": "太公望",
   "jp": "……それはわしのセリフだよ。国に仕える身で、[nl]暗殺者のわしを助けたとあっては、おぬしの立場[nl]もまずかろうに……そ、そうだ、春了は？",
-  "en": ""
+  "en": "...I should be the one thanking you. You serve this[nl]country, and you saved me, an assassin. That can't be[nl]good for your position... Oh![01][04]Wh-What about Shunryo?"
  },
  {
   "id": "AV01_00.11.0412",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV01_00.11.0423",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "死にそうになって三日三晩寝てたってのに……[nl]最初に人の心配か……オメー、面白い奴だな。[nl]あの子供なら、説得して村へ返した。[01][04]太公望どの、オメーはかなり才能がある道士だと[nl]見たが、妲己を倒すには少々修行が足りねぇ。[nl]ムダに戦って、命を落とすのは良くないぜ。[01][04]逃がしてやる。[nl]時が来るまで修行するなり、策を練るなりしろ。[nl]オメーならやれるハズだ。",
-  "en": ""
+  "en": "You nearly died and slept three days and three[nl]nights... and the first thing you do is worry about[nl]somebody else? You're a funny one.[01][04]I talked the kid into goin' back to his village.[01][04]Taikobo-dono, I can see you're a doshi with real[nl]talent, but you ain't trained enough to beat Dakki.[01][04]Don't go throwin' your life away in a fight you[nl]can't win.[01][04]I'll help ya get away. Till the time comes, train, or cook[nl]up a plan. You can do it, I know it."
  },
  {
   "id": "AV01_00.11.059d",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.11.05ae",
   "box": "say",
   "speaker": "太公望",
   "jp": "なぜ、そこまでわしに……[nl]妲己に刃を向けたわしは、殷の敵……",
-  "en": ""
+  "en": "Why would you do so much for me...? I raised my hand[nl]against Dakki. I am an enemy of Yin..."
  },
  {
   "id": "AV01_00.11.060a",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV01_00.11.061b",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "俺ぁ、殷と紂王陛下に忠誠を誓ったが、[nl]あのムナくそ悪い仙女に魂を売っちゃいねぇ。[01][04]俺は禁城で陛下や皇后との会合がある。[nl]その間なら、街で妲己や陳桐に見つかる心配も[nl]あるまい。うまく逃げろよ。じゃあな。",
-  "en": ""
+  "en": "I swore loyalty to Yin and to His Majesty King Chu. I[nl]ain't sold my soul to that sickenin' sennin woman.[01][04]I got a meetin' at the Forbidden Palace with His[nl]Majesty and the Empress. While that's goin' on, Dakki[nl]and Chinto shouldn't spot ya in town.[01][04]Make a clean getaway. See ya."
  },
  {
   "id": "AV01_00.11.0705",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.11.0716",
   "box": "say",
   "speaker": "太公望",
   "jp": "武成王・黄飛虎……[nl]つくづくできた男だ……",
-  "en": ""
+  "en": "Buseio Hiko Ko... What a truly fine man..."
  },
  {
   "id": "AV01_00.11.0777",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.11.0786",
   "box": "say",
   "speaker": "妲己",
   "jp": "みんなを呼んだのは他でもないわん鶚　この前、[nl]わらわの暗殺を謀った太公望。あの道士が死んだ[nl]と思ってる人はいないわよねん。[01][04]死んだと見せかけて、きっと、この街のどこかで[nl]傷をいやしてるだけだと思うのねん鶚[nl]あなたもそう思うでしょ、武成王ちゃん？",
-  "en": ""
+  "en": "I called you all here for one little reason♥ It's about[nl]Taikobo, that doshi who tried to assassinate me.[nl]Surely nobody here thinks he's dead, hmmm?[01][04]I think he's only playing dead, and he's nursing his[nl]wounds somewhere in this city♥ You think so too,[nl]don't you, Buseio-chan?"
  },
  {
   "id": "AV01_00.11.089c",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV01_00.11.08ad",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "（……妲己め、すべてお見通しか……！？）",
-  "en": ""
+  "en": "(...Damn that Dakki, does she know everythin'...!?)"
  },
  {
   "id": "AV01_00.11.08ef",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV01_00.11.0900",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "どうでしょうか……俺ぁよくわかりませんが、[nl]太公望は消滅したのではありませんか？",
-  "en": ""
+  "en": "I wonder, ma'am... I ain't too sure about these things,[nl]but wasn't Taikobo wiped out?"
  },
  {
   "id": "AV01_00.11.0970",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.11.097f",
   "box": "say",
   "speaker": "妲己",
   "jp": "太公望は意外と賢いヤツよん。きっと生き延びて[nl]いて、チャンスを狙ってるわん。だから、おびき[nl]出してトドメを刺そうと思うのん鶚[01][04]そのエサは……春了よん鶚[nl]羌族の村に帰っちゃったみたいだから、捕まえて[nl]来てん鶚　お願い、陳桐ちゃん鶚",
-  "en": ""
+  "en": "Taikobo is smarter than he looks, darling. I'm sure he[nl]survived, and he's waiting for his chance. So I'm going[nl]to lure him out and finish him off♥[01][04]And the bait is... Shunryo♥ He seems to have gone[nl]home to Kyo Village, so go and catch him for me♥[nl]Pretty please, Chinto-chan♥"
  },
  {
   "id": "AV01_00.11.0a85",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.11.0a94",
   "box": "say",
   "speaker": "陳桐",
   "jp": "ははっ！[nl]妲己さまのお願いとあらば、[nl]死すらいといません！！",
-  "en": ""
+  "en": "Yes, ma'am! If it is your wish, Dakki-sama, I would not[nl]shrink from death itself!!"
  },
  {
   "id": "AV01_00.11.0b07",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV01_00.11.0b18",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "マズイことになったな……だが、太公望どのは[nl]とっくに出ていってるハズだし……って、おい！[nl]どうして、オメーがまだここにいるんだぁ？",
-  "en": ""
+  "en": "This ain't good... But Taikobo-dono should be long[nl]gone by now... Hey, wait! What the heck are you still[nl]doin' here!?"
  },
  {
   "id": "AV01_00.11.0bb4",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV01_00.11.0bc5",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "逃げろって言ったのに……[nl]オメー、一体ナニ考えてやがる？",
-  "en": ""
+  "en": "I told ya to run... What in blazes are you thinkin'?"
  },
  {
   "id": "AV01_00.11.0c1d",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.11.0c2e",
   "box": "say",
   "speaker": "太公望",
   "jp": "おぬしを待っておった。[nl]どうだ、武成王よ、わしと手を組まぬか？[nl]寝てる間に考えた……[01][04]賢君と名高い姫昌（きしょう）の治める西岐[nl]（せいき）と手を組む。殷を討たせ、その跡に[nl]新たに平和な国を興す。[01][04]だが、あの妲己が相手だ。おぬしの言った通り、[nl]わし１人の力ではどうにもなるまい。強い意思と[nl]力を持った仲間が必要なのだ。",
-  "en": ""
+  "en": "I was waiting for you. What do you say, Buseio? Will[nl]you join forces with me? I thought it over while I lay in[nl]bed...[01][04]We ally with Seiki, the land of Sho Ki, renowned as a[nl]wise lord. We have him strike down Yin, and in its place[nl]we found a new and peaceful country.[01][04]But our foe is Dakki. As you said, I can do nothing[nl]about her alone. I need companions with strong wills[nl]and strong arms."
  },
  {
   "id": "AV01_00.11.0d8e",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV01_00.11.0d9f",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "手を貸すっ……て言いてぇところだが、さっきも[nl]言ったように、我が黄家は、代々殷王朝に仕えて[nl]きた。王朝に忠誠を誓ってるんだ。[01][04]皇后は気にいらねぇが、陛下をこのまま放って[nl]おくことはできねぇ。それに、せめて俺たちが[nl]がんばらねぇと、この国は滅ぶ……",
-  "en": ""
+  "en": "I'd love to say count me in... but like I told ya, the Ko[nl]family's served the Yin dynasty for generations. We're[nl]sworn to it.[01][04]I don't like the Empress, but I can't just abandon His[nl]Majesty. And if we don't at least do our part, this[nl]country's done for..."
  },
  {
   "id": "AV01_00.11.0ec1",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.11.0ed2",
   "box": "say",
   "speaker": "太公望",
   "jp": "……わかった。では、いまの話は忘れてくれ。[nl]ということで、わしらはこれから逃げる。[nl]お別れのあいさつに……[01][04]どりゃあ、太公望マグナムパーンチッ！！",
-  "en": ""
+  "en": "...I understand. Then forget what I just said. And so,[nl]we shall now make our escape. As a parting gift...[01][04]Hiyaaah! Taikobo Magnum Puuunch!!"
  },
  {
   "id": "AV01_00.11.0fab",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV01_00.11.0fbc",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "なにしやがる、このヤロウ！！",
-  "en": ""
+  "en": "What the hell was that for, you little punk!?"
  },
  {
   "id": "AV01_00.11.0ff8",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.11.1009",
   "box": "say",
   "speaker": "太公望",
   "jp": "わしを助けて、おぬしが妲己に目をつけられると[nl]困るんでのう。よいか、わしは勝手にここに来て[nl]おぬしを襲い逃げた！　これが公式見解だ。[01][04]世話になった。どこかで、また会おう！",
-  "en": ""
+  "en": "I can't have Dakki turning her eye on you because you[nl]saved me. Listen well. I came here on my own,[nl]attacked you and fled! That is the official version.[01][04]Thank you for everything. Let us meet again[nl]somewhere!"
  },
  {
   "id": "AV01_00.11.1965",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.11.199b",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.11.19f0",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.11.1a18",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.11.1b05",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.12.003f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.12.0050",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.12.009b",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.12.00a1",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.12.00ba",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.12.00cb",
   "box": "say",
   "speaker": "太公望",
   "jp": "ここには、誰もおらんようだのう。",
-  "en": ""
+  "en": "There doesn't seem to be anyone here."
  },
  {
   "id": "AV01_00.12.0105",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.12.0116",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_00.12.0181",
   "box": "name",
   "jp": "[04]マスター",
-  "en": ""
+  "en": "[04]Owner"
  },
  {
   "id": "AV01_00.12.0194",
   "box": "say",
   "speaker": "マスター",
   "jp": "バイトで城に配達したい？　ああ、あと５分早く[nl]来てればなぁー！！　たった今、新しいバイトが[nl]決まってさ。ブキチ……だったかな。悪いね！",
-  "en": ""
+  "en": "You want a part-time job delivering to the palace?[nl]Ahh, if only you'd come five minutes sooner!! I just[nl]hired a new guy. Bukichi... I think it was. Sorry, pal!"
  },
  {
   "id": "AV01_00.12.023a",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.12.024b",
   "box": "say",
   "speaker": "太公望",
   "jp": "そうですか……ならば仕方あるまいのう。[nl]すみませぬが、もうひとつ聞かせてくだされ。[nl]春了という少年のコトなのですが……",
-  "en": ""
+  "en": "I see... Well, there's nothing for it, then. Pardon me,[nl]but let me ask you one more thing. It's about a boy[nl]named Shunryo..."
  },
  {
   "id": "AV01_00.12.02e1",
   "box": "name",
   "jp": "[04]マスター",
-  "en": ""
+  "en": "[04]Owner"
  },
  {
   "id": "AV01_00.12.02f4",
   "box": "say",
   "speaker": "マスター",
   "jp": "春了？　ちょっと心当たりはないなぁ。[nl]他で聞いた方がいいと思いますぜ。",
-  "en": ""
+  "en": "Shunryo? Nope, doesn't ring a bell. You'd better ask[nl]somewhere else, pal."
  },
  {
   "id": "AV01_00.12.035a",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.12.036b",
   "box": "say",
   "speaker": "太公望",
   "jp": "そうですか。どうもありがとうございました。[nl]城への入り方も、少年の話も手がかりナシか。[nl]それにしても、一体誰に聞けばいいのやら……",
-  "en": ""
+  "en": "I see. Thank you kindly. No leads on a way into the[nl]palace, and none on the boy. Now whom in the world[nl]should I ask...?"
  },
  {
   "id": "AV01_00.12.0417",
   "box": "name",
   "jp": "[04]マスター",
-  "en": ""
+  "en": "[04]Owner"
  },
  {
   "id": "AV01_00.12.042a",
   "box": "say",
   "speaker": "マスター",
   "jp": "ほかに何か？",
-  "en": ""
+  "en": "Anything else?"
  },
  {
   "id": "AV01_00.12.0455",
   "box": "name",
   "jp": "[04]マスター",
-  "en": ""
+  "en": "[04]Owner"
  },
  {
   "id": "AV01_00.12.0468",
   "box": "say",
   "speaker": "マスター",
   "jp": "いらっしゃい！[nl]何の用だい？",
-  "en": ""
+  "en": "Welcome! What can I do for you?"
  },
  {
   "id": "AV01_00.12.04a4",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.12.04b5",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう……",
-  "en": ""
+  "en": "Now then, what shall I do...?"
  },
  {
   "id": "AV01_00.12.04ed",
   "box": "name",
   "jp": "[04]マスター",
-  "en": ""
+  "en": "[04]Owner"
  },
  {
   "id": "AV01_00.12.0500",
   "box": "say",
   "speaker": "マスター",
   "jp": "ほかに何か？",
-  "en": ""
+  "en": "Anything else?"
  },
  {
   "id": "AV01_00.12.0541",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_00.12.0547",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_00.12.0560",
   "box": "name",
   "jp": "[04]マスター",
-  "en": ""
+  "en": "[04]Owner"
  },
  {
   "id": "AV01_00.12.0573",
   "box": "say",
   "speaker": "マスター",
   "jp": "今は、バイトの募集はしていないよ。[nl]悪いね！",
-  "en": ""
+  "en": "I'm not hiring right now. Sorry, pal!"
  },
  {
   "id": "AV01_00.12.05f2",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.12.0603",
   "box": "say",
   "speaker": "申公豹",
   "jp": "私、知ってますよ。[nl]よかったらお教えしましょうか？",
-  "en": ""
+  "en": "I know about him. Shall I tell you, if you like?"
  },
  {
   "id": "AV01_00.12.066a",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.12.067b",
   "box": "say",
   "speaker": "四不象",
   "jp": "あ、あなたは！！　申公豹さま！！[01][04]（とんでもない相手が現れたっスよ、御主人！！[nl]　三大仙人より強いと言われてる人っス！！）[01][04]（最強の霊獣『黒点虎』（こくてんこ）に乗り[nl]　最強の宝貝『雷公鞭』（らいこうべん）を持つ[nl]　最強の道士っス！！）",
-  "en": ""
+  "en": "Y-You're...!! Shinkohyo-sama!![01][04](A real monster just showed up, Master!! They say this[nl]guy's stronger than the three great sennin!!)[01][04](He rides Kokutenko, the strongest spirit beast! He's[nl]got Raikoben, the strongest paope! He's the strongest[nl]doshi there is!!)"
  },
  {
   "id": "AV01_00.12.0785",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.12.0796",
   "box": "say",
   "speaker": "太公望",
   "jp": "（な、なにいッ！！　どうしてそんな強いヤツが[nl]　自ら戦いに現れるのだ！？　一体、なにが狙い[nl]　なのだ……）",
-  "en": ""
+  "en": "(Wh-What!? Why would someone that strong come out[nl]to fight in person!? What in the world is he after...?)"
  },
  {
   "id": "AV01_00.12.0825",
   "box": "name",
   "jp": "[04]黒点虎",
-  "en": ""
+  "en": "[04]Kokutenko"
  },
  {
   "id": "AV01_00.12.0836",
   "box": "say",
   "speaker": "黒点虎",
   "jp": "まあまあ、そんなに警戒しないでください。[nl]はじめまして。私は申公豹。[nl]妲己の客として王宮に住む者です。",
-  "en": ""
+  "en": "Now, now, there is no need to be so wary. How do you[nl]do? I am Shinkohyo. I live in the royal palace as[nl]Dakki's guest."
  },
  {
   "id": "AV01_00.12.08c5",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.12.08d6",
   "box": "say",
   "speaker": "申公豹",
   "jp": "最初にお断りしておきますが、私は誰の味方でも[nl]ありませんよ。王宮は生活には絶好の場なので、[nl]居るに過ぎません。[01][04]ただ、『封神計画』のコトは、私が妲己にチクリ[nl]ました。ギブ＆テイクというやつです。",
-  "en": ""
+  "en": "Let me say first of all that I am on nobody's side. The[nl]palace is simply a splendid place to live, so I happen[nl]to be there.[01][04]However, I am the one who snitched to Dakki about[nl]the 'Hoshin Project'. Give and take, as they say."
  },
  {
   "id": "AV01_00.12.09cf",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_00.12.09e0",
   "box": "say",
   "speaker": "四不象",
   "jp": "申公豹さまっ！！[nl]あなたともあろうお方が、なぜそんなコトを[nl]するっスか！？",
-  "en": ""
+  "en": "Shinkohyo-sama!! Why would somebody like you go[nl]and do a thing like that!?"
  },
  {
   "id": "AV01_00.12.0a4a",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.12.0a5b",
   "box": "say",
   "speaker": "申公豹",
   "jp": "私は面白いことが大好きなのです。[nl]世の中を面白くするためなら何だってしますよ。[01][04]それよりも、あなたたちは、あの少年のコトが[nl]知りたいのでしょう？　お話ししましょうか？",
-  "en": ""
+  "en": "I adore interesting things. I will do anything at all to[nl]make the world more interesting.[01][04]But never mind that. You wish to know about that boy,[nl]do you not? Shall I tell you?"
  },
  {
   "id": "AV01_00.12.0b23",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.12.0b34",
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ、敵とはいえ、今は情報が欲しい……",
-  "en": ""
+  "en": "Hmm, enemy or not, I need information right now..."
  },
  {
   "id": "AV01_00.12.0b80",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.12.0b91",
   "box": "say",
   "speaker": "申公豹",
   "jp": "では、お話ししましょう。[nl]まずは、少年のお話から……[01][04]数ヶ月前のことです。[nl]春海という名の腕の良いからくり職人が[nl]禁城に呼び出されました……",
-  "en": ""
+  "en": "Then allow me to tell you. Let us begin with the boy's[nl]story...[01][04]It happened a few months ago. A skilled maker of[nl]mechanical devices, by the name of Shunkai, was[nl]summoned to the Forbidden Palace..."
  },
  {
   "id": "AV01_00.12.0c74",
   "box": "name",
   "jp": "[04]春海",
-  "en": ""
+  "en": "[04]Shunkai"
  },
  {
   "id": "AV01_00.12.0c83",
   "box": "say",
   "speaker": "春海",
   "jp": "紂王さまっ！！[nl]ご用命の品ですが……あのような人殺しの道具、[nl]私には作ることはできません！！[01][04]私は、人を幸せにする道具を作りたいのです！[nl]どうか、今一度、考え直してくださいませんか！[nl]お願いします！！",
-  "en": ""
+  "en": "King Chu-sama!! About the item you ordered... I cannot[nl]build such a tool for killing people!![01][04]I want to make tools that bring people happiness![nl]Please, I beg you, won't you reconsider!? Please!!"
  },
  {
   "id": "AV01_00.12.0d7c",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.12.0d8b",
   "box": "say",
   "speaker": "妲己",
   "jp": "ばっかねーん鶚[nl]あれは、わらわの発注なのよん！！[nl]人殺しの道具、大いに結構じゃない鶚[01][04]世の中には、必要な人間と不必要な人間がいるの[nl]よん鶚　いらないものを処分して悪いかしらん？[nl]作ってったら、作ってん鶚　うふっ鶚",
-  "en": ""
+  "en": "You silly thiiing♥ I'm the one who ordered it!! A tool[nl]for killing people sounds just wonderful to me♥[01][04]There are people the world needs, and people it[nl]doesn't♥ What's wrong with throwing out the trash,[nl]hmmm? When I say make it, you make it♥[01][04]Tee-hee♥"
  },
  {
   "id": "AV01_00.12.0e90",
   "box": "name",
   "jp": "[04]春海",
-  "en": ""
+  "en": "[04]Shunkai"
  },
  {
   "id": "AV01_00.12.0e9f",
   "box": "say",
   "speaker": "春海",
   "jp": "ぐっ……！！　この毒婦め！！[nl]お前がいるから……死ね、妲己ッ！！",
-  "en": ""
+  "en": "Ngh...!! You wicked witch!! It's all because of you... Die,[nl]Dakki!!"
  },
  {
   "id": "AV01_00.12.0f0e",
   "box": "name",
   "jp": "[04]陳桐",
-  "en": ""
+  "en": "[04]Chinto"
  },
  {
   "id": "AV01_00.12.0f1d",
   "box": "say",
   "speaker": "陳桐",
   "jp": "この愚民がッ！！　キサマが死ねッ！！",
-  "en": ""
+  "en": "You ignorant peasant!! YOU die!!"
  },
  {
   "id": "AV01_00.12.0f70",
   "box": "name",
   "jp": "[04]春海",
-  "en": ""
+  "en": "[04]Shunkai"
  },
  {
   "id": "AV01_00.12.0f7f",
   "box": "say",
   "speaker": "春海",
   "jp": "！",
-  "en": ""
+  "en": "!"
  },
  {
   "id": "AV01_00.12.0fdc",
   "box": "name",
   "jp": "[04]春海",
-  "en": ""
+  "en": "[04]Shunkai"
  },
  {
   "id": "AV01_00.12.0feb",
   "box": "say",
   "speaker": "春海",
   "jp": "ぐわぁぁぁぁぁ……",
-  "en": ""
+  "en": "Gwaaaaaaah..."
  },
  {
   "id": "AV01_00.12.1026",
   "box": "name",
   "jp": "[04]春海",
-  "en": ""
+  "en": "[04]Shunkai"
  },
  {
   "id": "AV01_00.12.1035",
   "box": "say",
   "speaker": "春海",
   "jp": "妲己……[nl]お前が……お前がこの国を……[nl]す、すまん……春……りょう……",
-  "en": ""
+  "en": "Dakki... You... What you've done to this country...[nl]F-Forgive me... Shun... ryo..."
  },
  {
   "id": "AV01_00.12.10aa",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV01_00.12.10b9",
   "box": "say",
   "speaker": "妲己",
   "jp": "ホント、ばっかねーん鶚[nl]わらわに逆らって生きていけるワケないのに鶚[nl]あははははは……ほーっほほほほほ……",
-  "en": ""
+  "en": "What a silly, silly thiiing♥ As if anyone could defy me[nl]and live♥ Ahahahaha... Hohohohohoho..."
  },
  {
   "id": "AV01_00.12.118a",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.12.119b",
   "box": "say",
   "speaker": "申公豹",
   "jp": "……で、陳桐に殺された春海の子供が春了だった[nl]というわけです。あの子なら東の下町に隠れて[nl]ます。仇討ちをやめさせないと大変ですよ。[01][04]それと、禁城に入りたければ、そこのカバさんと[nl]一緒に曲芸をおやりなさい。宴会の芸人なら常に[nl]不足してますから……またお会いしましょう。",
-  "en": ""
+  "en": "...And so, Shunryo is the son of Shunkai, the man[nl]Chinto killed. The boy is hiding in the east backstreets.[01][04]If you do not stop his quest for revenge, it will end[nl]badly.[01][04]Also, if you wish to enter the Forbidden Palace, put on[nl]a circus act with Mr. Hippo there. They are always[nl]short of banquet entertainers...[01][04]Until we meet again."
  },
  {
   "id": "AV01_00.12.12c7",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.12.12d8",
   "box": "say",
   "speaker": "太公望",
   "jp": "申公豹……人をくったような態度が気に食わん！[nl]スープーよ、禁城は後だ。先に春了を探そう。[nl]放っておくと危険だ……",
-  "en": ""
+  "en": "Shinkohyo... I don't care for that smug manner of his![nl]Supu, the palace can wait. First we find Shunryo. It's[nl]dangerous to leave him be..."
  },
  {
   "id": "AV01_00.12.1be8",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.12.1c1e",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.12.1c73",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.12.1c9b",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.12.1d88",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_00.13.002e",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.13.003f",
   "box": "say",
   "speaker": "申公豹",
   "jp": "よくお会いしますね、太公望。[nl]私のこと、憶えてくれてますか？[nl]あなたのライバル、申公豹です。",
-  "en": ""
+  "en": "We do keep running into each other, Taikobo. Do you[nl]remember me? I am your rival, Shinkohyo."
  },
  {
   "id": "AV01_00.13.00bb",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.13.00cc",
   "box": "say",
   "speaker": "太公望",
   "jp": "えっ？　誰がライバルだってぇ？[nl]わしは、おぬしのライバルになった憶えも、[nl]してくれと頼んだ憶えもないわ！！",
-  "en": ""
+  "en": "Huh? Who's whose rival? I don't recall becoming your[nl]rival, and I don't recall asking to be one, either!!"
  },
  {
   "id": "AV01_00.13.0156",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.13.0167",
   "box": "say",
   "speaker": "申公豹",
   "jp": "ふふふ……もう決まったことです。お近づきの[nl]しるしに、とっておきの情報を教えてあげます。[nl]武成王が伝えなかったようですからね。[01][04]あなたをおびき出し、殺すために、妲己はエサを[nl]用意することを陳桐に命じました。[nl]そのエサの名前は……春了。",
-  "en": ""
+  "en": "Heh heh heh... It has already been decided. As a token[nl]of friendship, I shall share a choice bit of news. It[nl]seems Buseio did not tell you.[01][04]To lure you out and kill you, Dakki has ordered Chinto[nl]to prepare some bait. And the name of that bait is...[nl]Shunryo."
  },
  {
   "id": "AV01_00.13.0273",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.13.0284",
   "box": "say",
   "speaker": "太公望",
   "jp": "な、なんだと？　妲己が陳桐を使って、春了を[nl]狙ってるというのか？　妲己め……！！[nl]だが、なぜおぬしはそんな秘密情報をわしに？",
-  "en": ""
+  "en": "Wh-What? Dakki is using Chinto to go after Shunryo?[nl]Curse you, Dakki...!! But why would you tell me such a[nl]secret?"
  },
  {
   "id": "AV01_00.13.0320",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.13.0331",
   "box": "say",
   "speaker": "申公豹",
   "jp": "あなたが私のライバルだからです。[nl]ライバルががんばってこそ、私もやる気になると[nl]いうもの……[01][04]それに、私は面白いことが大好きなのです。[nl]妲己だろうと崑崙だろうと、楽しめるのなら、[nl]それでいいのです……",
-  "en": ""
+  "en": "Because you are my rival. Only when my rival does his[nl]utmost do I feel motivated myself...[01][04]Besides, I adore interesting things. Be it Dakki or[nl]Kongrong, as long as I am entertained, I do not mind[nl]which..."
  },
  {
   "id": "AV01_00.13.041b",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.13.042c",
   "box": "say",
   "speaker": "太公望",
   "jp": "うう……勝手にライバルにするなっ！！[nl]しかし……おぬしの言うことが本当なら、[nl]急いで羌族の村へ行かねばならん……",
-  "en": ""
+  "en": "Grr... Don't go making me your rival!! But... if what you[nl]say is true, I must hurry to Kyo Village..."
  },
  {
   "id": "AV01_00.13.04b6",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.13.04c7",
   "box": "say",
   "speaker": "太公望",
   "jp": "あまり気が進まぬが、今回は感謝する。[nl]だが、これだけは言っておく。[nl]春了はエサではない……人間だ！",
-  "en": ""
+  "en": "It goes against the grain, but this time I thank you. Let[nl]me tell you one thing, though. Shunryo is not bait... He[nl]is a human being!"
  },
  {
   "id": "AV01_00.13.0549",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_00.13.055a",
   "box": "say",
   "speaker": "申公豹",
   "jp": "……がんばってください。[nl]私をガッカリさせないようにね……",
-  "en": ""
+  "en": "...Do give it your all. And try not to disappoint me..."
  },
  {
   "id": "AV01_00.13.05be",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_00.13.05cf",
   "box": "say",
   "speaker": "太公望",
   "jp": "スープーよ、羌族の村へ急ぐぞ！！",
-  "en": ""
+  "en": "Supu, to Kyo Village, and quickly!!"
  },
  {
   "id": "AV01_00.13.0e95",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_00.13.0ecb",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_00.13.0f20",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_00.13.0f48",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_00.13.1035",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  }
 ]

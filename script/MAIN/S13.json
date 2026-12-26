@@ -3,30 +3,30 @@
   "id": "S13.0939",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "S13.096f",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "S13.09c4",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "S13.09ec",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "S13.0ad9",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  }
 ]

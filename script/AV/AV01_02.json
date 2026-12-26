@@ -3,4453 +3,4453 @@
   "id": "AV01_02.01.003f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.01.0050",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.01.009b",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.01.00a1",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.01.00ba",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.01.00cb",
   "box": "say",
   "speaker": "太公望",
   "jp": "誰もおらんようだのう。",
-  "en": ""
+  "en": "There doesn't seem to be anyone here."
  },
  {
   "id": "AV01_02.01.00fb",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.01.010c",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.01.015a",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.01.016b",
   "box": "say",
   "speaker": "太公望",
   "jp": "……妲己は一体何を考えておるのかのう？[nl]あやつが本気を出せば、今のわしらなどたやすく[nl]ひねりつぶせるハズだ……[01][04]なのに、ちまちまと追手をよこしては、わしらの[nl]足止めばかりしておるような気がするのだ……",
-  "en": ""
+  "en": "...What in the world is Dakki thinking? If she got[nl]serious, she could crush us like bugs, the way we are[nl]now...[01][04]And yet she sends one little pursuer after another. It[nl]feels as if she only wants to slow us down..."
  },
  {
   "id": "AV01_02.01.026a",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.01.027b",
   "box": "say",
   "speaker": "四不象",
   "jp": "妲己は性格ワルイっスからね。[nl]ジリジリとボクたちをいたぶって楽しんでるだけ[nl]じゃないっスか？[01][04]それに、いくら殷とはいえ、御主人と手を組んだ[nl]西岐は手強いと考えてるのかもしれないっスよ。[nl]それとも、御主人の力を試してるとか……",
-  "en": ""
+  "en": "Well, Dakki's got a nasty streak. Maybe she just gets a[nl]kick out of tormenting us bit by bit?[01][04]Or maybe she figures that now Seiki's teamed up with[nl]you, Master, it's a tough opponent even for Yin. Or[nl]maybe she's testing your strength..."
  },
  {
   "id": "AV01_02.01.037d",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.01.038e",
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ、確かに西岐のことはあるだろう。[nl]国の民が反抗すれば、面倒なことになる。[nl]戦のための根回しをしているのかもしれんな。[01][04]だが、それにしてはまどろっこしいのう……",
-  "en": ""
+  "en": "Hmm, Seiki must be part of it, yes. If the people rose[nl]up, it would be a nuisance for her. She may be laying[nl]the groundwork for a war.[01][04]Even so, it seems so roundabout..."
  },
  {
   "id": "AV01_02.01.0467",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.01.0478",
   "box": "say",
   "speaker": "四不象",
   "jp": "御主人、何か心当たりでもあるんスか？",
-  "en": ""
+  "en": "Have you got some idea what it is, Master?"
  },
  {
   "id": "AV01_02.01.04bc",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.01.04cd",
   "box": "say",
   "speaker": "太公望",
   "jp": "いや、そう言われると困るんだがのう……",
-  "en": ""
+  "en": "Well, now that you put it that way, not really..."
  },
  {
   "id": "AV01_02.01.0534",
   "box": "win0f_0",
   "jp": "[04][06 050007000600]と、その時……",
-  "en": ""
+  "en": "[04][06 050007000600]And just then..."
  },
  {
   "id": "AV01_02.01.057f",
   "box": "name",
   "jp": "[04]？？？",
-  "en": ""
+  "en": "[04]???"
  },
  {
   "id": "AV01_02.01.0590",
   "box": "say",
   "speaker": "？？？",
   "jp": "どいてどいて！！[nl]そこの人たち、どいてくださ～ぁぁぁい！！",
-  "en": ""
+  "en": "Move, move!! You there, get out of the waaaaay!!"
  },
  {
   "id": "AV01_02.01.05f9",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.01.060a",
   "box": "say",
   "speaker": "四不象",
   "jp": "えっ……うわぁぁぁぁぁぁぁぁぁ！！",
-  "en": ""
+  "en": "Huh...? Uwaaaaaaaaah!!"
  },
  {
   "id": "AV01_02.01.0693",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.01.06a2",
   "box": "say",
   "speaker": "武吉",
   "jp": "も、申し訳ございませんっ！　大丈夫ですかっ？[nl]おケガはありませんか？　うん、大丈夫っぽい！[nl]よし、大丈夫だ！　ああ、良かったぁ！！[01][04]いやあ、ホントすいませんでした。[nl]ちょっと先を急いでいたもので……",
-  "en": ""
+  "en": "I-I'm terribly sorry! Are you all right? Are you hurt?[nl]Yep, you look all right! Okay, you're all right! Oh, thank[nl]goodness!![01][04]Gosh, I really am sorry. I was in a bit of a rush..."
  },
  {
   "id": "AV01_02.01.0784",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.01.0793",
   "box": "say",
   "speaker": "武吉",
   "jp": "でも、急いでるからって、暴走はダメですよね。[nl]ははは、これからは反省します！！",
-  "en": ""
+  "en": "But being in a rush is no excuse for reckless running, is[nl]it? Hahaha, I'll mend my ways from now on, sir!!"
  },
  {
   "id": "AV01_02.01.0801",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.01.0812",
   "box": "say",
   "speaker": "太公望",
   "jp": "少年よ、急ぐ気持ちはわかったが、焦っていると[nl]今のような事故も起きてしまうものだ。[nl]こんな言葉を知っておるかな？[01][04]『遠き慮り（おもんばかり）なき時は、[nl]　必ず、近き憂い（うれい）あり』……[01][04]遠く先々のことや、広く周囲のことを考えずに[nl]行動すれば、必ず、身近なところで、心配事が[nl]起こるものだよ、という教えだ。[01][04]どうだ、今のおぬしにピッタリの言葉だと[nl]思わぬか？",
-  "en": ""
+  "en": "Young man, I understand your hurry, but haste leads[nl]to accidents like this one. Do you know this saying?[01][04]'He who gives no thought to what is far will find[nl]sorrow near at hand.'[01][04]The lesson is that if you act without thinking far ahead[nl]and looking all around you, you are sure to find[nl]trouble right at your feet.[01][04]Well? Don't you think those words fit you perfectly[nl]right now?"
  },
  {
   "id": "AV01_02.01.09a0",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.01.09af",
   "box": "say",
   "speaker": "武吉",
   "jp": "はあ、なるほど！　つまり、こういう事ですね。[nl]前方不注意で走ってると、人やカバにぶつかる。[nl]だから、よおく前を見て走りなさい。[01][04]すばらしいです！　なんと含蓄のある言葉だ！",
-  "en": ""
+  "en": "Oh, I see! So it's like this, right? If you don't watch the[nl]road, you'll run into people and hippos. So keep your[nl]eyes wide open when you run![01][04]Wonderful! What deep, deep words!"
  },
  {
   "id": "AV01_02.01.0a7b",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.01.0a8c",
   "box": "say",
   "speaker": "太公望",
   "jp": "いや、その……そうではなくって、[nl]物事はよおく見て、考えてから……",
-  "en": ""
+  "en": "No, er... that's not it. You must look at things carefully[nl]and think before you..."
  },
  {
   "id": "AV01_02.01.0aee",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.01.0afd",
   "box": "say",
   "speaker": "武吉",
   "jp": "ご安心くださいっ！[nl]ぼく、視力は、１０．０あるんですっ！[01][04]１０キロ先からでも、小銭が落ちているのを[nl]発見することができますっ！[nl]これからは、よく前を見て走りますっ！！",
-  "en": ""
+  "en": "Please don't worry, sir! My eyesight's 20/2![01][04]I can spot loose change on the ground from ten[nl]kilometers away! From now on I'll watch the road[nl]when I run, yes, sir!!"
  },
  {
   "id": "AV01_02.01.0bc5",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.01.0bd6",
   "box": "say",
   "speaker": "太公望",
   "jp": "ううむ、それはスゴイ能力だ！……って違う！[nl]ああ、もうよい。[nl]それより、おぬしは何を急いでおるのだ？",
-  "en": ""
+  "en": "Hmm, now that's an amazing talent! ...No, that's not[nl]the point! Oh, never mind. What are you in such a hurry[nl]for, anyway?"
  },
  {
   "id": "AV01_02.01.0c5a",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.01.0c69",
   "box": "say",
   "speaker": "武吉",
   "jp": "あっ、そうでしたっ！　申し遅れましたが、[nl]ぼく、武吉と言います。崑崙山のハクツル宅急便[nl]のアルバイトをしている者です。[01][04]ぼくは今、スープーパパという方の依頼で、[nl]太公望師匠に速達郵便をお届けにあがるところ[nl]だったんです！！[01][04]そして、この速達を届けた後、ぼくは[nl]あのお方の弟子にしてもらうつもりなのです！[nl]では、先を急ぎますので！",
-  "en": ""
+  "en": "Oh, that's right! I haven't introduced myself. My[nl]name's Bukichi! I work part-time for Hakutsuru Express[nl]in the Kongrong Mountains.[01][04]I'm on my way to deliver an express letter to Teacher[nl]Taikobo, sent by somebody called Supu Papa!![01][04]And once I've delivered it, I'm going to ask him to[nl]make me his disciple! Now, if you'll excuse me, I've got[nl]to run!"
  },
  {
   "id": "AV01_02.01.0dcf",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.01.0dde",
   "box": "say",
   "speaker": "武吉",
   "jp": "あっ、それから、後でケガが見つかったり、[nl]具合が悪くなった時は、崑崙山の元始天尊さま[nl]までご請求の方、よろしくお願いしますっ！[01][04]失礼しましたー！！",
-  "en": ""
+  "en": "Oh, and if you find any injuries later, or start feeling[nl]unwell, please send the bill to Genshi Tenson-sama in[nl]the Kongrong Mountains![01][04]Good day, sir!!"
  },
  {
   "id": "AV01_02.01.0e92",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.01.0ea3",
   "box": "say",
   "speaker": "太公望",
   "jp": "おいコラ、待てっ！[nl]わしがその太公望なのだぞーい！！[nl]おぬしは誰を探しに行くのだ、暴走少年よ～！[01][04]それに、誰がおぬしを弟子にすると言った！？[nl]待たんか、武吉！……ええい、聞こえておらん。",
-  "en": ""
+  "en": "Hey, you, wait! I'm that Taikobo!! Who are you running[nl]off to look for, you reckless boy!?[01][04]And who said I'd make you my disciple!? Bukichi, wait![nl]...Argh, he can't hear me."
  },
  {
   "id": "AV01_02.01.0f94",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.01.0fa5",
   "box": "say",
   "speaker": "四不象",
   "jp": "御主人、あの少年、いったい何者なんスかね？[nl]思いっきりぶつかってきたのに、ケガひとつ[nl]してなかったし、すごいスピードだったし。",
-  "en": ""
+  "en": "Master, what do you suppose that kid is? He slammed[nl]right into us and didn't get a scratch, and man, was[nl]he fast."
  },
  {
   "id": "AV01_02.01.1043",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.01.1054",
   "box": "say",
   "speaker": "太公望",
   "jp": "おそらく、天然道士というやつだな。[nl]武成王と同じで、仙人骨を持ちながら仙人に[nl]ならなかった場合、ああいう風になるのだ。",
-  "en": ""
+  "en": "He must be what they call a natural doshi. Like Buseio,[nl]he has sennin bones but never became a sennin.[nl]That's how they turn out."
  },
  {
   "id": "AV01_02.01.10ff",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.01.1110",
   "box": "say",
   "speaker": "四不象",
   "jp": "ところで、あの少年とぶつかる前に言おうと[nl]してたコトって、何だったんスか？",
-  "en": ""
+  "en": "By the way, what were you gonna say before that kid[nl]crashed into us?"
  },
  {
   "id": "AV01_02.01.118f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.01.11a0",
   "box": "say",
   "speaker": "太公望",
   "jp": "何か言ったっけか？　ううむ……激突のショック[nl]で忘れてしまった。思い出したら、また話す。[nl]とにかく、あの少年を追いかけよう！！",
-  "en": ""
+  "en": "Was I going to say something? Hmm... The shock of the[nl]crash knocked it right out of my head. I'll tell you if I[nl]remember. Anyway, after that boy!!"
  },
  {
   "id": "AV01_02.01.1abe",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.01.1af4",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.01.1b49",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.01.1b71",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.01.1c5e",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.02.007a",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.02.0080",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.02.0099",
   "box": "name",
   "jp": "[04]番兵",
-  "en": ""
+  "en": "[04]Guard"
  },
  {
   "id": "AV01_02.02.00a8",
   "box": "say",
   "speaker": "番兵",
   "jp": "ここは、張鳳様のおさめる臨潼関だよ。",
-  "en": ""
+  "en": "This is Rindo Pass, governed by Choho-sama."
  },
  {
   "id": "AV01_02.02.0104",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.02.0115",
   "box": "say",
   "speaker": "太公望",
   "jp": "つかぬことをお伺いしますが、ジャージに[nl]短パンで、素足にズックというヘンな格好の[nl]少年を見ませんでしたか？",
-  "en": ""
+  "en": "Pardon me, but have you seen an odd-looking boy in a[nl]track jacket and shorts, with canvas shoes on his[nl]bare feet?"
  },
  {
   "id": "AV01_02.02.019f",
   "box": "name",
   "jp": "[04]番兵",
-  "en": ""
+  "en": "[04]Guard"
  },
  {
   "id": "AV01_02.02.01ae",
   "box": "say",
   "speaker": "番兵",
   "jp": "見たも何も……あの小僧、ここの門をぶっ壊して[nl]行きやがったんだ！　止まれって言ったのに……[nl]上司に何て報告すりゃあいいんだよ。[01][04]お前、仲間だったら修理代払ってくれよな！！",
-  "en": ""
+  "en": "Seen him? That little brat smashed right through the[nl]gate here! I told him to stop, too... What am I[nl]supposed to report to my boss?[01][04]If you're friends of his, you pay for the repairs!!"
  },
  {
   "id": "AV01_02.02.027a",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.02.028b",
   "box": "say",
   "speaker": "太公望",
   "jp": "仲間ではない！　わしらもあやつに追突され……[nl]見てくれ。わしの相棒なんて、事故のショックで[nl]すっかりカバになってしまったのだ……",
-  "en": ""
+  "en": "We're no friends of his! He ran into us, too... Just look.[nl]My poor partner here got such a shock from the[nl]accident, he turned into a hippo..."
  },
  {
   "id": "AV01_02.02.0340",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.02.0351",
   "box": "say",
   "speaker": "四不象",
   "jp": "カ、カバぁぁん……そっス。あの暴走少年に[nl]ぶつかられて、ボクはもうオムコに行けない[nl]体になってしまったっス……[01][04]捕まえて、責任とってもらうっスよ！",
-  "en": ""
+  "en": "H-Hippooo... Yeah, that's right. After that reckless kid[nl]hit me, no one will ever marry me now...[01][04]We're gonna catch him and make him take[nl]responsibility!"
  },
  {
   "id": "AV01_02.02.0405",
   "box": "name",
   "jp": "[04]番兵",
-  "en": ""
+  "en": "[04]Guard"
  },
  {
   "id": "AV01_02.02.0414",
   "box": "say",
   "speaker": "番兵",
   "jp": "そうだ、そうだ。あいつを捕まえてくれよ。[nl]足が速すぎて捕まえられなかったんだ！[nl]頼むよ、な、カバの兄ちゃん！[01][04]あ、そう言えば、さっきもあんたたちと同じ事を[nl]聞いてった２人組がいたなぁ……修行僧みたいな[nl]格好した、妙な２人だったよ……",
-  "en": ""
+  "en": "That's right, you tell him. Go and catch him for me! He[nl]was too fast for us! I'm counting on you, Mr. Hippo![01][04]Oh, come to think of it, two other guys were just here[nl]asking the same thing... Strange pair, dressed like[nl]monks in training..."
  },
  {
   "id": "AV01_02.02.051e",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.02.052f",
   "box": "say",
   "speaker": "太公望",
   "jp": "２人組が……あやつのことを聞きに……？",
-  "en": ""
+  "en": "Two men... asking about him...?"
  },
  {
   "id": "AV01_02.02.057f",
   "box": "name",
   "jp": "[04]番兵",
-  "en": ""
+  "en": "[04]Guard"
  },
  {
   "id": "AV01_02.02.058e",
   "box": "say",
   "speaker": "番兵",
   "jp": "あの小僧なら、広場の方へ走って行ったと思う。[nl]そっちで聞いてくれれば、誰か知ってるんじゃ[nl]ないかな？　頼んだぜ、カバの兄ちゃん！！",
-  "en": ""
+  "en": "I think that brat ran off toward the square. Ask around[nl]there, somebody's bound to know. I'm counting on[nl]you, Mr. Hippo!!"
  },
  {
   "id": "AV01_02.02.0645",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.02.064b",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.02.0664",
   "box": "name",
   "jp": "[04]番兵",
-  "en": ""
+  "en": "[04]Guard"
  },
  {
   "id": "AV01_02.02.0673",
   "box": "say",
   "speaker": "番兵",
   "jp": "悪いけど、門を修理しなきゃいけないんだ。[nl]他で聞いてみてくれよ。よろしくな！",
-  "en": ""
+  "en": "Sorry, but I've got a gate to fix. Go ask somebody[nl]else. Good luck!"
  },
  {
   "id": "AV01_02.02.0700",
   "box": "win0f_0",
   "jp": "[04][06 050007000600]一方、その頃……",
-  "en": ""
+  "en": "[04][06 050007000600]Meanwhile..."
  },
  {
   "id": "AV01_02.02.0752",
   "box": "name",
   "jp": "[04]風林",
-  "en": ""
+  "en": "[04]Furin"
  },
  {
   "id": "AV01_02.02.0761",
   "box": "say",
   "speaker": "風林",
   "jp": "……というわけで、張桂芳さまに届くはず[nl]だった、大切な速達郵便を盗んだ天然道士が、[nl]今、この臨潼関にいるはずなのだ。[01][04]我々も追跡したのだが、相手は天然道士……[nl]驚くべきスピードで暴走していて、どうにも[nl]足を止めることができなかったのだ。",
-  "en": ""
+  "en": "...And so the natural doshi who stole an important[nl]express letter meant for Chokeiho-sama should now[nl]be here in Rindo Pass.[01][04]We gave chase ourselves, but he is a natural doshi...[nl]He was tearing along at such a startling speed that we[nl]had no way to stop him."
  },
  {
   "id": "AV01_02.02.086f",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.02.0880",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "申し訳ないが、張鳳どのの力を借りたい。[nl]この臨潼関一の力を誇るあなただからこそ[nl]こうしてお願いに参ったのだ。",
-  "en": ""
+  "en": "I am sorry to trouble you, Choho-dono, but we need[nl]your assistance. We have come to you because no one[nl]in Rindo Pass commands greater authority."
  },
  {
   "id": "AV01_02.02.090c",
   "box": "name",
   "jp": "[04]張鳳",
-  "en": ""
+  "en": "[04]Choho"
  },
  {
   "id": "AV01_02.02.091b",
   "box": "say",
   "speaker": "張鳳",
   "jp": "ええ、ええ！　もちろんですとも、道士さま！！[nl]臨潼関のことなら、この私におまかせください。[01][04]その、暴走する天然道士など、すぐに捕らえて[nl]みせましょうぞ！！[nl]早速、手を打つことにしましょう……",
-  "en": ""
+  "en": "Yes, yes! But of course, doshi-sama!! Leave anything[nl]in Rindo Pass to me.[01][04]I shall have that runaway natural doshi in chains in no[nl]time!! I will see to it at once..."
  },
  {
   "id": "AV01_02.02.0a31",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.02.0a37",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.02.0a50",
   "box": "name",
   "jp": "[04]番兵",
-  "en": ""
+  "en": "[04]Guard"
  },
  {
   "id": "AV01_02.02.0a5f",
   "box": "say",
   "speaker": "番兵",
   "jp": "速達の落し物？　そんなの見なかったなあ。[nl]それよりも、門の修復が大変なんだ。[01][04]見た目は直ってるけど、後ろ側はガムテープが[nl]貼ってあるだけなんだよ。[01][04]そこの、短パンの小僧、死刑なんだってな。[nl]お前が悪いに決まってるけど、少し気の毒だよ。[nl]張鳳さまの機嫌が直ることを祈ってるぜ。",
-  "en": ""
+  "en": "A lost express letter? Nope, haven't seen one. More to[nl]the point, fixing this gate is murder.[01][04]It looks fixed, but around the back it's only held[nl]together with duct tape.[01][04]You, the brat in shorts, I hear you got the death[nl]penalty. It's your own fault, but I do feel a bit sorry[nl]for you. I'll pray that Choho-sama cheers up."
  },
  {
   "id": "AV01_02.02.141a",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.02.1450",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.02.14a5",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.02.14cd",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.02.15ba",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.03.00d5",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.03.00db",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.03.00f4",
   "box": "name",
   "jp": "[04]通行人",
-  "en": ""
+  "en": "[04]Passerby"
  },
  {
   "id": "AV01_02.03.0105",
   "box": "say",
   "speaker": "通行人",
   "jp": "最近、この街もぶっそうなんです……",
-  "en": ""
+  "en": "This town's gotten kind of dangerous lately..."
  },
  {
   "id": "AV01_02.03.0196",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.03.019c",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.03.01a2",
   "box": "plaque",
   "jp": "武吉",
-  "en": ""
+  "en": "Bukichi"
  },
  {
   "id": "AV01_02.03.01a8",
   "box": "plaque",
   "jp": "２人組",
-  "en": ""
+  "en": "Duo"
  },
  {
   "id": "AV01_02.03.01c3",
   "box": "name",
   "jp": "[04]通行人",
-  "en": ""
+  "en": "[04]Passerby"
  },
  {
   "id": "AV01_02.03.01d4",
   "box": "say",
   "speaker": "通行人",
   "jp": "見ましたよ！　あの少年、すんごい速さで走って[nl]来たと思ったら、そこの石につまづいて転んで、[nl]広場にあった張鳳さまの銅像壊したんだよね。[01][04]何を急いでるのかって聞いたら、『エライ仙人や[nl]道士さまに会いたい』って言うんで、だったら、[nl]張鳳さまの屋敷へ行けって教えたんだけど……[01][04]でも、張鳳さまが、銅像を壊したことを知ったら[nl]ちょっと面倒なコトになるかもね……",
-  "en": ""
+  "en": "I saw him, all right! That boy came tearing along like[nl]crazy, tripped on that stone there, and broke[nl]Choho-sama's bronze statue in the square.[01][04]I asked what the rush was, and he said, \"I want to[nl]meet some important sennin and doshi-sama!\" So I[nl]told him to go to Choho-sama's mansion...[01][04]But if Choho-sama hears about the statue, there could[nl]be a bit of trouble..."
  },
  {
   "id": "AV01_02.03.0357",
   "box": "name",
   "jp": "[04]通行人",
-  "en": ""
+  "en": "[04]Passerby"
  },
  {
   "id": "AV01_02.03.0368",
   "box": "say",
   "speaker": "通行人",
   "jp": "ああ、あんたと同じこと聞いてったよ。[nl]この街じゃみない顔だったけど……[nl]張鳳さまのところのお客さんかなあ……",
-  "en": ""
+  "en": "Yeah, those two asked me the same thing. I'd never[nl]seen either of them around town before... Maybe[nl]they're guests of Choho-sama's..."
  },
  {
   "id": "AV01_02.03.042a",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.03.0430",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.03.0449",
   "box": "name",
   "jp": "[04]通行人",
-  "en": ""
+  "en": "[04]Passerby"
  },
  {
   "id": "AV01_02.03.045a",
   "box": "say",
   "speaker": "通行人",
   "jp": "速達なんて見なかったなあ。[nl]銅像の破片を片付けたんだけど、その時にゴミと[nl]混ざっちゃったかもしれないね。[01][04]それより、走り屋の兄ちゃん、聞いたよ。[nl]死刑なんだって？　いくら張鳳さまでも[nl]ヒドイよなあ。なんとかうまく逃げるんだよ。",
-  "en": ""
+  "en": "No, I haven't seen any express letter. I cleaned up[nl]the pieces of the statue, so maybe it got mixed in with[nl]the trash.[01][04]Hey, speed demon, I heard the news. Death penalty,[nl]huh? That's harsh, even for Choho-sama. You find[nl]some way to slip out of it, okay?"
  },
  {
   "id": "AV01_02.03.0580",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.03.058f",
   "box": "say",
   "speaker": "武吉",
   "jp": "お師匠さま……やっぱりみつかりませんね。[nl]こんなに探してるのに……やっぱり、ゴミと[nl]一緒に捨てられてしまったんでしょうか？[01][04]そんなコトになったら、僕の身代わりになった[nl]四不象も……ああ、もう時間もあまりない。[nl]どうしたらいいんでしょうか？",
-  "en": ""
+  "en": "Teacher... we're just not finding it, are we? And we've[nl]looked so hard... Maybe it really did get thrown out[nl]with the trash?[01][04]If that's what happened, then Supushan, who took my[nl]place... Oh, we've hardly any time left. What should[nl]we do?"
  },
  {
   "id": "AV01_02.03.069f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.03.06b0",
   "box": "say",
   "speaker": "太公望",
   "jp": "ううむ……[nl]こんな時は食堂で腹ごしらえをしよう！[nl]行くぞ、武吉よ！！",
-  "en": ""
+  "en": "Hmm... At times like these, one should go to the diner[nl]and fill one's belly! Come along, Bukichi!!"
  },
  {
   "id": "AV01_02.03.0714",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.03.0723",
   "box": "say",
   "speaker": "武吉",
   "jp": "どうしてそうなるんです？[nl]ああ、もう……ダメだぁ……",
-  "en": ""
+  "en": "How can you think about food now, sir!? Oh, no... We're[nl]doomed..."
  },
  {
   "id": "AV01_02.03.0ff7",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.03.102d",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.03.1082",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.03.10aa",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.03.1197",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.04.0057",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.04.0068",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.04.00b3",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.04.00b9",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.04.00d2",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.04.00e3",
   "box": "say",
   "speaker": "太公望",
   "jp": "誰もおらんようだのう。",
-  "en": ""
+  "en": "There doesn't seem to be anyone here."
  },
  {
   "id": "AV01_02.04.0113",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.04.0124",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.04.01a9",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.04.01af",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.04.01b5",
   "box": "plaque",
   "jp": "武吉",
-  "en": ""
+  "en": "Bukichi"
  },
  {
   "id": "AV01_02.04.01bb",
   "box": "plaque",
   "jp": "２人組",
-  "en": ""
+  "en": "Duo"
  },
  {
   "id": "AV01_02.04.01d6",
   "box": "name",
   "jp": "[04]おばあさん",
-  "en": ""
+  "en": "[04]Old Woman"
  },
  {
   "id": "AV01_02.04.01eb",
   "box": "say",
   "speaker": "おばあさん",
   "jp": "あんた、あの子の仲間かい？マズイよ～。[nl]猛スピードで突っ込んで来て、広場にあった[nl]張鳳さまの銅像を壊しちまってね。[01][04]ちまたじゃ、ちょっとしたニュースだよ。[nl]でさ、その時にクツ底が抜けちまったんで[nl]直すから靴屋へ行くって言ってたよ。",
-  "en": ""
+  "en": "Are you a friend of that boy's? He's in trouble, I tell[nl]you. Came charging in at full speed and broke[nl]Choho-sama's statue in the square.[01][04]It's quite the talk of the town. Oh, and he wore right[nl]through the soles of his shoes, so he said he was off[nl]to the shoemaker to get them fixed."
  },
  {
   "id": "AV01_02.04.02fc",
   "box": "name",
   "jp": "[04]おばあさん",
-  "en": ""
+  "en": "[04]Old Woman"
  },
  {
   "id": "AV01_02.04.0311",
   "box": "say",
   "speaker": "おばあさん",
   "jp": "ああ、来たよ。修行僧みたいな格好のヤツらが[nl]２人来てさ、あの子の名前を知らないかって[nl]聞かれたよ。知らないって答えたんだけどね。[01][04]ありゃ、張鳳さまのとこに来た仙人か道士だよ。[nl]あんな強そうなヤツらに捕まったら、あの子も[nl]ただじゃすまないだろうね。",
-  "en": ""
+  "en": "Oh, yes, they were here. Two fellows dressed like[nl]monks in training. They asked me if I knew that boy's[nl]name. I told them I didn't.[01][04]Those were sennin or doshi visiting Choho-sama, mark[nl]my words. If a strong pair like that catches him, the[nl]boy won't get off lightly."
  },
  {
   "id": "AV01_02.04.0441",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.04.0450",
   "box": "say",
   "speaker": "武吉",
   "jp": "お師匠さま、ここには誰もいないようですね。[nl]他のところへ行きましょう。",
-  "en": ""
+  "en": "Teacher, it doesn't look like anybody's here. Let's try[nl]somewhere else."
  },
  {
   "id": "AV01_02.04.0d36",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.04.0d6c",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.04.0dc1",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.04.0de9",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.04.0ed6",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.05.0047",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.05.0058",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.05.00a3",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.05.00a9",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.05.00c2",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.05.00d3",
   "box": "say",
   "speaker": "太公望",
   "jp": "誰もおらんようだのう。",
-  "en": ""
+  "en": "There doesn't seem to be anyone here."
  },
  {
   "id": "AV01_02.05.0103",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.05.0114",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.05.0162",
   "box": "name",
   "jp": "[04]魔礼青",
-  "en": ""
+  "en": "[04]Mareisei"
  },
  {
   "id": "AV01_02.05.0173",
   "box": "say",
   "speaker": "魔礼青",
   "jp": "おい、そこの２人……お前たち、道士だな。[nl]話に聞いていたイメージとは違うが……[nl]例の速達は手に入ったか？",
-  "en": ""
+  "en": "Hey, you two there... You're doshi, aren't you? You[nl]don't look the way I'd heard... Did you get hold of that[nl]express letter?"
  },
  {
   "id": "AV01_02.05.01fb",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.05.020c",
   "box": "say",
   "speaker": "太公望",
   "jp": "（こやつ、確か……魔家四将の……！[nl]　魔家四将まで動いたか……[nl]　相当重要な速達だったようだのう）",
-  "en": ""
+  "en": "(This fellow, if I'm not mistaken... He's one of the Maka[nl]Yonsho...! So even they are on the move... That must[nl]be one important letter.)"
  },
  {
   "id": "AV01_02.05.0288",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.05.0299",
   "box": "say",
   "speaker": "太公望",
   "jp": "すいません、少々、手違いがありまして……[nl]速達をゲットしたら、ただちにそちらに届けます[nl]ので、お許しを。[01][04]念のために確認しておきたいのですが、[nl]速達のお届け先は、たしか……ええと……",
-  "en": ""
+  "en": "So sorry, we've had a slight mix-up... We'll bring the[nl]express letter to you the moment we get it, so please[nl]forgive us.[01][04]Just to make sure, the delivery address was... let me[nl]see... um..."
  },
  {
   "id": "AV01_02.05.0371",
   "box": "name",
   "jp": "[04]魔礼青",
-  "en": ""
+  "en": "[04]Mareisei"
  },
  {
   "id": "AV01_02.05.0382",
   "box": "say",
   "speaker": "魔礼青",
   "jp": "臨潼関の東にある、玄武ヶ原だ。[nl]間違えるなよ。[nl]では、先に行って待つ。",
-  "en": ""
+  "en": "Genbu Plain, east of Rindo Pass. Don't get it wrong. I'll[nl]go on ahead and wait."
  },
  {
   "id": "AV01_02.05.03e8",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.05.03f9",
   "box": "say",
   "speaker": "太公望",
   "jp": "ううむ、あれこれ面倒になってきたのう。[nl]だが、貴重な情報も手に入ったことだし、[nl]ここはヨシとしよう。",
-  "en": ""
+  "en": "Hmm, this is getting to be a real bother. Still, we did[nl]pick up some valuable information, so I'll call that[nl]a win."
  },
  {
   "id": "AV01_02.05.047d",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.05.048c",
   "box": "say",
   "speaker": "武吉",
   "jp": "お師匠さま、僕は……こんなに大事な速達を[nl]お届けミスしていたなんて……",
-  "en": ""
+  "en": "Teacher, I... I can't believe I messed up the delivery[nl]of such an important express letter..."
  },
  {
   "id": "AV01_02.05.04f2",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.05.0503",
   "box": "say",
   "speaker": "太公望",
   "jp": "お師匠じゃないっつーの！[nl]クヨクヨしてても仕方あるまい。[nl]今は速達ゲットが先だ。行こう。",
-  "en": ""
+  "en": "I told you, I'm NOT your teacher! No use moping about[nl]it. Getting that letter comes first. Let's go."
  },
  {
   "id": "AV01_02.05.0dfb",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.05.0e31",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.05.0e86",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.05.0eae",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.05.0f9b",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.06.0027",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_02.06.0038",
   "box": "say",
   "speaker": "赤精子",
   "jp": "よく来たな。ここは見てのとおり、記録屋だ。[nl]崑崙と直結して、ここまでの結果を保存できる[nl]ようにしておいたゼ。利用してやってくれ。",
-  "en": ""
+  "en": "Glad you made it. As you can see, this is the Record[nl]Keeper's place. I've got it hooked up straight to[nl]Kongrong, so you can save how far you've come.[01][04]Make good use of it, yeah?"
  },
  {
   "id": "AV01_02.06.0116",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.06.011c",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.06.0122",
   "box": "plaque",
   "jp": "記録",
-  "en": ""
+  "en": "Record"
  },
  {
   "id": "AV01_02.06.0128",
   "box": "plaque",
   "jp": "ひみつ",
-  "en": ""
+  "en": "Secret"
  },
  {
   "id": "AV01_02.06.0130",
   "box": "plaque",
   "jp": "セーブ",
-  "en": ""
+  "en": "Save"
  },
  {
   "id": "AV01_02.06.0138",
   "box": "plaque",
   "jp": "ロード",
-  "en": ""
+  "en": "Load"
  },
  {
   "id": "AV01_02.06.0153",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_02.06.0164",
   "box": "say",
   "speaker": "赤精子",
   "jp": "がんばれよ、太公望。おまえならきっと妲己も[nl]倒せるゼ。がんばれよ！！　オレも物陰から[nl]密かに応援してるゼ！！",
-  "en": ""
+  "en": "Hang in there, Taikobo. I just know you can beat Dakki,[nl]yeah? Go for it!! I'll be cheering you on in secret from[nl]the shadows!!"
  },
  {
   "id": "AV01_02.06.022a",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_02.06.023b",
   "box": "say",
   "speaker": "赤精子",
   "jp": "『ひみつ』だな……わかった。[nl]早速、挑戦してみな。おまえの仕入れた[nl]パスワードをよく思い出すんだゼ！！",
-  "en": ""
+  "en": "A 'Secret', huh... Got it. Go on, give it a shot. Think back[nl]hard on that password you picked up, yeah?"
  },
  {
   "id": "AV01_02.06.02e6",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_02.06.02f7",
   "box": "say",
   "speaker": "赤精子",
   "jp": "その通りだゼ！！　よくやったな。[nl]よっしゃ、例のブツを出すか……これだ！！",
-  "en": ""
+  "en": "You got it!! Nice going. All right, time to bring out the[nl]goods... Here!!"
  },
  {
   "id": "AV01_02.06.035a",
   "box": "say",
   "speaker": "赤精子",
   "jp": "[0a 0100000000]を手に入れた!",
-  "en": ""
+  "en": "Obtained [0a 0100000000]!"
  },
  {
   "id": "AV01_02.06.039c",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV01_02.06.03ad",
   "box": "say",
   "speaker": "赤精子",
   "jp": "……間違いだゼ。これじゃあ、ちょーっと、[nl]例のブツを渡すワケには行かないゼ。[nl]もう一度パスワードをよく思い出せ！！",
-  "en": ""
+  "en": "...Wrong, pal. I juuust can't hand over the goods for[nl]that. Think back hard on that password one more[nl]time!!"
  },
  {
   "id": "AV01_02.06.0cb0",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.06.0ce6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.06.0d3b",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.06.0d63",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.06.0e50",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.07.008d",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.07.0093",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.07.00ac",
   "box": "name",
   "jp": "[04]靴屋",
-  "en": ""
+  "en": "[04]Shoemaker"
  },
  {
   "id": "AV01_02.07.00bb",
   "box": "say",
   "speaker": "靴屋",
   "jp": "張鳳さまのお屋敷には、いってみたかい？",
-  "en": ""
+  "en": "Have you been to Choho-sama's mansion yet?"
  },
  {
   "id": "AV01_02.07.0119",
   "box": "name",
   "jp": "[04]靴屋",
-  "en": ""
+  "en": "[04]Shoemaker"
  },
  {
   "id": "AV01_02.07.0128",
   "box": "say",
   "speaker": "靴屋",
   "jp": "ちょうどすれ違いでしたね。[nl]たった今、出て行ったところですよ。[01][04]何でも、偉い道士さまが行きそうなところは[nl]どこか？って聞くんで、それなら、張鳳さまの[nl]お屋敷じゃないかな、って教えました。[01][04]そろそろ着いてるころだと思いますけど。[nl]でも、ちょっと心配なコトがあってね、[nl]たった今、届いた回覧板なんですけど……",
-  "en": ""
+  "en": "You just missed him. He walked out of here only a[nl]moment ago.[01][04]He asked me where an important doshi-sama would be[nl]likely to go, so I told him that'd be Choho-sama's[nl]mansion.[01][04]He should be getting there about now. But there's[nl]something that worries me a little. This notice just[nl]came around..."
  },
  {
   "id": "AV01_02.07.0276",
   "box": "name",
   "jp": "[04]靴屋",
-  "en": ""
+  "en": "[04]Shoemaker"
  },
  {
   "id": "AV01_02.07.0285",
   "box": "say",
   "speaker": "靴屋",
   "jp": "『ジャージに短パンの一人暴走族はドロボーだ。[nl]　道士さま宛の速達を盗んで、逃走中である。[nl]　見つけたらただちに通報のこと。　張鳳』[01][04]……これって、あの少年のコトでしょうか？",
-  "en": ""
+  "en": "'The one-man biker gang in the track jacket and shorts[nl]is a thief. He stole an express letter addressed to a[nl]doshi-sama and is now on the run.[01][04]Report him on sight. Choho'[01][04]...Do you think this means that boy?"
  },
  {
   "id": "AV01_02.07.0368",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.07.0379",
   "box": "say",
   "speaker": "四不象",
   "jp": "まちがいないっスよ～！！[nl]御主人、やばいっスよ！　指名手配されてるのに[nl]ノコノコ出て行ったら……アレ？[01][04]でも、なんでドロボーなんスかね？[nl]武吉クンは御主人に速達を届けに来たんスよね？[nl]……とにかく、急いでお屋敷に行くっスよ！！",
-  "en": ""
+  "en": "It's gotta be him!! Master, this is bad! He's a wanted[nl]man, and if he goes strolling right in there... Huh?[01][04]But why's he a thief? Bukichi-kun came to deliver a[nl]letter to you, right, Master? ...Anyway, let's hurry to[nl]the mansion!!"
  },
  {
   "id": "AV01_02.07.0487",
   "box": "name",
   "jp": "[04]靴屋",
-  "en": ""
+  "en": "[04]Shoemaker"
  },
  {
   "id": "AV01_02.07.0496",
   "box": "say",
   "speaker": "靴屋",
   "jp": "ほかになにか用かい？",
-  "en": ""
+  "en": "Anything else I can do for you?"
  },
  {
   "id": "AV01_02.07.04df",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.07.04e5",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.07.04fe",
   "box": "name",
   "jp": "[04]靴屋",
-  "en": ""
+  "en": "[04]Shoemaker"
  },
  {
   "id": "AV01_02.07.050d",
   "box": "say",
   "speaker": "靴屋",
   "jp": "あの少年は、どうなったんだい？",
-  "en": ""
+  "en": "What ever happened to that boy?"
  },
  {
   "id": "AV01_02.07.0581",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.07.0587",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.07.05a0",
   "box": "name",
   "jp": "[04]靴屋",
-  "en": ""
+  "en": "[04]Shoemaker"
  },
  {
   "id": "AV01_02.07.05af",
   "box": "say",
   "speaker": "靴屋",
   "jp": "速達の落し物ねえ……さあ、何もなかったけど。[nl]それより、ジャージのお兄さん、クツの調子は[nl]どうだい？　壊れたらまたおいでよ。",
-  "en": ""
+  "en": "A lost express letter, eh? Nope, nothing like that here.[nl]Say, you in the track jacket, how are the shoes holding[nl]up? Come on back if they fall apart."
  },
  {
   "id": "AV01_02.07.068b",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.07.0691",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.07.06aa",
   "box": "name",
   "jp": "[04]靴屋",
-  "en": ""
+  "en": "[04]Shoemaker"
  },
  {
   "id": "AV01_02.07.06b9",
   "box": "say",
   "speaker": "靴屋",
   "jp": "なんか、街の中がさわがしいね。[nl]何かあったのかい？",
-  "en": ""
+  "en": "There's quite a racket in town. Did something happen?"
  },
  {
   "id": "AV01_02.07.0f86",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.07.0fbc",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.07.1011",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.07.1039",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.07.1126",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.08.0057",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.08.0068",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.08.00b3",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.08.00b9",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.08.00d2",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.08.00e3",
   "box": "say",
   "speaker": "太公望",
   "jp": "誰もおらんようだのう。",
-  "en": ""
+  "en": "There doesn't seem to be anyone here."
  },
  {
   "id": "AV01_02.08.0113",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.08.0124",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.08.0172",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.08.0183",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.08.01ce",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.08.01d4",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.08.01ed",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.08.01fe",
   "box": "say",
   "speaker": "太公望",
   "jp": "なんだ、留守か……[nl]カギもかけずに、無用心だのう……",
-  "en": ""
+  "en": "What, nobody here? And the door's not even locked.[nl]How careless..."
  },
  {
   "id": "AV01_02.08.024c",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.08.025d",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.08.02ab",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.08.02bc",
   "box": "say",
   "speaker": "太公望",
   "jp": "ここが、落し物センター？",
-  "en": ""
+  "en": "So this is the Lost and Found?"
  },
  {
   "id": "AV01_02.08.0309",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.08.030f",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.08.034b",
   "box": "name",
   "jp": "[04]職員",
-  "en": ""
+  "en": "[04]Clerk"
  },
  {
   "id": "AV01_02.08.035a",
   "box": "say",
   "speaker": "職員",
   "jp": "いらっしゃいませ。落し物センターへようこそ。[nl]何かお探しですか？",
-  "en": ""
+  "en": "Hello, and welcome to the Lost and Found. Are you[nl]looking for something?"
  },
  {
   "id": "AV01_02.08.03ba",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.08.03cb",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.08.0406",
   "box": "name",
   "jp": "[04]職員",
-  "en": ""
+  "en": "[04]Clerk"
  },
  {
   "id": "AV01_02.08.0415",
   "box": "say",
   "speaker": "職員",
   "jp": "いらっしゃいませ。落し物センターへようこそ。[nl]臨潼関の落し物は、すべてここに集まってくる[nl]ことになってます。",
-  "en": ""
+  "en": "Hello, and welcome to the Lost and Found. Everything[nl]that gets lost in Rindo Pass ends up here."
  },
  {
   "id": "AV01_02.08.049b",
   "box": "name",
   "jp": "[04]職員",
-  "en": ""
+  "en": "[04]Clerk"
  },
  {
   "id": "AV01_02.08.04aa",
   "box": "say",
   "speaker": "職員",
   "jp": "速達……速達……ああ、はいはい。ありました。[nl]さっきお届けがありました。太公望さまあてで、[nl]スープーパパからのお手紙ですよね。",
-  "en": ""
+  "en": "Express letter... express letter... Ah, yes, yes. Here we[nl]are. It was handed in just now. Addressed to[nl]Taikobo-sama, from Supu Papa, correct?"
  },
  {
   "id": "AV01_02.08.0548",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.08.0557",
   "box": "say",
   "speaker": "武吉",
   "jp": "はいはいはいはい。それです！！[nl]いやあ、よかった……やっと見つかりましたよ。",
-  "en": ""
+  "en": "Yes, yes, yes, yes! That's the one!! Oh, thank[nl]goodness... We finally found it!"
  },
  {
   "id": "AV01_02.08.05c3",
   "box": "name",
   "jp": "[04]職員",
-  "en": ""
+  "en": "[04]Clerk"
  },
  {
   "id": "AV01_02.08.05d2",
   "box": "say",
   "speaker": "職員",
   "jp": "届け主は……申公豹さんという方です。[nl]お礼はいらないそうです。[nl]いい人でよかったですねえ。",
-  "en": ""
+  "en": "It was handed in by... a Shinkohyo-san. He says he[nl]doesn't need a reward. Isn't it nice that such a good[nl]person found it?"
  },
  {
   "id": "AV01_02.08.064c",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.08.065d",
   "box": "say",
   "speaker": "太公望",
   "jp": "（あやつめ……やっぱり知っておったか！！[nl]　ああ、ムカつくぅ！！　申公豹めぇ！！）",
-  "en": ""
+  "en": "(Why, that... So he DID know!! Aargh, he makes me so[nl]mad!! Curse you, Shinkohyo!!)"
  },
  {
   "id": "AV01_02.08.06cf",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.08.06de",
   "box": "say",
   "speaker": "武吉",
   "jp": "これで、四不象を救えます！[nl]張鳳さまの屋敷へ行きましょう！！……あ、でも[nl]この速達を敵に渡してしまったら……[01][04]お師匠さま、ニセモノか何かを用意して[nl]敵に渡しましょう！",
-  "en": ""
+  "en": "Now we can save Supushan! Let's go to Choho-sama's[nl]mansion!! ...Oh, but if we hand this letter over to the[nl]enemy...[01][04]Teacher, let's make a fake or something and give[nl]them that!"
  },
  {
   "id": "AV01_02.08.07a6",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.08.07b7",
   "box": "say",
   "speaker": "太公望",
   "jp": "いや、見破られた時にスープーの命が危ない。[nl]とりあえず、封を切らず、このまま持って行く。[nl]本物を渡して、スープーを救う。[01][04]安心せい。取り返す策は既に考えてある……",
-  "en": ""
+  "en": "No, if they saw through it, Supu's life would be in[nl]danger. We'll take it to them as it is, with the seal[nl]unbroken.[01][04]We hand over the real one and save Supu.[01][04]Don't worry. I already have a plan to get it back..."
  },
  {
   "id": "AV01_02.08.1100",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.08.1136",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.08.118b",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.08.11b3",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.08.12a0",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.09.00aa",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.09.00b0",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.09.00c9",
   "box": "name",
   "jp": "[04]門番",
-  "en": ""
+  "en": "[04]Gatekeeper"
  },
  {
   "id": "AV01_02.09.00d8",
   "box": "say",
   "speaker": "門番",
   "jp": "さっさと速達を探して来い。[nl]こんなところで話しているヒマがあるのか？",
-  "en": ""
+  "en": "Go on, go find that express letter. You think you've[nl]got time to stand here talking?"
  },
  {
   "id": "AV01_02.09.0181",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.09.0187",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.09.01a0",
   "box": "name",
   "jp": "[04]門番",
-  "en": ""
+  "en": "[04]Gatekeeper"
  },
  {
   "id": "AV01_02.09.01af",
   "box": "say",
   "speaker": "門番",
   "jp": "何だ、お前、怪しいヤツだな。[nl]アポなしでこの屋敷に入れるわけにはいかん。[nl]帰ってくれ。",
-  "en": ""
+  "en": "What do you want? You look suspicious. I can't let you[nl]into the mansion without an appointment. Go home."
  },
  {
   "id": "AV01_02.09.0252",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.09.0263",
   "box": "say",
   "speaker": "四不象",
   "jp": "あれ、御主人、門番がいないっスよ。[nl]しかも、門がぶっ壊れてるっス！！[nl]もしかして、武吉クンが……？",
-  "en": ""
+  "en": "Huh? Master, there's no guard at the gate. And the[nl]gate's smashed to bits!! You don't think Bukichi-kun...?"
  },
  {
   "id": "AV01_02.09.02fa",
   "box": "name",
   "jp": "[04]張鳳",
-  "en": ""
+  "en": "[04]Choho"
  },
  {
   "id": "AV01_02.09.0309",
   "box": "say",
   "speaker": "張鳳",
   "jp": "誰か、早くあの『一人暴走族』を止めてくれ！！[nl]私の屋敷が……私の屋敷がぁ……",
-  "en": ""
+  "en": "Somebody, stop that one-man biker gang, quickly!! My[nl]mansion... My beautiful mansion..."
  },
  {
   "id": "AV01_02.09.03a9",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.09.03ba",
   "box": "say",
   "speaker": "四不象",
   "jp": "やっぱり、来てたっス～～～！！[nl]なんで、暴走してるっスかね？[nl]処刑されそうになって、逃げてるんスかね？",
-  "en": ""
+  "en": "I knew it, he IS here!! But why's he running wild like[nl]that? You think they tried to execute him and he's[nl]making a break for it?"
  },
  {
   "id": "AV01_02.09.0455",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.09.0466",
   "box": "say",
   "speaker": "太公望",
   "jp": "なんにせよ、あやつを止めてやらねば。[nl]しかし、どうしたものかのう……うかつに[nl]武吉の前に出れば、こっちが危ないし……",
-  "en": ""
+  "en": "Whatever the reason, we have to stop him. But how, I[nl]wonder... If we step out in front of Bukichi, we're the[nl]ones who'll get hurt..."
  },
  {
   "id": "AV01_02.09.04fa",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.09.050b",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "彼の名前、武吉と言うのですね。[nl]私におまかせください。",
-  "en": ""
+  "en": "So his name is Bukichi, is it? Please, leave this to me."
  },
  {
   "id": "AV01_02.09.055b",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.09.056c",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "武吉よ、動くなっ！",
-  "en": ""
+  "en": "Bukichi, do not move!"
  },
  {
   "id": "AV01_02.09.05a4",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.09.05b3",
   "box": "say",
   "speaker": "武吉",
   "jp": "あ、あれ？　止まった！[01][04]ああ、よかった……このまま一生走り続ける[nl]のかと思っちゃったよ……あれ、でも、なんで[nl]急に止まれたんだろ。",
-  "en": ""
+  "en": "H-Huh? I stopped![01][04]Oh, thank goodness... I thought I was going to be[nl]running for the rest of my life... Huh, but how come I[nl]could stop all of a sudden?"
  },
  {
   "id": "AV01_02.09.0657",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.09.0668",
   "box": "say",
   "speaker": "太公望",
   "jp": "（こ、これは……宝貝！　確か、あれは相手の[nl]　名前を呼んで動きを止める神経かく乱系宝貝、[nl]　叫名棍（きゅうめいこん）だ……）[01][04]（ヤツらは、金鰲島の刺客……だが、わしの正体[nl]　には気づいておらんようだ……ここはヤツらの[nl]　出方をうかがった方が良さそうだのう……）",
-  "en": ""
+  "en": "(Th-That's... a paope! If I recall, it's the kind that[nl]scrambles the nerves: call your opponent's name and[nl]he freezes. The Kyumeikon...)[01][04](They're assassins from Kingo Island... But they don't[nl]seem to have realized who I am... I'd better wait and[nl]see what they do...)"
  },
  {
   "id": "AV01_02.09.078e",
   "box": "name",
   "jp": "[04]張鳳",
-  "en": ""
+  "en": "[04]Choho"
  },
  {
   "id": "AV01_02.09.079d",
   "box": "say",
   "speaker": "張鳳",
   "jp": "やっと止まったな、暴走族。[nl]手を焼かせおって……さあ、観念して、[nl]おまえが盗んだ速達を渡せ！",
-  "en": ""
+  "en": "So you've finally stopped, you one-man biker gang.[nl]The trouble you've caused me... Now give up and hand[nl]over the express letter you stole!"
  },
  {
   "id": "AV01_02.09.0819",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.09.0828",
   "box": "say",
   "speaker": "武吉",
   "jp": "えっ……盗んだ！？　何をおっしゃるんです？？[nl]僕は崑崙山のハクツル宅急便のバイトで、速達を[nl]届けに来ただけなんですよ……本当です！！[01][04]問い合わせていただければわかります。[nl]時給７４０円が基本給で、能力に応じてアップも[nl]あるという契約をしたのです！！",
-  "en": ""
+  "en": "Huh...? Stole!? What are you talking about, sir?? I[nl]work part-time for Hakutsuru Express in the Kongrong[nl]Mountains. I only came to deliver a letter...[01][04]Honest!![01][04]You can call and ask them. My contract says 740 yen[nl]an hour base pay, with raises based on ability!!"
  },
  {
   "id": "AV01_02.09.0942",
   "box": "name",
   "jp": "[04]張鳳",
-  "en": ""
+  "en": "[04]Choho"
  },
  {
   "id": "AV01_02.09.0951",
   "box": "say",
   "speaker": "張鳳",
   "jp": "では、その証拠を見せてみよ。[nl]もし、おまえがドロボウでないのなら、[nl]その速達を私に渡すこともできるはず。[01][04]さあ、速達をよこせ！",
-  "en": ""
+  "en": "Then show me some proof. If you are not a thief, you[nl]should have no trouble handing that letter to me.[01][04]Now, give me the express letter!"
  },
  {
   "id": "AV01_02.09.09f1",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.09.0a00",
   "box": "say",
   "speaker": "武吉",
   "jp": "……わかりました。速達を見せたら、僕を信じて[nl]もらえるのですね。本当は、受取人以外に見せる[nl]のはルール違反なのですが……[01][04]……アレっ？　アレッ？　ない、ない？[nl]す、すいません！　走ってるうちにどこかに[nl]落としちゃったみたいです！！",
-  "en": ""
+  "en": "...Yes, sir. If I show you the letter, you'll believe me,[nl]right? It's against the rules to show it to anyone but[nl]the addressee, but...[01][04]...Huh? Huh? It's gone! It's gone?? I-I'm sorry! I think[nl]I dropped it somewhere while I was running!!"
  },
  {
   "id": "AV01_02.09.0b08",
   "box": "name",
   "jp": "[04]張鳳",
-  "en": ""
+  "en": "[04]Choho"
  },
  {
   "id": "AV01_02.09.0b17",
   "box": "say",
   "speaker": "張鳳",
   "jp": "落としただとぉ？？[nl]ウソをつくな！！　盗んだ速達をどこかに[nl]隠して来たのであろうが！！",
-  "en": ""
+  "en": "Dropped it, you say?? Lies!! You stole that letter and[nl]hid it somewhere before you came here!!"
  },
  {
   "id": "AV01_02.09.0b8d",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.09.0b9c",
   "box": "say",
   "speaker": "武吉",
   "jp": "ち、ちがいます！　本当に落としたんです！[nl]この臨潼関に入った時には確認しましたから、[nl]この街のどこかです。すぐに探して来ます！！",
-  "en": ""
+  "en": "N-No, sir! I really did drop it! I checked it when I came[nl]into Rindo Pass, so it's somewhere in this town. I'll go[nl]find it right away!!"
  },
  {
   "id": "AV01_02.09.0c3c",
   "box": "name",
   "jp": "[04]張鳳",
-  "en": ""
+  "en": "[04]Choho"
  },
  {
   "id": "AV01_02.09.0c4b",
   "box": "say",
   "speaker": "張鳳",
   "jp": "誰が行っていいと言った？[nl]そんなウソで、私がダマせると思ったか？[nl]速達ドロボウをみすみす逃すはずがなかろう！[01][04]それに、おまえの罪はドロボウだけではない。[nl]破壊活動防止法違反の容疑がかかっておる。[nl]広場の私の銅像も壊してくれたそうだな。[01][04]窃盗罪に公共物破壊罪、わが屋敷への不法侵入罪[nl]……その他、スピード違反などを総合すると……[nl]暴走少年武吉は死刑！！　ここに宣告します。",
-  "en": ""
+  "en": "Who said you could leave? Did you think you could fool[nl]me with a lie like that? As if I would let a letter thief[nl]simply walk away![01][04]And theft is not your only crime. You are also[nl]suspected of violating the Subversive Activities[nl]Prevention Act.[01][04]I hear you broke my bronze statue in the square, too.[01][04]Larceny, destruction of public property, trespassing in[nl]my mansion... add speeding and so forth, and it comes[nl]to... death for the reckless youth Bukichi!![01][04]That is my sentence."
  },
  {
   "id": "AV01_02.09.0de1",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.09.0df0",
   "box": "say",
   "speaker": "武吉",
   "jp": "し、死刑！？　ムチャクチャな計算ですよ！！[nl]前に裁判所でアルバイトしてた時にも、こんな[nl]ひどい判決なんてありませんでした！[01][04]それに、警察でバイトしてた時は、もっと[nl]きちんと裏づけ捜査をしてから犯人を逮捕[nl]しましたよ！　再捜査を……！！　",
-  "en": ""
+  "en": "D-Death!? Your math makes no sense, sir!! I used to[nl]work part-time at a courthouse, and we never had a[nl]sentence this awful![01][04]And when I worked part-time for the police, we always[nl]gathered proper evidence before we arrested[nl]anybody! I demand a new investigation...!!"
  },
  {
   "id": "AV01_02.09.0efe",
   "box": "name",
   "jp": "[04]張鳳",
-  "en": ""
+  "en": "[04]Choho"
  },
  {
   "id": "AV01_02.09.0f0d",
   "box": "say",
   "speaker": "張鳳",
   "jp": "うるさい。その街と、この臨潼関では違うのだ。[nl]なによりも、私の銅像を木っ端微塵にしたのは[nl]超重罪なのだ。",
-  "en": ""
+  "en": "Silence. That town is not Rindo Pass. Above all,[nl]smashing my statue to smithereens is a super-felony."
  },
  {
   "id": "AV01_02.09.0f95",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.09.0fa4",
   "box": "say",
   "speaker": "武吉",
   "jp": "……ああ、僕がバカだった。[nl]もっと先のことを考えて行動してたら……[01][04]せめて、速達だけでもお届けして、未来の[nl]お師匠さまに渡し……お別れのあいさつを[nl]したかった……[01][04]張鳳さま、お願いです！　速達を見つけたら、[nl]必ず帰って来ますから、僕を、落し物探しに[nl]行かせてくださいっ！！",
-  "en": ""
+  "en": "...Oh, I've been such a fool. If only I'd thought further[nl]ahead before I acted...[01][04]I wanted to deliver the letter, at least. I wanted to[nl]hand it to my future teacher... and say goodbye...[01][04]Choho-sama, I'm begging you! I promise I'll come back[nl]once I've found the letter, so please, let me go and[nl]look for it!!"
  },
  {
   "id": "AV01_02.09.10d8",
   "box": "name",
   "jp": "[04]張鳳",
-  "en": ""
+  "en": "[04]Choho"
  },
  {
   "id": "AV01_02.09.10e7",
   "box": "say",
   "speaker": "張鳳",
   "jp": "だから、ダメだと言っておろうが！[nl]おまえが逃げず、ここに戻ってくる保証でも[nl]あれば別だがな……あきらめろ。",
-  "en": ""
+  "en": "And I am telling you, no! Now, if there were some[nl]guarantee that you would come back here and not run[nl]away... Give it up."
  },
  {
   "id": "AV01_02.09.1171",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.09.1182",
   "box": "say",
   "speaker": "太公望",
   "jp": "保証があれば良いのですね……[01][04]すいません、張鳳さま。わしは、武吉の旅仲間で[nl]ございます。確かに、武吉は死刑に値するような[nl]大ポカをやらかしました。[01][04]ですが、仕事を終えずに悔いを残したまま死ぬと[nl]なれば、きっと武吉は化けて出ると思われます。[nl]ですので、速達探しに行かせてほしいのです。",
-  "en": ""
+  "en": "So a guarantee would do, would it...?[01][04]Pardon me, Choho-sama. I am Bukichi's traveling[nl]companion. It is true, he has made a blunder that[nl]deserves death.[01][04]But if he dies with regrets, his job unfinished, I believe[nl]he is sure to come back and haunt you. So I ask you to[nl]let him go and look for the letter."
  },
  {
   "id": "AV01_02.09.12ba",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.09.12cb",
   "box": "say",
   "speaker": "太公望",
   "jp": "もちろん、彼一人では逃げる恐れもあります。[nl]そこで、わしが見張りとして武吉と一緒に街へ[nl]出ます。[01][04]さらに、ここにいるカバを人質に差し上げます。[nl]わしらは、このしゃべるカバで食いつないでいる[nl]旅芸人。カバを見捨てて逃げたりはしませぬ。[01][04]お願いします！！",
-  "en": ""
+  "en": "Of course, on his own he might run away. So I shall go[nl]into town with Bukichi and keep watch over him.[01][04]What's more, I'll give you this hippo here as a hostage.[nl]We are traveling showmen who make our living off this[nl]talking hippo.[01][04]We would never run off and abandon him.[01][04]Please, I beg of you!!"
  },
  {
   "id": "AV01_02.09.13e9",
   "box": "name",
   "jp": "[04]張鳳",
-  "en": ""
+  "en": "[04]Choho"
  },
  {
   "id": "AV01_02.09.13f8",
   "box": "say",
   "speaker": "張鳳",
   "jp": "……ううむ、化けて出るのは困る。[nl]わかった、お前の申し出を受けよう。[nl]だが、条件がある。[01][04]夕方までに速達を探し、必ず戻ってくること。[nl]それができぬ場合は、このカバを処刑する。[nl]よいな。",
-  "en": ""
+  "en": "...Hmm, I would rather not be haunted. Very well, I[nl]accept your offer. But on one condition.[01][04]You will find the letter and return here by evening,[nl]without fail. If you do not, this hippo will be executed.[nl]Understood?"
  },
  {
   "id": "AV01_02.09.14d2",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.09.14e3",
   "box": "say",
   "speaker": "太公望",
   "jp": "寛大な処置、感謝いたします。[nl]では、早速探しに行って参ります。[nl]スープーよ、安心して待っておるがよい。",
-  "en": ""
+  "en": "I thank you for your leniency. We shall go and look for[nl]it at once. Supu, don't you worry. Just wait for us."
  },
  {
   "id": "AV01_02.09.157e",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.09.158f",
   "box": "say",
   "speaker": "四不象",
   "jp": "ご、御主人～いいんスね、信用して。[nl]待ってればいいんスね、ボク、ボク……",
-  "en": ""
+  "en": "M-Master... I can trust you, right? I just have to wait,[nl]right? I... I..."
  },
  {
   "id": "AV01_02.09.15f7",
   "box": "name",
   "jp": "[04]張鳳",
-  "en": ""
+  "en": "[04]Choho"
  },
  {
   "id": "AV01_02.09.1606",
   "box": "say",
   "speaker": "張鳳",
   "jp": "無駄話はそのくらいにしておけ。[nl]カバよ、お前はもう、人質なのだ。[nl]奥に牢屋がある、早く行け。",
-  "en": ""
+  "en": "Enough idle chatter. You, hippo, are now a hostage.[nl]There's a cell in the back. Get moving."
  },
  {
   "id": "AV01_02.09.1697",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.09.16a8",
   "box": "say",
   "speaker": "四不象",
   "jp": "御主人～～待ってるっスよ、待ってるっスよ！",
-  "en": ""
+  "en": "Masterrr! I'll be waiting! I'll be waiting for you!"
  },
  {
   "id": "AV01_02.09.16f2",
   "box": "name",
   "jp": "[04]張鳳",
-  "en": ""
+  "en": "[04]Choho"
  },
  {
   "id": "AV01_02.09.1701",
   "box": "say",
   "speaker": "張鳳",
   "jp": "では、私たちは屋敷の中で、お茶でもしながら[nl]待つとしましょう。[nl]どうぞこちらへ、張桂芳さま、風林さま。",
-  "en": ""
+  "en": "Now then, let us wait inside over a cup of tea. This[nl]way, please, Chokeiho-sama, Furin-sama."
  },
  {
   "id": "AV01_02.09.1787",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.09.1798",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "………",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV01_02.09.17be",
   "box": "name",
   "jp": "[04]風林",
-  "en": ""
+  "en": "[04]Furin"
  },
  {
   "id": "AV01_02.09.17cd",
   "box": "say",
   "speaker": "風林",
   "jp": "………",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV01_02.09.17f3",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.09.1804",
   "box": "say",
   "speaker": "太公望",
   "jp": "ふう、なんとか処刑されずに済んだのう。[nl]スープーには悪いコトをしてしまったが、[nl]ま、何とかなるであろう。",
-  "en": ""
+  "en": "Phew, at least nobody got executed. I feel bad for[nl]Supu, but, well, it'll work out somehow."
  },
  {
   "id": "AV01_02.09.188c",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.09.189b",
   "box": "say",
   "speaker": "武吉",
   "jp": "……あ、あの、あなたは、どうして僕を……？[nl]この前、一度事故って会っただけの僕を助けて[nl]くれたのですか？",
-  "en": ""
+  "en": "...U-Um, sir, why did you...? We only met once, in that[nl]accident, so why did you save me?"
  },
  {
   "id": "AV01_02.09.1923",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.09.1934",
   "box": "say",
   "speaker": "太公望",
   "jp": "殺生や処刑は好かぬ。[nl]それに、アルバイトと言えど、最後まで仕事を[nl]成し遂げたいという心意気に打たれた。[01][04]なにより、速達の受取人は本当はわしなのだ。[nl]まったくの無関係でもあるまい。",
-  "en": ""
+  "en": "I don't care for killing, or for executions. And I was[nl]moved by your spirit. It may be a part-time job, but[nl]you want to see it through to the end.[01][04]Above all, that express letter is in fact addressed to[nl]me. So I can hardly say it's none of my business."
  },
  {
   "id": "AV01_02.09.1a08",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.09.1a17",
   "box": "say",
   "speaker": "武吉",
   "jp": "で、では、あなたが……太公望師匠さま！？[nl]あなたが、僕のお師匠さまだったなんて……[01][04]そんなぁ、なんで最初に会った時に[nl]おっしゃってくれなかったのですか？",
-  "en": ""
+  "en": "Th-Then you're... Teacher Taikobo!? I can't believe it,[nl]you were my teacher all along...[01][04]Aw, why didn't you say so when we first met, sir?"
  },
  {
   "id": "AV01_02.09.1ad1",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.09.1ae2",
   "box": "say",
   "speaker": "太公望",
   "jp": "言おうと思った時には、おぬしは去っていた。[nl]すぐに追いかけたのだが、おぬしの足の速さには[nl]参った……[01][04]だが、済んでしまったことは仕方がない。[nl]とにかく今は、速達を探そう。[01][04]それから、以後、ヤツらの前でわしの名前を[nl]呼んではならぬ。張桂芳の持っていた宝貝は[nl]名前を呼んだ相手を止められるのだ。[01][04]それと、もうひとつ、わしは弟子は取らぬ。[nl]わしのことを師匠と呼ぶでないぞ、よいな。",
-  "en": ""
+  "en": "Before I could tell you, you were gone. I ran right[nl]after you, but those legs of yours were too much[nl]for me...[01][04]Well, what's done is done. For now, let's look for that[nl]express letter.[01][04]And from here on, never say my name in front of those[nl]men. Chokeiho's paope can stop anyone whose name[nl]he calls.[01][04]One more thing. I don't take disciples. You are not to[nl]call me Teacher. Is that clear?"
  },
  {
   "id": "AV01_02.09.1c7e",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.09.1c8d",
   "box": "say",
   "speaker": "武吉",
   "jp": "はい、お師匠さまっ！！",
-  "en": ""
+  "en": "Yes, Teacher!!"
  },
  {
   "id": "AV01_02.09.1d03",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.09.1d09",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.09.1d22",
   "box": "name",
   "jp": "[04]門番",
-  "en": ""
+  "en": "[04]Gatekeeper"
  },
  {
   "id": "AV01_02.09.1d31",
   "box": "say",
   "speaker": "門番",
   "jp": "おっ！[nl]ついに速達をみつけたのかい。[nl]早く張鳳さまにお知らせしろよ。",
-  "en": ""
+  "en": "Oh! So you finally found the letter? Hurry up and tell[nl]Choho-sama."
  },
  {
   "id": "AV01_02.09.1daa",
   "box": "plaque",
   "jp": "室内",
-  "en": ""
+  "en": "Go Inside"
  },
  {
   "id": "AV01_02.09.1db0",
   "box": "plaque",
   "jp": "離れる",
-  "en": ""
+  "en": "Leave"
  },
  {
   "id": "AV01_02.09.1dd1",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.09.1de2",
   "box": "say",
   "speaker": "太公望",
   "jp": "よし、張鳳に会いに行こう。",
-  "en": ""
+  "en": "Right, let's go and see Choho."
  },
  {
   "id": "AV01_02.09.1e75",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.09.1e7b",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.09.1e94",
   "box": "name",
   "jp": "[04]門番",
-  "en": ""
+  "en": "[04]Gatekeeper"
  },
  {
   "id": "AV01_02.09.1ea3",
   "box": "say",
   "speaker": "門番",
   "jp": "速達も見つけるし[nl]そこの暴走少年も助けるなんて[nl]あんた、なかなかやるな！",
-  "en": ""
+  "en": "You found the letter AND saved that reckless kid?[nl]You're really something, you know that?"
  },
  {
   "id": "AV01_02.09.2786",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.09.27bc",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.09.2811",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.09.2839",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.09.2926",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.0a.0027",
   "box": "name",
   "jp": "[04]張鳳",
-  "en": ""
+  "en": "[04]Choho"
  },
  {
   "id": "AV01_02.0a.0036",
   "box": "say",
   "speaker": "張鳳",
   "jp": "ほう、約束通り、戻ってくるとはな。[nl]私はお前があのカバを見捨てて逃げると[nl]思っていたのだが……[01][04]それで、例の速達は見つかったのか？",
-  "en": ""
+  "en": "Oho, so you came back, just as you promised. I was[nl]sure you would abandon that hippo and run...[01][04]Well, did you find the express letter?"
  },
  {
   "id": "AV01_02.0a.00da",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.0a.00e9",
   "box": "say",
   "speaker": "武吉",
   "jp": "はいっ、見つけました！[nl]ここにあります……どうぞお受け取りください。",
-  "en": ""
+  "en": "Yes, sir, we found it! Here it is... Please, take it."
  },
  {
   "id": "AV01_02.0a.014d",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.0a.015e",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "封も開けてないようだし……確かに本物だ。[nl]張鳳どの、協力感謝する。[nl]あの少年の処分は、おまかせする。[01][04]では、私たちは用があるので、これで失礼する。[nl]行くぞ、風林。",
-  "en": ""
+  "en": "The seal is unbroken... This is certainly the real one.[nl]Choho-dono, I thank you for your cooperation. I leave[nl]the boy's punishment to you.[01][04]Now, we have business to attend to, so we will take[nl]our leave. Come, Furin."
  },
  {
   "id": "AV01_02.0a.0222",
   "box": "name",
   "jp": "[04]風林",
-  "en": ""
+  "en": "[04]Furin"
  },
  {
   "id": "AV01_02.0a.0231",
   "box": "say",
   "speaker": "風林",
   "jp": "はっ、張桂芳さま。",
-  "en": ""
+  "en": "Yes, Chokeiho-sama."
  },
  {
   "id": "AV01_02.0a.0263",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0a.0274",
   "box": "say",
   "speaker": "太公望",
   "jp": "ということで、約束は守った。わしらのカバを[nl]返していただきましょうか、張鳳さま。[01][04]それと、武吉の死刑ですが……[nl]どうか許してはもらえませぬか？",
-  "en": ""
+  "en": "And so, we have kept our promise. Now, may we have[nl]our hippo back, Choho-sama?[01][04]And about Bukichi's death sentence... Could you not[nl]find it in your heart to pardon him?"
  },
  {
   "id": "AV01_02.0a.0324",
   "box": "name",
   "jp": "[04]張鳳",
-  "en": ""
+  "en": "[04]Choho"
  },
  {
   "id": "AV01_02.0a.0333",
   "box": "say",
   "speaker": "張鳳",
   "jp": "約束だから、カバは返す。[nl]だが、武吉の死刑は……実行する。[nl]ここにはここの法律があるのでな。[01][04]さあ、カバよ、行くがいい。",
-  "en": ""
+  "en": "A promise is a promise. You may have the hippo. But[nl]Bukichi's death sentence... will be carried out. We have[nl]our own laws here.[01][04]Now, hippo, off you go."
  },
  {
   "id": "AV01_02.0a.03e2",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.0a.03f3",
   "box": "say",
   "speaker": "四不象",
   "jp": "御主人～！！　良かったっス！　絶対に御主人が[nl]助けに来てくれると思ってたっス！！[01][04]一度も、逃げるなんて思ってなかったっス！[nl]けっこういい加減だから逃げるなんて思って[nl]なかったっス！！　御主人～！！",
-  "en": ""
+  "en": "Masterrr!! Oh, thank goodness! I knew you'd come and[nl]save me, Master!![01][04]I never once thought you'd run off! I never thought,[nl]\"He's so unreliable, he'll probably run off!\" Masterrr!!"
  },
  {
   "id": "AV01_02.0a.04d9",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0a.04ea",
   "box": "say",
   "speaker": "太公望",
   "jp": "何かウソくさいが……まあ、よしよし。[nl]無事でなによりだ。[01][04]それより、張鳳さま、もう一度だけ考え直しては[nl]もらえませぬか？　街の人も、死刑は重過ぎると[nl]言っておったし……やっぱりダメか。[01][04]……ならば仕方あるまい。[nl]わしも一緒に死刑にしてくれませぬか？[nl]実はこの武吉、わしの弟子なのです。[01][04]弟子の大罪は師匠の責任。[nl]ぜひ、一緒に死なせてくだされ！",
-  "en": ""
+  "en": "Something about that sounds fishy... but there, there.[nl]I'm just glad you're safe.[01][04]More importantly, Choho-sama, won't you reconsider,[nl]just this once? Even the townsfolk said death was too[nl]harsh... No? I thought not.[01][04]...Then there's nothing for it. Would you put me to[nl]death as well? The truth is, Bukichi here is my disciple.[01][04]A disciple's great crime is his teacher's responsibility. I[nl]beg you, let me die with him!"
  },
  {
   "id": "AV01_02.0a.067b",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.0a.068c",
   "box": "say",
   "speaker": "四不象",
   "jp": "ご、御主人～！？　御主人が死ぬんだったら[nl]ボクも一緒に死刑になるっス～！！[nl]お願いしまス、張鳳さま～！！",
-  "en": ""
+  "en": "M-Master!? If you're gonna die, Master, then give me[nl]the death penalty, too!! Please, Choho-sama!!"
  },
  {
   "id": "AV01_02.0a.0714",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.0a.0723",
   "box": "say",
   "speaker": "武吉",
   "jp": "お師匠さまっ！[nl]遂に僕を弟子だと認めてくださったんですね！　[nl]ああ、僕はもう、思い残すことはありません！[01][04]張鳳さまっ、実は、僕たちは今日、初めて会った[nl]ばかりなのです！　それに、本物の太公望さんは[nl]こちらのお方なのです！！",
-  "en": ""
+  "en": "Teacher! You've finally accepted me as your disciple![nl]Oh, now I can die without a single regret![01][04]Choho-sama, the truth is, we only met for the first[nl]time today! And the real Taikobo-san is this gentleman[nl]right here!!"
  },
  {
   "id": "AV01_02.0a.081d",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.0a.082c",
   "box": "say",
   "speaker": "武吉",
   "jp": "僕のせいで大事な速達を奪われたのに、お師匠[nl]さまは一度も僕を責めることなく、一緒に死刑に[nl]なるとまで言ってくださってるのです。[01][04]僕が死刑になるのはかまいません！[nl]でも、お師匠さまやカバの四不象を死刑にするの[nl]だけはおやめください！　お願いします！！",
-  "en": ""
+  "en": "It's my fault they stole his important express letter,[nl]but Teacher never blamed me once. He even offered[nl]to die with me![01][04]I don't mind if you execute me! But please, spare[nl]Teacher and Supushan the hippo! I'm begging you, sir!!"
  },
  {
   "id": "AV01_02.0a.0946",
   "box": "name",
   "jp": "[04]張鳳",
-  "en": ""
+  "en": "[04]Choho"
  },
  {
   "id": "AV01_02.0a.0955",
   "box": "say",
   "speaker": "張鳳",
   "jp": "……うわぁぁぁぁん！　私は……私は感動した！[nl]なんという感動ストーリーなのだ！[nl]こう見えても、私は人情ものに弱いのだ……[01][04]もう、死刑は行わない！　懲役も罰金もナシだ！[nl]無罪放免！　ありがとう。感動をありがとう！",
-  "en": ""
+  "en": "...Waaaaah! I am... I am so moved! What a touching[nl]story! I may not look it, but I have a weakness for a[nl]good tearjerker...[01][04]There will be no execution! No prison and no fine,[nl]either! Not guilty! You are free to go! Thank you.[nl]Thank you for this moving moment!"
  },
  {
   "id": "AV01_02.0a.0a49",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0a.0a5a",
   "box": "say",
   "speaker": "太公望",
   "jp": "………うまく行ったな、武吉よ！[nl]死刑が取り消しになって良かったな。",
-  "en": ""
+  "en": "...That went rather well, eh, Bukichi! I'm glad they[nl]called off your execution."
  },
  {
   "id": "AV01_02.0a.0abc",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.0a.0acb",
   "box": "say",
   "speaker": "武吉",
   "jp": "はい、お師匠さまっ！！[nl]この気持ちをどう表現したらいいのか……無罪に[nl]なったばかりか、正式に弟子入りもできて……[01][04]だけど、僕のせいで速達は金鰲の道士に持って[nl]行かれてしまいました。[nl]どうしたらいいんでしょう、お師匠さま。",
-  "en": ""
+  "en": "Yes, Teacher!! I don't know how to put this feeling into[nl]words... Not only am I a free man, I'm officially your[nl]disciple, too...[01][04]But because of me, those Kingo doshi got away with[nl]the express letter. What should we do, Teacher?"
  },
  {
   "id": "AV01_02.0a.0bc9",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0a.0bda",
   "box": "say",
   "speaker": "太公望",
   "jp": "あ、いや、弟子と言ったのは、あの場のアドリブ[nl]であって、わしは弟子は取らぬ！[01][04]それより、速達を取り返しに行くぞ。[nl]ヤツらは今ごろ玄武ヶ原に向かっておるハズだ！[nl]先回りして、迎え撃つぞ！",
-  "en": ""
+  "en": "Ah, no, that disciple business was just an ad-lib for the[nl]occasion. I don't take disciples![01][04]More importantly, we're going to get that letter back.[nl]They must be on their way to Genbu Plain by now![nl]We'll get there first and ambush them!"
  },
  {
   "id": "AV01_02.0a.1534",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.0a.156a",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.0a.15bf",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.0a.15e7",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.0a.16d4",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.0b.005f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0b.0070",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.0b.00bb",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.0b.00c1",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.0b.00da",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0b.00eb",
   "box": "say",
   "speaker": "太公望",
   "jp": "誰もおらんようだのう。",
-  "en": ""
+  "en": "There doesn't seem to be anyone here."
  },
  {
   "id": "AV01_02.0b.011b",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0b.012c",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.0b.017a",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_02.0b.018b",
   "box": "say",
   "speaker": "申公豹",
   "jp": "おや、また会いましたね、太公望。[nl]どうですか、封神計画は順調に進んでいますか？[01][04]がんばってくださいよ。[nl]あなたは、私のライバルなんですからね。",
-  "en": ""
+  "en": "Oh my, we meet again, Taikobo. How are things? Is the[nl]Hoshin Project coming along nicely?[01][04]Do put your back into it. You are my rival, after all."
  },
  {
   "id": "AV01_02.0b.023b",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0b.024c",
   "box": "say",
   "speaker": "太公望",
   "jp": "おぬし……こんなところで何をしておる？[nl]まさか、おぬしが速達を持っているのか？",
-  "en": ""
+  "en": "You... What are you doing in a place like this? Don't tell[nl]me you have the express letter?"
  },
  {
   "id": "AV01_02.0b.02ba",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_02.0b.02cb",
   "box": "say",
   "speaker": "申公豹",
   "jp": "速達？　何のことですか？見てのとおり、[nl]私たちは楽しくお酒を飲んでるだけですよ。[nl]あなたも一杯いかがです？[01][04]おや、私のお酒はイヤですか……おいしいのに。[nl]ねえ、黒点虎。",
-  "en": ""
+  "en": "Express letter? Whatever do you mean? As you can[nl]see, we are merely enjoying a drink. Won't you have[nl]one, too?[01][04]Oh, my wine is not to your liking...? And it is so good.[nl]Isn't it, Kokutenko?"
  },
  {
   "id": "AV01_02.0b.0395",
   "box": "name",
   "jp": "[04]黒点虎",
-  "en": ""
+  "en": "[04]Kokutenko"
  },
  {
   "id": "AV01_02.0b.03a6",
   "box": "say",
   "speaker": "黒点虎",
   "jp": "うん、僕、なんか酔っ払ってきちゃったよ。[nl]なんか、いいかんじーって感じだね、申公豹。[nl]それにくらべて、太公望は何か暗いよね。",
-  "en": ""
+  "en": "Yeah, I think I'm getting kinda drunk. Feels sorta niiice,[nl]huh, Shinkohyo. Taikobo's kind of gloomy next to[nl]us, huh."
  },
  {
   "id": "AV01_02.0b.0442",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_02.0b.0453",
   "box": "say",
   "speaker": "申公豹",
   "jp": "そう言われればそうですね。[nl]それに、いつも一緒の四不象がいないですよ。[nl]何かあったのですか？",
-  "en": ""
+  "en": "Now that you mention it, he is. And Supushan, who is[nl]always with him, is nowhere to be seen. Has something[nl]happened?"
  },
  {
   "id": "AV01_02.0b.04cf",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0b.04e0",
   "box": "say",
   "speaker": "太公望",
   "jp": "ああ、その知ってて知らないフリをしている[nl]ような口調がムカつくわ！[nl]こら、申公豹！　何か知ってるなら教えんか！",
-  "en": ""
+  "en": "Argh, it drives me mad when you talk like that, as if[nl]you know and are only playing innocent! Come on,[nl]Shinkohyo! If you know something, out with it!"
  },
  {
   "id": "AV01_02.0b.056e",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.0b.057d",
   "box": "say",
   "speaker": "武吉",
   "jp": "お願いします、申公豹さん！[nl]僕が大事な速達を落としたせいで、[nl]四不象が人質になって……[01][04]夕方までに戻らないと、僕の代わりに処刑されて[nl]でも、速達の受取人はホントはお師匠さまで、[nl]だけど、張桂芳に渡さなきゃいけなくて……",
-  "en": ""
+  "en": "Please, Shinkohyo-san! I dropped an important[nl]express letter, and because of that, Supushan's a[nl]hostage...[01][04]If we're not back by evening, he'll be executed[nl]instead of me, but the letter's really for my teacher,[nl]only we have to give it to Chokeiho, and..."
  },
  {
   "id": "AV01_02.0b.0679",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV01_02.0b.068a",
   "box": "say",
   "speaker": "申公豹",
   "jp": "なんだかワケがわかりませんが……とにかく、[nl]落し物をして困っているのですね。でしたら、[nl]落し物センターに行くしかないですよ。[01][04]確か、この先の民家のひとつが落し物センター[nl]ですよ。行ってみてはどうです？[nl]今ごろ届いてるかもしれませんよ。フフフ……",
-  "en": ""
+  "en": "I can make neither head nor tail of that... but in any[nl]case, you have lost something and it troubles[nl]you, yes?[01][04]Then the only place to go is the Lost and Found.[01][04]I believe it is one of the houses just up ahead. Why[nl]not pay it a visit? Your letter may well have turned up[nl]by now. Heh heh heh..."
  },
  {
   "id": "AV01_02.0b.07a0",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.0b.07af",
   "box": "say",
   "speaker": "武吉",
   "jp": "落し物センターですね！[nl]ありがとうございます！！[nl]行きましょう、お師匠さまっ！！",
-  "en": ""
+  "en": "The Lost and Found! Thank you so much, sir!! Let's go,[nl]Teacher!!"
  },
  {
   "id": "AV01_02.0b.109f",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.0b.10d5",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.0b.112a",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.0b.1152",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.0b.123f",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.0c.005f",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.0072",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "こんにちは、望ちゃん……待ってたよ。[nl]修行をする気になったんだね？",
-  "en": ""
+  "en": "Hello, Bo-chan... I've been waiting for you. Feel like[nl]training now?"
  },
  {
   "id": "AV01_02.0c.00d3",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.00e6",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "どうする、さっそく始めるかい？",
-  "en": ""
+  "en": "What do you say, shall we start right away?"
  },
  {
   "id": "AV01_02.0c.013e",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV01_02.0c.0148",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV01_02.0c.014e",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV01_02.0c.0171",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.0182",
   "box": "say",
   "speaker": "太公望",
   "jp": "よし！　準備ＯＫだ。[nl]始めよう。いつでも来い！",
-  "en": ""
+  "en": "All right! I'm ready. Let's begin. Bring it on!"
  },
  {
   "id": "AV01_02.0c.0206",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.0217",
   "box": "say",
   "speaker": "太公望",
   "jp": "おっと、そうだ……[nl]修行方法を詳しく教えてくれんかのう？",
-  "en": ""
+  "en": "Oh, that's right... Could you explain the training to me[nl]in detail?"
  },
  {
   "id": "AV01_02.0c.026f",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.0282",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "じゃあ、説明するから、よく聞いてね。[nl]今回は、またまた少し難しくなってるんだ。[01][04]飛んで来るアンマンを、全部で２０個ゲットして[nl]無事にゴールにたどり着くことができればクリア[nl]だよ。いいかい、２０個だよ。[01][04]障害物に当たるごとに魂魄が減って、[nl]無くなったらゲームオーバーなのは、[nl]これまでと同じだからね。[01][04]もちろん、飛んで来る仙桃をゲットすると[nl]体力が回復するから、見逃さないでね。",
-  "en": ""
+  "en": "I'll explain, so listen carefully, okay? This time it's a[nl]little bit harder yet again.[01][04]Catch 20 of the bean buns that come flying at you and[nl]reach the goal safely, and you've cleared it. That's[nl]20, okay?[01][04]Each obstacle you hit costs you a soul, and when[nl]you're out of them, it's game over, same as before.[01][04]And of course, any Sento you catch gives you back[nl]some strength, so don't miss them."
  },
  {
   "id": "AV01_02.0c.0420",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.0431",
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ。[nl]アンマンを２０個ゲットして、[nl]無事にゴールすれば良いのだな？",
-  "en": ""
+  "en": "Hmm. So I just catch 20 bean buns and reach the goal[nl]safely, yes?"
  },
  {
   "id": "AV01_02.0c.0495",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.04a8",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "うん、その通り。[nl]あとは望ちゃんのガンバリ次第だよ！",
-  "en": ""
+  "en": "Yes, that's right. The rest is up to you, Bo-chan!"
  },
  {
   "id": "AV01_02.0c.0501",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.0512",
   "box": "say",
   "speaker": "太公望",
   "jp": "いや、やっぱりやめておくよ。[nl]またの機会によろしく頼む。",
-  "en": ""
+  "en": "No, I think I'll pass after all. Another time, my friend."
  },
  {
   "id": "AV01_02.0c.065c",
   "box": "say",
   "speaker": "太公望",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_02.0c.06a6",
   "box": "say",
   "speaker": "太公望",
   "jp": "宝貝「陰陽剣」を入手！",
-  "en": ""
+  "en": "Obtained the paope Onmyoken!"
  },
  {
   "id": "AV01_02.0c.06f0",
   "box": "say",
   "speaker": "太公望",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_02.0c.073a",
   "box": "say",
   "speaker": "太公望",
   "jp": "宝貝「花籠」を入手！",
-  "en": ""
+  "en": "Obtained the paope Hanakago!"
  },
  {
   "id": "AV01_02.0c.0782",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV01_02.0c.07d2",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「銘菓・満月」を入手！",
-  "en": ""
+  "en": "Obtained a Full Moon Cake!"
  },
  {
   "id": "AV01_02.0c.0824",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「仙桃エキス」を入手！",
-  "en": ""
+  "en": "Obtained Sento Extract!"
  },
  {
   "id": "AV01_02.0c.0876",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「銀仙丹」を入手！",
-  "en": ""
+  "en": "Obtained a Silver Sentan!"
  },
  {
   "id": "AV01_02.0c.08c9",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.08dc",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "さすが、望ちゃん。[nl]やったね、クリアだよ！",
-  "en": ""
+  "en": "That's our Bo-chan. You did it, all clear!"
  },
  {
   "id": "AV01_02.0c.0939",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.094c",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "うーん、惜しかったね……[nl]望ちゃん、もういちどやってみる？",
-  "en": ""
+  "en": "Hmm, that was so close... Bo-chan, do you want to try[nl]once more?"
  },
  {
   "id": "AV01_02.0c.09b4",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.09c7",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "いらっしゃい、望ちゃん。[nl]待ってたよ……[01][04]ここは、清虚道徳真君の経営するスポーツ店[nl]なんだけど、彼は新たな人材のスカウトに[nl]出かけちゃってて……僕が留守番を……[01][04]この店には、修行場もあるから、望ちゃん[nl]が必要なときにはいつでも来てよね。[nl]まずは、いちど試して行ってよ。[01][04]その気になれない？　じゃあ、気分転換に[nl]その辺にあるジャージに着替えてみるかい？[nl]なんなら、僕が着せてあげるよ……",
-  "en": ""
+  "en": "Welcome, Bo-chan. I've been waiting for you...[01][04]This is a sporting goods store run by Seikyo Dotoku[nl]Shinkun, but he's gone off to scout for new talent... so[nl]I'm minding it for him...[01][04]There's a training ground here, too, so come by[nl]whenever you need it, Bo-chan. Why not give it a try[nl]first?[01][04]Not in the mood? Then how about changing into one of[nl]those tracksuits, for a change of pace? I could even[nl]help you put it on, you know..."
  },
  {
   "id": "AV01_02.0c.0b6d",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.0b7e",
   "box": "say",
   "speaker": "太公望",
   "jp": "コ、コラァー！[nl]他人が聞いたら誤解されそうなことを言うなぁ！[nl]いいから、修行を始めるぞ！！",
-  "en": ""
+  "en": "H-HEY! Don't say things people could take the wrong[nl]way! Never mind that, let's start training!!"
  },
  {
   "id": "AV01_02.0c.0bf8",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.0c0b",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "それじゃあ、さっそく始めるかい？",
-  "en": ""
+  "en": "Shall we get started, then?"
  },
  {
   "id": "AV01_02.0c.0c60",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV01_02.0c.0c6a",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV01_02.0c.0c89",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.0c9a",
   "box": "say",
   "speaker": "太公望",
   "jp": "よし！　準備ＯＫだ。[nl]始めよう。いつでも来い！",
-  "en": ""
+  "en": "All right! I'm ready. Let's begin. Bring it on!"
  },
  {
   "id": "AV01_02.0c.0d1e",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.0d2f",
   "box": "say",
   "speaker": "太公望",
   "jp": "おっと、そうだ……[nl]修行方法を詳しく教えてくれんかのう？",
-  "en": ""
+  "en": "Oh, that's right... Could you explain the training to me[nl]in detail?"
  },
  {
   "id": "AV01_02.0c.0d87",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.0d9a",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "じゃあ、説明するから、よく聞いてね。[nl]今回は、またまた少し難しくなってるんだ。[01][04]飛んで来るアンマンを、全部で２０個ゲットして[nl]無事にゴールにたどり着くことができればクリア[nl]だよ。いいかい、２０個だよ。[01][04]障害物に当たるごとに魂魄が減って、[nl]無くなったらゲームオーバーなのは、[nl]これまでと同じだからね。[01][04]もちろん、飛んで来る仙桃をゲットすると[nl]体力が回復するから、見逃さないでね。",
-  "en": ""
+  "en": "I'll explain, so listen carefully, okay? This time it's a[nl]little bit harder yet again.[01][04]Catch 20 of the bean buns that come flying at you and[nl]reach the goal safely, and you've cleared it. That's[nl]20, okay?[01][04]Each obstacle you hit costs you a soul, and when[nl]you're out of them, it's game over, same as before.[01][04]And of course, any Sento you catch gives you back[nl]some strength, so don't miss them."
  },
  {
   "id": "AV01_02.0c.0f38",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.0f49",
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ。[nl]アンマンを２０個ゲットして、[nl]無事にゴールすれば良いのだな？",
-  "en": ""
+  "en": "Hmm. So I just catch 20 bean buns and reach the goal[nl]safely, yes?"
  },
  {
   "id": "AV01_02.0c.0fad",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.0fc0",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "うん、その通り。[nl]あとは望ちゃんのガンバリ次第だよ！",
-  "en": ""
+  "en": "Yes, that's right. The rest is up to you, Bo-chan!"
  },
  {
   "id": "AV01_02.0c.1101",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_02.0c.114b",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "宝貝「陰陽剣」を入手！",
-  "en": ""
+  "en": "Obtained the paope Onmyoken!"
  },
  {
   "id": "AV01_02.0c.1195",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_02.0c.11df",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "宝貝「花籠」を入手！",
-  "en": ""
+  "en": "Obtained the paope Hanakago!"
  },
  {
   "id": "AV01_02.0c.1227",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV01_02.0c.1277",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "アイテム「銘菓・満月」を入手！",
-  "en": ""
+  "en": "Obtained a Full Moon Cake!"
  },
  {
   "id": "AV01_02.0c.12c9",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "アイテム「仙桃エキス」を入手！",
-  "en": ""
+  "en": "Obtained Sento Extract!"
  },
  {
   "id": "AV01_02.0c.131b",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "アイテム「銀仙丹」を入手！",
-  "en": ""
+  "en": "Obtained a Silver Sentan!"
  },
  {
   "id": "AV01_02.0c.1383",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.0c.1394",
   "box": "say",
   "speaker": "四不象",
   "jp": "さ～っすが、御主人！！　お見事ッス！！[nl]クリアッス～！！　最高ッス～！！",
-  "en": ""
+  "en": "Now THAT's my Master!! That was awesome!! All[nl]cleared!! You're the best ever!!"
  },
  {
   "id": "AV01_02.0c.13fc",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.140f",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "おめでとう、望ちゃん！！[nl]さすが望ちゃんだ、やったね！！",
-  "en": ""
+  "en": "Congratulations, Bo-chan!! I knew you could do it,[nl]Bo-chan!!"
  },
  {
   "id": "AV01_02.0c.1467",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.1478",
   "box": "say",
   "speaker": "太公望",
   "jp": "ふふ、驚いたか、２人とも。[nl]わしが本気を出せば、ざっとこんなものよ！[nl]わははははははは……",
-  "en": ""
+  "en": "Heh heh, surprised, you two? This is what happens[nl]when I get serious! Wahahahahaha..."
  },
  {
   "id": "AV01_02.0c.1520",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.0c.1531",
   "box": "say",
   "speaker": "四不象",
   "jp": "御主人……ゲームオーバーッスよ。[nl]ボクは情けないッス、最低っス。[nl]それでも主人公なんスか！？　御主人～！！",
-  "en": ""
+  "en": "Master... It's game over. I'm so ashamed! This is the[nl]absolute pits! And you call yourself the hero!?[nl]Masterrr!!"
  },
  {
   "id": "AV01_02.0c.15bb",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.15cc",
   "box": "say",
   "speaker": "太公望",
   "jp": "わしとしたことが、ぬかったわ……！！[nl]こんなハズではなかったのにぃ……",
-  "en": ""
+  "en": "Of all the blunders, and by me, no less...!! It wasn't[nl]supposed to go like thiiis..."
  },
  {
   "id": "AV01_02.0c.1632",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.1645",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "望ちゃん、落ちこまないで。[nl]誰にだって失敗はあるよ。[nl]次は、障害物をよく見てがんばってね。",
-  "en": ""
+  "en": "Don't be down, Bo-chan. Everybody fails sometimes.[nl]Next time, watch the obstacles closely and do your[nl]best, okay?"
  },
  {
   "id": "AV01_02.0c.16d2",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.16e3",
   "box": "say",
   "speaker": "太公望",
   "jp": "ううっ、わしとしたことが、不覚をとった……",
-  "en": ""
+  "en": "Ugh, caught off guard... Me, of all people..."
  },
  {
   "id": "AV01_02.0c.172d",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.1740",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "望ちゃん、きっとまだ修行が必要なんだよ。[nl]さあ、もういちど、がんばって！",
-  "en": ""
+  "en": "I'm sure you just need a bit more training, Bo-chan.[nl]Come on, try once more!"
  },
  {
   "id": "AV01_02.0c.17a2",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.17b5",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "どうする、さっそく始めるかい？",
-  "en": ""
+  "en": "What do you say, shall we start right away?"
  },
  {
   "id": "AV01_02.0c.180d",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV01_02.0c.1817",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV01_02.0c.181d",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV01_02.0c.1840",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.1851",
   "box": "say",
   "speaker": "太公望",
   "jp": "よし！　準備ＯＫだ。[nl]始めよう。いつでも来い！",
-  "en": ""
+  "en": "All right! I'm ready. Let's begin. Bring it on!"
  },
  {
   "id": "AV01_02.0c.18d5",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.18e6",
   "box": "say",
   "speaker": "太公望",
   "jp": "おっと、そうだ……[nl]修行方法を詳しく教えてくれんかのう？",
-  "en": ""
+  "en": "Oh, that's right... Could you explain the training to me[nl]in detail?"
  },
  {
   "id": "AV01_02.0c.193e",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.1951",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "じゃあ、説明するから、よく聞いてね。[nl]今回は、またまた少し難しくなってるんだ。[01][04]飛んで来るアンマンを、全部で２０個ゲットして[nl]無事にゴールにたどり着くことができればクリア[nl]だよ。いいかい、２０個だよ。[01][04]障害物に当たるごとに魂魄が減って、[nl]無くなったらゲームオーバーなのは、[nl]これまでと同じだからね。[01][04]もちろん、飛んで来る仙桃をゲットすると[nl]体力が回復するから、見逃さないでね。",
-  "en": ""
+  "en": "I'll explain, so listen carefully, okay? This time it's a[nl]little bit harder yet again.[01][04]Catch 20 of the bean buns that come flying at you and[nl]reach the goal safely, and you've cleared it. That's[nl]20, okay?[01][04]Each obstacle you hit costs you a soul, and when[nl]you're out of them, it's game over, same as before.[01][04]And of course, any Sento you catch gives you back[nl]some strength, so don't miss them."
  },
  {
   "id": "AV01_02.0c.1aef",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.1b00",
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ。[nl]アンマンを２０個ゲットして、[nl]無事にゴールすれば良いのだな？",
-  "en": ""
+  "en": "Hmm. So I just catch 20 bean buns and reach the goal[nl]safely, yes?"
  },
  {
   "id": "AV01_02.0c.1b64",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.1b77",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "うん、その通り。[nl]あとは望ちゃんのガンバリ次第だよ！",
-  "en": ""
+  "en": "Yes, that's right. The rest is up to you, Bo-chan!"
  },
  {
   "id": "AV01_02.0c.1bd0",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0c.1be1",
   "box": "say",
   "speaker": "太公望",
   "jp": "いや、やっぱりやめておくよ。[nl]またの機会によろしく頼む。",
-  "en": ""
+  "en": "No, I think I'll pass after all. Another time, my friend."
  },
  {
   "id": "AV01_02.0c.1d2b",
   "box": "say",
   "speaker": "太公望",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_02.0c.1d75",
   "box": "say",
   "speaker": "太公望",
   "jp": "宝貝「陰陽剣」を入手！",
-  "en": ""
+  "en": "Obtained the paope Onmyoken!"
  },
  {
   "id": "AV01_02.0c.1dbf",
   "box": "say",
   "speaker": "太公望",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_02.0c.1e09",
   "box": "say",
   "speaker": "太公望",
   "jp": "宝貝「花籠」を入手！",
-  "en": ""
+  "en": "Obtained the paope Hanakago!"
  },
  {
   "id": "AV01_02.0c.1e51",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV01_02.0c.1ea1",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「銘菓・満月」を入手！",
-  "en": ""
+  "en": "Obtained a Full Moon Cake!"
  },
  {
   "id": "AV01_02.0c.1ef3",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「仙桃エキス」を入手！",
-  "en": ""
+  "en": "Obtained Sento Extract!"
  },
  {
   "id": "AV01_02.0c.1f45",
   "box": "say",
   "speaker": "太公望",
   "jp": "アイテム「銀仙丹」を入手！",
-  "en": ""
+  "en": "Obtained a Silver Sentan!"
  },
  {
   "id": "AV01_02.0c.1f98",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.1fab",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "さすが、望ちゃん。[nl]やったね、クリアだよ！",
-  "en": ""
+  "en": "That's our Bo-chan. You did it, all clear!"
  },
  {
   "id": "AV01_02.0c.200e",
   "box": "name",
   "jp": "[04]普賢真人",
-  "en": ""
+  "en": "[04]Fugen Shinjin"
  },
  {
   "id": "AV01_02.0c.2021",
   "box": "say",
   "speaker": "普賢真人",
   "jp": "うーん、惜しかったね……[nl]望ちゃん、もういちどやってみる？",
-  "en": ""
+  "en": "Hmm, that was so close... Bo-chan, do you want to try[nl]once more?"
  },
  {
   "id": "AV01_02.0c.28ec",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.0c.2922",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.0c.2977",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.0c.299f",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.0c.2a8c",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.0d.0057",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0d.0068",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.0d.00b3",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV01_02.0d.00b9",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV01_02.0d.00d2",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0d.00e3",
   "box": "say",
   "speaker": "太公望",
   "jp": "誰もおらんようだのう。",
-  "en": ""
+  "en": "There doesn't seem to be anyone here."
  },
  {
   "id": "AV01_02.0d.0113",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0d.0124",
   "box": "say",
   "speaker": "太公望",
   "jp": "さて、どうするかのう？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV01_02.0d.0172",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.0d.0183",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "速達を無事入手しました。確かに本物です。[nl]これで、われわれの任務は完了した。[nl]あとはよろしく頼みます。",
-  "en": ""
+  "en": "We have obtained the express letter. It is certainly the[nl]real one. With this, our mission is complete. We leave[nl]the rest to you."
  },
  {
   "id": "AV01_02.0d.0209",
   "box": "name",
   "jp": "[04]魔礼青",
-  "en": ""
+  "en": "[04]Mareisei"
  },
  {
   "id": "AV01_02.0d.021a",
   "box": "say",
   "speaker": "魔礼青",
   "jp": "……お前たち、さっき会ったのとは別人だな。[nl]本当に金鰲の遣いか？",
-  "en": ""
+  "en": "...You're not the two I met earlier. Did Kingo Island[nl]really send you?"
  },
  {
   "id": "AV01_02.0d.027a",
   "box": "name",
   "jp": "[04]風林",
-  "en": ""
+  "en": "[04]Furin"
  },
  {
   "id": "AV01_02.0d.0289",
   "box": "say",
   "speaker": "風林",
   "jp": "失敬な……我々以外に誰がこの任務を受ける者が[nl]いるというのだ？　それとも、誰かが我々のフリ[nl]をしていたとでも……",
-  "en": ""
+  "en": "How rude... Who else but us would be given this[nl]mission? Or do you mean to say that someone was[nl]impersonating us...?"
  },
  {
   "id": "AV01_02.0d.0319",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0d.032a",
   "box": "say",
   "speaker": "太公望",
   "jp": "その通り！　だまされてくれてありがとう。[nl]金鰲の刺客よ！　悪いが、速達は返してもらう。[nl]それは非常に大事なものなんでのう！",
-  "en": ""
+  "en": "Exactly! Thank you for falling for it, you Kingo[nl]assassins! Sorry, but I'll be taking that letter back. It's[nl]very important, you see!"
  },
  {
   "id": "AV01_02.0d.03c4",
   "box": "name",
   "jp": "[04]風林",
-  "en": ""
+  "en": "[04]Furin"
  },
  {
   "id": "AV01_02.0d.03d3",
   "box": "say",
   "speaker": "風林",
   "jp": "どこの道士か知らんが、返して欲しければ我々を[nl]倒すことだ。もっとも、貴様のような弱そうな奴[nl]が我々を倒せるとは思わないがな……",
-  "en": ""
+  "en": "I do not know where you come from, doshi, but if you[nl]want it back, you will have to defeat us. Not that a[nl]weakling like you ever could..."
  },
  {
   "id": "AV01_02.0d.0486",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.0d.0497",
   "box": "say",
   "speaker": "四不象",
   "jp": "御主人、あいつら２人で時間稼ぎして、その間に[nl]もう一人を逃がすつもりっスよ！！[nl]どうしたらいいんスか！？",
-  "en": ""
+  "en": "Master, those two are gonna stall us while the other[nl]guy gets away!! What do we do!?"
  },
  {
   "id": "AV01_02.0d.051f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0d.0530",
   "box": "say",
   "speaker": "太公望",
   "jp": "（ううむ……何とか足止めする方法は……[nl]　ああ、あの叫名棍が使えたら……ん？[nl]　そうか、その手があったな！！）",
-  "en": ""
+  "en": "(Hmm... Some way to hold him here... Ah, if only I could[nl]use that Kyumeikon... Hm? That's it, there IS a way!!)"
  },
  {
   "id": "AV01_02.0d.05b8",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0d.05c9",
   "box": "say",
   "speaker": "太公望",
   "jp": "金鰲の道士よ、戦う前に、互いに自己紹介しよう[nl]ではないか？　こう見えても、わしは戦いの礼儀[nl]を重んじる方なんでのう。",
-  "en": ""
+  "en": "Kingo doshi, shall we not introduce ourselves before[nl]we fight? I may not look it, but I set great store by the[nl]etiquette of battle."
  },
  {
   "id": "AV01_02.0d.065d",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.0d.066e",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "（フッ……愚かな……カモがネギを背負って来た[nl]　ようなものだ。こちらの思う壺！）",
-  "en": ""
+  "en": "(Heh... The fool... A lamb, walking to the slaughter. He[nl]is playing right into my hands!)"
  },
  {
   "id": "AV01_02.0d.06d8",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.0d.06e9",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "よかろう。私の名は張桂芳。金鰲島の道士。[nl]隣にいるのは風林、同じく金鰲島の道士だ！[nl]お前の名前を聞かせてもらおう！",
-  "en": ""
+  "en": "Very well. My name is Chokeiho, doshi of Kingo Island.[nl]Beside me is Furin, also a doshi of Kingo Island! Now,[nl]let us hear your name!"
  },
  {
   "id": "AV01_02.0d.077b",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0d.078c",
   "box": "say",
   "speaker": "太公望",
   "jp": "（来たっ！　狙い通りだ！！）",
-  "en": ""
+  "en": "(Here it comes! Just as I planned!!)"
  },
  {
   "id": "AV01_02.0d.07e7",
   "box": "choice",
   "jp": "わしの名は、魔礼青！　崑崙の道士だ！",
-  "en": ""
+  "en": "My name is Mareisei! A doshi of Kongrong!"
  },
  {
   "id": "AV01_02.0d.080d",
   "box": "choice",
   "jp": "わしの名は、秘湯混浴刑事エバラだ！！",
-  "en": ""
+  "en": "My name is Hot Spring Cop Ebara!!"
  },
  {
   "id": "AV01_02.0d.0833",
   "box": "choice",
   "jp": "わしの名は、太公望！　崑崙の道士だ！",
-  "en": ""
+  "en": "My name is Taikobo! A doshi of Kongrong!"
  },
  {
   "id": "AV01_02.0d.086c",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.0d.087d",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "そうか……魔礼青か……",
-  "en": ""
+  "en": "I see... Mareisei, is it..."
  },
  {
   "id": "AV01_02.0d.08b7",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.0d.08c8",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "魔礼青よ、動くな！！",
-  "en": ""
+  "en": "Mareisei, do not move!!"
  },
  {
   "id": "AV01_02.0d.08fc",
   "box": "name",
   "jp": "[04]魔礼青",
-  "en": ""
+  "en": "[04]Mareisei"
  },
  {
   "id": "AV01_02.0d.090d",
   "box": "say",
   "speaker": "魔礼青",
   "jp": "な、なにっ！！　う、動けん！！[nl]貴様、俺の動きを止めてどうするつもりだ！？",
-  "en": ""
+  "en": "Wh-What!? I-I can't move!! You bastard, what's the[nl]idea, freezing me!?"
  },
  {
   "id": "AV01_02.0d.0977",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0d.0988",
   "box": "say",
   "speaker": "太公望",
   "jp": "わはは、大成功！！[nl]今だ！！　行くぞ、武吉、スープー！！",
-  "en": ""
+  "en": "Wahaha, it worked like a charm!! Now's our chance!![nl]Let's go, Bukichi, Supu!!"
  },
  {
   "id": "AV01_02.0d.0a08",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.0d.0a19",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "そうか……変わった名前だな……",
-  "en": ""
+  "en": "I see... What an unusual name..."
  },
  {
   "id": "AV01_02.0d.0a5b",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.0d.0a6c",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "秘湯混浴刑事エバラよ、動くなっ！！",
-  "en": ""
+  "en": "Ebara, Secret Mixed-Bath Hot Spring Cop, do not[nl]move!!"
  },
  {
   "id": "AV01_02.0d.0aae",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0d.0abf",
   "box": "say",
   "speaker": "太公望",
   "jp": "な、なにっ！！　う、動けん！！[nl]これが叫名棍の威力なのか……",
-  "en": ""
+  "en": "Wh-What!? I-I can't move!! So this is the power of the[nl]Kyumeikon..."
  },
  {
   "id": "AV01_02.0d.0b15",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0d.0b26",
   "box": "say",
   "speaker": "太公望",
   "jp": "なーんちゃって！　動けるよーん！！[nl]誰が秘湯混浴刑事エバラだって？[nl]そんなアホな名前、あるわけなかろう！",
-  "en": ""
+  "en": "Just kidding! I can move just fiiine! Who did you say I[nl]was? Ebara, Secret Mixed-Bath Hot Spring Cop? As if[nl]anyone would have a name that stupid!"
  },
  {
   "id": "AV01_02.0d.0bae",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.0d.0bbf",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "おのれ……ダマしたな……[nl]ならば、せめて、そこの天然道士だけでも！！[nl]武吉よ！　動くなっ！！",
-  "en": ""
+  "en": "Curse you... You tricked me... Then I will at least stop[nl]that natural doshi there!! Bukichi! Do not move!!"
  },
  {
   "id": "AV01_02.0d.0c3b",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.0d.0c4a",
   "box": "say",
   "speaker": "武吉",
   "jp": "う、動けない……なんちゃって！！[01][04]こんなこともあろうかと、街に出たときに[nl]耳栓を買っておきました！！[01][04]『遠き慮り（おもんばかり）なき時は、[nl]　必ず、近き憂い（うれい）あり』[nl]……ですよね、お師匠さまっ！！[01][04]もう、叫名棍は役立たずで～す！！[nl]さあ、戦闘開始と行きましょう！！",
-  "en": ""
+  "en": "I-I can't move... Just kidding!![01][04]I thought something like this might happen, so I[nl]bought some earplugs while we were in town!![01][04]'He who gives no thought to what is far will find[nl]sorrow near at hand.' ...Right, Teacher!?[01][04]Your Kyumeikon's no good anymore!! Now, let the[nl]battle begin!!"
  },
  {
   "id": "AV01_02.0d.0da8",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.0d.0db9",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "そうか……貴様が太公望だったのか……",
-  "en": ""
+  "en": "I see... So you were Taikobo all along..."
  },
  {
   "id": "AV01_02.0d.0e01",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.0d.0e12",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "太公望よ、動くなっ！！",
-  "en": ""
+  "en": "Taikobo, do not move!!"
  },
  {
   "id": "AV01_02.0d.0e48",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0d.0e59",
   "box": "say",
   "speaker": "太公望",
   "jp": "しまった！　うっかり本名を教えてしまった！[nl]本当に動けんのう……叫名棍あなどりがたし！",
-  "en": ""
+  "en": "Oh, no! I went and told him my real name! I really[nl]can't move... That Kyumeikon is not to be sneezed at!"
  },
  {
   "id": "AV01_02.0d.0ecf",
   "box": "name",
   "jp": "[04]魔礼青",
-  "en": ""
+  "en": "[04]Mareisei"
  },
  {
   "id": "AV01_02.0d.0ee0",
   "box": "say",
   "speaker": "魔礼青",
   "jp": "バカなヤツめ……では、俺は行かせてもらう。[nl]そいつらの始末は任せたぞ。",
-  "en": ""
+  "en": "What an idiot... Well, I'm off. I'll leave you to clean up[nl]this lot."
  },
  {
   "id": "AV01_02.0d.0f46",
   "box": "name",
   "jp": "[04]張桂芳",
-  "en": ""
+  "en": "[04]Chokeiho"
  },
  {
   "id": "AV01_02.0d.0f57",
   "box": "say",
   "speaker": "張桂芳",
   "jp": "それから、そこの天然道士も止めておこう。[nl]武吉よ！　動くなっ！！",
-  "en": ""
+  "en": "And I had better stop that natural doshi there, too.[nl]Bukichi! Do not move!!"
  },
  {
   "id": "AV01_02.0d.0fb7",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.0d.0fc6",
   "box": "say",
   "speaker": "武吉",
   "jp": "う、動けない……なんちゃって！！[01][04]こんなこともあろうかと、街に出たときに耳栓を[nl]買っておきました！！[nl]もう、叫名棍は役立たずで～す！！[01][04]『遠き慮り（おもんばかり）なき時は、[nl]　必ず、近き憂い（うれい）あり』[nl]……ですよね、お師匠さまっ！！[01][04]お師匠さまっ、僕が今助けますからね！！[nl]さあ、金鰲島よ、かかって来いッ！！",
-  "en": ""
+  "en": "I-I can't move... Just kidding!![01][04]I thought something like this might happen, so I[nl]bought some earplugs while we were in town!! Your[nl]Kyumeikon's no good anymore!![01][04]'He who gives no thought to what is far will find[nl]sorrow near at hand.' ...Right, Teacher!?[01][04]I'll save you now, Teacher!! All right, Kingo Island,[nl]come and get me!!"
  },
  {
   "id": "AV01_02.0d.115d",
   "box": "name",
   "jp": "[04]風林",
-  "en": ""
+  "en": "[04]Furin"
  },
  {
   "id": "AV01_02.0d.116c",
   "box": "say",
   "speaker": "風林",
   "jp": "待ちかねたぞ。[nl]十分修行を積んで来たのだろうな？[nl]その成果、見せてもらおう。",
-  "en": ""
+  "en": "You kept us waiting. I trust you have trained enough?[nl]Then show us the results."
  },
  {
   "id": "AV01_02.0d.1a72",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.0d.1aa8",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.0d.1afd",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.0d.1b25",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.0d.1c12",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.0e.0027",
   "box": "name",
   "jp": "[04]魔礼青",
-  "en": ""
+  "en": "[04]Mareisei"
  },
  {
   "id": "AV01_02.0e.0038",
   "box": "say",
   "speaker": "魔礼青",
   "jp": "ううっ……やるな、太公望。だが、俺はここで[nl]死ぬわけには行かん……取引しないか？[nl]この速達と引き換えに俺を見逃せ……[01][04]中身を見たが、俺には必要ない……",
-  "en": ""
+  "en": "Ugh... Not bad, Taikobo. But I can't die here... How[nl]about a deal? This letter, and you let me go...[01][04]I've seen what's inside. It's no use to me..."
  },
  {
   "id": "AV01_02.0e.00f0",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0e.0101",
   "box": "say",
   "speaker": "太公望",
   "jp": "……よかろう。[nl]では、そこに速達を置いて行くがよい。",
-  "en": ""
+  "en": "...Very well. Leave the letter there, then, and go."
  },
  {
   "id": "AV01_02.0e.0155",
   "box": "name",
   "jp": "[04]魔礼青",
-  "en": ""
+  "en": "[04]Mareisei"
  },
  {
   "id": "AV01_02.0e.0166",
   "box": "say",
   "speaker": "魔礼青",
   "jp": "……フフフ、あばよ！[nl]……白紙の速達を受け取りな！！",
-  "en": ""
+  "en": "...Heh heh heh, so long! ...Enjoy your blank letter!!"
  },
  {
   "id": "AV01_02.0e.01ba",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0e.01cb",
   "box": "say",
   "speaker": "太公望",
   "jp": "白紙の速達……？？[nl]何を言っておるのだ、魔礼青は……",
-  "en": ""
+  "en": "Blank letter...?? What is Mareisei talking about...?"
  },
  {
   "id": "AV01_02.0e.0233",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0e.0244",
   "box": "say",
   "speaker": "太公望",
   "jp": "な、なんじゃこりゃあ！！[nl]ホントに白紙ではないか！？[nl]わしらの戦いは何だったのだ……[01][04]スープーよ、おぬしのパパ上は慌てて[nl]白紙の速達を送ってしまったのかのう？",
-  "en": ""
+  "en": "Wh-What the heck is this!? It really IS blank!? Then[nl]what were we fighting for...?[01][04]Supu, do you suppose your papa was in such a hurry[nl]that he sent a blank letter?"
  },
  {
   "id": "AV01_02.0e.0319",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.0e.032a",
   "box": "say",
   "speaker": "四不象",
   "jp": "うーん、パパならやりかねないっス……[nl]今度、よく聞いてみるっスよ。",
-  "en": ""
+  "en": "Hmm, I wouldn't put it past Papa... I'll be sure to ask[nl]him about it next time."
  },
  {
   "id": "AV01_02.0e.038c",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0e.039d",
   "box": "say",
   "speaker": "太公望",
   "jp": "さあ。だが、何か大事な意味があるはず。[nl]きっと戦っていくうちにおいおいわかってくる[nl]であろう。それより……だ。[01][04]ともかく……魔家四将クラスの連中まで[nl]登場してきたことを考えると[nl]近々何かが動く。[01][04]今は、先へ急いだほうが良さそうだ。",
-  "en": ""
+  "en": "Who knows? But it must mean something important. I'm[nl]sure we'll come to understand it as we go on fighting.[nl]More to the point...[01][04]If even the likes of the Maka Yonsho are showing up,[nl]something is going to happen before long.[01][04]For now, we had better hurry on ahead."
  },
  {
   "id": "AV01_02.0e.04a1",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0e.04b2",
   "box": "say",
   "speaker": "太公望",
   "jp": "武吉よ、わしとスープーは、先に西岐へ向かう。[nl]おぬしは、味方への連絡を頼む。[01][04]朝歌を出たという武成王・黄飛虎。[nl]それから、天才道士・楊喘と拿澤だ。[nl]今ごろ西岐に向かっておるはず。[01][04]３人に会い、汜水関で待つと伝えてくれ。[nl]その先は別々では戦い抜けぬ。[nl]共に戦おうと……",
-  "en": ""
+  "en": "Supu and I will go on ahead to Seiki. Bukichi, I want[nl]you to take word to our allies.[01][04]Buseio Hiko Ko, who I hear has left Choka. Then the[nl]genius doshi Yozen, and Nataku. They should be on[nl]their way to Seiki by now.[01][04]Find the three of them and say I'll be waiting at Shisui[nl]Pass. Beyond it, we cannot win if we fight apart. Ask[nl]them to fight alongside us..."
  },
  {
   "id": "AV01_02.0e.05e0",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.0e.05ef",
   "box": "say",
   "speaker": "武吉",
   "jp": "汜水関ですね……わかりました！[nl]今度こそ仕事を成し遂げてみせます！！[nl]では、お師匠さま、汜水関でお会いしましょう！",
-  "en": ""
+  "en": "Shisui Pass... Yes, sir! This time I'll get the job done,[nl]you'll see!! Well then, Teacher, I'll meet you at[nl]Shisui Pass!"
  },
  {
   "id": "AV01_02.0e.0681",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0e.0692",
   "box": "say",
   "speaker": "太公望",
   "jp": "ふぅ、えらく骨の折れる速達だったのう。[nl]手紙ぐらい、楽しく簡単にやりとりしたいのう。",
-  "en": ""
+  "en": "Phew, that was one backbreaking express letter. I do[nl]wish sending letters could be fun and easy."
  },
  {
   "id": "AV01_02.0e.071b",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.0e.072c",
   "box": "say",
   "speaker": "四不象",
   "jp": "メール導入しましょうよ、御主人～。[nl]僕が前から言ってたじゃないっスか、[nl]メールがあれば、速達なんていらないって……",
-  "en": ""
+  "en": "Let's get e-mail, Masterrr! Haven't I been saying so all[nl]along? If we had e-mail, we wouldn't need express[nl]letters..."
  },
  {
   "id": "AV01_02.0e.07be",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0e.07cf",
   "box": "say",
   "speaker": "太公望",
   "jp": "そうだのう、検討する必要があるな。[nl]成人のお祝いにパソコンをプレゼントすると[nl]いうのもアリかのう……",
-  "en": ""
+  "en": "True, it's worth looking into. A computer might make a[nl]nice coming-of-age present, too..."
  },
  {
   "id": "AV01_02.0e.0868",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.0e.0879",
   "box": "say",
   "speaker": "四不象",
   "jp": "ノートパソコンがいいっス。[nl]持ち運びできるような軽いヤツ。[nl]それと、お赤飯もつけてくださいっス。",
-  "en": ""
+  "en": "I want a laptop! A nice light one I can carry around.[nl]And some festive red bean rice to go with it, please!"
  },
  {
   "id": "AV01_02.0e.08f9",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0e.090a",
   "box": "say",
   "speaker": "太公望",
   "jp": "考えておこう。[nl]だが、すべては戦いが終わってからだ。[nl]行こう、スープー！！",
-  "en": ""
+  "en": "I'll think about it. But only once all the fighting is over.[nl]Let's go, Supu!!"
  },
  {
   "id": "AV01_02.0e.0989",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.0e.099a",
   "box": "say",
   "speaker": "四不象",
   "jp": "はい、御主人！！",
-  "en": ""
+  "en": "Yes, Master!!"
  },
  {
   "id": "AV01_02.0e.1264",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.0e.129a",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.0e.12ef",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.0e.1317",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.0e.1404",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.0f.0080",
   "box": "say",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_02.0f.00b6",
   "box": "say",
   "jp": "武吉はレベルアップ！",
-  "en": ""
+  "en": "Bukichi leveled up!"
  },
  {
   "id": "AV01_02.0f.00ea",
   "box": "say",
   "jp": "宝貝「杏黄旗」を入手！",
-  "en": ""
+  "en": "Obtained the paope Kyokoki!"
  },
  {
   "id": "AV01_02.0f.0120",
   "box": "say",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV01_02.0f.015c",
   "box": "say",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV01_02.0f.01c0",
   "box": "name",
   "jp": "[04]魔礼青",
-  "en": ""
+  "en": "[04]Mareisei"
  },
  {
   "id": "AV01_02.0f.01d1",
   "box": "say",
   "speaker": "魔礼青",
   "jp": "やるな、太公望。[nl]だが、俺はヤツらのようにはいかんぞ！",
-  "en": ""
+  "en": "Not bad, Taikobo. But you won't find me as easy as[nl]those two!"
  },
  {
   "id": "AV01_02.0f.025e",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0f.026f",
   "box": "say",
   "speaker": "太公望",
   "jp": "ううっ……やられた……参った。[nl]おぬしたちはすばらしい道士だ。[nl]でも、わしらが本気で修行したら勝てるぞ！",
-  "en": ""
+  "en": "Ugh... You got me... I give up. You two are splendid[nl]doshi. But if we trained in earnest, we'd beat you!"
  },
  {
   "id": "AV01_02.0f.02f7",
   "box": "name",
   "jp": "[04]風林",
-  "en": ""
+  "en": "[04]Furin"
  },
  {
   "id": "AV01_02.0f.0306",
   "box": "say",
   "speaker": "風林",
   "jp": "なんだと？　ならば、修行して出直せ。[nl]我々はここで待っている。",
-  "en": ""
+  "en": "What was that? Then train and come back. We will be[nl]waiting here."
  },
  {
   "id": "AV01_02.0f.0382",
   "box": "say",
   "speaker": "風林",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_02.0f.03b8",
   "box": "say",
   "speaker": "風林",
   "jp": "武吉はレベルアップ！",
-  "en": ""
+  "en": "Bukichi leveled up!"
  },
  {
   "id": "AV01_02.0f.03ec",
   "box": "say",
   "speaker": "風林",
   "jp": "宝貝「杏黄旗」を入手！",
-  "en": ""
+  "en": "Obtained the paope Kyokoki!"
  },
  {
   "id": "AV01_02.0f.0422",
   "box": "say",
   "speaker": "風林",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV01_02.0f.045e",
   "box": "say",
   "speaker": "風林",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV01_02.0f.04c2",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0f.04d3",
   "box": "say",
   "speaker": "太公望",
   "jp": "やったな。だが、少し時間がかかりすぎた。[nl]今から魔礼青を追っても捕まえるのは難しい。[nl]あの速達は、もう一度送ってもらおう。[01][04]魔家四将や他の仙人や妖怪たちまで使っている[nl]ところを見ると、近々何かが動く。[nl]今は、西岐へ急いだ方が良さそうだ。",
-  "en": ""
+  "en": "We did it. But it took us a little too long. We'd have a[nl]hard time catching Mareisei now. We'll have that letter[nl]sent again.[01][04]If they're even using the Maka Yonsho and other[nl]sennin and yokai, something is going to happen before[nl]long. For now, we had better hurry to Seiki."
  },
  {
   "id": "AV01_02.0f.05db",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0f.05ec",
   "box": "say",
   "speaker": "太公望",
   "jp": "武吉よ、わしとスープーは、先に西岐へ向かう。[nl]おぬしは、崑崙に戻り速達の再配達をしてくれ。[nl]その後、味方への連絡を頼む。[01][04]朝歌を出たという武成王・黄飛虎。[nl]それから、天才道士・楊喘と拿澤だ。[nl]今ごろ西岐に向かっておるはず。[01][04]３人に会い、汜水関で待つと伝えてくれ。[nl]その先は別々では戦い抜けぬ。[nl]共に戦おうと……",
-  "en": ""
+  "en": "Supu and I will go on ahead to Seiki. Bukichi, go back[nl]to Kongrong and have the letter redelivered. After[nl]that, take word to our allies.[01][04]Buseio Hiko Ko, who I hear has left Choka. Then the[nl]genius doshi Yozen, and Nataku. They should be on[nl]their way to Seiki by now.[01][04]Find the three of them and say I'll be waiting at Shisui[nl]Pass. Beyond it, we cannot win if we fight apart. Ask[nl]them to fight alongside us..."
  },
  {
   "id": "AV01_02.0f.0746",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.0f.0755",
   "box": "say",
   "speaker": "武吉",
   "jp": "汜水関ですね……わかりました！[nl]今度こそ仕事を成し遂げてみせます！！[nl]では、お師匠さま、汜水関でお会いしましょう！",
-  "en": ""
+  "en": "Shisui Pass... Yes, sir! This time I'll get the job done,[nl]you'll see!! Well then, Teacher, I'll meet you at[nl]Shisui Pass!"
  },
  {
   "id": "AV01_02.0f.07e7",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.0f.07f8",
   "box": "say",
   "speaker": "太公望",
   "jp": "スープーよ、わしらも行こう。",
-  "en": ""
+  "en": "Let us be off as well, Supu."
  },
  {
   "id": "AV01_02.0f.0853",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.0f.0864",
   "box": "say",
   "speaker": "四不象",
   "jp": "はい、御主人！！",
-  "en": ""
+  "en": "Yes, Master!!"
  },
  {
   "id": "AV01_02.0f.111a",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.0f.1150",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.0f.11a5",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.0f.11cd",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.0f.12ba",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV01_02.10.0068",
   "box": "say",
   "jp": "太公望はレベルアップ！",
-  "en": ""
+  "en": "Taikobo leveled up!"
  },
  {
   "id": "AV01_02.10.009e",
   "box": "say",
   "jp": "武吉はレベルアップ！",
-  "en": ""
+  "en": "Bukichi leveled up!"
  },
  {
   "id": "AV01_02.10.00d2",
   "box": "say",
   "jp": "アイテム「金仙丹」を入手！",
-  "en": ""
+  "en": "Obtained Gold Sentan!"
  },
  {
   "id": "AV01_02.10.0148",
   "box": "name",
   "jp": "[04]魔礼青",
-  "en": ""
+  "en": "[04]Mareisei"
  },
  {
   "id": "AV01_02.10.0159",
   "box": "say",
   "speaker": "魔礼青",
   "jp": "ふっ、口ほどにもない……とんだところで[nl]よけいな手間を食っちまったな。[nl]この紙切れは頂いておくぞ。さらばだ！！",
-  "en": ""
+  "en": "Hah, all talk... What a stupid waste of my time. I'll be[nl]taking this scrap of paper. So long!!"
  },
  {
   "id": "AV01_02.10.01e7",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.10.01f8",
   "box": "say",
   "speaker": "太公望",
   "jp": "あ、おい、待て！！[nl]……クソッ、逃がしたか……",
-  "en": ""
+  "en": "Hey, wait!! ...Damn, he got away..."
  },
  {
   "id": "AV01_02.10.0240",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.10.0251",
   "box": "say",
   "speaker": "太公望",
   "jp": "今から、魔礼青を追っても捕まえるのは難しい。[nl]仕方ない。いったんあきらめて、[nl]速達の行方は白鶴に任せるとしよう……",
-  "en": ""
+  "en": "Even if I went after Mareisei now, I doubt I could[nl]catch him. Ah well. I shall give up the chase for now[nl]and leave it to Hakutsuru to track down the letter..."
  },
  {
   "id": "AV01_02.10.02dd",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.10.02ee",
   "box": "say",
   "speaker": "太公望",
   "jp": "ともかく……[nl]魔家四将クラスの連中まで[nl]登場してきたことを考えると近々何かが動く。[01][04]今は、先へ急いだほうが良さそうだ。",
-  "en": ""
+  "en": "At any rate... if even men of the Maka Yonsho's class[nl]are showing up, something big is about to happen.[01][04]For now, I had best hurry on."
  },
  {
   "id": "AV01_02.10.0380",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.10.0391",
   "box": "say",
   "speaker": "太公望",
   "jp": "武吉よ、わしとスープーは、先に西岐へ向かう。[nl]おぬしは、崑崙に戻り速達の再配達をしてくれ。[nl]その後、味方への連絡を頼む。[01][04]朝歌を出たという武成王・黄飛虎。[nl]それから、天才道士・楊喘と拿澤だ。[nl]今ごろ西岐に向かっておるはず。[01][04]３人に会い、汜水関で待つと伝えてくれ。[nl]その先は別々では戦い抜けぬ。[nl]共に戦おうと……",
-  "en": ""
+  "en": "Supu and I will go on ahead to Seiki. Bukichi, go back[nl]to Kongrong and have the letter redelivered. After[nl]that, take word to our allies.[01][04]Buseio Hiko Ko, who I hear has left Choka. Then the[nl]genius doshi Yozen, and Nataku. They should be on[nl]their way to Seiki by now.[01][04]Find the three of them and say I'll be waiting at Shisui[nl]Pass. Beyond it, we cannot win if we fight apart. Ask[nl]them to fight alongside us..."
  },
  {
   "id": "AV01_02.10.04eb",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV01_02.10.04fa",
   "box": "say",
   "speaker": "武吉",
   "jp": "汜水関ですね……わかりました！[nl]今度こそ仕事を成し遂げてみせます！！[nl]では、お師匠さま、汜水関でお会いしましょう！",
-  "en": ""
+  "en": "Shisui Pass... Yes, sir! This time I'll get the job done,[nl]you'll see!! Well then, Teacher, I'll meet you at[nl]Shisui Pass!"
  },
  {
   "id": "AV01_02.10.058c",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV01_02.10.059d",
   "box": "say",
   "speaker": "太公望",
   "jp": "スープーよ、わしらも行こう。",
-  "en": ""
+  "en": "Let us be off as well, Supu."
  },
  {
   "id": "AV01_02.10.05f8",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV01_02.10.0609",
   "box": "say",
   "speaker": "四不象",
   "jp": "はい、御主人！！",
-  "en": ""
+  "en": "Yes, Master!!"
  },
  {
   "id": "AV01_02.10.0ebf",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV01_02.10.0ef5",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV01_02.10.0f4a",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV01_02.10.0f72",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV01_02.10.105f",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  }
 ]

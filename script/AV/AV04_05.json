@@ -3,522 +3,522 @@
   "id": "AV04_05.01.0063",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV04_05.01.0069",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV04_05.01.006f",
   "box": "plaque",
   "jp": "進む",
-  "en": ""
+  "en": "Go on"
  },
  {
   "id": "AV04_05.01.0075",
   "box": "plaque",
   "jp": "戻る",
-  "en": ""
+  "en": "Go back"
  },
  {
   "id": "AV04_05.01.008e",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_05.01.009f",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "こっちへ行くと出口方面だな。",
-  "en": ""
+  "en": "Looks like the exit's this way."
  },
  {
   "id": "AV04_05.01.09a3",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV04_05.01.09d9",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV04_05.01.0a2e",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV04_05.01.0a56",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV04_05.01.0b43",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV04_05.02.0063",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV04_05.02.0069",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV04_05.02.006f",
   "box": "plaque",
   "jp": "進む",
-  "en": ""
+  "en": "Go on"
  },
  {
   "id": "AV04_05.02.0075",
   "box": "plaque",
   "jp": "戻る",
-  "en": ""
+  "en": "Go back"
  },
  {
   "id": "AV04_05.02.008e",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_05.02.009f",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "こっちへ行くと出口方面だな。",
-  "en": ""
+  "en": "Looks like the exit's this way."
  },
  {
   "id": "AV04_05.02.09a3",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV04_05.02.09d9",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV04_05.02.0a2e",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV04_05.02.0a56",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV04_05.02.0b43",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV04_05.03.003f",
   "box": "name",
   "jp": "[04]黄天祥",
-  "en": ""
+  "en": "[04]Tensho Ko"
  },
  {
   "id": "AV04_05.03.0050",
   "box": "say",
   "speaker": "黄天祥",
   "jp": "あ……お、お父さん……",
-  "en": ""
+  "en": "Oh... D-Dad..."
  },
  {
   "id": "AV04_05.03.0086",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_05.03.0097",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "天祥、無事だったんだな？[nl]おまえ、妖怪仙人に襲われなかったんだな？",
-  "en": ""
+  "en": "Tensho, you're all right? The yokai sennin didn't[nl]get you?"
  },
  {
   "id": "AV04_05.03.00f3",
   "box": "name",
   "jp": "[04]黄天祥",
-  "en": ""
+  "en": "[04]Tensho Ko"
  },
  {
   "id": "AV04_05.03.0104",
   "box": "say",
   "speaker": "黄天祥",
   "jp": "ううん……襲われそうになったとき、誰かがボク[nl]を助けてくれたんだよ。ハチマキして、口に変な[nl]棒をくわえてて……",
-  "en": ""
+  "en": "Uh-uh... He almost did, but somebody saved me. He[nl]had a headband on, and some funny stick in his[nl]mouth..."
  },
  {
   "id": "AV04_05.03.018c",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_05.03.019d",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "……誰かが妖怪仙人を追ってきたってのか？？[nl]それで、その人の名前は聞かなかったのか？[nl]どっちへ行った？？",
-  "en": ""
+  "en": "...You mean somebody came here chasin' that yokai[nl]sennin?? Didn't you ask his name? Which way'd[nl]he go??"
  },
  {
   "id": "AV04_05.03.021f",
   "box": "name",
   "jp": "[04]黄天祥",
-  "en": ""
+  "en": "[04]Tensho Ko"
  },
  {
   "id": "AV04_05.03.0230",
   "box": "say",
   "speaker": "黄天祥",
   "jp": "名前はわからないよ……でも、この奥に向かって[nl]ボクを襲ったヤツを追ってったよ！！",
-  "en": ""
+  "en": "I don't know his name... But he went after the guy[nl]who attacked me, way in the back there!!"
  },
  {
   "id": "AV04_05.03.029a",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_05.03.02ab",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "わかった。[nl]おまえは宿に戻って待ってるんだ。いいな。[nl]俺が戻るまで、一歩も外に出るな！",
-  "en": ""
+  "en": "Got it. You go back to the inn and wait. Understand?[nl]Don't take one step outside till I get back!"
  },
  {
   "id": "AV04_05.03.031b",
   "box": "name",
   "jp": "[04]黄天祥",
-  "en": ""
+  "en": "[04]Tensho Ko"
  },
  {
   "id": "AV04_05.03.032c",
   "box": "say",
   "speaker": "黄天祥",
   "jp": "うん！　わかったよ！！[nl]お父さん、気をつけてね！！",
-  "en": ""
+  "en": "Okay! I will!! Be careful, Dad!!"
  },
  {
   "id": "AV04_05.03.0378",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_05.03.0389",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "……ハチマキに棒キレをくわえたヤツ？？[nl]一体どんなヤツなんだ……",
-  "en": ""
+  "en": "...A guy wearin' a headband with a stick in his mouth??[nl]What kinda guy is that...?"
  },
  {
   "id": "AV04_05.03.0c69",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV04_05.03.0c9f",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV04_05.03.0cf4",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV04_05.03.0d1c",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV04_05.03.0e09",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV04_05.04.0063",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV04_05.04.0069",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV04_05.04.006f",
   "box": "plaque",
   "jp": "進む",
-  "en": ""
+  "en": "Go on"
  },
  {
   "id": "AV04_05.04.0075",
   "box": "plaque",
   "jp": "戻る",
-  "en": ""
+  "en": "Go back"
  },
  {
   "id": "AV04_05.04.008e",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_05.04.009f",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "まだ続いてるな…。[nl]奥へ行こう。",
-  "en": ""
+  "en": "It just keeps goin'... Let's head deeper in."
  },
  {
   "id": "AV04_05.04.09a7",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV04_05.04.09dd",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV04_05.04.0a32",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV04_05.04.0a5a",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV04_05.04.0b47",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV04_05.05.0063",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV04_05.05.0069",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV04_05.05.006f",
   "box": "plaque",
   "jp": "進む",
-  "en": ""
+  "en": "Go on"
  },
  {
   "id": "AV04_05.05.0075",
   "box": "plaque",
   "jp": "戻る",
-  "en": ""
+  "en": "Go back"
  },
  {
   "id": "AV04_05.05.008e",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_05.05.009f",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "まだ続いてるな…。[nl]奥へ行こう。",
-  "en": ""
+  "en": "It just keeps goin'... Let's head deeper in."
  },
  {
   "id": "AV04_05.05.09a7",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV04_05.05.09dd",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV04_05.05.0a32",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV04_05.05.0a5a",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV04_05.05.0b47",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV04_05.06.0020",
   "box": "say",
   "jp": "宝箱があります。[nl]開けますか？",
-  "en": ""
+  "en": "There is a treasure chest. Open it?"
  },
  {
   "id": "AV04_05.06.006e",
   "box": "plaque",
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "AV04_05.06.0074",
   "box": "plaque",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "AV04_05.06.00b3",
   "box": "say",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV04_05.06.0116",
   "box": "say",
   "jp": "宝箱は、空っぽだった……",
-  "en": ""
+  "en": "The treasure chest was empty..."
  },
  {
   "id": "AV04_05.06.09ee",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV04_05.06.0a24",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV04_05.06.0a79",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV04_05.06.0aa1",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV04_05.06.0b8e",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV04_05.07.0020",
   "box": "say",
   "jp": "宝箱があります。[nl]開けますか？",
-  "en": ""
+  "en": "There is a treasure chest. Open it?"
  },
  {
   "id": "AV04_05.07.006e",
   "box": "plaque",
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "AV04_05.07.0074",
   "box": "plaque",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "AV04_05.07.00b3",
   "box": "say",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV04_05.07.0116",
   "box": "say",
   "jp": "宝箱は、空っぽだった……",
-  "en": ""
+  "en": "The treasure chest was empty..."
  },
  {
   "id": "AV04_05.07.09ee",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV04_05.07.0a24",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV04_05.07.0a79",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV04_05.07.0aa1",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV04_05.07.0b8e",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  }
 ]

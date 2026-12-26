@@ -15,25 +15,25 @@
   "id": "MINIYZ.000318",
   "box": "program",
   "jp": "[\\1]順番に全部撃つ[\\0]と１０枚ゲットだ！",
-  "en": ""
+  "en": "panels [\\1]in order[\\0]: 10 cards!"
  },
  {
   "id": "MINIYZ.000340",
   "box": "program",
   "jp": "　１０秒以内に、間違ったパネルを",
-  "en": ""
+  "en": " In 10 seconds, hit wrong"
  },
  {
   "id": "MINIYZ.000364",
   "box": "program",
   "jp": "パネル[\\0]を撃つと１０枚ゲットだ！　",
-  "en": ""
+  "en": "[\\0]in 10 seconds for 10 cards!"
  },
  {
   "id": "MINIYZ.000388",
   "box": "program",
   "jp": "　１０秒以内に、[\\1]すべての間違い　　",
-  "en": ""
+  "en": " Hit [\\1]all the wrong panels"
  },
  {
   "id": "MINIYZ.0003e4",

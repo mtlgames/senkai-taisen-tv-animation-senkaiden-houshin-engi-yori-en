@@ -3,37 +3,37 @@
   "id": "AMAP.00.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.00.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.00.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.00.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.00.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.00.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.00.0af9",
@@ -45,25 +45,25 @@
   "id": "AMAP.00.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.00.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.00.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.00.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.00.0b6a",
@@ -105,139 +105,139 @@
   "id": "AMAP.00.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.00.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.00.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.00.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.00.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.00.1d8e",
   "box": "place",
   "jp": "朝歌・城門　　　　　　　　",
-  "en": ""
+  "en": "Choka: Gate"
  },
  {
   "id": "AMAP.00.1dca",
   "box": "place",
   "jp": "西の繁華街　　　　　　　　",
-  "en": ""
+  "en": "West Shopping Street"
  },
  {
   "id": "AMAP.00.1e06",
   "box": "place",
   "jp": "東の繁華街　　　　　　　　",
-  "en": ""
+  "en": "East Shopping Street"
  },
  {
   "id": "AMAP.00.1e42",
   "box": "place",
   "jp": "西の下町　　　　　　　　　",
-  "en": ""
+  "en": "West Old Town"
  },
  {
   "id": "AMAP.00.1e7e",
   "box": "place",
   "jp": "東の下町　　　　　　　　　",
-  "en": ""
+  "en": "East Old Town"
  },
  {
   "id": "AMAP.00.1eba",
   "box": "place",
   "jp": "住宅街　　　　　　　　　　",
-  "en": ""
+  "en": "Residential Area"
  },
  {
   "id": "AMAP.00.1ef6",
   "box": "place",
   "jp": "禁城・城門　　　　　　　　",
-  "en": ""
+  "en": "Forbidden Palace Gate"
  },
  {
   "id": "AMAP.00.1f32",
   "box": "place",
   "jp": "黄飛虎の屋敷　　　　　　　",
-  "en": ""
+  "en": "Hiko Ko's Mansion"
  },
  {
   "id": "AMAP.00.1f6e",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.00.1faa",
   "box": "place",
   "jp": "東の民家　　　　　　　　　",
-  "en": ""
+  "en": "East House"
  },
  {
   "id": "AMAP.00.1fe6",
   "box": "place",
   "jp": "食堂　　　　　　　　　　　",
-  "en": ""
+  "en": "Diner"
  },
  {
   "id": "AMAP.00.2022",
   "box": "place",
   "jp": "朝歌郊外　　　　　　　　　",
-  "en": ""
+  "en": "Outskirts of Choka"
  },
  {
   "id": "AMAP.01.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.01.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.01.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.01.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.01.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.01.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.01.0af9",
@@ -249,25 +249,25 @@
   "id": "AMAP.01.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.01.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.01.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.01.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.01.0b6a",
@@ -309,109 +309,109 @@
   "id": "AMAP.01.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.01.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.01.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.01.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.01.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.01.1b36",
   "box": "place",
   "jp": "小山　　　　　　　　　　　",
-  "en": ""
+  "en": "Hill"
  },
  {
   "id": "AMAP.01.1b72",
   "box": "place",
   "jp": "村長の家　　　　　　　　　",
-  "en": ""
+  "en": "Village Head's House"
  },
  {
   "id": "AMAP.01.1bae",
   "box": "place",
   "jp": "村の広場　　　　　　　　　",
-  "en": ""
+  "en": "Village Square"
  },
  {
   "id": "AMAP.01.1bea",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.01.1c26",
   "box": "place",
   "jp": "宿屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Inn"
  },
  {
   "id": "AMAP.01.1c62",
   "box": "place",
   "jp": "村人の家　　　　　　　　　",
-  "en": ""
+  "en": "Villager's House"
  },
  {
   "id": "AMAP.01.1c9e",
   "box": "place",
   "jp": "牧地　　　　　　　　　　　",
-  "en": ""
+  "en": "Pasture"
  },
  {
   "id": "AMAP.02.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.02.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.02.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.02.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.02.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.02.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.02.0af9",
@@ -423,25 +423,25 @@
   "id": "AMAP.02.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.02.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.02.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.02.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.02.0b6a",
@@ -483,145 +483,145 @@
   "id": "AMAP.02.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.02.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.02.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.02.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.02.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.02.1c64",
   "box": "place",
   "jp": "陳塘関・城門　　　　　　　",
-  "en": ""
+  "en": "Chinto Pass: Gate"
  },
  {
   "id": "AMAP.02.1ca0",
   "box": "place",
   "jp": "住宅街　　　　　　　　　　",
-  "en": ""
+  "en": "Residential Area"
  },
  {
   "id": "AMAP.02.1cdc",
   "box": "place",
   "jp": "李靖の屋敷　　　　　　　　",
-  "en": ""
+  "en": "Sei Li's Mansion"
  },
  {
   "id": "AMAP.02.1d18",
   "box": "place",
   "jp": "市場　　　　　　　　　　　",
-  "en": ""
+  "en": "Market"
  },
  {
   "id": "AMAP.02.1d54",
   "box": "place",
   "jp": "薬屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Medicine Shop"
  },
  {
   "id": "AMAP.02.1d90",
   "box": "place",
   "jp": "居酒屋　　　　　　　　　　",
-  "en": ""
+  "en": "Tavern"
  },
  {
   "id": "AMAP.02.1dcc",
   "box": "place",
   "jp": "宿屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Inn"
  },
  {
   "id": "AMAP.02.1e08",
   "box": "place",
   "jp": "稲妻ヶ岳・ふもと　　　　　",
-  "en": ""
+  "en": "Lightning Peak: Foot"
  },
  {
   "id": "AMAP.02.1e44",
   "box": "place",
   "jp": "稲妻ヶ岳・山頂　　　　　　",
-  "en": ""
+  "en": "Lightning Peak: Top"
  },
  {
   "id": "AMAP.02.1e80",
   "box": "place",
   "jp": "九龍川の橋　　　　　　　　",
-  "en": ""
+  "en": "Kuryu River Bridge"
  },
  {
   "id": "AMAP.02.1ebc",
   "box": "place",
   "jp": "九龍川の滝　　　　　　　　",
-  "en": ""
+  "en": "Kuryu River Falls"
  },
  {
   "id": "AMAP.02.1ef8",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.02.1f34",
   "box": "place",
   "jp": "薬屋の地下　　　　　　　　",
-  "en": ""
+  "en": "Medicine Shop Cellar"
  },
  {
   "id": "AMAP.03.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.03.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.03.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.03.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.03.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.03.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.03.0af9",
@@ -633,25 +633,25 @@
   "id": "AMAP.03.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.03.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.03.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.03.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.03.0b6a",
@@ -693,139 +693,139 @@
   "id": "AMAP.03.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.03.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.03.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.03.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.03.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.03.1c18",
   "box": "place",
   "jp": "荒野　　　　　　　　　　　",
-  "en": ""
+  "en": "Wasteland"
  },
  {
   "id": "AMAP.03.1c54",
   "box": "place",
   "jp": "臨潼関・城門　　　　　　　",
-  "en": ""
+  "en": "Rindo Pass: Gate"
  },
  {
   "id": "AMAP.03.1c90",
   "box": "place",
   "jp": "広場　　　　　　　　　　　",
-  "en": ""
+  "en": "Square"
  },
  {
   "id": "AMAP.03.1ccc",
   "box": "place",
   "jp": "西の下町　　　　　　　　　",
-  "en": ""
+  "en": "West Old Town"
  },
  {
   "id": "AMAP.03.1d08",
   "box": "place",
   "jp": "東の下町　　　　　　　　　",
-  "en": ""
+  "en": "East Old Town"
  },
  {
   "id": "AMAP.03.1d44",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.03.1d80",
   "box": "place",
   "jp": "靴屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Shoe Shop"
  },
  {
   "id": "AMAP.03.1dbc",
   "box": "place",
   "jp": "民家　　　　　　　　　　　",
-  "en": ""
+  "en": "House"
  },
  {
   "id": "AMAP.03.1df8",
   "box": "place",
   "jp": "張鳳の屋敷　　　　　　　　",
-  "en": ""
+  "en": "Choho's Mansion"
  },
  {
   "id": "AMAP.03.1e34",
   "box": "place",
   "jp": "食堂　　　　　　　　　　　",
-  "en": ""
+  "en": "Diner"
  },
  {
   "id": "AMAP.03.1e70",
   "box": "place",
   "jp": "スポーツ店　　　　　　　　",
-  "en": ""
+  "en": "Sports Shop"
  },
  {
   "id": "AMAP.03.1eac",
   "box": "place",
   "jp": "玄武ヶ原　　　　　　　　　",
-  "en": ""
+  "en": "Genbu Plain"
  },
  {
   "id": "AMAP.04.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.04.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.04.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.04.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.04.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.04.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.04.0af9",
@@ -837,25 +837,25 @@
   "id": "AMAP.04.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.04.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.04.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.04.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.04.0b6a",
@@ -897,121 +897,121 @@
   "id": "AMAP.04.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.04.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.04.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.04.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.04.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.04.1a86",
   "box": "place",
   "jp": "喫茶店　　　　　　　　　　",
-  "en": ""
+  "en": "Cafe"
  },
  {
   "id": "AMAP.04.1ac2",
   "box": "place",
   "jp": "広場　　　　　　　　　　　",
-  "en": ""
+  "en": "Square"
  },
  {
   "id": "AMAP.04.1afe",
   "box": "place",
   "jp": "本屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Bookstore"
  },
  {
   "id": "AMAP.04.1b3a",
   "box": "place",
   "jp": "食堂　　　　　　　　　　　",
-  "en": ""
+  "en": "Diner"
  },
  {
   "id": "AMAP.04.1b76",
   "box": "place",
   "jp": "学習塾　　　　　　　　　　",
-  "en": ""
+  "en": "Cram School"
  },
  {
   "id": "AMAP.04.1bb2",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.04.1bee",
   "box": "place",
   "jp": "町外れの一軒家　　　　　　",
-  "en": ""
+  "en": "House Outside Town"
  },
  {
   "id": "AMAP.04.1c2a",
   "box": "place",
   "jp": "ＱＪⅡ世号　　　　　　　　",
-  "en": ""
+  "en": "Queen Joker II"
  },
  {
   "id": "AMAP.04.1c66",
   "box": "place",
   "jp": "川岸　　　　　　　　　　　",
-  "en": ""
+  "en": "Riverbank"
  },
  {
   "id": "AMAP.05.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.05.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.05.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.05.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.05.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.05.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.05.0af9",
@@ -1023,25 +1023,25 @@
   "id": "AMAP.05.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.05.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.05.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.05.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.05.0b6a",
@@ -1083,121 +1083,121 @@
   "id": "AMAP.05.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.05.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.05.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.05.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.05.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.05.1c90",
   "box": "place",
   "jp": "村の外れ　　　　　　　　　",
-  "en": ""
+  "en": "Edge of the Village"
  },
  {
   "id": "AMAP.05.1ccc",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.05.1d08",
   "box": "place",
   "jp": "長老の家　　　　　　　　　",
-  "en": ""
+  "en": "Elder's House"
  },
  {
   "id": "AMAP.05.1d44",
   "box": "place",
   "jp": "西の民家　　　　　　　　　",
-  "en": ""
+  "en": "West House"
  },
  {
   "id": "AMAP.05.1d80",
   "box": "place",
   "jp": "お屋敷　　　　　　　　　　",
-  "en": ""
+  "en": "Mansion"
  },
  {
   "id": "AMAP.05.1dbc",
   "box": "place",
   "jp": "村の中心　　　　　　　　　",
-  "en": ""
+  "en": "Village Center"
  },
  {
   "id": "AMAP.05.1df8",
   "box": "place",
   "jp": "村の西　　　　　　　　　　",
-  "en": ""
+  "en": "West of the Village"
  },
  {
   "id": "AMAP.05.1e34",
   "box": "place",
   "jp": "東の民家　　　　　　　　　",
-  "en": ""
+  "en": "East House"
  },
  {
   "id": "AMAP.05.1e70",
   "box": "place",
   "jp": "祈りの泉　　　　　　　　　",
-  "en": ""
+  "en": "Spring of Prayer"
  },
  {
   "id": "AMAP.06.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.06.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.06.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.06.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.06.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.06.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.06.0af9",
@@ -1209,25 +1209,25 @@
   "id": "AMAP.06.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.06.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.06.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.06.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.06.0b6a",
@@ -1269,121 +1269,121 @@
   "id": "AMAP.06.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.06.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.06.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.06.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.06.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.06.1a86",
   "box": "place",
   "jp": "村の入口　　　　　　　　　",
-  "en": ""
+  "en": "Village Entrance"
  },
  {
   "id": "AMAP.06.1ac2",
   "box": "place",
   "jp": "村の広場　　　　　　　　　",
-  "en": ""
+  "en": "Village Square"
  },
  {
   "id": "AMAP.06.1afe",
   "box": "place",
   "jp": "川岸　　　　　　　　　　　",
-  "en": ""
+  "en": "Riverbank"
  },
  {
   "id": "AMAP.06.1b3a",
   "box": "place",
   "jp": "トンネル東口　　　　　　　",
-  "en": ""
+  "en": "Tunnel: East End"
  },
  {
   "id": "AMAP.06.1b76",
   "box": "place",
   "jp": "トンネル西口　　　　　　　",
-  "en": ""
+  "en": "Tunnel: West End"
  },
  {
   "id": "AMAP.06.1bb2",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.06.1bee",
   "box": "place",
   "jp": "南の民家　　　　　　　　　",
-  "en": ""
+  "en": "South House"
  },
  {
   "id": "AMAP.06.1c2a",
   "box": "place",
   "jp": "北の民家　　　　　　　　　",
-  "en": ""
+  "en": "North House"
  },
  {
   "id": "AMAP.06.1c66",
   "box": "place",
   "jp": "集会所　　　　　　　　　　",
-  "en": ""
+  "en": "Meeting Hall"
  },
  {
   "id": "AMAP.07.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.07.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.07.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.07.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.07.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.07.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.07.0af9",
@@ -1395,25 +1395,25 @@
   "id": "AMAP.07.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.07.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.07.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.07.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.07.0b6a",
@@ -1455,145 +1455,145 @@
   "id": "AMAP.07.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.07.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.07.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.07.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.07.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.07.1bd2",
   "box": "place",
   "jp": "荒野　　　　　　　　　　　",
-  "en": ""
+  "en": "Wasteland"
  },
  {
   "id": "AMAP.07.1c0e",
   "box": "place",
   "jp": "臨潼関・城門　　　　　　　",
-  "en": ""
+  "en": "Rindo Pass: Gate"
  },
  {
   "id": "AMAP.07.1c4a",
   "box": "place",
   "jp": "広場　　　　　　　　　　　",
-  "en": ""
+  "en": "Square"
  },
  {
   "id": "AMAP.07.1c86",
   "box": "place",
   "jp": "西の下町　　　　　　　　　",
-  "en": ""
+  "en": "West Old Town"
  },
  {
   "id": "AMAP.07.1cc2",
   "box": "place",
   "jp": "東の下町　　　　　　　　　",
-  "en": ""
+  "en": "East Old Town"
  },
  {
   "id": "AMAP.07.1cfe",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.07.1d3a",
   "box": "place",
   "jp": "靴屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Shoe Shop"
  },
  {
   "id": "AMAP.07.1d76",
   "box": "place",
   "jp": "コンテスト事務局　　　　　",
-  "en": ""
+  "en": "Contest Office"
  },
  {
   "id": "AMAP.07.1db2",
   "box": "place",
   "jp": "張鳳の屋敷　　　　　　　　",
-  "en": ""
+  "en": "Choho's Mansion"
  },
  {
   "id": "AMAP.07.1dee",
   "box": "place",
   "jp": "食堂　　　　　　　　　　　",
-  "en": ""
+  "en": "Diner"
  },
  {
   "id": "AMAP.07.1e2a",
   "box": "place",
   "jp": "スポーツ店　　　　　　　　",
-  "en": ""
+  "en": "Sports Shop"
  },
  {
   "id": "AMAP.07.1e66",
   "box": "place",
   "jp": "玄武ヶ原　　　　　　　　　",
-  "en": ""
+  "en": "Genbu Plain"
  },
  {
   "id": "AMAP.07.1ea2",
   "box": "place",
   "jp": "コンテスト会場　　　　　　",
-  "en": ""
+  "en": "Contest Hall"
  },
  {
   "id": "AMAP.08.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.08.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.08.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.08.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.08.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.08.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.08.0af9",
@@ -1605,25 +1605,25 @@
   "id": "AMAP.08.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.08.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.08.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.08.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.08.0b6a",
@@ -1665,133 +1665,133 @@
   "id": "AMAP.08.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.08.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.08.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.08.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.08.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.08.1b76",
   "box": "place",
   "jp": "穿雲関・城門　　　　　　　",
-  "en": ""
+  "en": "Senun Pass: Gate"
  },
  {
   "id": "AMAP.08.1bb2",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.08.1bee",
   "box": "place",
   "jp": "東の民家　　　　　　　　　",
-  "en": ""
+  "en": "East House"
  },
  {
   "id": "AMAP.08.1c2a",
   "box": "place",
   "jp": "下町　　　　　　　　　　　",
-  "en": ""
+  "en": "Old Town"
  },
  {
   "id": "AMAP.08.1c66",
   "box": "place",
   "jp": "繁華街　　　　　　　　　　",
-  "en": ""
+  "en": "Shopping Street"
  },
  {
   "id": "AMAP.08.1ca2",
   "box": "place",
   "jp": "廃寺　　　　　　　　　　　",
-  "en": ""
+  "en": "Abandoned Temple"
  },
  {
   "id": "AMAP.08.1cde",
   "box": "place",
   "jp": "廃寺堂内　　　　　　　　　",
-  "en": ""
+  "en": "Inside the Temple"
  },
  {
   "id": "AMAP.08.1d1a",
   "box": "place",
   "jp": "大富豪の屋敷　　　　　　　",
-  "en": ""
+  "en": "Tycoon's Mansion"
  },
  {
   "id": "AMAP.08.1d56",
   "box": "place",
   "jp": "裏庭　　　　　　　　　　　",
-  "en": ""
+  "en": "Back Yard"
  },
  {
   "id": "AMAP.08.1d92",
   "box": "place",
   "jp": "薬屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Medicine Shop"
  },
  {
   "id": "AMAP.08.1dce",
   "box": "place",
   "jp": "穿雲荒野　　　　　　　　　",
-  "en": ""
+  "en": "Senun Wilds"
  },
  {
   "id": "AMAP.09.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.09.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.09.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.09.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.09.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.09.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.09.0af9",
@@ -1803,25 +1803,25 @@
   "id": "AMAP.09.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.09.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.09.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.09.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.09.0b6a",
@@ -1863,145 +1863,145 @@
   "id": "AMAP.09.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.09.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.09.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.09.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.09.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.09.1ad8",
   "box": "place",
   "jp": "陳塘関・城門　　　　　　　",
-  "en": ""
+  "en": "Chinto Pass: Gate"
  },
  {
   "id": "AMAP.09.1b14",
   "box": "place",
   "jp": "住宅街　　　　　　　　　　",
-  "en": ""
+  "en": "Residential Area"
  },
  {
   "id": "AMAP.09.1b50",
   "box": "place",
   "jp": "李靖の屋敷　　　　　　　　",
-  "en": ""
+  "en": "Sei Li's Mansion"
  },
  {
   "id": "AMAP.09.1b8c",
   "box": "place",
   "jp": "市場　　　　　　　　　　　",
-  "en": ""
+  "en": "Market"
  },
  {
   "id": "AMAP.09.1bc8",
   "box": "place",
   "jp": "薬屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Medicine Shop"
  },
  {
   "id": "AMAP.09.1c04",
   "box": "place",
   "jp": "居酒屋　　　　　　　　　　",
-  "en": ""
+  "en": "Tavern"
  },
  {
   "id": "AMAP.09.1c40",
   "box": "place",
   "jp": "宿屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Inn"
  },
  {
   "id": "AMAP.09.1c7c",
   "box": "place",
   "jp": "稲妻ヶ岳・ふもと　　　　　",
-  "en": ""
+  "en": "Lightning Peak: Foot"
  },
  {
   "id": "AMAP.09.1cb8",
   "box": "place",
   "jp": "稲妻ヶ岳・山頂　　　　　　",
-  "en": ""
+  "en": "Lightning Peak: Top"
  },
  {
   "id": "AMAP.09.1cf4",
   "box": "place",
   "jp": "九龍川の橋　　　　　　　　",
-  "en": ""
+  "en": "Kuryu River Bridge"
  },
  {
   "id": "AMAP.09.1d30",
   "box": "place",
   "jp": "九龍川の滝　　　　　　　　",
-  "en": ""
+  "en": "Kuryu River Falls"
  },
  {
   "id": "AMAP.09.1d6c",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.09.1da8",
   "box": "place",
   "jp": "薬屋の地下　　　　　　　　",
-  "en": ""
+  "en": "Medicine Shop Cellar"
  },
  {
   "id": "AMAP.0a.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.0a.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.0a.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.0a.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.0a.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.0a.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.0a.0af9",
@@ -2013,25 +2013,25 @@
   "id": "AMAP.0a.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.0a.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.0a.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.0a.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.0a.0b6a",
@@ -2073,145 +2073,145 @@
   "id": "AMAP.0a.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.0a.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.0a.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.0a.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.0a.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.0a.1ad8",
   "box": "place",
   "jp": "荒野　　　　　　　　　　　",
-  "en": ""
+  "en": "Wasteland"
  },
  {
   "id": "AMAP.0a.1b14",
   "box": "place",
   "jp": "臨潼関・城門　　　　　　　",
-  "en": ""
+  "en": "Rindo Pass: Gate"
  },
  {
   "id": "AMAP.0a.1b50",
   "box": "place",
   "jp": "広場　　　　　　　　　　　",
-  "en": ""
+  "en": "Square"
  },
  {
   "id": "AMAP.0a.1b8c",
   "box": "place",
   "jp": "西の下町　　　　　　　　　",
-  "en": ""
+  "en": "West Old Town"
  },
  {
   "id": "AMAP.0a.1bc8",
   "box": "place",
   "jp": "東の下町　　　　　　　　　",
-  "en": ""
+  "en": "East Old Town"
  },
  {
   "id": "AMAP.0a.1c04",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.0a.1c40",
   "box": "place",
   "jp": "靴屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Shoe Shop"
  },
  {
   "id": "AMAP.0a.1c7c",
   "box": "place",
   "jp": "コンテスト事務局　　　　　",
-  "en": ""
+  "en": "Contest Office"
  },
  {
   "id": "AMAP.0a.1cb8",
   "box": "place",
   "jp": "張鳳の屋敷　　　　　　　　",
-  "en": ""
+  "en": "Choho's Mansion"
  },
  {
   "id": "AMAP.0a.1cf4",
   "box": "place",
   "jp": "食堂　　　　　　　　　　　",
-  "en": ""
+  "en": "Diner"
  },
  {
   "id": "AMAP.0a.1d30",
   "box": "place",
   "jp": "スポーツ店　　　　　　　　",
-  "en": ""
+  "en": "Sports Shop"
  },
  {
   "id": "AMAP.0a.1d6c",
   "box": "place",
   "jp": "玄武ヶ原　　　　　　　　　",
-  "en": ""
+  "en": "Genbu Plain"
  },
  {
   "id": "AMAP.0a.1da8",
   "box": "place",
   "jp": "コンテスト会場　　　　　　",
-  "en": ""
+  "en": "Contest Hall"
  },
  {
   "id": "AMAP.0b.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.0b.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.0b.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.0b.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.0b.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.0b.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.0b.0af9",
@@ -2223,25 +2223,25 @@
   "id": "AMAP.0b.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.0b.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.0b.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.0b.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.0b.0b6a",
@@ -2283,145 +2283,145 @@
   "id": "AMAP.0b.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.0b.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.0b.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.0b.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.0b.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.0b.1a9a",
   "box": "place",
   "jp": "荒野　　　　　　　　　　　",
-  "en": ""
+  "en": "Wasteland"
  },
  {
   "id": "AMAP.0b.1ad6",
   "box": "place",
   "jp": "臨潼関・城門　　　　　　　",
-  "en": ""
+  "en": "Rindo Pass: Gate"
  },
  {
   "id": "AMAP.0b.1b12",
   "box": "place",
   "jp": "広場　　　　　　　　　　　",
-  "en": ""
+  "en": "Square"
  },
  {
   "id": "AMAP.0b.1b4e",
   "box": "place",
   "jp": "西の下町　　　　　　　　　",
-  "en": ""
+  "en": "West Old Town"
  },
  {
   "id": "AMAP.0b.1b8a",
   "box": "place",
   "jp": "東の下町　　　　　　　　　",
-  "en": ""
+  "en": "East Old Town"
  },
  {
   "id": "AMAP.0b.1bc6",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.0b.1c02",
   "box": "place",
   "jp": "靴屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Shoe Shop"
  },
  {
   "id": "AMAP.0b.1c3e",
   "box": "place",
   "jp": "コンテスト事務局　　　　　",
-  "en": ""
+  "en": "Contest Office"
  },
  {
   "id": "AMAP.0b.1c7a",
   "box": "place",
   "jp": "張鳳の屋敷　　　　　　　　",
-  "en": ""
+  "en": "Choho's Mansion"
  },
  {
   "id": "AMAP.0b.1cb6",
   "box": "place",
   "jp": "食堂　　　　　　　　　　　",
-  "en": ""
+  "en": "Diner"
  },
  {
   "id": "AMAP.0b.1cf2",
   "box": "place",
   "jp": "スポーツ店　　　　　　　　",
-  "en": ""
+  "en": "Sports Shop"
  },
  {
   "id": "AMAP.0b.1d2e",
   "box": "place",
   "jp": "玄武ヶ原　　　　　　　　　",
-  "en": ""
+  "en": "Genbu Plain"
  },
  {
   "id": "AMAP.0b.1d6a",
   "box": "place",
   "jp": "コンテスト会場　　　　　　",
-  "en": ""
+  "en": "Contest Hall"
  },
  {
   "id": "AMAP.0c.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.0c.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.0c.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.0c.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.0c.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.0c.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.0c.0af9",
@@ -2433,25 +2433,25 @@
   "id": "AMAP.0c.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.0c.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.0c.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.0c.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.0c.0b6a",
@@ -2493,133 +2493,133 @@
   "id": "AMAP.0c.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.0c.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.0c.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.0c.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.0c.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.0c.1bca",
   "box": "place",
   "jp": "穿雲関・城門　　　　　　　",
-  "en": ""
+  "en": "Senun Pass: Gate"
  },
  {
   "id": "AMAP.0c.1c06",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.0c.1c42",
   "box": "place",
   "jp": "東の民家　　　　　　　　　",
-  "en": ""
+  "en": "East House"
  },
  {
   "id": "AMAP.0c.1c7e",
   "box": "place",
   "jp": "下町　　　　　　　　　　　",
-  "en": ""
+  "en": "Old Town"
  },
  {
   "id": "AMAP.0c.1cba",
   "box": "place",
   "jp": "繁華街　　　　　　　　　　",
-  "en": ""
+  "en": "Shopping Street"
  },
  {
   "id": "AMAP.0c.1cf6",
   "box": "place",
   "jp": "廃寺　　　　　　　　　　　",
-  "en": ""
+  "en": "Abandoned Temple"
  },
  {
   "id": "AMAP.0c.1d32",
   "box": "place",
   "jp": "廃寺堂内　　　　　　　　　",
-  "en": ""
+  "en": "Inside the Temple"
  },
  {
   "id": "AMAP.0c.1d6e",
   "box": "place",
   "jp": "大富豪の屋敷　　　　　　　",
-  "en": ""
+  "en": "Tycoon's Mansion"
  },
  {
   "id": "AMAP.0c.1daa",
   "box": "place",
   "jp": "裏庭　　　　　　　　　　　",
-  "en": ""
+  "en": "Back Yard"
  },
  {
   "id": "AMAP.0c.1de6",
   "box": "place",
   "jp": "薬屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Medicine Shop"
  },
  {
   "id": "AMAP.0c.1e22",
   "box": "place",
   "jp": "穿雲荒野　　　　　　　　　",
-  "en": ""
+  "en": "Senun Wilds"
  },
  {
   "id": "AMAP.0d.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.0d.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.0d.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.0d.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.0d.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.0d.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.0d.0af9",
@@ -2631,25 +2631,25 @@
   "id": "AMAP.0d.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.0d.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.0d.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.0d.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.0d.0b6a",
@@ -2691,139 +2691,139 @@
   "id": "AMAP.0d.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.0d.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.0d.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.0d.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.0d.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.0d.1b9a",
   "box": "place",
   "jp": "朝歌・城門　　　　　　　　",
-  "en": ""
+  "en": "Choka: Gate"
  },
  {
   "id": "AMAP.0d.1bd6",
   "box": "place",
   "jp": "西の繁華街　　　　　　　　",
-  "en": ""
+  "en": "West Shopping Street"
  },
  {
   "id": "AMAP.0d.1c12",
   "box": "place",
   "jp": "東の繁華街　　　　　　　　",
-  "en": ""
+  "en": "East Shopping Street"
  },
  {
   "id": "AMAP.0d.1c4e",
   "box": "place",
   "jp": "西の下町　　　　　　　　　",
-  "en": ""
+  "en": "West Old Town"
  },
  {
   "id": "AMAP.0d.1c8a",
   "box": "place",
   "jp": "東の下町　　　　　　　　　",
-  "en": ""
+  "en": "East Old Town"
  },
  {
   "id": "AMAP.0d.1cc6",
   "box": "place",
   "jp": "住宅街　　　　　　　　　　",
-  "en": ""
+  "en": "Residential Area"
  },
  {
   "id": "AMAP.0d.1d02",
   "box": "place",
   "jp": "禁城・城門　　　　　　　　",
-  "en": ""
+  "en": "Forbidden Palace Gate"
  },
  {
   "id": "AMAP.0d.1d3e",
   "box": "place",
   "jp": "黄飛虎の屋敷　　　　　　　",
-  "en": ""
+  "en": "Hiko Ko's Mansion"
  },
  {
   "id": "AMAP.0d.1d7a",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.0d.1db6",
   "box": "place",
   "jp": "東の民家　　　　　　　　　",
-  "en": ""
+  "en": "East House"
  },
  {
   "id": "AMAP.0d.1df2",
   "box": "place",
   "jp": "食堂　　　　　　　　　　　",
-  "en": ""
+  "en": "Diner"
  },
  {
   "id": "AMAP.0d.1e2e",
   "box": "place",
   "jp": "朝歌郊外　　　　　　　　　",
-  "en": ""
+  "en": "Outskirts of Choka"
  },
  {
   "id": "AMAP.0e.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.0e.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.0e.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.0e.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.0e.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.0e.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.0e.0af9",
@@ -2835,25 +2835,25 @@
   "id": "AMAP.0e.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.0e.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.0e.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.0e.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.0e.0b6a",
@@ -2895,115 +2895,115 @@
   "id": "AMAP.0e.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.0e.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.0e.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.0e.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.0e.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.0e.1c96",
   "box": "place",
   "jp": "痲池城・城門　　　　　　　",
-  "en": ""
+  "en": "Menchi Castle: Gate"
  },
  {
   "id": "AMAP.0e.1cd2",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.0e.1d0e",
   "box": "place",
   "jp": "修行場　　　　　　　　　　",
-  "en": ""
+  "en": "Training Ground"
  },
  {
   "id": "AMAP.0e.1d4a",
   "box": "place",
   "jp": "城内１　　　　　　　　　　",
-  "en": ""
+  "en": "Castle 1"
  },
  {
   "id": "AMAP.0e.1d86",
   "box": "place",
   "jp": "城内２　　　　　　　　　　",
-  "en": ""
+  "en": "Castle 2"
  },
  {
   "id": "AMAP.0e.1dc2",
   "box": "place",
   "jp": "城内３　　　　　　　　　　",
-  "en": ""
+  "en": "Castle 3"
  },
  {
   "id": "AMAP.0e.1dfe",
   "box": "place",
   "jp": "城内４　　　　　　　　　　",
-  "en": ""
+  "en": "Castle 4"
  },
  {
   "id": "AMAP.0e.1e3a",
   "box": "place",
   "jp": "城内５　　　　　　　　　　",
-  "en": ""
+  "en": "Castle 5"
  },
  {
   "id": "AMAP.0f.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.0f.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.0f.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.0f.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.0f.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.0f.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.0f.0af9",
@@ -3015,25 +3015,25 @@
   "id": "AMAP.0f.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.0f.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.0f.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.0f.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.0f.0b6a",
@@ -3075,139 +3075,139 @@
   "id": "AMAP.0f.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.0f.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.0f.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.0f.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.0f.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.0f.2326",
   "box": "place",
   "jp": "陳塘関・城門　　　　　　　",
-  "en": ""
+  "en": "Chinto Pass: Gate"
  },
  {
   "id": "AMAP.0f.2362",
   "box": "place",
   "jp": "住宅街　　　　　　　　　　",
-  "en": ""
+  "en": "Residential Area"
  },
  {
   "id": "AMAP.0f.239e",
   "box": "place",
   "jp": "李靖の屋敷　　　　　　　　",
-  "en": ""
+  "en": "Sei Li's Mansion"
  },
  {
   "id": "AMAP.0f.23da",
   "box": "place",
   "jp": "市場　　　　　　　　　　　",
-  "en": ""
+  "en": "Market"
  },
  {
   "id": "AMAP.0f.2416",
   "box": "place",
   "jp": "薬屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Medicine Shop"
  },
  {
   "id": "AMAP.0f.2452",
   "box": "place",
   "jp": "食堂　　　　　　　　　　　",
-  "en": ""
+  "en": "Diner"
  },
  {
   "id": "AMAP.0f.248e",
   "box": "place",
   "jp": "宿屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Inn"
  },
  {
   "id": "AMAP.0f.24ca",
   "box": "place",
   "jp": "稲妻ヶ岳・ふもと　　　　　",
-  "en": ""
+  "en": "Lightning Peak: Foot"
  },
  {
   "id": "AMAP.0f.2506",
   "box": "place",
   "jp": "稲妻ヶ岳・山頂　　　　　　",
-  "en": ""
+  "en": "Lightning Peak: Top"
  },
  {
   "id": "AMAP.0f.2542",
   "box": "place",
   "jp": "九龍川の橋　　　　　　　　",
-  "en": ""
+  "en": "Kuryu River Bridge"
  },
  {
   "id": "AMAP.0f.257e",
   "box": "place",
   "jp": "九龍川の滝　　　　　　　　",
-  "en": ""
+  "en": "Kuryu River Falls"
  },
  {
   "id": "AMAP.0f.25ba",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.10.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.10.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.10.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.10.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.10.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.10.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.10.0af9",
@@ -3219,25 +3219,25 @@
   "id": "AMAP.10.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.10.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.10.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.10.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.10.0b6a",
@@ -3279,145 +3279,145 @@
   "id": "AMAP.10.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.10.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.10.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.10.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.10.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.10.20e0",
   "box": "place",
   "jp": "荒野　　　　　　　　　　　",
-  "en": ""
+  "en": "Wasteland"
  },
  {
   "id": "AMAP.10.211c",
   "box": "place",
   "jp": "臨潼関・城門　　　　　　　",
-  "en": ""
+  "en": "Rindo Pass: Gate"
  },
  {
   "id": "AMAP.10.2158",
   "box": "place",
   "jp": "広場　　　　　　　　　　　",
-  "en": ""
+  "en": "Square"
  },
  {
   "id": "AMAP.10.2194",
   "box": "place",
   "jp": "西の下町　　　　　　　　　",
-  "en": ""
+  "en": "West Old Town"
  },
  {
   "id": "AMAP.10.21d0",
   "box": "place",
   "jp": "東の下町　　　　　　　　　",
-  "en": ""
+  "en": "East Old Town"
  },
  {
   "id": "AMAP.10.220c",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.10.2248",
   "box": "place",
   "jp": "靴屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Shoe Shop"
  },
  {
   "id": "AMAP.10.2284",
   "box": "place",
   "jp": "コンテスト事務局　　　　　",
-  "en": ""
+  "en": "Contest Office"
  },
  {
   "id": "AMAP.10.22c0",
   "box": "place",
   "jp": "張鳳の屋敷　　　　　　　　",
-  "en": ""
+  "en": "Choho's Mansion"
  },
  {
   "id": "AMAP.10.22fc",
   "box": "place",
   "jp": "食堂　　　　　　　　　　　",
-  "en": ""
+  "en": "Diner"
  },
  {
   "id": "AMAP.10.2338",
   "box": "place",
   "jp": "スポーツ店　　　　　　　　",
-  "en": ""
+  "en": "Sports Shop"
  },
  {
   "id": "AMAP.10.2374",
   "box": "place",
   "jp": "玄武ヶ原　　　　　　　　　",
-  "en": ""
+  "en": "Genbu Plain"
  },
  {
   "id": "AMAP.10.23b0",
   "box": "place",
   "jp": "コンテスト会場　　　　　　",
-  "en": ""
+  "en": "Contest Hall"
  },
  {
   "id": "AMAP.11.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.11.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.11.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.11.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.11.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.11.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.11.0af9",
@@ -3429,25 +3429,25 @@
   "id": "AMAP.11.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.11.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.11.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.11.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.11.0b6a",
@@ -3489,157 +3489,157 @@
   "id": "AMAP.11.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.11.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.11.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.11.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.11.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.11.1c2e",
   "box": "place",
   "jp": "穿雲関・城門　　　　　　　",
-  "en": ""
+  "en": "Senun Pass: Gate"
  },
  {
   "id": "AMAP.11.1c6a",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.11.1ca6",
   "box": "place",
   "jp": "東の民家　　　　　　　　　",
-  "en": ""
+  "en": "East House"
  },
  {
   "id": "AMAP.11.1ce2",
   "box": "place",
   "jp": "下町　　　　　　　　　　　",
-  "en": ""
+  "en": "Old Town"
  },
  {
   "id": "AMAP.11.1d1e",
   "box": "place",
   "jp": "繁華街　　　　　　　　　　",
-  "en": ""
+  "en": "Shopping Street"
  },
  {
   "id": "AMAP.11.1d5a",
   "box": "place",
   "jp": "廃寺　　　　　　　　　　　",
-  "en": ""
+  "en": "Abandoned Temple"
  },
  {
   "id": "AMAP.11.1d96",
   "box": "place",
   "jp": "廃寺堂内　　　　　　　　　",
-  "en": ""
+  "en": "Inside the Temple"
  },
  {
   "id": "AMAP.11.1dd2",
   "box": "place",
   "jp": "大富豪の屋敷　　　　　　　",
-  "en": ""
+  "en": "Tycoon's Mansion"
  },
  {
   "id": "AMAP.11.1e0e",
   "box": "place",
   "jp": "裏庭　　　　　　　　　　　",
-  "en": ""
+  "en": "Back Yard"
  },
  {
   "id": "AMAP.11.1e4a",
   "box": "place",
   "jp": "薬屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Medicine Shop"
  },
  {
   "id": "AMAP.11.1e86",
   "box": "place",
   "jp": "北の民家　　　　　　　　　",
-  "en": ""
+  "en": "North House"
  },
  {
   "id": "AMAP.11.1ec2",
   "box": "place",
   "jp": "西の民家　　　　　　　　　",
-  "en": ""
+  "en": "West House"
  },
  {
   "id": "AMAP.11.1efe",
   "box": "place",
   "jp": "宿屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Inn"
  },
  {
   "id": "AMAP.11.1f3a",
   "box": "place",
   "jp": "裏門　　　　　　　　　　　",
-  "en": ""
+  "en": "Back Gate"
  },
  {
   "id": "AMAP.11.1f76",
   "box": "place",
   "jp": "穿雲荒野　　　　　　　　　",
-  "en": ""
+  "en": "Senun Wilds"
  },
  {
   "id": "AMAP.13.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.13.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.13.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.13.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.13.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.13.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.13.0af9",
@@ -3651,25 +3651,25 @@
   "id": "AMAP.13.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.13.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.13.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.13.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.13.0b6a",
@@ -3711,157 +3711,157 @@
   "id": "AMAP.13.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.13.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.13.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.13.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.13.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.13.1ab8",
   "box": "place",
   "jp": "穿雲関・城門　　　　　　　",
-  "en": ""
+  "en": "Senun Pass: Gate"
  },
  {
   "id": "AMAP.13.1af4",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.13.1b30",
   "box": "place",
   "jp": "東の民家　　　　　　　　　",
-  "en": ""
+  "en": "East House"
  },
  {
   "id": "AMAP.13.1b6c",
   "box": "place",
   "jp": "下町　　　　　　　　　　　",
-  "en": ""
+  "en": "Old Town"
  },
  {
   "id": "AMAP.13.1ba8",
   "box": "place",
   "jp": "繁華街　　　　　　　　　　",
-  "en": ""
+  "en": "Shopping Street"
  },
  {
   "id": "AMAP.13.1be4",
   "box": "place",
   "jp": "廃寺　　　　　　　　　　　",
-  "en": ""
+  "en": "Abandoned Temple"
  },
  {
   "id": "AMAP.13.1c20",
   "box": "place",
   "jp": "廃寺堂内　　　　　　　　　",
-  "en": ""
+  "en": "Inside the Temple"
  },
  {
   "id": "AMAP.13.1c5c",
   "box": "place",
   "jp": "大富豪の屋敷　　　　　　　",
-  "en": ""
+  "en": "Tycoon's Mansion"
  },
  {
   "id": "AMAP.13.1c98",
   "box": "place",
   "jp": "裏庭　　　　　　　　　　　",
-  "en": ""
+  "en": "Back Yard"
  },
  {
   "id": "AMAP.13.1cd4",
   "box": "place",
   "jp": "薬屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Medicine Shop"
  },
  {
   "id": "AMAP.13.1d10",
   "box": "place",
   "jp": "北の民家　　　　　　　　　",
-  "en": ""
+  "en": "North House"
  },
  {
   "id": "AMAP.13.1d4c",
   "box": "place",
   "jp": "西の民家　　　　　　　　　",
-  "en": ""
+  "en": "West House"
  },
  {
   "id": "AMAP.13.1d88",
   "box": "place",
   "jp": "宿屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Inn"
  },
  {
   "id": "AMAP.13.1dc4",
   "box": "place",
   "jp": "裏門　　　　　　　　　　　",
-  "en": ""
+  "en": "Back Gate"
  },
  {
   "id": "AMAP.13.1e00",
   "box": "place",
   "jp": "穿雲荒野　　　　　　　　　",
-  "en": ""
+  "en": "Senun Wilds"
  },
  {
   "id": "AMAP.14.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.14.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.14.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.14.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.14.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.14.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.14.0af9",
@@ -3873,25 +3873,25 @@
   "id": "AMAP.14.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.14.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.14.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.14.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.14.0b6a",
@@ -3933,139 +3933,139 @@
   "id": "AMAP.14.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.14.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.14.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.14.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.14.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.14.1c52",
   "box": "place",
   "jp": "朝歌・城門　　　　　　　　",
-  "en": ""
+  "en": "Choka: Gate"
  },
  {
   "id": "AMAP.14.1c8e",
   "box": "place",
   "jp": "西の繁華街　　　　　　　　",
-  "en": ""
+  "en": "West Shopping Street"
  },
  {
   "id": "AMAP.14.1cca",
   "box": "place",
   "jp": "東の繁華街　　　　　　　　",
-  "en": ""
+  "en": "East Shopping Street"
  },
  {
   "id": "AMAP.14.1d06",
   "box": "place",
   "jp": "西の下町　　　　　　　　　",
-  "en": ""
+  "en": "West Old Town"
  },
  {
   "id": "AMAP.14.1d42",
   "box": "place",
   "jp": "東の下町　　　　　　　　　",
-  "en": ""
+  "en": "East Old Town"
  },
  {
   "id": "AMAP.14.1d7e",
   "box": "place",
   "jp": "住宅街　　　　　　　　　　",
-  "en": ""
+  "en": "Residential Area"
  },
  {
   "id": "AMAP.14.1dba",
   "box": "place",
   "jp": "禁城・城門　　　　　　　　",
-  "en": ""
+  "en": "Forbidden Palace Gate"
  },
  {
   "id": "AMAP.14.1df6",
   "box": "place",
   "jp": "黄飛虎の屋敷　　　　　　　",
-  "en": ""
+  "en": "Hiko Ko's Mansion"
  },
  {
   "id": "AMAP.14.1e32",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.14.1e6e",
   "box": "place",
   "jp": "東の民家　　　　　　　　　",
-  "en": ""
+  "en": "East House"
  },
  {
   "id": "AMAP.14.1eaa",
   "box": "place",
   "jp": "食堂　　　　　　　　　　　",
-  "en": ""
+  "en": "Diner"
  },
  {
   "id": "AMAP.14.1ee6",
   "box": "place",
   "jp": "朝歌郊外　　　　　　　　　",
-  "en": ""
+  "en": "Outskirts of Choka"
  },
  {
   "id": "AMAP.15.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.15.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.15.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.15.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.15.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.15.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.15.0af9",
@@ -4077,25 +4077,25 @@
   "id": "AMAP.15.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.15.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.15.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.15.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.15.0b6a",
@@ -4137,205 +4137,205 @@
   "id": "AMAP.15.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.15.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.15.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.15.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.15.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.15.1d6e",
   "box": "place",
   "jp": "侵入口　　　　　　　　　　",
-  "en": ""
+  "en": "Way In"
  },
  {
   "id": "AMAP.15.1daa",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.15.1de6",
   "box": "place",
   "jp": "修行場　　　　　　　　　　",
-  "en": ""
+  "en": "Training Ground"
  },
  {
   "id": "AMAP.15.1e22",
   "box": "place",
   "jp": "検問所　　　　　　　　　　",
-  "en": ""
+  "en": "Checkpoint"
  },
  {
   "id": "AMAP.15.1e5e",
   "box": "place",
   "jp": "九竜島　　　　　　　　　　",
-  "en": ""
+  "en": "Kuryu Island"
  },
  {
   "id": "AMAP.15.1e9a",
   "box": "place",
   "jp": "聞仲の島　　　　　　　　　",
-  "en": ""
+  "en": "Bunchu's Island"
  },
  {
   "id": "AMAP.15.1ed6",
   "box": "place",
   "jp": "一妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 1"
  },
  {
   "id": "AMAP.15.1f12",
   "box": "place",
   "jp": "三妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 3"
  },
  {
   "id": "AMAP.15.1f4e",
   "box": "place",
   "jp": "六妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 6"
  },
  {
   "id": "AMAP.15.1f8a",
   "box": "place",
   "jp": "二妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 2"
  },
  {
   "id": "AMAP.15.1fc6",
   "box": "place",
   "jp": "四妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 4"
  },
  {
   "id": "AMAP.15.2002",
   "box": "place",
   "jp": "五妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 5"
  },
  {
   "id": "AMAP.15.203e",
   "box": "place",
   "jp": "牢獄島六　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 6"
  },
  {
   "id": "AMAP.15.207a",
   "box": "place",
   "jp": "牢獄島一　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 1"
  },
  {
   "id": "AMAP.15.20b6",
   "box": "place",
   "jp": "牢獄島五　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 5"
  },
  {
   "id": "AMAP.15.20f2",
   "box": "place",
   "jp": "牢獄島九　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 9"
  },
  {
   "id": "AMAP.15.212e",
   "box": "place",
   "jp": "牢獄島七　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 7"
  },
  {
   "id": "AMAP.15.216a",
   "box": "place",
   "jp": "牢獄島四　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 4"
  },
  {
   "id": "AMAP.15.21a6",
   "box": "place",
   "jp": "牢獄島八　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 8"
  },
  {
   "id": "AMAP.15.21e2",
   "box": "place",
   "jp": "牢獄島二　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 2"
  },
  {
   "id": "AMAP.15.221e",
   "box": "place",
   "jp": "牢獄島十　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 10"
  },
  {
   "id": "AMAP.15.225a",
   "box": "place",
   "jp": "牢獄島三　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 3"
  },
  {
   "id": "AMAP.15.2296",
   "box": "place",
   "jp": "記録島　　　　　　　　　　",
-  "en": ""
+  "en": "Record Isle"
  },
  {
   "id": "AMAP.16.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.16.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.16.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.16.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.16.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.16.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.16.0af9",
@@ -4347,25 +4347,25 @@
   "id": "AMAP.16.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.16.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.16.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.16.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.16.0b6a",
@@ -4407,121 +4407,121 @@
   "id": "AMAP.16.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.16.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.16.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.16.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.16.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.16.1d36",
   "box": "place",
   "jp": "村の入口　　　　　　　　　",
-  "en": ""
+  "en": "Village Entrance"
  },
  {
   "id": "AMAP.16.1d72",
   "box": "place",
   "jp": "村の広場　　　　　　　　　",
-  "en": ""
+  "en": "Village Square"
  },
  {
   "id": "AMAP.16.1dae",
   "box": "place",
   "jp": "川岸　　　　　　　　　　　",
-  "en": ""
+  "en": "Riverbank"
  },
  {
   "id": "AMAP.16.1dea",
   "box": "place",
   "jp": "トンネル東口　　　　　　　",
-  "en": ""
+  "en": "Tunnel: East End"
  },
  {
   "id": "AMAP.16.1e26",
   "box": "place",
   "jp": "トンネル西口　　　　　　　",
-  "en": ""
+  "en": "Tunnel: West End"
  },
  {
   "id": "AMAP.16.1e62",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.16.1e9e",
   "box": "place",
   "jp": "南の民家　　　　　　　　　",
-  "en": ""
+  "en": "South House"
  },
  {
   "id": "AMAP.16.1eda",
   "box": "place",
   "jp": "北の民家　　　　　　　　　",
-  "en": ""
+  "en": "North House"
  },
  {
   "id": "AMAP.16.1f16",
   "box": "place",
   "jp": "集会所　　　　　　　　　　",
-  "en": ""
+  "en": "Meeting Hall"
  },
  {
   "id": "AMAP.17.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.17.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.17.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.17.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.17.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.17.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.17.0af9",
@@ -4533,25 +4533,25 @@
   "id": "AMAP.17.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.17.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.17.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.17.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.17.0b6a",
@@ -4593,205 +4593,205 @@
   "id": "AMAP.17.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.17.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.17.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.17.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.17.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.17.1b6a",
   "box": "place",
   "jp": "侵入口　　　　　　　　　　",
-  "en": ""
+  "en": "Way In"
  },
  {
   "id": "AMAP.17.1ba6",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.17.1be2",
   "box": "place",
   "jp": "修行場　　　　　　　　　　",
-  "en": ""
+  "en": "Training Ground"
  },
  {
   "id": "AMAP.17.1c1e",
   "box": "place",
   "jp": "検問所　　　　　　　　　　",
-  "en": ""
+  "en": "Checkpoint"
  },
  {
   "id": "AMAP.17.1c5a",
   "box": "place",
   "jp": "九竜島　　　　　　　　　　",
-  "en": ""
+  "en": "Kuryu Island"
  },
  {
   "id": "AMAP.17.1c96",
   "box": "place",
   "jp": "聞仲の島　　　　　　　　　",
-  "en": ""
+  "en": "Bunchu's Island"
  },
  {
   "id": "AMAP.17.1cd2",
   "box": "place",
   "jp": "一妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 1"
  },
  {
   "id": "AMAP.17.1d0e",
   "box": "place",
   "jp": "三妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 3"
  },
  {
   "id": "AMAP.17.1d4a",
   "box": "place",
   "jp": "六妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 6"
  },
  {
   "id": "AMAP.17.1d86",
   "box": "place",
   "jp": "二妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 2"
  },
  {
   "id": "AMAP.17.1dc2",
   "box": "place",
   "jp": "四妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 4"
  },
  {
   "id": "AMAP.17.1dfe",
   "box": "place",
   "jp": "五妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 5"
  },
  {
   "id": "AMAP.17.1e3a",
   "box": "place",
   "jp": "牢獄島六　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 6"
  },
  {
   "id": "AMAP.17.1e76",
   "box": "place",
   "jp": "牢獄島一　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 1"
  },
  {
   "id": "AMAP.17.1eb2",
   "box": "place",
   "jp": "牢獄島五　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 5"
  },
  {
   "id": "AMAP.17.1eee",
   "box": "place",
   "jp": "牢獄島九　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 9"
  },
  {
   "id": "AMAP.17.1f2a",
   "box": "place",
   "jp": "牢獄島七　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 7"
  },
  {
   "id": "AMAP.17.1f66",
   "box": "place",
   "jp": "牢獄島四　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 4"
  },
  {
   "id": "AMAP.17.1fa2",
   "box": "place",
   "jp": "牢獄島八　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 8"
  },
  {
   "id": "AMAP.17.1fde",
   "box": "place",
   "jp": "牢獄島二　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 2"
  },
  {
   "id": "AMAP.17.201a",
   "box": "place",
   "jp": "牢獄島十　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 10"
  },
  {
   "id": "AMAP.17.2056",
   "box": "place",
   "jp": "牢獄島三　　　　　　　　　",
-  "en": ""
+  "en": "Prison Isle 3"
  },
  {
   "id": "AMAP.17.2092",
   "box": "place",
   "jp": "記録島　　　　　　　　　　",
-  "en": ""
+  "en": "Record Isle"
  },
  {
   "id": "AMAP.18.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.18.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.18.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.18.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.18.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.18.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.18.0af9",
@@ -4803,25 +4803,25 @@
   "id": "AMAP.18.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.18.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.18.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.18.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.18.0b6a",
@@ -4863,109 +4863,109 @@
   "id": "AMAP.18.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.18.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.18.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.18.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.18.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.18.1a40",
   "box": "place",
   "jp": "汜水関・城門　　　　　　　",
-  "en": ""
+  "en": "Shisui Pass: Gate"
  },
  {
   "id": "AMAP.18.1a7c",
   "box": "place",
   "jp": "南市街　　　　　　　　　　",
-  "en": ""
+  "en": "South District"
  },
  {
   "id": "AMAP.18.1ab8",
   "box": "place",
   "jp": "北市街　　　　　　　　　　",
-  "en": ""
+  "en": "North District"
  },
  {
   "id": "AMAP.18.1af4",
   "box": "place",
   "jp": "広場　　　　　　　　　　　",
-  "en": ""
+  "en": "Square"
  },
  {
   "id": "AMAP.18.1b30",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.18.1b6c",
   "box": "place",
   "jp": "汜水楼　　　　　　　　　　",
-  "en": ""
+  "en": "Shisui Tower"
  },
  {
   "id": "AMAP.18.1ba8",
   "box": "place",
   "jp": "荒野　　　　　　　　　　　",
-  "en": ""
+  "en": "Wasteland"
  },
  {
   "id": "AMAP.19.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.19.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.19.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.19.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.19.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.19.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.19.0af9",
@@ -4977,25 +4977,25 @@
   "id": "AMAP.19.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.19.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.19.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.19.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.19.0b6a",
@@ -5037,205 +5037,205 @@
   "id": "AMAP.19.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.19.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.19.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.19.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.19.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.19.1d36",
   "box": "place",
   "jp": "出入口島　　　　　　　　　",
-  "en": ""
+  "en": "Gateway Isle"
  },
  {
   "id": "AMAP.19.1d72",
   "box": "place",
   "jp": "一妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 1"
  },
  {
   "id": "AMAP.19.1dae",
   "box": "place",
   "jp": "二妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 2"
  },
  {
   "id": "AMAP.19.1dea",
   "box": "place",
   "jp": "三妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 3"
  },
  {
   "id": "AMAP.19.1e26",
   "box": "place",
   "jp": "四妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 4"
  },
  {
   "id": "AMAP.19.1e62",
   "box": "place",
   "jp": "五妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 5"
  },
  {
   "id": "AMAP.19.1e9e",
   "box": "place",
   "jp": "六妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 6"
  },
  {
   "id": "AMAP.19.1eda",
   "box": "place",
   "jp": "記録島　　　　　　　　　　",
-  "en": ""
+  "en": "Record Isle"
  },
  {
   "id": "AMAP.19.1f16",
   "box": "place",
   "jp": "修行島　　　　　　　　　　",
-  "en": ""
+  "en": "Training Isle"
  },
  {
   "id": "AMAP.19.1f52",
   "box": "place",
   "jp": "七妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 7"
  },
  {
   "id": "AMAP.19.1f8e",
   "box": "place",
   "jp": "八妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 8"
  },
  {
   "id": "AMAP.19.1fca",
   "box": "place",
   "jp": "九妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 9"
  },
  {
   "id": "AMAP.19.2006",
   "box": "place",
   "jp": "十妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 10"
  },
  {
   "id": "AMAP.19.2042",
   "box": "place",
   "jp": "十一妖島　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 11"
  },
  {
   "id": "AMAP.19.207e",
   "box": "place",
   "jp": "記録島２　　　　　　　　　",
-  "en": ""
+  "en": "Record Isle 2"
  },
  {
   "id": "AMAP.19.20ba",
   "box": "place",
   "jp": "十二妖島　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 12"
  },
  {
   "id": "AMAP.19.20f6",
   "box": "place",
   "jp": "？？？　　　　　　　　　　",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "AMAP.19.2132",
   "box": "place",
   "jp": "十三妖島　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 13"
  },
  {
   "id": "AMAP.19.216e",
   "box": "place",
   "jp": "十天君の島　　　　　　　　",
-  "en": ""
+  "en": "Juttenkun's Isle"
  },
  {
   "id": "AMAP.19.21aa",
   "box": "place",
   "jp": "十四妖島　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 14"
  },
  {
   "id": "AMAP.19.21e6",
   "box": "place",
   "jp": "控えの島　　　　　　　　　",
-  "en": ""
+  "en": "Waiting Isle"
  },
  {
   "id": "AMAP.19.2222",
   "box": "place",
   "jp": "通天教主の島　　　　　　　",
-  "en": ""
+  "en": "Tsuten Kyoshu's Isle"
  },
  {
   "id": "AMAP.19.225e",
   "box": "place",
   "jp": "隠れ島　　　　　　　　　　",
-  "en": ""
+  "en": "Hidden Isle"
  },
  {
   "id": "AMAP.1a.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.1a.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.1a.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.1a.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.1a.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.1a.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.1a.0af9",
@@ -5247,25 +5247,25 @@
   "id": "AMAP.1a.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.1a.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.1a.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.1a.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.1a.0b6a",
@@ -5307,229 +5307,229 @@
   "id": "AMAP.1a.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.1a.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.1a.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.1a.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.1a.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.1a.1d22",
   "box": "place",
   "jp": "出入口島　　　　　　　　　",
-  "en": ""
+  "en": "Gateway Isle"
  },
  {
   "id": "AMAP.1a.1d5e",
   "box": "place",
   "jp": "一妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 1"
  },
  {
   "id": "AMAP.1a.1d9a",
   "box": "place",
   "jp": "二妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 2"
  },
  {
   "id": "AMAP.1a.1dd6",
   "box": "place",
   "jp": "三妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 3"
  },
  {
   "id": "AMAP.1a.1e12",
   "box": "place",
   "jp": "四妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 4"
  },
  {
   "id": "AMAP.1a.1e4e",
   "box": "place",
   "jp": "五妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 5"
  },
  {
   "id": "AMAP.1a.1e8a",
   "box": "place",
   "jp": "六妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 6"
  },
  {
   "id": "AMAP.1a.1ec6",
   "box": "place",
   "jp": "修行島　　　　　　　　　　",
-  "en": ""
+  "en": "Training Isle"
  },
  {
   "id": "AMAP.1a.1f02",
   "box": "place",
   "jp": "七妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 7"
  },
  {
   "id": "AMAP.1a.1f3e",
   "box": "place",
   "jp": "八妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 8"
  },
  {
   "id": "AMAP.1a.1f7a",
   "box": "place",
   "jp": "九妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 9"
  },
  {
   "id": "AMAP.1a.1fb6",
   "box": "place",
   "jp": "十妖島　　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 10"
  },
  {
   "id": "AMAP.1a.1ff2",
   "box": "place",
   "jp": "隠れ島　　　　　　　　　　",
-  "en": ""
+  "en": "Hidden Isle"
  },
  {
   "id": "AMAP.1a.202e",
   "box": "place",
   "jp": "記録島１　　　　　　　　　",
-  "en": ""
+  "en": "Record Isle 1"
  },
  {
   "id": "AMAP.1a.206a",
   "box": "place",
   "jp": "十一妖島　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 11"
  },
  {
   "id": "AMAP.1a.20a6",
   "box": "place",
   "jp": "十二妖島　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 12"
  },
  {
   "id": "AMAP.1a.20e2",
   "box": "place",
   "jp": "十三妖島　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 13"
  },
  {
   "id": "AMAP.1a.211e",
   "box": "place",
   "jp": "記録島２　　　　　　　　　",
-  "en": ""
+  "en": "Record Isle 2"
  },
  {
   "id": "AMAP.1a.215a",
   "box": "place",
   "jp": "十四妖島　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 14"
  },
  {
   "id": "AMAP.1a.2196",
   "box": "place",
   "jp": "十五妖島　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 15"
  },
  {
   "id": "AMAP.1a.21d2",
   "box": "place",
   "jp": "十六妖島　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 16"
  },
  {
   "id": "AMAP.1a.220e",
   "box": "place",
   "jp": "中枢部入口　　　　　　　　",
-  "en": ""
+  "en": "Core Entrance"
  },
  {
   "id": "AMAP.1a.224a",
   "box": "place",
   "jp": "金鰲島中枢部　　　　　　　",
-  "en": ""
+  "en": "Kingo Island Core"
  },
  {
   "id": "AMAP.1a.2286",
   "box": "place",
   "jp": "非常口島　　　　　　　　　",
-  "en": ""
+  "en": "Emergency Exit Isle"
  },
  {
   "id": "AMAP.1a.22c2",
   "box": "place",
   "jp": "十七妖島　　　　　　　　　",
-  "en": ""
+  "en": "Yokai Isle 17"
  },
  {
   "id": "AMAP.1a.22fe",
   "box": "place",
   "jp": "王天君の島　　　　　　　　",
-  "en": ""
+  "en": "Otenkun's Isle"
  },
  {
   "id": "AMAP.1a.233a",
   "box": "place",
   "jp": "脱出島　　　　　　　　　　",
-  "en": ""
+  "en": "Escape Isle"
  },
  {
   "id": "AMAP.1b.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.1b.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.1b.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.1b.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.1b.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.1b.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.1b.0af9",
@@ -5541,25 +5541,25 @@
   "id": "AMAP.1b.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.1b.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.1b.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.1b.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.1b.0b6a",
@@ -5601,169 +5601,169 @@
   "id": "AMAP.1b.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.1b.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.1b.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.1b.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.1b.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.1b.1f36",
   "box": "place",
   "jp": "砦の表門　　　　　　　　　",
-  "en": ""
+  "en": "Fort: Front Gate"
  },
  {
   "id": "AMAP.1b.1f72",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.1b.1fae",
   "box": "place",
   "jp": "修行場　　　　　　　　　　",
-  "en": ""
+  "en": "Training Ground"
  },
  {
   "id": "AMAP.1b.1fea",
   "box": "place",
   "jp": "砦の裏門　　　　　　　　　",
-  "en": ""
+  "en": "Fort: Back Gate"
  },
  {
   "id": "AMAP.1b.2026",
   "box": "place",
   "jp": "西岐の丘　　　　　　　　　",
-  "en": ""
+  "en": "Seiki Hill"
  },
  {
   "id": "AMAP.1b.2062",
   "box": "place",
   "jp": "豊邑・城門　　　　　　　　",
-  "en": ""
+  "en": "Hoyu: Gate"
  },
  {
   "id": "AMAP.1b.209e",
   "box": "place",
   "jp": "西の民家　　　　　　　　　",
-  "en": ""
+  "en": "West House"
  },
  {
   "id": "AMAP.1b.20da",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.1b.2116",
   "box": "place",
   "jp": "西の市街　　　　　　　　　",
-  "en": ""
+  "en": "West District"
  },
  {
   "id": "AMAP.1b.2152",
   "box": "place",
   "jp": "東の民家　　　　　　　　　",
-  "en": ""
+  "en": "East House"
  },
  {
   "id": "AMAP.1b.218e",
   "box": "place",
   "jp": "広場　　　　　　　　　　　",
-  "en": ""
+  "en": "Square"
  },
  {
   "id": "AMAP.1b.21ca",
   "box": "place",
   "jp": "下町　　　　　　　　　　　",
-  "en": ""
+  "en": "Old Town"
  },
  {
   "id": "AMAP.1b.2206",
   "box": "place",
   "jp": "薬屋　　　　　　　　　　　",
-  "en": ""
+  "en": "Medicine Shop"
  },
  {
   "id": "AMAP.1b.2242",
   "box": "place",
   "jp": "東の市街　　　　　　　　　",
-  "en": ""
+  "en": "East District"
  },
  {
   "id": "AMAP.1b.227e",
   "box": "place",
   "jp": "豊邑城前　　　　　　　　　",
-  "en": ""
+  "en": "Outside Hoyu Castle"
  },
  {
   "id": "AMAP.1b.22ba",
   "box": "place",
   "jp": "記録屋　　　　　　　　　　",
-  "en": ""
+  "en": "Record Keeper"
  },
  {
   "id": "AMAP.1b.22f6",
   "box": "place",
   "jp": "？？？　　　　　　　　　　",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "AMAP.1c.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.1c.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.1c.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.1c.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.1c.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.1c.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.1c.0af9",
@@ -5775,25 +5775,25 @@
   "id": "AMAP.1c.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.1c.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.1c.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.1c.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.1c.0b6a",
@@ -5835,115 +5835,115 @@
   "id": "AMAP.1c.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.1c.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.1c.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.1c.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.1c.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.1c.1a64",
   "box": "place",
   "jp": "出口　　　　　　　　　　　",
-  "en": ""
+  "en": "Exit"
  },
  {
   "id": "AMAP.1c.1aa0",
   "box": "place",
   "jp": "分れ道　　　　　　　　　　",
-  "en": ""
+  "en": "Fork"
  },
  {
   "id": "AMAP.1c.1adc",
   "box": "place",
   "jp": "行き止まり　　　　　　　　",
-  "en": ""
+  "en": "Dead End"
  },
  {
   "id": "AMAP.1c.1b18",
   "box": "place",
   "jp": "洞窟内１　　　　　　　　　",
-  "en": ""
+  "en": "Cave 1"
  },
  {
   "id": "AMAP.1c.1b54",
   "box": "place",
   "jp": "？？？　　　　　　　　　　",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "AMAP.1c.1b90",
   "box": "place",
   "jp": "洞窟内２　　　　　　　　　",
-  "en": ""
+  "en": "Cave 2"
  },
  {
   "id": "AMAP.1c.1bcc",
   "box": "place",
   "jp": "洞窟内３　　　　　　　　　",
-  "en": ""
+  "en": "Cave 3"
  },
  {
   "id": "AMAP.1c.1c08",
   "box": "place",
   "jp": "宝箱　　　　　　　　　　　",
-  "en": ""
+  "en": "Treasure Chest"
  },
  {
   "id": "AMAP.1d.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.1d.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.1d.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.1d.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.1d.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.1d.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.1d.0af9",
@@ -5955,25 +5955,25 @@
   "id": "AMAP.1d.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.1d.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.1d.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.1d.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.1d.0b6a",
@@ -6015,103 +6015,103 @@
   "id": "AMAP.1d.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.1d.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.1d.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.1d.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.1d.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.1d.1a6e",
   "box": "place",
   "jp": "洞窟内１　　　　　　　　　",
-  "en": ""
+  "en": "Cave 1"
  },
  {
   "id": "AMAP.1d.1aaa",
   "box": "place",
   "jp": "洞窟内２　　　　　　　　　",
-  "en": ""
+  "en": "Cave 2"
  },
  {
   "id": "AMAP.1d.1ae6",
   "box": "place",
   "jp": "洞窟内３　　　　　　　　　",
-  "en": ""
+  "en": "Cave 3"
  },
  {
   "id": "AMAP.1d.1b22",
   "box": "place",
   "jp": "洞窟内４　　　　　　　　　",
-  "en": ""
+  "en": "Cave 4"
  },
  {
   "id": "AMAP.1d.1b5e",
   "box": "place",
   "jp": "土行孫の寝ぐら　　　　　　",
-  "en": ""
+  "en": "Dokoson's Den"
  },
  {
   "id": "AMAP.1d.1b9a",
   "box": "place",
   "jp": "宝箱　　　　　　　　　　　",
-  "en": ""
+  "en": "Treasure Chest"
  },
  {
   "id": "AMAP.1e.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.1e.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.1e.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.1e.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.1e.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.1e.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.1e.0af9",
@@ -6123,25 +6123,25 @@
   "id": "AMAP.1e.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.1e.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.1e.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.1e.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.1e.0b6a",
@@ -6183,91 +6183,91 @@
   "id": "AMAP.1e.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.1e.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.1e.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.1e.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.1e.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.1e.1a66",
   "box": "place",
   "jp": "出口　　　　　　　　　　　",
-  "en": ""
+  "en": "Exit"
  },
  {
   "id": "AMAP.1e.1aa2",
   "box": "place",
   "jp": "洞窟内１　　　　　　　　　",
-  "en": ""
+  "en": "Cave 1"
  },
  {
   "id": "AMAP.1e.1ade",
   "box": "place",
   "jp": "洞窟内２　　　　　　　　　",
-  "en": ""
+  "en": "Cave 2"
  },
  {
   "id": "AMAP.1e.1b1a",
   "box": "place",
   "jp": "洞窟内３　　　　　　　　　",
-  "en": ""
+  "en": "Cave 3"
  },
  {
   "id": "AMAP.1f.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.1f.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.1f.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.1f.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.1f.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.1f.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.1f.0af9",
@@ -6279,25 +6279,25 @@
   "id": "AMAP.1f.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.1f.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.1f.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.1f.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.1f.0b6a",
@@ -6339,109 +6339,109 @@
   "id": "AMAP.1f.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.1f.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.1f.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.1f.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.1f.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.1f.1a92",
   "box": "place",
   "jp": "洞窟内２　　　　　　　　　",
-  "en": ""
+  "en": "Cave 2"
  },
  {
   "id": "AMAP.1f.1ace",
   "box": "place",
   "jp": "洞窟内３　　　　　　　　　",
-  "en": ""
+  "en": "Cave 3"
  },
  {
   "id": "AMAP.1f.1b0a",
   "box": "place",
   "jp": "洞窟内４　　　　　　　　　",
-  "en": ""
+  "en": "Cave 4"
  },
  {
   "id": "AMAP.1f.1b46",
   "box": "place",
   "jp": "洞窟内５　　　　　　　　　",
-  "en": ""
+  "en": "Cave 5"
  },
  {
   "id": "AMAP.1f.1b82",
   "box": "place",
   "jp": "洞窟内６　　　　　　　　　",
-  "en": ""
+  "en": "Cave 6"
  },
  {
   "id": "AMAP.1f.1bbe",
   "box": "place",
   "jp": "宝箱　　　　　　　　　　　",
-  "en": ""
+  "en": "Treasure Chest"
  },
  {
   "id": "AMAP.1f.1bfa",
   "box": "place",
   "jp": "宝箱　　　　　　　　　　　",
-  "en": ""
+  "en": "Treasure Chest"
  },
  {
   "id": "AMAP.20.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.20.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.20.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.20.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.20.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.20.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.20.0af9",
@@ -6453,25 +6453,25 @@
   "id": "AMAP.20.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.20.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.20.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.20.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.20.0b6a",
@@ -6513,97 +6513,97 @@
   "id": "AMAP.20.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.20.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.20.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.20.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.20.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.20.1a9c",
   "box": "place",
   "jp": "洞窟内５　　　　　　　　　",
-  "en": ""
+  "en": "Cave 5"
  },
  {
   "id": "AMAP.20.1ad8",
   "box": "place",
   "jp": "洞窟内６　　　　　　　　　",
-  "en": ""
+  "en": "Cave 6"
  },
  {
   "id": "AMAP.20.1b14",
   "box": "place",
   "jp": "洞窟内７　　　　　　　　　",
-  "en": ""
+  "en": "Cave 7"
  },
  {
   "id": "AMAP.20.1b50",
   "box": "place",
   "jp": "洞窟内のヒミツ　　　　　　",
-  "en": ""
+  "en": "Secret of the Cave"
  },
  {
   "id": "AMAP.20.1b8c",
   "box": "place",
   "jp": "宝箱　　　　　　　　　　　",
-  "en": ""
+  "en": "Treasure Chest"
  },
  {
   "id": "AMAP.21.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.21.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.21.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.21.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.21.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.21.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.21.0af9",
@@ -6615,25 +6615,25 @@
   "id": "AMAP.21.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.21.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.21.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.21.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.21.0b6a",
@@ -6675,115 +6675,115 @@
   "id": "AMAP.21.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.21.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.21.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.21.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.21.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.21.1ab4",
   "box": "place",
   "jp": "出口　　　　　　　　　　　",
-  "en": ""
+  "en": "Exit"
  },
  {
   "id": "AMAP.21.1af0",
   "box": "place",
   "jp": "分れ道　　　　　　　　　　",
-  "en": ""
+  "en": "Fork"
  },
  {
   "id": "AMAP.21.1b2c",
   "box": "place",
   "jp": "行き止まり　　　　　　　　",
-  "en": ""
+  "en": "Dead End"
  },
  {
   "id": "AMAP.21.1b68",
   "box": "place",
   "jp": "洞窟内１　　　　　　　　　",
-  "en": ""
+  "en": "Cave 1"
  },
  {
   "id": "AMAP.21.1ba4",
   "box": "place",
   "jp": "宝箱　　　　　　　　　　　",
-  "en": ""
+  "en": "Treasure Chest"
  },
  {
   "id": "AMAP.21.1be0",
   "box": "place",
   "jp": "洞窟内２　　　　　　　　　",
-  "en": ""
+  "en": "Cave 2"
  },
  {
   "id": "AMAP.21.1c1c",
   "box": "place",
   "jp": "洞窟内３　　　　　　　　　",
-  "en": ""
+  "en": "Cave 3"
  },
  {
   "id": "AMAP.21.1c58",
   "box": "place",
   "jp": "宝箱　　　　　　　　　　　",
-  "en": ""
+  "en": "Treasure Chest"
  },
  {
   "id": "AMAP.22.0141",
   "box": "win0f_3",
   "jp": "移動可能な場所には名前が表示されます。[nl]方向キーの左右を入力して、行きたい場所にカー[nl]ソルを移動させ、○ボタンを押してください。",
-  "en": ""
+  "en": "Places you can visit are labeled. Press left or right to[nl]choose a destination, then press ○."
  },
  {
   "id": "AMAP.22.0841",
   "box": "say",
   "jp": "[nl]　　　これまでの封神計画を記録しますか？",
-  "en": ""
+  "en": "Save your progress in the Hoshin Project?"
  },
  {
   "id": "AMAP.22.0894",
   "box": "yesno",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "AMAP.22.0993",
   "box": "plaque",
   "jp": "装備閲覧",
-  "en": ""
+  "en": "Equipment"
  },
  {
   "id": "AMAP.22.099d",
   "box": "plaque",
   "jp": "効具閲覧",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "AMAP.22.09a7",
   "box": "plaque",
   "jp": "閉じる",
-  "en": ""
+  "en": "Close"
  },
  {
   "id": "AMAP.22.0af9",
@@ -6795,25 +6795,25 @@
   "id": "AMAP.22.0b12",
   "box": "plaque",
   "jp": "太公望",
-  "en": ""
+  "en": "Taikobo"
  },
  {
   "id": "AMAP.22.0b29",
   "box": "plaque",
   "jp": "楊喘",
-  "en": ""
+  "en": "Yozen"
  },
  {
   "id": "AMAP.22.0b3e",
   "box": "plaque",
   "jp": "拿澤",
-  "en": ""
+  "en": "Nataku"
  },
  {
   "id": "AMAP.22.0b53",
   "box": "plaque",
   "jp": "黄飛虎",
-  "en": ""
+  "en": "Hiko Ko"
  },
  {
   "id": "AMAP.22.0b6a",
@@ -6855,174 +6855,174 @@
   "id": "AMAP.22.1770",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.22.17a6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.22.17fb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.22.1823",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.22.1910",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.22.1a46",
   "box": "place",
   "jp": "洞窟内１　　　　　　　　　",
-  "en": ""
+  "en": "Cave 1"
  },
  {
   "id": "AMAP.22.1a82",
   "box": "place",
   "jp": "洞窟内２　　　　　　　　　",
-  "en": ""
+  "en": "Cave 2"
  },
  {
   "id": "AMAP.22.1abe",
   "box": "place",
   "jp": "洞窟内３　　　　　　　　　",
-  "en": ""
+  "en": "Cave 3"
  },
  {
   "id": "AMAP.22.1afa",
   "box": "place",
   "jp": "洞窟内４　　　　　　　　　",
-  "en": ""
+  "en": "Cave 4"
  },
  {
   "id": "AMAP.22.1b36",
   "box": "place",
   "jp": "土行孫の寝ぐら　　　　　　",
-  "en": ""
+  "en": "Dokoson's Den"
  },
  {
   "id": "AMAP.22.1b72",
   "box": "place",
   "jp": "宝箱　　　　　　　　　　　",
-  "en": ""
+  "en": "Treasure Chest"
  },
  {
   "id": "AMAP.62.0a73",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AMAP.62.0aa9",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AMAP.62.0afe",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AMAP.62.0b26",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AMAP.62.0c13",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AMAP.62.160c",
   "box": "place",
   "jp": "崑崙山　　　　　　　　　　",
-  "en": ""
+  "en": "Kongrong Mountains"
  },
  {
   "id": "AMAP.62.1648",
   "box": "place",
   "jp": "朝歌　　　　　　　　　　　",
-  "en": ""
+  "en": "Choka"
  },
  {
   "id": "AMAP.62.1684",
   "box": "place",
   "jp": "羌族の村　　　　　　　　　",
-  "en": ""
+  "en": "Kyo Village"
  },
  {
   "id": "AMAP.62.16c0",
   "box": "place",
   "jp": "陳塘関　　　　　　　　　　",
-  "en": ""
+  "en": "Chinto Pass"
  },
  {
   "id": "AMAP.62.16fc",
   "box": "place",
   "jp": "臨潼関　　　　　　　　　　",
-  "en": ""
+  "en": "Rindo Pass"
  },
  {
   "id": "AMAP.62.1738",
   "box": "place",
   "jp": "界牌関　　　　　　　　　　",
-  "en": ""
+  "en": "Kaihai Pass"
  },
  {
   "id": "AMAP.62.1774",
   "box": "place",
   "jp": "羅漢村　　　　　　　　　　",
-  "en": ""
+  "en": "Rakan Village"
  },
  {
   "id": "AMAP.62.17b0",
   "box": "place",
   "jp": "睡蓮村　　　　　　　　　　",
-  "en": ""
+  "en": "Suiren Village"
  },
  {
   "id": "AMAP.62.17ec",
   "box": "place",
   "jp": "穿雲関　　　　　　　　　　",
-  "en": ""
+  "en": "Senun Pass"
  },
  {
   "id": "AMAP.62.1828",
   "box": "place",
   "jp": "痲池城　　　　　　　　　　",
-  "en": ""
+  "en": "Menchi Castle"
  },
  {
   "id": "AMAP.62.1864",
   "box": "place",
   "jp": "金鰲島　　　　　　　　　　",
-  "en": ""
+  "en": "Kingo Island"
  },
  {
   "id": "AMAP.62.18a0",
   "box": "place",
   "jp": "汜水関　　　　　　　　　　",
-  "en": ""
+  "en": "Shisui Pass"
  },
  {
   "id": "AMAP.62.18dc",
   "box": "place",
   "jp": "西岐　　　　　　　　　　　",
-  "en": ""
+  "en": "Seiki"
  }
 ]

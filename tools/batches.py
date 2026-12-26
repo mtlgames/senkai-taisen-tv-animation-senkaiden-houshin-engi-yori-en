@@ -1,5 +1,7 @@
 """Translation batches (docs/translator-brief.md): split untranslated text, check translator output, merge it back.
 
+    python -X utf8 tools/batches.py auto                  before split: fill texts that are a glossary term or only
+                                                          full-width letters and digits
     python -X utf8 tools/batches.py split [--size 3500]   work/tl/bNNN.tsv and build/terms_bNNN.txt for untranslated JP
     python -X utf8 tools/batches.py check [bNNN ...] [--overflow-out FILE]   a batch's output; with no batch, all
                                                           shipped English; FILE: only the lines over their box, for
@@ -30,10 +32,13 @@ import hashlib
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
 import groups
+import textfmt
+import wrap
 
 ROOT = Path(__file__).resolve().parents[1]
 TL = ROOT / "work/tl"
@@ -47,12 +52,12 @@ BLANK = " 　"
 # ---- ADAPTER: this game's text format ----
 TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
 FREE = {"[n]"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
-PAGE = "[01][04]"  # wait for the button, clear the box: English may add or drop pages of dialogue
-PAGED = ("say", "window2")  # groups (tools/groups.py) where it may
+PAGE, PAGED = wrap.PAGE, wrap.PAGED  # the code that starts a page, and the groups where English may add or drop pages
 UNPADDED = ("place", "program", "yesno")  # the Japanese is padded to a field, the build pads the English
 VARIABLE = r"\[0a [^\]]*\]"  # a name or reward the game inserts
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
-HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
+HONORIFICS = {"さん": "-san", "さま": "-sama", "様": "-sama", "くん": "-kun", "ちゃん": "-chan", "殿": "-dono", "どの": "-dono",
+              "はん": "-han"}  # はん: Hotengyo's Kansai さん
 NEWLINE = "[nl]"  # how the script writes a line break inside en; "[n]" in program strings
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
@@ -205,17 +210,38 @@ def story(synopsis):
     return out
 
 
-TABLES = []  # the project's .tbl files (HEX=glyph lines), relative to the repo: their glyphs count as encodable
-_glyphs = None
+SYMBOLS = "♥★○×△□"  # drawn with the Japanese font's 12 px glyphs
 
 
 def encodable(char):
-    """ASCII, or a glyph in TABLES (a heart, "‼"); replace for an encoding a .tbl doesn't describe."""
-    global _glyphs
-    if _glyphs is None:
-        _glyphs = {line.split("=", 1)[1] for t in TABLES for line in (ROOT / t).read_text(encoding="utf-8").splitlines()
-                   if "=" in line and not line.startswith("#")}
-    return " " <= char <= "~" or char in _glyphs
+    return " " <= char <= "~" or char in SYMBOLS
+
+
+def source(entry):
+    """The Japanese as a translator reads it: hearts as hearts, no line breaks where the tool makes the lines."""
+    jp = entry["jp"].replace(textfmt.HEART, "♥")
+    return jp.replace(NEWLINE, "") if groups.group(entry) in PAGED else jp
+
+
+def automatic(entry, terms):
+    """English that needs no translator: full-width letters and digits as ASCII, or a text that is a glossary term
+    (its first form that fits the box). None for the rest."""
+    codes, text = re.fullmatch(r"((?:\[[^\]\n]*\])*)(.*)", entry["jp"], re.S).groups()
+    text = text.strip(BLANK)
+    plain = unicodedata.normalize("NFKC", text)
+    if plain.isascii():
+        return codes + plain
+    forms = next((ens for jps, ens, _ in terms if text in jps), [])
+    for form in forms:
+        titled = codes + " ".join(w[:1].upper() + w[1:] for w in form.split(" "))
+        if not problems(entry, titled, terms):
+            return titled
+    return None
+
+
+def fitted(entries, rows):
+    """(id, English) rows with the line and page breaks the box needs (tools/wrap.py)."""
+    return [(i, wrap.flow(entries[i], en) if i in entries else en) for i, en in rows]
 # ---- end of ADAPTER ----
 
 
@@ -265,9 +291,14 @@ def glossary():
     return rows
 
 
+# slips of the original that the English corrects: id -> (wrong JP term, the one meant)
+# both are said between two fights with Dakki; Shinkohyo was beaten in scene 02
+SOURCE_SLIPS = {"AV07_00.06.0820": ("申公豹", "妲己"), "AV07_00.07.027c": ("申公豹", "妲己")}
+
+
 def problems(entry, en, terms):
     """Every rule, on one line of English."""
-    jp = entry["jp"]
+    jp = entry["jp"].replace(*SOURCE_SLIPS.get(entry.get("id"), ("", "")))
     if not en.strip():
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
     out = []
@@ -279,7 +310,8 @@ def problems(entry, en, terms):
     padded = [TOKEN.sub(lambda m: " " if m[0] in PADS else m[0], t) for t in (jp, en)]
     # PADS count only as leading: a centring pad code; trailing pads of a fixed-width field are the build's job
     for side, cut, (j, e) in (("leading", str.lstrip, padded), ("trailing", str.rstrip, (jp, en))):
-        if side == "trailing" and entry.get("box") in UNPADDED:
+        if side == "trailing" and (entry.get("box") in UNPADDED or groups.group(entry) in PAGED) \
+                or groups.group(entry) == "staff_roll":  # centred
             continue
         if cut(j, BLANK) != j and cut(e, BLANK) == e:  # a pad the layout needs was lost; an added one centres
             out.append(f"{side} blank differs from the JP")
@@ -300,8 +332,17 @@ def problems(entry, en, terms):
         out.append('ordinal suffix after a variable (write "No. [var]")')
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
+    en_terms += "\0" + re.sub(r"([a-z])\1{2,}", r"\1", en_terms)  # a name called out: "Yozeeen!"
+    longest = {j for jps, _, _ in terms for j in jps if j in jp_plain}  # 青雲剣 inside 青雲剣・隠 is no 青雲剣
+    for j in sorted(longest, key=len):
+        rest = jp_plain
+        for other in longest:
+            if j != other and j in other:
+                rest = rest.replace(other, "\0")
+        if j not in rest:
+            longest.discard(j)
     for jps, ens, avoid in terms:
-        hit = any(has_term(jp_plain, j) for j in jps)
+        hit = any(j in longest and has_term(jp_plain, j) for j in jps)
         if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         # only where the JP names the term: "Gang" the English word is no misspelt Gangr (gloria-union-en)
@@ -314,7 +355,9 @@ def problems(entry, en, terms):
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
     names = [j for jps, _, _ in terms for j in jps]
     for jp_form, en_form in HONORIFICS.items():
-        if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
+        ruled = [m for m in names if jp_form in m and m in jp_plain]  # 兄弟子さん rules the 弟子 in it, too
+        if any(n + jp_form in jp_plain and not any(n + jp_form in m for m in ruled) for n in names) \
+                and en_form.lower() not in en.lower():
             out.append(f"honorific {jp_form} needs {en_form}")
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
@@ -390,7 +433,7 @@ def split(size):
         path = TL / f"{name}.tsv"
         if path.exists():
             sys.exit(f"{path} already exists")
-        rows = [f"{entry_key(e)}\t{_SPEAKER.get(id(e), '')}\t{groups.group(e)}\t{limit_label(e)}\t{e['jp']}" for e in batch]
+        rows = [f"{entry_key(e)}\t{_SPEAKER.get(id(e), '')}\t{groups.group(e)}\t{limit_label(e)}\t{source(e)}" for e in batch]
         path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
         jps = " ".join(TOKEN.sub("", e["jp"]) for e in batch)
         used = [(j, ens[0]) for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
@@ -418,7 +461,7 @@ def read_out(batch):
 
 def check_batch(batch, entries, terms):
     want = [r[0] for r in read_tsv(TL / f"{batch}.tsv")]
-    rows = read_out(batch)
+    rows = fitted(entries, read_out(batch))
     bad = []
     if [r[0] for r in rows] != want:
         got = [r[0] for r in rows]
@@ -567,6 +610,7 @@ def fit(text, box=None, key=None):
     entry = index().get(key) if key else next((e for e in index().values() if groups.group(e) == box), None)
     if entry is None:
         sys.exit(f"no entry {key!r}" if key else f"no entry has box {box!r}")
+    text = wrap.flow(entry, text)
     for line in lines(text):
         print(f"{width(line, entry):5}  {line}")
     bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)
@@ -619,6 +663,12 @@ def main(argv):
         return split(int(args[args.index("--size") + 1]) if "--size" in args else 3500)
     if cmd == "terms":
         return terms()
+    if cmd == "auto":
+        entries, terms_ = index(), glossary()
+        rows = {k: en for k, e in entries.items() if needs_english(e) and (en := automatic(e, terms_))}
+        print(f"{len(rows)} texts need no translator")
+        merge(rows, False)
+        return 0
     if cmd == "fit":
         box, key = opt(args, "--box"), opt(args, "--id")
         return fit(" ".join(args), box, key)
@@ -643,6 +693,7 @@ def main(argv):
                       "--since none writes them anyway):")
                 print("\n".join(f"  {i}" for i, _ in old))
         entries, terms_ = index(), glossary()
+        rows = fitted(entries, rows)
         bad = [f"{i}: {p}: {en!r}" for i, en in rows
                for p in (problems(entries[i], en, terms_) if i in entries else ["unknown id"])]
         print(f"{names[0]}: " + ("OK" if not bad else f"{len(bad)} problems"))
@@ -656,7 +707,7 @@ def main(argv):
     names = [a for a in args if a != "--overwrite"]
     entries, terms_ = index(), glossary()
     if over:
-        overflow(ROOT / over, [r for b in names for r in read_out(b)] if names else
+        overflow(ROOT / over, fitted(entries, [r for b in names for r in read_out(b)]) if names else
                  [(i, e.get("en", "")) for i, e in entries.items()], entries)
     if cmd == "lint" or cmd == "check" and not names:
         return check_all(entries, terms_, cmd == "lint")

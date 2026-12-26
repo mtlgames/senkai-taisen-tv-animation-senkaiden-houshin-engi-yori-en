@@ -3,1421 +3,1421 @@
   "id": "AV05_02.01.0058",
   "box": "say",
   "jp": "おう、寄り道してる場合じゃなかったな。",
-  "en": ""
+  "en": "Whoa, no time for detours."
  },
  {
   "id": "AV05_02.01.00b1",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV05_02.01.00c4",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "ご苦労じゃったな。見事な活躍じゃ。[nl]韋護や道士たちの救出までやってくれるとは、[nl]わしも鼻が高いぞ。[01][04]報告にあった四聖の件、金鰲島側の内部事情の件[nl]など、貴重な情報も得られた。また、雲霄三姉妹[nl]には、おまえの修行場の管理を頼んでおいた。[01][04]疲れておるじゃろうが、またすぐに出撃して[nl]もらうことになろう。しばしの間、体を休めるが[nl]よい。下がっていいぞ。",
-  "en": ""
+  "en": "Well done. You performed splendidly. To think you[nl]even rescued Igo and the other doshi. I am very[nl]proud.[01][04]We also gained precious information, such as your[nl]report on the Shisei and on Kingo Island's internal[nl]affairs.[01][04]And I have asked the Unsho Sisters to look after your[nl]training ground.[01][04]You must be tired, but I shall have to send you out[nl]again very soon. Rest yourself for a while. You[nl]may go."
  },
  {
   "id": "AV05_02.01.024f",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "わかった、ありがたく休憩させてもらうぜ。[nl]でも、その前に、ちょっと聞かせてもらいたい[nl]コトがある。単刀直入にいうぜ。[01][04]オレは何者なんだ？[nl]オレには何かの秘密があるのか？[nl]そして、あんたはそれを知っているのか？",
-  "en": ""
+  "en": "Got it. I'll take ya up on that rest. But first, there's[nl]somethin' I wanna ask ya. I'll get straight to the point.[01][04]What am I? Is there some secret about me? And do[nl]you know what it is?"
  },
  {
   "id": "AV05_02.01.033b",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV05_02.01.034e",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "………………秘密？[nl]はて、この前、竜吉公主とお茶をしたコトかな？[nl]じゃが、あれは単なる打ち合わせで……",
-  "en": ""
+  "en": "...A secret? Hmm, could it be about my having tea with[nl]Ryukitsu Koshu the other day? But that was merely a[nl]business meeting..."
  },
  {
   "id": "AV05_02.01.03e1",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "とぼけないでくれ、じいさん！！[nl]こっちはマジメに聞いてんだ！！[01][04]理由もなく聞仲がオレにオナサケを[nl]かけるワケがねぇんだ！！[nl]じいさん、答えてくれ！！",
-  "en": ""
+  "en": "Don't play dumb, old man!! I'm bein' serious here!![01][04]There's no way Bunchu would've spared me for no[nl]reason!! Answer me, old man!!"
  },
  {
   "id": "AV05_02.01.0491",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV05_02.01.04a4",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "ならば、聞仲とブンチュウ（文通）でもして[nl]確かめてみるか……ふふふ……",
-  "en": ""
+  "en": "Then why not drop Bunchu a line? A whole Bunch o'[nl]letters ought to clear it up... Heh heh heh..."
  },
  {
   "id": "AV05_02.01.0517",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "……そうかいそうかい！！　とことんまでシラを[nl]切るつもりなんだな。　あーわかったよ！！[nl]そっちがそのつもりならオレにも考えがある！[01][04]『封神計画』からおろさせてもらう！！[nl]都合のいい時だけ利用されるなんて、まっぴら[nl]ゴメンだ！！　ふん、あばよ！！[01][04]止めんなよ……止めたってムダだかんな！！[nl]あとから泣いて頼んでも、絶対に助けてやんねー[nl]からな！！",
-  "en": ""
+  "en": "...Oh yeah? Oh yeah!? So you're gonna play dumb to[nl]the bitter end. Okay, I get it!! If that's how it is, I've[nl]got a plan of my own![01][04]I'm quittin' the 'Hoshin Project'!! I'm sick of bein' used[nl]whenever it suits ya!! Hmph, so long!![01][04]Don't try to stop me... It won't do ya any good!! Even[nl]if ya come cryin' to me later, I ain't ever gonna[nl]help ya!!"
  },
  {
   "id": "AV05_02.01.069c",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV05_02.01.06af",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "[0a 0100050000]……",
-  "en": ""
+  "en": "[0a 0100050000]..."
  },
  {
   "id": "AV05_02.01.06e9",
   "box": "name",
   "jp": "[04]泡天魚",
-  "en": ""
+  "en": "[04]Hotengyo"
  },
  {
   "id": "AV05_02.01.06fa",
   "box": "say",
   "speaker": "泡天魚",
   "jp": "ほんまに、あれでよかったんですか、天尊さま？[nl]きちんと話せば[0a 0100050000]はんかて、あないに怒ら[nl]へんかったと思いますよって……",
-  "en": ""
+  "en": "Was that really the way to do it, Tenson-sama? If ya'd[nl]explained it proper, I don't think [0a 0100050000]-han[nl]would've got so mad..."
  },
  {
   "id": "AV05_02.01.0798",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV05_02.01.07ab",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "いくら口で説明しても意味のないことじゃ……[nl]これは、あやつの宿命……自分で答えを見つけ、[nl]自分で決着をつけるしかないのじゃ……[01][04]宿命の前では、他人は無力なのじゃ……[nl]わしがしてやれるのは、きっかけを与えてやる[nl]ことぐらい……あとはあやつ次第……",
-  "en": ""
+  "en": "However much I explain, words would mean nothing...[nl]This is his destiny... He must find the answer himself,[nl]and settle it himself...[01][04]Before destiny, others are powerless... All I can do is[nl]give him a push... The rest is up to him..."
  },
  {
   "id": "AV05_02.01.08d0",
   "box": "name",
   "jp": "[04]泡天魚",
-  "en": ""
+  "en": "[04]Hotengyo"
  },
  {
   "id": "AV05_02.01.08e1",
   "box": "say",
   "speaker": "泡天魚",
   "jp": "天尊さま……生意気なコト言って、えらい[nl]すんませんでした。わて、[0a 0100050000]はんのこと[nl]フォローできるようがんばりますわ。[01][04][0a 0100050000]はんは、ごっつ口も悪いし短絡的やけど[nl]ええトコロもぎょうさんあります。なにより、[nl]優しい心の持ち主です。[01][04]わて、金鰲で見てて思いましてん。[nl]この人には、まちがいなく正義の血が流れとる[nl]って……せやから、わて、がんばります。",
-  "en": ""
+  "en": "Tenson-sama... I'm awful sorry for speakin' outta turn.[nl]I'll do my best to back up [0a 0100050000]-han.[01][04][0a 0100050000]-han's got a real foul mouth and he acts[nl]before he thinks, but he's got plenty of good points,[nl]too. More than anythin', he's got a kind heart.[01][04]Watchin' him on Kingo Island, I thought to myself,[nl]justice runs in this boy's blood, no mistake... So I'm[nl]gonna give it all I've got."
  },
  {
   "id": "AV05_02.01.0a61",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV05_02.01.0a74",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "うむ……頼んだぞ、泡天魚よ。",
-  "en": ""
+  "en": "Hmm... I leave him to you, Hotengyo."
  },
  {
   "id": "AV05_02.01.0ad5",
   "box": "win0f_0",
   "jp": "[06 050008000600]翌日……",
-  "en": ""
+  "en": "[06 050008000600]The next day..."
  },
  {
   "id": "AV05_02.01.0b2f",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "……あーあ、ったくヒマだぜ！！[nl]やってらんねーよ。くそくそくそくそ……",
-  "en": ""
+  "en": "...Aaagh, man, I'm bored!! I can't take this. Shoot,[nl]shoot, shoot, shoot..."
  },
  {
   "id": "AV05_02.01.0b95",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.01.0ba4",
   "box": "say",
   "speaker": "雲霄",
   "jp": "[0a 0100050000]ちゃん、いつまでそうやってダダを[nl]こねてるつもりなの？　自分から『封神計画』を[nl]降りたんでしょう？[01][04]それとも、後悔してるのかしら？[nl]勢いで言っちゃったけど、実は戻りたくって？[nl]だったら、素直に謝れば良いですわ。",
-  "en": ""
+  "en": "[0a 0100050000]-chan, how long do you mean to go on[nl]sulking like this? You quit the 'Hoshin Project' yourself,[nl]didn't you?[01][04]Or are you regretting it? You said it in the heat of the[nl]moment, but really you want to go back? Then you[nl]should simply apologize, darling."
  },
  {
   "id": "AV05_02.01.0cac",
   "box": "say",
   "speaker": "雲霄",
   "jp": "……フン、誰が、あんなジジイに頭なんか[nl]下げてやるもんかよ！！　もういいよ！！[nl]兄弟子みたく、居眠りでもするぜ！！",
-  "en": ""
+  "en": "...Hmph, like I'd ever bow my head to that old geezer!![nl]Enough already!! I'm gonna take a nap, just like my[nl]senior!!"
  },
  {
   "id": "AV05_02.01.0d38",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.01.0d47",
   "box": "say",
   "speaker": "雲霄",
   "jp": "嫌ですわ嫌ですわっ！！　そんなしめっぽい[nl][0a 0100050000]ちゃんなんて好きくないですわ！",
-  "en": ""
+  "en": "No, no, I won't have it!! I don't like such a gloomy[nl][0a 0100050000]-chan one bit!"
  },
  {
   "id": "AV05_02.01.0db6",
   "box": "name",
   "jp": "[04]瓊霄",
-  "en": ""
+  "en": "[04]Keisho"
  },
  {
   "id": "AV05_02.01.0dc5",
   "box": "say",
   "speaker": "瓊霄",
   "jp": "姉さま、いま、昔なじみの妖怪仙人から聞いたん[nl]だけど、速達に出た白鶴童子を尾行してた妖怪が[nl]いたらしいの……",
-  "en": ""
+  "en": "Sister, I just heard from a yokai sennin I've known for[nl]ages. It seems a yokai was tailing Hakutsuru Doji, who[nl]went out on an express delivery..."
  },
  {
   "id": "AV05_02.01.0e4b",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.01.0e5a",
   "box": "say",
   "speaker": "雲霄",
   "jp": "えっ、じゃあ知らせるか、その妖怪仙人を倒すか[nl]しなくちゃ、白鶴童子が危ないじゃない。急いで[nl]行ってあげて、[0a 0100050000]ちゃん！！",
-  "en": ""
+  "en": "Oh no! Unless someone warns Hakutsuru Doji or[nl]defeats the yokai sennin who's after him, he's in[nl]danger! Hurry to him, [0a 0100050000]-chan!!"
  },
  {
   "id": "AV05_02.01.0f02",
   "box": "say",
   "speaker": "雲霄",
   "jp": "……な、なんでオレが白鶴童子を助けなきゃなん[nl]ねーんだよっ……オレは『封神計画』を降りたん[nl]だぜ……関係ねーよ！！",
-  "en": ""
+  "en": "...Wh-why should I have to go save Hakutsuru Doji!? I[nl]quit the Hoshin Project, remember? ...It's got nothin' to[nl]do with me!!"
  },
  {
   "id": "AV05_02.01.0f8e",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.01.0f9d",
   "box": "say",
   "speaker": "雲霄",
   "jp": "カンケイ大アリですわ！！　[0a 0100050000]ちゃんが[nl]やめちゃったから、代わりに白鶴童子が速達に[nl]行くハメになったって事でしょう？[01][04]それを『無関係だ』なんて……ヒドイですわ！[nl]最低ですわっ！　それに、白鶴童子は、あなた[nl]の仲間じゃないの！　理由はそれで十分だわ！[01][04]どうしても、あなたが行かないって言うなら、[nl]この私が助けに行きますわ！！",
-  "en": ""
+  "en": "It has everything to do with you!! You quit,[nl][0a 0100050000]-chan, so Hakutsuru Doji got stuck making[nl]the delivery in your place, no?[01][04]And you call that \"nothing to do with me\"... How cruel![nl]How perfectly horrid!! Besides, Hakutsuru Doji is your[nl]friend! What more reason do you need?[01][04]If you absolutely refuse to go, then I shall save him[nl]myself!!"
  },
  {
   "id": "AV05_02.01.1100",
   "box": "name",
   "jp": "[04]瓊霄",
-  "en": ""
+  "en": "[04]Keisho"
  },
  {
   "id": "AV05_02.01.110f",
   "box": "say",
   "speaker": "瓊霄",
   "jp": "姉さま、私は反対よ！　金鰲島は裏切ったけど、[nl]戦いに出れば、いつかはお兄さまとぶつかること[nl]だってあり得るわ！　そんなの耐えられない！",
-  "en": ""
+  "en": "Sister, I'm against it! We may have betrayed Kingo[nl]Island, but if we join the fight, we could end up facing[nl]our own brother someday! I couldn't bear that!"
  },
  {
   "id": "AV05_02.01.11af",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.01.11be",
   "box": "say",
   "speaker": "雲霄",
   "jp": "クイーン……あなたの言うこともわかるわっ！[nl]ああっ……どうしたらいいの？　ねえ、お願い！[nl][0a 0100050000]ちゃん、行ってあげて！！",
-  "en": ""
+  "en": "Queen... I do understand how you feel! Ohh...[nl]whatever shall I do? Please, I beg you![nl][0a 0100050000]-chan, you go to him!!"
  },
  {
   "id": "AV05_02.01.126c",
   "box": "choice",
   "jp": "オレには関係ねぇ！",
-  "en": ""
+  "en": "Ain't my problem!"
  },
  {
   "id": "AV05_02.01.1280",
   "box": "choice",
   "jp": "あのじじいに、出張料金払わせてやる！！",
-  "en": ""
+  "en": "I'll make that old geezer pay me a travel fee!!"
  },
  {
   "id": "AV05_02.01.12bb",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.01.12ca",
   "box": "say",
   "speaker": "雲霄",
   "jp": "ねえ、[0a 0100050000]ちゃん……本当にこんなこと[nl]してていいの？　白鶴童子がやられてしまったら[nl]……ああ、私は……私は……！！",
-  "en": ""
+  "en": "Oh, [0a 0100050000]-chan... should you really be sitting[nl]here like this? If something were to happen to[nl]Hakutsuru Doji... ahh, I... I would...!!"
  },
  {
   "id": "AV05_02.01.135e",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.01.136d",
   "box": "say",
   "speaker": "雲霄",
   "jp": "出張料金？？[nl]……それって、もしかして、もしかすると……！",
-  "en": ""
+  "en": "A travel fee?? ...Does that mean what I think... what I[nl]hope it means...!?"
  },
  {
   "id": "AV05_02.01.13d4",
   "box": "say",
   "speaker": "雲霄",
   "jp": "ああ、行くんだよ！！[nl]オレのせいで白鶴童子が死んだら、[nl]寝覚めが悪いんでな！！",
-  "en": ""
+  "en": "Yeah, yeah, I'm goin'!! If Hakutsuru Doji died 'cause of[nl]me, I'd never get a decent night's sleep!!"
  },
  {
   "id": "AV05_02.01.147f",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV05_02.01.1485",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV05_02.01.148b",
   "box": "plaque",
   "jp": "雲霄",
-  "en": ""
+  "en": "Unsho"
  },
  {
   "id": "AV05_02.01.1491",
   "box": "plaque",
   "jp": "玉虚宮",
-  "en": ""
+  "en": "Gyokukyo"
  },
  {
   "id": "AV05_02.01.14b7",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.01.14c6",
   "box": "say",
   "speaker": "雲霄",
   "jp": "ねえ、[0a 0100050000]ちゃん……本当にこんなこと[nl]してていいの？　白鶴童子がやられてしまったら[nl]……ああ、私は……私は……！！",
-  "en": ""
+  "en": "Oh, [0a 0100050000]-chan... should you really be sitting[nl]here like this? If something were to happen to[nl]Hakutsuru Doji... ahh, I... I would...!!"
  },
  {
   "id": "AV05_02.01.1591",
   "box": "say",
   "speaker": "雲霄",
   "jp": "じーさん、じーさんいるか！？[nl]元始天尊のじーさん！！",
-  "en": ""
+  "en": "Old man! Hey, old man, you in here!? Genshi Tenson!!"
  },
  {
   "id": "AV05_02.01.15df",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV05_02.01.15f2",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "どうしたんじゃ、[0a 0100050000]……[nl]えらく慌てておるようじゃが……",
-  "en": ""
+  "en": "What is the matter, [0a 0100050000]...? You seem to be in[nl]a dreadful hurry..."
  },
  {
   "id": "AV05_02.01.165a",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "白鶴童子が危ねぇ！！……金鰲の妖怪仙人が[nl]後をつけてったって情報が入ったんだ！！[nl]早くしねえと、やられちまうぜ！！",
-  "en": ""
+  "en": "Hakutsuru Doji's in trouble!! ...Word is, a yokai sennin[nl]from Kingo Island's been tailin' him!! If we don't move[nl]fast, he's done for!!"
  },
  {
   "id": "AV05_02.01.16e6",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV05_02.01.16f9",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "なんじゃと！？　しかし……今、白鶴童子を[nl]助けに行ける者はおらん……どうしたら……",
-  "en": ""
+  "en": "What did you say!? But... I have no one here who[nl]could go to Hakutsuru Doji's aid... What are we to[nl]do...?"
  },
  {
   "id": "AV05_02.01.1778",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "ボケてんじゃねーよ！　オレがいるだろ！！[nl]何のために、ココに来たと思ってんだ！？[nl]白鶴童子は今どこに？　教えてくれ！！",
-  "en": ""
+  "en": "Wake up, old man! You've got me, don't ya!? Why d'ya[nl]think I came here!? Where's Hakutsuru Doji now?[nl]Tell me!!"
  },
  {
   "id": "AV05_02.01.1808",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV05_02.01.181b",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "おぬし……よく言った！！　白鶴童子を助けて[nl]やってくれ。白鶴はいまごろ睡蓮村にさしかか[nl]ってる頃じゃが……間に合うのか？",
-  "en": ""
+  "en": "My boy... well said!! Please, save Hakutsuru Doji. He[nl]should be nearing Suiren Village just about now... but[nl]can you make it in time?"
  },
  {
   "id": "AV05_02.01.18c0",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "間に合う、じゃなくて……間に合わせる！！[nl]ぜってぇ助ける！！　泡天魚！！",
-  "en": ""
+  "en": "Can I make it...? I'll MAKE it in time!! I'll save him, no[nl]matter what!! Hotengyo!!"
  },
  {
   "id": "AV05_02.01.1937",
   "box": "name",
   "jp": "[04]泡天魚",
-  "en": ""
+  "en": "[04]Hotengyo"
  },
  {
   "id": "AV05_02.01.1948",
   "box": "say",
   "speaker": "泡天魚",
   "jp": "その言葉を待っとったんや、あんさん！！[nl]わてはいつでもＯＫや！！",
-  "en": ""
+  "en": "Them's the words I been waitin' for, boss!! I'm ready[nl]any time you are!!"
  },
  {
   "id": "AV05_02.01.19b5",
   "box": "say",
   "speaker": "泡天魚",
   "jp": "よし、行くぜ、泡天魚！！[nl]睡蓮村までひとっとびだ！！",
-  "en": ""
+  "en": "All right, let's go, Hotengyo!! Next stop, Suiren Village!!"
  },
  {
   "id": "AV05_02.01.19fb",
   "box": "name",
   "jp": "[04]泡天魚",
-  "en": ""
+  "en": "[04]Hotengyo"
  },
  {
   "id": "AV05_02.01.1a0c",
   "box": "say",
   "speaker": "泡天魚",
   "jp": "はいな、あんさん！！",
-  "en": ""
+  "en": "You got it, boss!!"
  },
  {
   "id": "AV05_02.01.22c0",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV05_02.01.22f6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV05_02.01.234b",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV05_02.01.2373",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV05_02.01.2460",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV05_02.02.0027",
   "box": "name",
   "jp": "[04]霊宝大法師",
-  "en": ""
+  "en": "[04]Reiho Daihoshi"
  },
  {
   "id": "AV05_02.02.003c",
   "box": "say",
   "speaker": "霊宝大法師",
   "jp": "ほっほっ……よく来たのう。[nl]どうじゃ、任務は順調か？[nl]この先も気をゆるめず、がんばるのじゃ！！",
-  "en": ""
+  "en": "Ho ho... So you made it here, hmm? How goes the[nl]mission? Don't let your guard down now, and give it[nl]your all!!"
  },
  {
   "id": "AV05_02.02.00f8",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV05_02.02.00fe",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV05_02.02.0104",
   "box": "plaque",
   "jp": "記録",
-  "en": ""
+  "en": "Record"
  },
  {
   "id": "AV05_02.02.010a",
   "box": "plaque",
   "jp": "ひみつ",
-  "en": ""
+  "en": "Secret"
  },
  {
   "id": "AV05_02.02.0112",
   "box": "plaque",
   "jp": "セーブ",
-  "en": ""
+  "en": "Save"
  },
  {
   "id": "AV05_02.02.011a",
   "box": "plaque",
   "jp": "ロード",
-  "en": ""
+  "en": "Load"
  },
  {
   "id": "AV05_02.02.0135",
   "box": "name",
   "jp": "[04]霊宝大法師",
-  "en": ""
+  "en": "[04]Reiho Daihoshi"
  },
  {
   "id": "AV05_02.02.014a",
   "box": "say",
   "speaker": "霊宝大法師",
   "jp": "おぬしからは無限の可能性を感じる。[nl]その才能を伸ばし、思うままに行くのじゃ。[nl]迷いは禁物じゃよ……",
-  "en": ""
+  "en": "I sense infinite potential in you. Hone that talent, and[nl]go wherever your heart leads. You must not hesitate..."
  },
  {
   "id": "AV05_02.02.0206",
   "box": "name",
   "jp": "[04]霊宝大法師",
-  "en": ""
+  "en": "[04]Reiho Daihoshi"
  },
  {
   "id": "AV05_02.02.021b",
   "box": "say",
   "speaker": "霊宝大法師",
   "jp": "この機能は、いま使えないのじゃよ。",
-  "en": ""
+  "en": "You can't use this feature right now, I'm afraid."
  },
  {
   "id": "AV05_02.02.025c",
   "box": "name",
   "jp": "[04]霊宝大法師",
-  "en": ""
+  "en": "[04]Reiho Daihoshi"
  },
  {
   "id": "AV05_02.02.0271",
   "box": "say",
   "speaker": "霊宝大法師",
   "jp": "よかろう……[nl]それでは、挑戦してもらおうかの！！",
-  "en": ""
+  "en": "Very well... Then let's see you take the challenge!!"
  },
  {
   "id": "AV05_02.02.02e6",
   "box": "name",
   "jp": "[04]霊宝大法師",
-  "en": ""
+  "en": "[04]Reiho Daihoshi"
  },
  {
   "id": "AV05_02.02.02fb",
   "box": "say",
   "speaker": "霊宝大法師",
   "jp": "おお、お見事！！[nl]あっぱれじゃ。ほうびにコレをやろう。",
-  "en": ""
+  "en": "Ohh, well done!! Splendid. Here, take this as a reward."
  },
  {
   "id": "AV05_02.02.034a",
   "box": "say",
   "speaker": "霊宝大法師",
   "jp": "「[0a 0100000000]」を手に入れた!",
-  "en": ""
+  "en": "Obtained [0a 0100000000]!"
  },
  {
   "id": "AV05_02.02.0390",
   "box": "name",
   "jp": "[04]霊宝大法師",
-  "en": ""
+  "en": "[04]Reiho Daihoshi"
  },
  {
   "id": "AV05_02.02.03a5",
   "box": "say",
   "speaker": "霊宝大法師",
   "jp": "むむ……不正解じゃよ……[nl]これでは、何もやることはできん……[nl]次回はがんばるのじゃ。",
-  "en": ""
+  "en": "Hmm... Wrong, I'm afraid... I have nothing to give you[nl]for that... Do better next time."
  },
  {
   "id": "AV05_02.02.0c8a",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV05_02.02.0cc0",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV05_02.02.0d15",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV05_02.02.0d3d",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV05_02.02.0e2a",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV05_02.03.0058",
   "box": "say",
   "jp": "おう、寄り道してる場合じゃなかったな。",
-  "en": ""
+  "en": "Whoa, no time for detours."
  },
  {
   "id": "AV05_02.03.00b1",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.03.00c0",
   "box": "say",
   "speaker": "雲霄",
   "jp": "遅かったじゃない！！[nl]もう来ないかと思ったぐらいですわっ！！",
-  "en": ""
+  "en": "You're late!! I was beginning to think you weren't[nl]coming at all!!"
  },
  {
   "id": "AV05_02.03.0129",
   "box": "say",
   "speaker": "雲霄",
   "jp": "あーっ！！　ビーナス、あんた、なんでココに？[nl]だって、自分の兄貴と戦うのはイヤだから、一緒[nl]に来るのはムリだって……！！",
-  "en": ""
+  "en": "Whaaat!? Venus, what're you doin' here? I thought[nl]you gals couldn't come along 'cause you didn't wanna[nl]fight your own brother...!!"
  },
  {
   "id": "AV05_02.03.01bb",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.03.01ca",
   "box": "say",
   "speaker": "雲霄",
   "jp": "その時は、お兄さまを崑崙に引き込めばいいこと[nl]ですわっ！！　ほーほほほほほほ……[01][04]クイーンも、マドンナも既に修行場でスタンバイ[nl]してますわっ！　いつでも、修行にいらしてっ！[nl]じゃあ、がんばってね、[0a 0100050000]ちゃん！[nl]！",
-  "en": ""
+  "en": "If it comes to that, I shall simply win Brother over to[nl]Kongrong's side!! Ohohohohoho...[01][04]Queen and Madonna are already standing by at the[nl]training grounds! Come and train whenever you like![nl]Well then, do your best, [0a 0100050000]-chan!!"
  },
  {
   "id": "AV05_02.03.02e2",
   "box": "say",
   "speaker": "雲霄",
   "jp": "す、すげーなあの人……なんつー速さだ。[nl]オリンピックに出たら金メダル確実だぜ。",
-  "en": ""
+  "en": "Wh-whoa, that lady's somethin' else... Look at her go![nl]Put her in the Olympics and she'd take the gold[nl]for sure."
  },
  {
   "id": "AV05_02.03.0365",
   "box": "name",
   "jp": "[04]泡天魚",
-  "en": ""
+  "en": "[04]Hotengyo"
  },
  {
   "id": "AV05_02.03.0376",
   "box": "say",
   "speaker": "泡天魚",
   "jp": "あんさん、感心してるばあいやあらへんで。[nl]白鶴はんの目撃情報を聞きに行きましょ！！",
-  "en": ""
+  "en": "Boss, this ain't no time to stand around gawkin'. Let's[nl]go ask if anybody's seen Hakutsuru-han!!"
  },
  {
   "id": "AV05_02.03.0c5e",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV05_02.03.0c94",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV05_02.03.0ce9",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV05_02.03.0d11",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV05_02.03.0dfe",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV05_02.04.0046",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.04.0055",
   "box": "say",
   "speaker": "雲霄",
   "jp": "[0a 0100050000]ちゃん。いらっしゃい。ここは妖怪墓場[nl]……成仏できない妖怪仙人の魂魄がさまよう所。[nl]戦って修行をなさる？",
-  "en": ""
+  "en": "[0a 0100050000]-chan. Welcome. This is the Yokai[nl]Graveyard... where the souls of yokai sennin who[nl]cannot find rest go wandering.[01][04]Will you fight and train, darling?"
  },
  {
   "id": "AV05_02.04.00f7",
   "box": "say",
   "speaker": "雲霄",
   "jp": "さてと、どうしたもんかなぁ？",
-  "en": ""
+  "en": "Now then, what to do?"
  },
  {
   "id": "AV05_02.04.014d",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV05_02.04.0157",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV05_02.04.015d",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV05_02.04.018d",
   "box": "say",
   "speaker": "雲霄",
   "jp": "よっしゃ！　気合十分だぜ！！[nl]修行開始と行こうじゃないか！！",
-  "en": ""
+  "en": "All right! I'm fired up!! Let's get trainin'!!"
  },
  {
   "id": "AV05_02.04.0202",
   "box": "say",
   "speaker": "雲霄",
   "jp": "悪いんだけど、修行の詳しい説明をして[nl]くれないかな。",
-  "en": ""
+  "en": "Sorry, but could ya explain this trainin' in detail?"
  },
  {
   "id": "AV05_02.04.0250",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.04.025f",
   "box": "say",
   "speaker": "雲霄",
   "jp": "修行の方法はいたって簡単ですわ。[nl]成仏できなくてウロついてる妖怪仙人の魂魄と[nl]戦って、それに勝てばいいだけのこと。[01][04]どんなお相手が現れるのかは、始まるまでの[nl]オタノシミ……ですわ！！",
-  "en": ""
+  "en": "The training is simplicity itself. Fight the souls of yokai[nl]sennin who wander about, unable to find rest, and[nl]win. That is all.[01][04]As for whom you shall face, that's a surprise... until it[nl]begins!!"
  },
  {
   "id": "AV05_02.04.0344",
   "box": "say",
   "speaker": "雲霄",
   "jp": "さてと、どうしたもんかなぁ？",
-  "en": ""
+  "en": "Now then, what to do?"
  },
  {
   "id": "AV05_02.04.0392",
   "box": "say",
   "speaker": "雲霄",
   "jp": "いや、やっぱりやめておくぜ。[nl]またの機会によろしく頼むよ。",
-  "en": ""
+  "en": "Nah, I think I'll pass. Catch ya another time."
  },
  {
   "id": "AV05_02.04.052b",
   "box": "say",
   "speaker": "雲霄",
   "jp": "[0a 0100050000]はレベルアップ！",
-  "en": ""
+  "en": "[0a 0100050000] leveled up!"
  },
  {
   "id": "AV05_02.04.0576",
   "box": "say",
   "speaker": "雲霄",
   "jp": "宝貝「竜息灯」を入手！",
-  "en": ""
+  "en": "Obtained the paope Ryusokuto!"
  },
  {
   "id": "AV05_02.04.05c0",
   "box": "say",
   "speaker": "雲霄",
   "jp": "[0a 0100050000]はレベルアップ！",
-  "en": ""
+  "en": "[0a 0100050000] leveled up!"
  },
  {
   "id": "AV05_02.04.061b",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.04.062a",
   "box": "say",
   "speaker": "雲霄",
   "jp": "ナイスクリアですわ、[0a 0100050000]ちゃん！！[nl]お見事、お見事よ！！",
-  "en": ""
+  "en": "A splendid clear, [0a 0100050000]-chan!! Bravo, bravo!!"
  },
  {
   "id": "AV05_02.04.06a6",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.04.06b5",
   "box": "say",
   "speaker": "雲霄",
   "jp": "ああ～ん、残念ですわ！！[nl][0a 0100050000]ちゃん、トライアゲインしますこと？",
-  "en": ""
+  "en": "Ohhh, what a pity!! [0a 0100050000]-chan, would you care[nl]to try again?"
  },
  {
   "id": "AV05_02.04.074a",
   "box": "say",
   "speaker": "雲霄",
   "jp": "ちぃっ、オレさまともあろう者が……！！[nl]ったく、なさけねぇぜ！！",
-  "en": ""
+  "en": "Tch, how could I, of all people...!! Man, this is[nl]pathetic!!"
  },
  {
   "id": "AV05_02.04.07aa",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.04.07b9",
   "box": "say",
   "speaker": "雲霄",
   "jp": "[0a 0100050000]ちゃん、自分を責めてはいけませんこと[nl]よ！　さあ、ここでパワーアップして、もう一度[nl]戦いに挑んでちょうだい。それが男ですわ！",
-  "en": ""
+  "en": "[0a 0100050000]-chan, you mustn't blame yourself! Come,[nl]power up here, and take on that battle once more.[nl]That's what makes a man!"
  },
  {
   "id": "AV05_02.04.0869",
   "box": "say",
   "speaker": "雲霄",
   "jp": "さてと、どうしたもんかなぁ？",
-  "en": ""
+  "en": "Now then, what to do?"
  },
  {
   "id": "AV05_02.04.08bf",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV05_02.04.08c9",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV05_02.04.08cf",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV05_02.04.08ff",
   "box": "say",
   "speaker": "雲霄",
   "jp": "よっしゃ！　気合十分だぜ！！[nl]修行開始と行こうじゃないか！！",
-  "en": ""
+  "en": "All right! I'm fired up!! Let's get trainin'!!"
  },
  {
   "id": "AV05_02.04.0974",
   "box": "say",
   "speaker": "雲霄",
   "jp": "悪いんだけど、修行の詳しい説明をして[nl]くれないかな。",
-  "en": ""
+  "en": "Sorry, but could ya explain this trainin' in detail?"
  },
  {
   "id": "AV05_02.04.09c2",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.04.09d1",
   "box": "say",
   "speaker": "雲霄",
   "jp": "修行の方法はいたって簡単ですわ。[nl]成仏できなくてウロついてる妖怪仙人の魂魄と[nl]戦って、それに勝てばいいだけのこと。[01][04]どんなお相手が現れるのかは、始まるまでの[nl]オタノシミ……ですわ！！",
-  "en": ""
+  "en": "The training is simplicity itself. Fight the souls of yokai[nl]sennin who wander about, unable to find rest, and[nl]win. That is all.[01][04]As for whom you shall face, that's a surprise... until it[nl]begins!!"
  },
  {
   "id": "AV05_02.04.0abc",
   "box": "say",
   "speaker": "雲霄",
   "jp": "さてと、どうしたもんかなぁ？",
-  "en": ""
+  "en": "Now then, what to do?"
  },
  {
   "id": "AV05_02.04.0b0a",
   "box": "say",
   "speaker": "雲霄",
   "jp": "いや、やっぱりやめておくぜ。[nl]またの機会によろしく頼むよ。",
-  "en": ""
+  "en": "Nah, I think I'll pass. Catch ya another time."
  },
  {
   "id": "AV05_02.04.0ca3",
   "box": "say",
   "speaker": "雲霄",
   "jp": "[0a 0100050000]はレベルアップ！",
-  "en": ""
+  "en": "[0a 0100050000] leveled up!"
  },
  {
   "id": "AV05_02.04.0cee",
   "box": "say",
   "speaker": "雲霄",
   "jp": "宝貝「竜息灯」を入手！",
-  "en": ""
+  "en": "Obtained the paope Ryusokuto!"
  },
  {
   "id": "AV05_02.04.0d38",
   "box": "say",
   "speaker": "雲霄",
   "jp": "[0a 0100050000]はレベルアップ！",
-  "en": ""
+  "en": "[0a 0100050000] leveled up!"
  },
  {
   "id": "AV05_02.04.0d93",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.04.0da2",
   "box": "say",
   "speaker": "雲霄",
   "jp": "ナイスクリアですわ、[0a 0100050000]ちゃん！！[nl]お見事、お見事よ！！",
-  "en": ""
+  "en": "A splendid clear, [0a 0100050000]-chan!! Bravo, bravo!!"
  },
  {
   "id": "AV05_02.04.0e1e",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.04.0e2d",
   "box": "say",
   "speaker": "雲霄",
   "jp": "ああ～ん、残念ですわ！！[nl][0a 0100050000]ちゃん、トライアゲインしますこと？",
-  "en": ""
+  "en": "Ohhh, what a pity!! [0a 0100050000]-chan, would you care[nl]to try again?"
  },
  {
   "id": "AV05_02.04.0ebc",
   "box": "say",
   "speaker": "雲霄",
   "jp": "もう、怪しい気配はないな。",
-  "en": ""
+  "en": "I don't sense anythin' shady here anymore."
  },
  {
   "id": "AV05_02.04.1773",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV05_02.04.17a9",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV05_02.04.17fe",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV05_02.04.1826",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV05_02.04.1913",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV05_02.05.0082",
   "box": "say",
   "jp": "さて、どうするか？",
-  "en": ""
+  "en": "Now, what to do?"
  },
  {
   "id": "AV05_02.05.00c9",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV05_02.05.00cf",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV05_02.05.00fb",
   "box": "say",
   "jp": "ここには、誰もいないようだな。",
-  "en": ""
+  "en": "Looks like nobody's here."
  },
  {
   "id": "AV05_02.05.0146",
   "box": "say",
   "jp": "さて、どうするか？",
-  "en": ""
+  "en": "Now, what to do?"
  },
  {
   "id": "AV05_02.05.0190",
   "box": "name",
   "jp": "[04]行商人",
-  "en": ""
+  "en": "[04]Peddler"
  },
  {
   "id": "AV05_02.05.01a1",
   "box": "say",
   "speaker": "行商人",
   "jp": "トンネルの中で、白い鶴に会いましたよ。[nl]中がグチャグチャに入り組んでるんで、その鶴も[nl]迷ってるみたいでした。[01][04]俺は運良く出てこられましたけど……まだ、中で[nl]さまよってるんじゃないですかね。",
-  "en": ""
+  "en": "I ran into a white crane inside the tunnel. It's a real[nl]maze in there, and the crane seemed to be lost, too.[01][04]I was lucky enough to find my way out... but I'll bet[nl]that bird's still wandering around in there."
  },
  {
   "id": "AV05_02.05.0296",
   "box": "say",
   "speaker": "行商人",
   "jp": "わかった、ありがとう！！　助かったぜ！！[nl]行くぜ、泡天魚！！　一刻も早く白鶴童子を[nl]見つけるんだ！！　敵が来ねぇウチにな！",
-  "en": ""
+  "en": "Got it, thanks!! You're a lifesaver!! Let's go, Hotengyo!![nl]We gotta find Hakutsuru Doji, and quick!! Before the[nl]enemy does!"
  },
  {
   "id": "AV05_02.05.0c11",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV05_02.05.0c47",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV05_02.05.0c9c",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV05_02.05.0cc4",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV05_02.05.0db1",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV05_02.06.0052",
   "box": "say",
   "jp": "あれっ……出口に来ちまったぜ！？[01][04]白鶴童子も見あたらないし……[nl]どっかでスレ違ったか……[nl]もう先に行っちまったのか……",
-  "en": ""
+  "en": "Huh...? We're at the exit already!?[01][04]And no sign of Hakutsuru Doji... Did we pass him[nl]somewhere? Or did he go on ahead...?"
  },
  {
   "id": "AV05_02.06.00e4",
   "box": "name",
   "jp": "[04]泡天魚",
-  "en": ""
+  "en": "[04]Hotengyo"
  },
  {
   "id": "AV05_02.06.00f5",
   "box": "say",
   "speaker": "泡天魚",
   "jp": "せやかて、さっき白鶴はんの羽を拾ってから、[nl]そんなに時間経ってまへんで。[nl]ん、誰か出てくるわ！！",
-  "en": ""
+  "en": "But it ain't been that long since we picked up[nl]Hakutsuru-han's feather, y'know. Hey, somebody's[nl]comin' out!!"
  },
  {
   "id": "AV05_02.06.016f",
   "box": "name",
   "jp": "[04]白鶴童子",
-  "en": ""
+  "en": "[04]Hakutsuru Doji"
  },
  {
   "id": "AV05_02.06.0182",
   "box": "say",
   "speaker": "白鶴童子",
   "jp": "れ、烈破蒼尚寵児……！？[nl]ここでなにをしてるんだい？！",
-  "en": ""
+  "en": "R-Reppa Sosho Choji...!? What are you doing here!?"
  },
  {
   "id": "AV05_02.06.01e5",
   "box": "say",
   "speaker": "白鶴童子",
   "jp": "金鰲島の妖怪が、白鶴を狙ってるって聞いたから[nl]慌てて追ってきたんだ。でも、無事でよかった。",
-  "en": ""
+  "en": "I heard some yokai from Kingo Island was after you,[nl]so I came chasin' after ya in a hurry. Man, I'm glad[nl]you're okay."
  },
  {
   "id": "AV05_02.06.0259",
   "box": "name",
   "jp": "[04]白鶴童子",
-  "en": ""
+  "en": "[04]Hakutsuru Doji"
  },
  {
   "id": "AV05_02.06.026c",
   "box": "say",
   "speaker": "白鶴童子",
   "jp": "そうか……ありがとう、[0a 0100050000]。[nl][01][04]崑崙での件は、キミには不愉快だったかも[nl]しれないけど、元始天尊さまにはお考えが[nl]あってのコト……どうか、わかって欲しい。",
-  "en": ""
+  "en": "I see... Thank you, [0a 0100050000].[01][04]I know what happened back at Kongrong must have[nl]upset you, but Genshi Tenson-sama has his reasons...[nl]Please try to understand."
  },
  {
   "id": "AV05_02.06.0336",
   "box": "say",
   "speaker": "白鶴童子",
   "jp": "……ああ、わかってるさ！！[nl]自分の謎は自分で解く、そう決めたんだ。[nl]答えはこの戦いの中にあるって気がするんだ！",
-  "en": ""
+  "en": "...Yeah, I know!! I've decided I'm gonna figure out[nl]what I am on my own. I got a feelin' the answer's[nl]somewhere in this fight!"
  },
  {
   "id": "AV05_02.06.03c4",
   "box": "name",
   "jp": "[04]高友乾",
-  "en": ""
+  "en": "[04]Koyuken"
  },
  {
   "id": "AV05_02.06.03d5",
   "box": "say",
   "speaker": "高友乾",
   "jp": "その通りだ、烈破蒼尚寵児！！[nl]見た目ほど、バカじゃないようだな。[nl]さっそく、俺が答えを教えてやろう。",
-  "en": ""
+  "en": "Quite right, Reppa Sosho Choji!! You are not as stupid[nl]as you look. Allow me to give you that answer[nl]right now."
  },
  {
   "id": "AV05_02.06.0466",
   "box": "say",
   "speaker": "高友乾",
   "jp": "キ、キサマは……九竜島の四聖・高友乾！？",
-  "en": ""
+  "en": "Y-you're... Koyuken, one of the Shisei of Kuryu[nl]Island!?"
  },
  {
   "id": "AV05_02.06.04a8",
   "box": "name",
   "jp": "[04]高友乾",
-  "en": ""
+  "en": "[04]Koyuken"
  },
  {
   "id": "AV05_02.06.04b9",
   "box": "say",
   "speaker": "高友乾",
   "jp": "……おまえは……妖怪仙人の父親と人間の母親の[nl]間に生まれたハーフなのだ！！[nl]おまえは我々の仲間でもあるのだ！！[01][04]金鰲島内でも、ごく一部の者たちが知る[nl]噂でしかなかったが今、おまえを目の前にして[nl]確信した……おまえはフツウではない。",
-  "en": ""
+  "en": "...You... were born to a yokai sennin father and a[nl]human mother!! Half yokai, half human!! You are one[nl]of us, too!![01][04]It was only a rumor, known to a mere handful on Kingo[nl]Island. But now that I see you before me, I am[nl]certain... You are not normal."
  },
  {
   "id": "AV05_02.06.05bb",
   "box": "name",
   "jp": "[04]高友乾",
-  "en": ""
+  "en": "[04]Koyuken"
  },
  {
   "id": "AV05_02.06.05cc",
   "box": "say",
   "speaker": "高友乾",
   "jp": "妖怪として覚醒すれば、相当な戦士になるだろう[nl]……崑崙はおまえが敵に回るのを恐れ、これまで[nl]ひた隠しにして、育ててきただけだ。[01][04]仲間だなんて、これっぽっちも思ってない。[nl]現に、そこにいるサカナはおまえの監視役だ。[nl]殺すには惜しい……どうだ、我々の仲間になれ。",
-  "en": ""
+  "en": "If you awaken as a yokai, you will be a formidable[nl]warrior... Kongrong raised you in secrecy because they[nl]feared you might turn against them.[01][04]They never once thought of you as one of their own.[nl]That fish there was sent to watch you. You are too[nl]good to kill... Well? Join us."
  },
  {
   "id": "AV05_02.06.06fd",
   "box": "say",
   "speaker": "高友乾",
   "jp": "オレが……妖怪仙人と人間の……ハーフ！？[nl]妖怪に覚醒するから仲間にしてやるだと！？[nl]冗談は顔だけにしやがれッ！！",
-  "en": ""
+  "en": "I'm... half yokai sennin... and half human!? I'm gonna[nl]awaken as a yokai, so you'll let me join ya!? The only[nl]joke here is your face!!"
  },
  {
   "id": "AV05_02.06.0787",
   "box": "name",
   "jp": "[04]高友乾",
-  "en": ""
+  "en": "[04]Koyuken"
  },
  {
   "id": "AV05_02.06.0798",
   "box": "say",
   "speaker": "高友乾",
   "jp": "冗談ではない。おまえにも思い当たるふしがある[nl]のではないか？　聞仲さまが見逃し、金鰲島にも[nl]簡単に潜り込めたのはなぜだと思う？？[01][04]おまえの体には、妖怪の血が流れているからだ！",
-  "en": ""
+  "en": "This is no joke. Surely you have had your own[nl]suspicions? Why do you think Bunchu-sama spared[nl]you? Why was it so easy to slip into Kingo Island?[01][04]Because yokai blood flows in your veins!"
  },
  {
   "id": "AV05_02.06.0875",
   "box": "say",
   "speaker": "高友乾",
   "jp": "…………！！",
-  "en": ""
+  "en": "...!!"
  },
  {
   "id": "AV05_02.06.08f1",
   "box": "name",
   "jp": "[04]聞仲",
-  "en": ""
+  "en": "[04]Bunchu"
  },
  {
   "id": "AV05_02.06.0900",
   "box": "say",
   "speaker": "聞仲",
   "jp": "烈破蒼尚寵児……その名、どこかで……ん？[nl]こ、この気は……まさか……そうか！　面白い。[nl]殺すのはやめだ。命拾いしたな小僧。",
-  "en": ""
+  "en": "Reppa Sosho Choji... I have heard that name[nl]somewhere... Hm? Th-this 'ki'... It cannot be... I see![nl]Interesting. I will not kill you.[01][04]Count yourself lucky, boy."
  },
  {
   "id": "AV05_02.06.09b1",
   "box": "name",
   "jp": "[04]陳奇",
-  "en": ""
+  "en": "[04]Chinki"
  },
  {
   "id": "AV05_02.06.09c0",
   "box": "say",
   "speaker": "陳奇",
   "jp": "キ、キサマ……[nl]強い、この陳奇がやられるとは思わなかった……[nl]陳奇死すとも金鰲は滅びず……くくくくく……",
-  "en": ""
+  "en": "Y-you... You're strong. I never thought I, Chinki, would[nl]fall... Chinki may die, but Kingo Island shall never[nl]perish... Kukuku..."
  },
  {
   "id": "AV05_02.06.0a42",
   "box": "name",
   "jp": "[04]丘引",
-  "en": ""
+  "en": "[04]Kyuin"
  },
  {
   "id": "AV05_02.06.0a51",
   "box": "say",
   "speaker": "丘引",
   "jp": "どうして、キミが崑崙にいるんでショ……[nl]ワケがわかんないネ……我々のところに来る日を[nl]楽しみにしてるネ……",
-  "en": ""
+  "en": "Why are you with Kongrong, hmm...? I don't[nl]understand it, no... I look forward to the day you join[nl]us, yes..."
  },
  {
   "id": "AV05_02.06.0b44",
   "box": "say",
   "speaker": "丘引",
   "jp": "くっ……ふざけんな！！[nl]オレが妖怪だと……ちがうちがうちがう！！[01][04]オレは崑崙の道士・烈破蒼尚寵児だ！！[nl]妖怪なんかじゃねえ！！　証明してやらぁ！！[nl]かかって来やがれ、高友乾！！",
-  "en": ""
+  "en": "Grr... Quit messin' with me!! Me, a yokai...? No, no, NO!![01][04]I'm Reppa Sosho Choji, doshi of Kongrong!! I ain't no[nl]yokai!! And I'll prove it to ya!! Bring it on, Koyuken!!"
  },
  {
   "id": "AV05_02.06.0c51",
   "box": "say",
   "speaker": "丘引",
   "jp": "[0a 0100050000]はレベルアップ！",
-  "en": ""
+  "en": "[0a 0100050000] leveled up!"
  },
  {
   "id": "AV05_02.06.0c90",
   "box": "say",
   "speaker": "丘引",
   "jp": "雲霄三姉妹はレベルアップ！",
-  "en": ""
+  "en": "The Unsho Sisters leveled up!"
  },
  {
   "id": "AV05_02.06.0cd6",
   "box": "say",
   "speaker": "丘引",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV05_02.06.0d0e",
   "box": "say",
   "speaker": "丘引",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV05_02.06.0d4a",
   "box": "say",
   "speaker": "丘引",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV05_02.06.0d86",
   "box": "say",
   "speaker": "丘引",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV05_02.06.0df2",
   "box": "say",
   "speaker": "丘引",
   "jp": "み……見たか……誰が……妖怪だと！？[nl]こんなスゲーヤツ、妖怪にいたら連れて[nl]来やがれ……こんチクショウ……",
-  "en": ""
+  "en": "Y... ya see that...? Who're you... callin' a yokai!? If[nl]there's a yokai this awesome, bring him here... you[nl]lousy..."
  },
  {
   "id": "AV05_02.06.0e76",
   "box": "name",
   "jp": "[04]高友乾",
-  "en": ""
+  "en": "[04]Koyuken"
  },
  {
   "id": "AV05_02.06.0e87",
   "box": "say",
   "speaker": "高友乾",
   "jp": "愚かだな……せっかく仲間にしてやろうと思った[nl]のに。覚えておけ、おまえはもう、人間でも仙人[nl]でもないと知ってしまった。戻る場所はない。[01][04]私が用意してやった最後の安息の場所すら蹴って[nl]しまったのだ……バケモノ君よ……永遠に行き場[nl]を求めてさまようがいい……",
-  "en": ""
+  "en": "You fool... And I was kind enough to offer you a place.[nl]Remember, now you know that you are neither human[nl]nor sennin. You have no place to go back to.[01][04]And you have rejected even the last refuge I offered[nl]you... Wander forever, little monster... in search of a[nl]place to belong..."
  },
  {
   "id": "AV05_02.06.0fc8",
   "box": "say",
   "speaker": "高友乾",
   "jp": "く……くそっ……こんなヤツらに……[nl]ちくしょう……ちくしょう！！",
-  "en": ""
+  "en": "N-no... Losin' to the likes of them... I can't stand it... I[nl]CAN'T STAND IT!!"
  },
  {
   "id": "AV05_02.06.1022",
   "box": "name",
   "jp": "[04]高友乾",
-  "en": ""
+  "en": "[04]Koyuken"
  },
  {
   "id": "AV05_02.06.1033",
   "box": "say",
   "speaker": "高友乾",
   "jp": "その程度か……仲間にしないで正解だったな。[nl]だが覚えておけ。おまえは、人間でも仙人でも[nl]ないと知ってしまった。戻る場所はない。[01][04]私が用意してやった最後の安息の場所すら蹴って[nl]しまったのだ……バケモノ君よ……永遠に行き場[nl]を求めてさまようがいい……",
-  "en": ""
+  "en": "Is that all...? I was right not to take you in. But[nl]remember, now you know that you are neither human[nl]nor sennin. You have no place to go back to.[01][04]And you have rejected even the last refuge I offered[nl]you... Wander forever, little monster... in search of a[nl]place to belong..."
  },
  {
   "id": "AV05_02.06.115d",
   "box": "say",
   "speaker": "高友乾",
   "jp": "オレは……オレは、バケモノなんかじゃねえ！！[nl]オレは……オレは何なんだぁっ！！！[nl]うわぁぁぁぁぁぁぁぁ……！！",
-  "en": ""
+  "en": "I'm... I'm not a monster!! I'm... Then what AM I!!![nl]Aaaaaaaaaah...!!"
  },
  {
   "id": "AV05_02.06.11e5",
   "box": "name",
   "jp": "[04]雲霄",
-  "en": ""
+  "en": "[04]Unsho"
  },
  {
   "id": "AV05_02.06.11f4",
   "box": "say",
   "speaker": "雲霄",
   "jp": "[0a 0100050000]ちゃん……ヤケになっちゃだめ！！[nl]あなたは一人じゃないわ！　私たち雲霄三姉妹が[nl]ついてるから……ずっと仲間だから……[01][04]さっき……趙公明お兄さまが……封神されたの。[nl]魂が飛んで来て『自分たちの道を行くんだよっ！[nl]太公望が面倒を見てくれるからねっ！』って。",
-  "en": ""
+  "en": "[0a 0100050000]-chan... you mustn't lose hope!! You're[nl]not alone! We Unsho Sisters are here for you... You're[nl]one of us, and you always will be...[01][04]Just now... Brother Chokomei... was sealed. His soul[nl]flew by and told us, 'Follow your own path! Taikobo[nl]will look after you!'"
  },
  {
   "id": "AV05_02.06.1326",
   "box": "say",
   "speaker": "雲霄",
   "jp": "ビーナス……自分の方がつらいのに……",
-  "en": ""
+  "en": "Venus... And you're hurtin' even worse than I am..."
  },
  {
   "id": "AV05_02.06.13b9",
   "box": "say",
   "speaker": "雲霄",
   "jp": "うわっ、今度はなんだ……！？",
-  "en": ""
+  "en": "Whoa, now what...!?"
  },
  {
   "id": "AV05_02.06.13ef",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV05_02.06.13fe",
   "box": "say",
   "speaker": "武吉",
   "jp": "あ、はじめまして。ぼくは、先日、太公望師匠に[nl]弟子入りしたばかりの武吉といいます。あなたが[nl]烈破蒼尚寵児さんですね。強そうな人ですね。[01][04]師匠からの伝言です。『汜水関で待つ』と。戦い[nl]は佳境に入ってます。師匠も他の道士さんたちも[nl]合流して戦う時ですね！　がんばりましょう！[01][04]じゃあ、ぼくはこれで！！",
-  "en": ""
+  "en": "Oh, nice to meet you! I'm Bukichi, sir! I just became[nl]Teacher Taikobo's disciple the other day. You must be[nl]Reppa Sosho Choji-san! You sure look strong![01][04]Teacher says, \"I'll wait at Shisui Pass.\" The battle's[nl]nearing its climax! It's time for him and all the other[nl]doshi to join up and fight! Let's give it our all![01][04]Well then, I'm off!!"
  },
  {
   "id": "AV05_02.06.1562",
   "box": "say",
   "speaker": "武吉",
   "jp": "白鶴童子……泡天魚……何も言わなくていい。[nl]オレは汜水関に行くぜ……[nl]オレがオレであることを確かめるために……",
-  "en": ""
+  "en": "Hakutsuru Doji... Hotengyo... you don't have to say[nl]anything. I'm goin' to Shisui Pass... to make sure that[nl]I'm still me..."
  },
  {
   "id": "AV05_02.06.1e7a",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV05_02.06.1eb0",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV05_02.06.1f05",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV05_02.06.1f2d",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV05_02.06.201a",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  }
 ]

@@ -3,3429 +3,3429 @@
   "id": "AV02_01.01.0057",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.01.0066",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.01.00b3",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.01.00b9",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.01.00d2",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.01.00e1",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.01.011b",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.01.012a",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.01.01a3",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.01.01b2",
   "box": "say",
   "speaker": "楊喘",
   "jp": "結局、土行孫がどこにいるのかさえわからない。[01][04]なんだか似たような顔の女の子がアレコレ聞いて[nl]はいたけど……まさか、あの子、スパイ！？[01][04]だとすると村の人はどこに……あっ！[nl]あの民家で聞こえた物音はもしや？",
-  "en": ""
+  "en": "I still have no idea where Dokoson is.[01][04]Those girls who kept asking me questions looked so[nl]much alike... Could they all have been the same girl?[nl]A spy!?[01][04]Then where are the villagers...? Ah! That noise I heard[nl]in that house... Could it be...?"
  },
  {
   "id": "AV02_01.01.02bd",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.01.02cc",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.01.0319",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.01.031f",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.01.0338",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.01.0347",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.01.0381",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.01.0390",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.01.03e0",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.01.03ef",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここか……土行孫のいる睡蓮村というのは……[nl]険しい山間の村ですね。……行こう、哮天犬。",
-  "en": ""
+  "en": "So this is Suiren Village, where Dokoson is supposed to[nl]be... A village deep in rugged mountains, I see. ...Let's[nl]go, Kotenken."
  },
  {
   "id": "AV02_01.01.0482",
   "box": "win0f_0",
   "jp": "[04][06 050007000600]その数日前、禁城……",
-  "en": ""
+  "en": "[04][06 050007000600]A few days earlier, at the Forbidden Palace..."
  },
  {
   "id": "AV02_01.01.04d3",
   "box": "name",
   "jp": "[04]聞仲",
-  "en": ""
+  "en": "[04]Bunchu"
  },
  {
   "id": "AV02_01.01.04e2",
   "box": "say",
   "speaker": "聞仲",
   "jp": "……元始天尊は本気で封神計画を実行する気だ。[nl]崑崙最強と言われる道士・楊喘が動き出したとの[nl]情報が入った。[01][04]おまえの任務は、敵に悟られることなく接近し、[nl]その能力、宝貝、目的を的確につかみ、私に報告[nl]することだ。[01][04]今後の戦いを左右する重大な任務だ。[nl]心してかかってくれ。くれぐれも、敵に正体を[nl]悟られるな……よいな。",
-  "en": ""
+  "en": "...Genshi Tenson is serious about the Hoshin Project.[nl]Word has reached me that the doshi Yozen, said to be[nl]Kongrong's strongest, is on the move.[01][04]Your mission is to approach him undetected, learn[nl]exactly what his abilities, his paope and his purpose[nl]are, and report to me.[01][04]It is a grave mission. The battles to come may turn on[nl]it. Take it seriously. And never let the enemy learn[nl]who you are... Understood?"
  },
  {
   "id": "AV02_01.01.065f",
   "box": "name",
   "jp": "[04]謎の影",
-  "en": ""
+  "en": "[04]Mysterious Shadow"
  },
  {
   "id": "AV02_01.01.0670",
   "box": "say",
   "speaker": "謎の影",
   "jp": "聞仲さま、あたしにおまかせあれ！[nl]お望みの情報を、必ずやお手元にお届け[nl]いたしますわ！[01][04]では、早速……ＳＰＹ大作戦開始よッ！！[nl]いってきま～すッ！！",
-  "en": ""
+  "en": "Just leave it to me, Bunchu-sama! The information you[nl]want will be delivered right to your door![01][04]And now... Operation S-P-Y is a go!! I'm off!!"
  },
  {
   "id": "AV02_01.01.0fb1",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_01.01.0fe7",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_01.01.103c",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_01.01.1064",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_01.01.1151",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_01.02.005f",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.02.006e",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.02.00bb",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.02.00c1",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.02.00da",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.02.00e9",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.02.0123",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.02.0132",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.02.01ab",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.02.01ba",
   "box": "say",
   "speaker": "楊喘",
   "jp": "結局、土行孫がどこにいるのかさえわからない。[01][04]なんだか似たような顔の女の子がアレコレ聞いて[nl]はいたけど……まさか、あの子、スパイ！？[01][04]だとすると村の人はどこに……あっ！[nl]あの民家で聞こえた物音はもしや？",
-  "en": ""
+  "en": "I still have no idea where Dokoson is.[01][04]Those girls who kept asking me questions looked so[nl]much alike... Could they all have been the same girl?[nl]A spy!?[01][04]Then where are the villagers...? Ah! That noise I heard[nl]in that house... Could it be...?"
  },
  {
   "id": "AV02_01.02.02c5",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.02.02d4",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.02.0321",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.02.0327",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.02.0340",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.02.034f",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.02.0389",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.02.0398",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.02.03e8",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.02.03f9",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "あら、あなた、崑崙山の道士さまなの？[nl]じゃあ、もしかして、その手に持ってるのは[nl]宝貝ってコトよね？[01][04]ねえねえ、それって何て言う名前なの？　他にも[nl]持ってないの？　教えて教えて～鶚　あたしぃ、[nl]興味シンシン、宝貝オタクーってカンジぃ鶚",
-  "en": ""
+  "en": "Oh, are you a Doshi-sama from the Kongrong[nl]Mountains? Then that thing in your hand must be a[nl]paope, right?[01][04]Hey, hey, what's it called? Do you have any more?[nl]Tell me, tell me♥ I'm, like, sooo curious, I'm a total[nl]paope geek♥"
  },
  {
   "id": "AV02_01.02.0503",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.02.0512",
   "box": "say",
   "speaker": "楊喘",
   "jp": "……はあ……珍しい子ですね。[nl]でも、女の子の質問とあっては答えざるを[nl]得ませんね……では、お教えしましょう。[01][04]持っている宝貝は三尖刀といって、[nl]打撃系の宝貝です。[01][04]それから、一緒にいるのは哮天犬といって、姿は[nl]動物ですが、霊獣ではなく、宝貝なのです。[nl]破壊力バツグンのカワイイ相棒です。[01][04]こんなところでいかがですか？",
-  "en": ""
+  "en": "...I see... What an unusual girl. Still, when a young[nl]lady asks, I can hardly refuse to answer... Very well,[nl]allow me to explain.[01][04]The paope I carry is called the Sansento. It is a[nl]striking weapon.[01][04]And this one with me is Kotenken. He looks like an[nl]animal, but he is a paope, not a spirit beast.[01][04]An adorable partner with outstanding destructive[nl]power.[01][04]Does that answer your question?"
  },
  {
   "id": "AV02_01.02.0674",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.02.0685",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "メモメモ……三尖刀に哮天犬……超強そう。[nl]ハンサムだけど趣味じゃない……これでヨシ！[nl]どうも、ありがとうございましたー！！",
-  "en": ""
+  "en": "Note to self... Sansento and Kotenken... look super[nl]strong. Handsome, but not my type... Got it! Thank you[nl]sooo much!!"
  },
  {
   "id": "AV02_01.02.0729",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.02.0738",
   "box": "say",
   "speaker": "楊喘",
   "jp": "あっ……な、何だったんだ、今の子は……[nl]仕方ありませんね。他の方にたずねることに[nl]しましょう……",
-  "en": ""
+  "en": "Ah... Wh-What was that girl all about...? Oh, well. I[nl]suppose I shall ask someone else..."
  },
  {
   "id": "AV02_01.02.102e",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_01.02.1064",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_01.02.10b9",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_01.02.10e1",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_01.02.11ce",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_01.03.0066",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.0075",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.03.00c2",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.03.00c8",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.03.00e1",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.00f0",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.03.012a",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.0139",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.03.01b9",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.01c8",
   "box": "say",
   "speaker": "楊喘",
   "jp": "結局、土行孫がどこにいるのかさえわからない。[01][04]なんだか似たような顔の女の子がアレコレ聞いて[nl]はいたけど……まさか、あの子、スパイ！？[01][04]だとすると村の人はどこに……あっ！[nl]あの民家で聞こえた物音はもしや？",
-  "en": ""
+  "en": "I still have no idea where Dokoson is.[01][04]Those girls who kept asking me questions looked so[nl]much alike... Could they all have been the same girl?[nl]A spy!?[01][04]Then where are the villagers...? Ah! That noise I heard[nl]in that house... Could it be...?"
  },
  {
   "id": "AV02_01.03.02d4",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.02e3",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.03.0330",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.03.0336",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.03.034f",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.035e",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.03.0398",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.03a7",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.03.041b",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.03.0421",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.03.043a",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.03.044b",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "崑崙の道士さまなんですか……私、生まれて[nl]初めて、本物の道士さまにお会いしました。[nl]でも、どんな能力があるんですか？[01][04]道士さまなら、さぞかしスゴイんでしょうね？[nl]教えて教えて～鶚　教えてくれたら、私も[nl]何でもお答えします鶚",
-  "en": ""
+  "en": "So you're a Doshi-sama from Kongrong... I've never[nl]met a real one in my whole life. But what kind of[nl]powers do you have?[01][04]A doshi must be able to do amazing things, right? Tell[nl]me, tell me♥ If you do, I'll answer anything you[nl]ask, too♥"
  },
  {
   "id": "AV02_01.03.054b",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.055a",
   "box": "say",
   "speaker": "楊喘",
   "jp": "能力ですか……では、最もわかりやすいものを[nl]お見せしましょう……変化の術！！",
-  "en": ""
+  "en": "My powers...? Then let me show you the one that is[nl]easiest to grasp... Transform!!"
  },
  {
   "id": "AV02_01.03.05c0",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV02_01.03.05cf",
   "box": "say",
   "speaker": "妲己",
   "jp": "おほほほほほほほ……わらわは殷の紂王が妻、[nl]妲己ちゃんよ～ん鶚　紂王さま～ん、大好き、[nl]スキスキ～ん鶚　あは～ん鶚　うふふん鶚",
-  "en": ""
+  "en": "Ohohohohoho... I'm Dakki-chan, wife of King Chu of[nl]Yin♥ King Chu-samaaa, I adore you, I love you, love[nl]you♥ Aahn♥ Mmmhm♥"
  },
  {
   "id": "AV02_01.03.0667",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.0676",
   "box": "say",
   "speaker": "楊喘",
   "jp": "と、まあ、こんなところです。",
-  "en": ""
+  "en": "And, well, there you have it."
  },
  {
   "id": "AV02_01.03.06b2",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.03.06c3",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "すごい、すごすぎます！！[nl]他には何かできるんですか？[nl]もっと他にもできませんか？　見た～い鶚",
-  "en": ""
+  "en": "Wow, that's just too amazing!! Can you do anything[nl]else? Can't you do some more? I wanna seeee♥"
  },
  {
   "id": "AV02_01.03.073f",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.074e",
   "box": "say",
   "speaker": "楊喘",
   "jp": "そうですね……",
-  "en": ""
+  "en": "Let me think..."
  },
  {
   "id": "AV02_01.03.0796",
   "box": "choice",
   "jp": "では、僕のお師匠さまに……",
-  "en": ""
+  "en": "Then I shall become my Teacher..."
  },
  {
   "id": "AV02_01.03.07b2",
   "box": "choice",
   "jp": "では、もう一度、妲己に……",
-  "en": ""
+  "en": "Then I shall become Dakki once more..."
  },
  {
   "id": "AV02_01.03.07ce",
   "box": "choice",
   "jp": "いえ、もうやめておきましょう。",
-  "en": ""
+  "en": "No, let us leave it at that."
  },
  {
   "id": "AV02_01.03.0801",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.03.0814",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "私の名は玉鼎真人。[nl]道士・楊喘は、私の愛する一番弟子だ。[nl]楊喘に手出しする者は私が許さない。",
-  "en": ""
+  "en": "My name is Gyokutei Shinjin. The doshi Yozen is my[nl]beloved top disciple. I will forgive no one who lays a[nl]hand on him."
  },
  {
   "id": "AV02_01.03.088a",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.0899",
   "box": "say",
   "speaker": "楊喘",
   "jp": "いかがでしょう？",
-  "en": ""
+  "en": "What do you think?"
  },
  {
   "id": "AV02_01.03.08c9",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.03.08da",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "メモメモ……変わってる……と。[nl]ねえねえ、他には何かできないんですか？[nl]私、もう少し見てみたいんですけど……",
-  "en": ""
+  "en": "Note to self... he's a weirdo. Hey, hey, can't you do[nl]anything else? I'd really like to see a little more..."
  },
  {
   "id": "AV02_01.03.0965",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV02_01.03.0974",
   "box": "say",
   "speaker": "妲己",
   "jp": "わらわは、絶世の美女、妲己ちゃんよ～ん鶚[nl]紂王さまに逆らうオバカチンは、わらわが[nl]天にかわって……お仕置きよ～ん！！[01][04]ヒューホホホホホホホ……ホホホホホ……",
-  "en": ""
+  "en": "I'm Dakki-chan, the fairest beauty of them aaall♥ You[nl]silly-billies who defy King Chu-sama! In the name of[nl]Heaven... I'll punish youuu!![01][04]Hyu-hohohohoho... hohohohoho..."
  },
  {
   "id": "AV02_01.03.0a2c",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.0a3b",
   "box": "say",
   "speaker": "楊喘",
   "jp": "この位、朝飯前です……",
-  "en": ""
+  "en": "That much is child's play..."
  },
  {
   "id": "AV02_01.03.0a71",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.03.0a82",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "メモメモ……女装が趣味…と。[nl]ねえねえ、他には何かできないんですか？[nl]私、もう少し見てみたいんですけど……",
-  "en": ""
+  "en": "Note to self... likes dressing as a woman. Hey, hey,[nl]can't you do anything else? I'd really like to see a[nl]little more..."
  },
  {
   "id": "AV02_01.03.0b0b",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.0b1a",
   "box": "say",
   "speaker": "楊喘",
   "jp": "このくらいでカンベンしてください。[nl]意外と体力を使うんですよ、この変化の術も。",
-  "en": ""
+  "en": "Please, let us leave it at that. The art of[nl]transformation takes more out of me than you might[nl]think."
  },
  {
   "id": "AV02_01.03.0b8d",
   "box": "name",
   "jp": "[04]崇黒虎",
-  "en": ""
+  "en": "[04]Kokuko Su"
  },
  {
   "id": "AV02_01.03.0b9e",
   "box": "say",
   "speaker": "崇黒虎",
   "jp": "あんさんたち、お取り込み中、申し訳ないが、[nl]この村を通って西にある臨潼関へ行くルートを[nl]知らないかな……[01][04]急いでるんだけど、道がわからなくてさ。[nl]ちょっぴり困ってるさね。",
-  "en": ""
+  "en": "Sorry to butt in while you're busy, friends, but would[nl]you know the way through this village to Rindo Pass,[nl]out west?[01][04]We're in a hurry, but I don't know the road. Got me in a[nl]wee bit of a bind, see."
  },
  {
   "id": "AV02_01.03.0c64",
   "box": "name",
   "jp": "[04]神鷹",
-  "en": ""
+  "en": "[04]Shinyo"
  },
  {
   "id": "AV02_01.03.0c73",
   "box": "say",
   "speaker": "神鷹",
   "jp": "グモモモモグモッ……",
-  "en": ""
+  "en": "Gmomomomogmo..."
  },
  {
   "id": "AV02_01.03.0ca7",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.03.0cb8",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "ちょっと、あなた誰？　今、大事なところなの。[nl]あっちに行ってて……ゲッ、鳥！？[01][04]ま、まあいいわ。あなたもお困りのようだから。[nl]でも、私は用があるので、これで失礼させて[nl]いただきますわ！　ごきげんよう～！！",
-  "en": ""
+  "en": "Hey, who are you? We're at the good part here. Go[nl]away and... Eek, a bird!?[01][04]W-Well, never mind. You seem to be in trouble, too.[nl]But I have things to do, so if you'll excuse me! Good[nl]day to youuu!!"
  },
  {
   "id": "AV02_01.03.0da6",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.0db5",
   "box": "say",
   "speaker": "楊喘",
   "jp": "………[nl]と、ところで、あなたは道がわからない[nl]のでしたね？[01][04]実は、僕もここは初めてなんですが……[nl]おそらく、ここの村から西へ向かうには、[nl]山越えをするしかないと思います……[01][04]近道のトンネルを掘っている人を訪ねて来たの[nl]ですが、あいにく、完成したと言う話は聞いて[nl]いませんので……",
-  "en": ""
+  "en": "...W-Well, you were saying you don't know the way?[01][04]To be honest, this is my first time here, too... But I[nl]believe the only way west from this village is over the[nl]mountains...[01][04]I came to visit a man who is digging a tunnel as a[nl]shortcut, but unfortunately, I have not heard that it is[nl]finished..."
  },
  {
   "id": "AV02_01.03.0eef",
   "box": "name",
   "jp": "[04]崇黒虎",
-  "en": ""
+  "en": "[04]Kokuko Su"
  },
  {
   "id": "AV02_01.03.0f00",
   "box": "say",
   "speaker": "崇黒虎",
   "jp": "そうか、山越えしかないかぁ。[nl]仕方ないな。俺たちはボチボチ歩いていくさね。[nl]どうも、忙しいところ悪かったな。[01][04]お互い、大変だけども、がんばろうや。[nl]じゃあな、女装好きのあんさん。",
-  "en": ""
+  "en": "I see, so it's over the mountains or nothing. Ah, well.[nl]We'll just amble along, see. Sorry to bother you when[nl]you're busy.[01][04]We've both got it tough, but let's hang in there. So[nl]long, my dress-loving friend."
  },
  {
   "id": "AV02_01.03.0fd4",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.0fe3",
   "box": "say",
   "speaker": "楊喘",
   "jp": "あっ……ち、ちがうんですよ……[nl]僕は別に、女装が趣味ってわけでは……[01][04]はあ、どうも誤解ばかりされていますね……",
-  "en": ""
+  "en": "Ah... N-No, you have it all wrong... It isn't as though I[nl]make a hobby of dressing as a woman...[01][04]Haah... I seem to do nothing but get misunderstood..."
  },
  {
   "id": "AV02_01.03.1077",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.1086",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.03.111c",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.03.1122",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.03.113b",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.114a",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.03.1184",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.1193",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.03.1213",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.03.1222",
   "box": "say",
   "speaker": "楊喘",
   "jp": "結局、土行孫がどこにいるのかさえわからない。[01][04]なんだか似たような顔の女の子がアレコレ聞いて[nl]はいたけど……まさか、あの子、スパイ！？[01][04]だとすると村の人はどこに……あっ！[nl]あの民家で聞こえた物音はもしや？",
-  "en": ""
+  "en": "I still have no idea where Dokoson is.[01][04]Those girls who kept asking me questions looked so[nl]much alike... Could they all have been the same girl?[nl]A spy!?[01][04]Then where are the villagers...? Ah! That noise I heard[nl]in that house... Could it be...?"
  },
  {
   "id": "AV02_01.03.1b97",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_01.03.1bcd",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_01.03.1c22",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_01.03.1c4a",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_01.03.1d37",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_01.04.006f",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.04.007e",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.04.00cb",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.04.00d1",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.04.00ea",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.04.00f9",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.04.0133",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.04.0142",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.04.01bb",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.04.01ca",
   "box": "say",
   "speaker": "楊喘",
   "jp": "結局、土行孫がどこにいるのかさえわからない。[01][04]なんだか似たような顔の女の子がアレコレ聞いて[nl]はいたけど……まさか、あの子、スパイ！？[01][04]だとすると村の人はどこに……あっ！[nl]あの民家で聞こえた物音はもしや？",
-  "en": ""
+  "en": "I still have no idea where Dokoson is.[01][04]Those girls who kept asking me questions looked so[nl]much alike... Could they all have been the same girl?[nl]A spy!?[01][04]Then where are the villagers...? Ah! That noise I heard[nl]in that house... Could it be...?"
  },
  {
   "id": "AV02_01.04.02d5",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.04.02e4",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.04.0331",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.04.0337",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.04.0350",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.04.035f",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.04.0399",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.04.03a8",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.04.0434",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.04.043a",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.04.0440",
   "box": "plaque",
   "jp": "トンネル",
-  "en": ""
+  "en": "Tunnel"
  },
  {
   "id": "AV02_01.04.044a",
   "box": "plaque",
   "jp": "離れる",
-  "en": ""
+  "en": "Leave"
  },
  {
   "id": "AV02_01.04.046b",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.04.047a",
   "box": "say",
   "speaker": "楊喘",
   "jp": "よし！　トンネルに入ってみよう！！",
-  "en": ""
+  "en": "Right! Into the tunnel I go!!"
  },
  {
   "id": "AV02_01.04.04f4",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.04.0503",
   "box": "say",
   "speaker": "楊喘",
   "jp": "こんな男を見かけませんでしたか？",
-  "en": ""
+  "en": "Have you seen a man who looks like this?"
  },
  {
   "id": "AV02_01.04.054d",
   "box": "name",
   "jp": "[04]おじさん",
-  "en": ""
+  "en": "[04]Man"
  },
  {
   "id": "AV02_01.04.0560",
   "box": "say",
   "speaker": "おじさん",
   "jp": "こ、これはまた、すごいヘタな絵……",
-  "en": ""
+  "en": "W-Well, now, that is one awful drawing..."
  },
  {
   "id": "AV02_01.04.05a2",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.04.05b1",
   "box": "say",
   "speaker": "楊喘",
   "jp": "今、何か、おっしゃいましたか？",
-  "en": ""
+  "en": "I'm sorry, did you say something just now?"
  },
  {
   "id": "AV02_01.04.05ef",
   "box": "name",
   "jp": "[04]おじさん",
-  "en": ""
+  "en": "[04]Man"
  },
  {
   "id": "AV02_01.04.0602",
   "box": "say",
   "speaker": "おじさん",
   "jp": "…[02 01000f00]…たぶん[02 01000f00]…いや[02 01000f00]…[02 01000f00]…何でもありません。土行孫さん[02 01000f00]…[02 01000f00]…ですよね！？",
-  "en": ""
+  "en": "...[02 01000f00]...Maybe it's...[02 01000f00]...no...[02 01000f00]...[02 01000f00]...never mind. That's[nl]Dokoson-san[02 01000f00]...[02 01000f00]...isn't it!?"
  },
  {
   "id": "AV02_01.04.0686",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.04.0695",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ええ、そのとおりです！　彼は今、どこに……？",
-  "en": ""
+  "en": "Yes, exactly! Where is he now...?"
  },
  {
   "id": "AV02_01.04.06e1",
   "box": "name",
   "jp": "[04]おじさん",
-  "en": ""
+  "en": "[04]Man"
  },
  {
   "id": "AV02_01.04.06f4",
   "box": "say",
   "speaker": "おじさん",
   "jp": "土行孫さんなら、この穴の奥に……でも、いくら[nl]呼んでも出て来てくれないのです。私の娘にフラ[nl]れ続けてショックなのはわかりますが……[01][04]中に入るなら気をつけてくださいね。[nl]迷路のように入り組んでいますから。[01][04]それと、土行孫さんに会ったら伝えてください。[nl]娘は隣村へ嫁に行きました。あきらめて誰か他に[nl]いい人を見つけ、幸せになってくださいと……",
-  "en": ""
+  "en": "Dokoson-san's deep inside this tunnel... but he won't[nl]come out no matter how much I call.[01][04]My daughter kept turning him down, so I can see why[nl]he's crushed, but...[01][04]If you're going in, do be careful. It's like a maze in[nl]there.[01][04]And if you see Dokoson-san, please tell him this. My[nl]daughter's married and gone to live in the next[nl]village.[01][04]He should give up, find some other nice girl, and be[nl]happy..."
  },
  {
   "id": "AV02_01.04.08b4",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.04.08ba",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.04.08c0",
   "box": "plaque",
   "jp": "トンネル",
-  "en": ""
+  "en": "Tunnel"
  },
  {
   "id": "AV02_01.04.08ca",
   "box": "plaque",
   "jp": "離れる",
-  "en": ""
+  "en": "Leave"
  },
  {
   "id": "AV02_01.04.08eb",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.04.08fa",
   "box": "say",
   "speaker": "楊喘",
   "jp": "よし！　トンネルに入ってみよう！！",
-  "en": ""
+  "en": "Right! Into the tunnel I go!!"
  },
  {
   "id": "AV02_01.04.0964",
   "box": "name",
   "jp": "[04]おじさん",
-  "en": ""
+  "en": "[04]Man"
  },
  {
   "id": "AV02_01.04.0977",
   "box": "say",
   "speaker": "おじさん",
   "jp": "土行孫さんに会ったら伝えてください。[nl]娘は隣村へ嫁に行きました。あきらめて誰か他に[nl]いい人を見つけ、幸せになってくださいと……",
-  "en": ""
+  "en": "If you see Dokoson-san, please tell him this. My[nl]daughter's married and gone to live in the next[nl]village.[01][04]He should give up, find some other nice girl, and be[nl]happy..."
  },
  {
   "id": "AV02_01.04.1286",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_01.04.12bc",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_01.04.1311",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_01.04.1339",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_01.04.1426",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_01.05.0057",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.05.0066",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.05.00cc",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.05.00d2",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.05.00d8",
   "box": "plaque",
   "jp": "トンネル",
-  "en": ""
+  "en": "Tunnel"
  },
  {
   "id": "AV02_01.05.00e2",
   "box": "plaque",
   "jp": "離れる",
-  "en": ""
+  "en": "Leave"
  },
  {
   "id": "AV02_01.05.00fd",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.05.010c",
   "box": "say",
   "speaker": "楊喘",
   "jp": "よし！　トンネルに入ってみよう！！",
-  "en": ""
+  "en": "Right! Into the tunnel I go!!"
  },
  {
   "id": "AV02_01.05.0180",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.05.018f",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.05.01dd",
   "box": "name",
   "jp": "[04]劉環",
-  "en": ""
+  "en": "[04]Ryukan"
  },
  {
   "id": "AV02_01.05.01ec",
   "box": "say",
   "speaker": "劉環",
   "jp": "待ちかねたぞ、土行孫と色男！！[nl]ついに決着をつける時が来たな。[nl]さあ、かかって来い！！",
-  "en": ""
+  "en": "You've kept me waiting, Dokoson, and you, pretty[nl]boy!! The time has come to settle this at last. Now,[nl]come and get me!!"
  },
  {
   "id": "AV02_01.05.02ad",
   "box": "say",
   "speaker": "劉環",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_01.05.02e1",
   "box": "say",
   "speaker": "劉環",
   "jp": "「陳桐」に変化できるようになった！",
-  "en": ""
+  "en": "You can now transform into Chinto!"
  },
  {
   "id": "AV02_01.05.031e",
   "box": "say",
   "speaker": "劉環",
   "jp": "土行孫はレベルアップ！",
-  "en": ""
+  "en": "Dokoson leveled up!"
  },
  {
   "id": "AV02_01.05.0354",
   "box": "say",
   "speaker": "劉環",
   "jp": "宝貝「万里起雲煙」を入手！",
-  "en": ""
+  "en": "Obtained the paope Banriki!"
  },
  {
   "id": "AV02_01.05.038e",
   "box": "say",
   "speaker": "劉環",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV02_01.05.03c6",
   "box": "say",
   "speaker": "劉環",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_01.05.042a",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.05.0439",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ふう……ストーカーのパワーはスゴイですね。[nl]普通にパワーを使ってたら、良い道士になれた[nl]のに……つくづく、大切なのは心ですね……",
-  "en": ""
+  "en": "Whew... The power of a stalker is truly something. Had[nl]he put it to normal use, he could have made a fine[nl]doshi... It really is the heart that counts..."
  },
  {
   "id": "AV02_01.05.04d9",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.05.04ea",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "ハニー～～～～～！！[nl]絶対来てくれると思ってた！[nl]絶対勝ってくれると思ってた！[01][04]あたしの愛が、ハニーに通じたのね鶚[nl]だーいすきっ鶚　さあ、式の準備よ！！",
-  "en": ""
+  "en": "Honeyyyyy!! I just knew you'd come for me! I just[nl]knew you'd win for me![01][04]My love got through to you, Honey♥ I love you sooo[nl]much♥ Come on, let's get the wedding ready!!"
  },
  {
   "id": "AV02_01.05.05a4",
   "box": "name",
   "jp": "[04]土行孫",
-  "en": ""
+  "en": "[04]Dokoson"
  },
  {
   "id": "AV02_01.05.05b5",
   "box": "say",
   "speaker": "土行孫",
   "jp": "……た、助けてくれ……楊喘……[nl]おいらは一人の女に縛られるのはイヤなんだよ。[nl]楊喘……なんとかしてくれぇ……",
-  "en": ""
+  "en": "...H-Help me... Yozen... I don't wanna be tied down to[nl]one woman. Yozen... do somethin', will ya...?"
  },
  {
   "id": "AV02_01.05.0658",
   "box": "win0f_0",
   "jp": "[04][06 050007000600]数日後……",
-  "en": ""
+  "en": "[04][06 050007000600]A few days later..."
  },
  {
   "id": "AV02_01.05.0699",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.05.06a8",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ご苦労様でした、土行孫。[nl]迷路もなくなり、誰もが安心して使える[nl]トンネルが完成し、人々も大喜びでしょう。",
-  "en": ""
+  "en": "Well done, Dokoson. The maze is gone, and you have[nl]finished a tunnel anyone can use in safety. People[nl]must be overjoyed."
  },
  {
   "id": "AV02_01.05.0730",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.05.0741",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "それに、お仕事が終わったから、これで[nl]ハニーも心おきなくあたしとの結婚式を[nl]あげることができるわよね鶚",
-  "en": ""
+  "en": "And now that the job's done, Honey can finally marry[nl]me without a care in the world, right♥"
  },
  {
   "id": "AV02_01.05.07c7",
   "box": "name",
   "jp": "[04]土行孫",
-  "en": ""
+  "en": "[04]Dokoson"
  },
  {
   "id": "AV02_01.05.07d8",
   "box": "say",
   "speaker": "土行孫",
   "jp": "それなんだけど、セン玉……おまえがおいらと[nl]結婚するからには、おまえもこっち側に寝返る[nl]ってコトなんだぜ？[01][04]わかってんのか？　裏切り者になんだぜ。[nl]金鰲島に追われるってコトだぜ……",
-  "en": ""
+  "en": "About that, Sengyoku... If you're gonna marry me, it[nl]means you're switchin' over to our side, too, y'know?[01][04]You get that, right? You'll be a traitor. You'll have[nl]Kingo Island on your tail..."
  },
  {
   "id": "AV02_01.05.08ae",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.05.08bf",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "いやだ、ハニーったら。[nl]いまさらナニ言ってるの？[nl]そんなの当たり前じゃない。[01][04]あたしは、ハニーがすべてなのよ。[nl]ハニーが白と言えば白に、黒といえば[nl]黒になるに決まってるでしょう？[01][04]ホントに、おばかさんなんだから～。[nl]でも、心配してくれたのね、うれしい鶚",
-  "en": ""
+  "en": "Oh, Honey, you're so silly. What are you saying, after[nl]all this? That goes without saying![01][04]You're everything to me, Honey. If you say white, it's[nl]white, and if you say black, it's black, of course![01][04]You really are such a dummyyy. But you were worried[nl]about me, weren't you? I'm so happy♥"
  },
  {
   "id": "AV02_01.05.09df",
   "box": "name",
   "jp": "[04]土行孫",
-  "en": ""
+  "en": "[04]Dokoson"
  },
  {
   "id": "AV02_01.05.09f0",
   "box": "say",
   "speaker": "土行孫",
   "jp": "（……おい、楊喘！　おまえの言った通りに[nl]　したのに、逆効果じゃねえかよ！　なんとか[nl]　しろよな！！）",
-  "en": ""
+  "en": "(...Hey, Yozen! I did just like you told me, and it totally[nl]backfired! Do somethin' about it, will ya!!)"
  },
  {
   "id": "AV02_01.05.0a76",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.05.0a85",
   "box": "say",
   "speaker": "楊喘",
   "jp": "あ、あの……セン玉、せっかく盛り上がってる[nl]のに申し訳ないのですが、土行孫には、まだ、[nl]ひとつだけ大事な任務が残っているのです。[01][04]一旦、崑崙山に戻り、長年の課題だったトンネル[nl]完成を、元始天尊さまに報告しなくてはならない[nl]のです。[01][04]ですから、しばらく式はおあずけということに[nl]してください。[01][04]そして、彼が戻ってくるまでの間は、崑崙側の[nl]スパイとして働いていただけませんか？[nl]ねえ、土行孫。それがベストですよね？",
-  "en": ""
+  "en": "E-Excuse me... Sengyoku, I hate to interrupt when[nl]you're having such fun, but Dokoson still has one[nl]important duty left.[01][04]He must return to the Kongrong Mountains and report[nl]to Genshi Tenson-sama that the tunnel he spent so[nl]many years digging is finally complete.[01][04]So please, let us put the wedding on hold for a while.[01][04]And until he returns, would you serve as a spy for[nl]Kongrong? Well, Dokoson? That would be for the best,[nl]wouldn't it?"
  },
  {
   "id": "AV02_01.05.0c45",
   "box": "name",
   "jp": "[04]土行孫",
-  "en": ""
+  "en": "[04]Dokoson"
  },
  {
   "id": "AV02_01.05.0c56",
   "box": "say",
   "speaker": "土行孫",
   "jp": "あ、ああ……そ、そうしてくれると、[nl]おいらもウレシイなぁ……セン玉ちゃん……[nl]だ、ダメかな……？",
-  "en": ""
+  "en": "Y-Yeah... I-I'd be real happy if you did that for me...[nl]Sengyoku-chan... W-Would that be okay...?"
  },
  {
   "id": "AV02_01.05.0cd6",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.05.0ce7",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "ハニーがそう言うなら……あたし、がんばる！[nl]がんばって、崑崙山のスパイとしてがんばるわ！[nl]だから、ハニー、早くあたしを迎えに来てね鶚[01][04]じゃあ、あたしは早速、次のスパイ大作戦を[nl]開始するわ……じゃあね、ハニー！",
-  "en": ""
+  "en": "If you say so, Honey... I'll do it! I'll give it my all as a[nl]spy for the Kongrong Mountains! So hurry back and[nl]get me, Honey♥[01][04]And now... my next Operation S-P-Y is a go!! Bye-bye,[nl]Honey!"
  },
  {
   "id": "AV02_01.05.0dd9",
   "box": "name",
   "jp": "[04]土行孫",
-  "en": ""
+  "en": "[04]Dokoson"
  },
  {
   "id": "AV02_01.05.0dea",
   "box": "say",
   "speaker": "土行孫",
   "jp": "こ、これで良かったのかよ……[nl]なんか、問題を先送りにしただけのような[nl]気がするのは、おいらだけか……",
-  "en": ""
+  "en": "Y-You sure this was the right move...? Am I the only[nl]one who feels like we just put the problem off till[nl]later...?"
  },
  {
   "id": "AV02_01.05.0e6e",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.05.0e7d",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ふふっ……どうでしょう？[nl]案外、お似合いだと、僕は思いますよ……[01][04]まあ、時間をかけてゆっくり愛を育てて[nl]みてはいかがですか？[01][04]では、僕はこれで……失礼します。[nl]また会いましょう、ハニー鶚",
-  "en": ""
+  "en": "Heh... Who can say? I think you may turn out to be a[nl]surprisingly good match...[01][04]Well, why not take your time and let your love grow[nl]slowly?[01][04]With that, I must be going... Farewell. Until we meet[nl]again, Honey♥"
  },
  {
   "id": "AV02_01.05.0f65",
   "box": "name",
   "jp": "[04]土行孫",
-  "en": ""
+  "en": "[04]Dokoson"
  },
  {
   "id": "AV02_01.05.0f76",
   "box": "say",
   "speaker": "土行孫",
   "jp": "だ、誰がハニーだ！[nl]コラ、待て、この女装好き道士～！！",
-  "en": ""
+  "en": "Wh-Who're you callin' Honey!? Hey, get back here, you[nl]dress-lovin' doshiii!!"
  },
  {
   "id": "AV02_01.05.0fef",
   "box": "name",
   "jp": "[04]劉環",
-  "en": ""
+  "en": "[04]Ryukan"
  },
  {
   "id": "AV02_01.05.0ffe",
   "box": "say",
   "speaker": "劉環",
   "jp": "はーっはははは……俺たちの愛のパワーの前に[nl]かなう敵はない！！　必ず愛は勝つ！！",
-  "en": ""
+  "en": "Haaah-hahahaha... No foe can stand before the power[nl]of our love!! Love conquers all!!"
  },
  {
   "id": "AV02_01.05.106e",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.05.107d",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ふっ……キミの愛の力ってそんなものかい。[nl]見てごらん、セン玉の目は、傷ついた土行孫[nl]のことばかり追ってる……[01][04]なぜなら、僕も土行孫も戦う前のコンディション[nl]の調整不足だったからさ……カンペキな僕たちを[nl]倒さない限り、真の愛は勝ち取れないよ……",
-  "en": ""
+  "en": "Heh... Is that all the power of your love amounts to?[nl]Take a look. Sengyoku has eyes for no one but the[nl]wounded Dokoson...[01][04]You see, neither Dokoson nor I were in proper[nl]condition before this fight... Until you defeat us at our[nl]very best, you will never win true love..."
  },
  {
   "id": "AV02_01.05.1191",
   "box": "name",
   "jp": "[04]劉環",
-  "en": ""
+  "en": "[04]Ryukan"
  },
  {
   "id": "AV02_01.05.11a0",
   "box": "say",
   "speaker": "劉環",
   "jp": "くっそー、だったら、もう１回チャンスを[nl]やろうじゃないか！！　さっさと修行でも[nl]何でもして、出直して来い！！",
-  "en": ""
+  "en": "Damn it, then I'll give you one more chance!! Hurry up[nl]and go train or whatever it is you do, then come back[nl]and try again!!"
  },
  {
   "id": "AV02_01.05.125e",
   "box": "name",
   "jp": "[04]劉環",
-  "en": ""
+  "en": "[04]Ryukan"
  },
  {
   "id": "AV02_01.05.126d",
   "box": "say",
   "speaker": "劉環",
   "jp": "ほう、少しはマシになったようだな。[nl]今度こそ、本当に本当の決着をつけてやる！！",
-  "en": ""
+  "en": "Oh? You seem to have shaped up a little. This time we[nl]settle it once and for all... and I mean it!!"
  },
  {
   "id": "AV02_01.05.131c",
   "box": "say",
   "speaker": "劉環",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_01.05.1350",
   "box": "say",
   "speaker": "劉環",
   "jp": "「陳桐」に変化できるようになった！",
-  "en": ""
+  "en": "You can now transform into Chinto!"
  },
  {
   "id": "AV02_01.05.138d",
   "box": "say",
   "speaker": "劉環",
   "jp": "土行孫はレベルアップ！",
-  "en": ""
+  "en": "Dokoson leveled up!"
  },
  {
   "id": "AV02_01.05.13c3",
   "box": "say",
   "speaker": "劉環",
   "jp": "宝貝「万里起雲煙」を入手！",
-  "en": ""
+  "en": "Obtained the paope Banriki!"
  },
  {
   "id": "AV02_01.05.13fd",
   "box": "say",
   "speaker": "劉環",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV02_01.05.1435",
   "box": "say",
   "speaker": "劉環",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_01.05.1499",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.05.14a8",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ふう……ストーカーのパワーはスゴイですね。[nl]普通にパワーを使ってたら、良い道士になれた[nl]のに……つくづく、大切なのは心ですね……",
-  "en": ""
+  "en": "Whew... The power of a stalker is truly something. Had[nl]he put it to normal use, he could have made a fine[nl]doshi... It really is the heart that counts..."
  },
  {
   "id": "AV02_01.05.1542",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.05.1553",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "ハニー～～～～～！！[nl]絶対来てくれると思ってた！[nl]絶対勝ってくれると思ってた！[01][04]あたしの愛が、ハニーに通じたのね鶚[nl]だーいすきっ鶚　さあ、式の準備よ！！",
-  "en": ""
+  "en": "Honeyyyyy!! I just knew you'd come for me! I just[nl]knew you'd win for me![01][04]My love got through to you, Honey♥ I love you sooo[nl]much♥ Come on, let's get the wedding ready!!"
  },
  {
   "id": "AV02_01.05.1607",
   "box": "name",
   "jp": "[04]土行孫",
-  "en": ""
+  "en": "[04]Dokoson"
  },
  {
   "id": "AV02_01.05.1618",
   "box": "say",
   "speaker": "土行孫",
   "jp": "……た、助けてくれ……楊喘……[nl]おいらは一人の女に縛られるのはイヤなんだよ。[nl]楊喘……なんとかしてくれぇ……",
-  "en": ""
+  "en": "...H-Help me... Yozen... I don't wanna be tied down to[nl]one woman. Yozen... do somethin', will ya...?"
  },
  {
   "id": "AV02_01.05.16bb",
   "box": "win0f_0",
   "jp": "[04][06 050007000600]数日後……",
-  "en": ""
+  "en": "[04][06 050007000600]A few days later..."
  },
  {
   "id": "AV02_01.05.16fc",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.05.170b",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ご苦労様でした、土行孫。[nl]迷路もなくなり、誰もが安心して使える[nl]トンネルが完成し、人々も大喜びでしょう。",
-  "en": ""
+  "en": "Well done, Dokoson. The maze is gone, and you have[nl]finished a tunnel anyone can use in safety. People[nl]must be overjoyed."
  },
  {
   "id": "AV02_01.05.1793",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.05.17a4",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "それに、お仕事が終わったから、これで[nl]ハニーも心おきなくあたしとの結婚式を[nl]あげることができるわよね鶚",
-  "en": ""
+  "en": "And now that the job's done, Honey can finally marry[nl]me without a care in the world, right♥"
  },
  {
   "id": "AV02_01.05.182a",
   "box": "name",
   "jp": "[04]土行孫",
-  "en": ""
+  "en": "[04]Dokoson"
  },
  {
   "id": "AV02_01.05.183b",
   "box": "say",
   "speaker": "土行孫",
   "jp": "それなんだけど、セン玉……おまえがおいらと[nl]結婚するからには、おまえもこっち側に寝返る[nl]ってコトなんだぜ？[01][04]わかってんのか？　裏切り者になんだぜ。[nl]金鰲島に追われるってコトだぜ……",
-  "en": ""
+  "en": "About that, Sengyoku... If you're gonna marry me, it[nl]means you're switchin' over to our side, too, y'know?[01][04]You get that, right? You'll be a traitor. You'll have[nl]Kingo Island on your tail..."
  },
  {
   "id": "AV02_01.05.1911",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.05.1922",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "いやだ、ハニーったら。[nl]いまさらナニ言ってるの？[nl]そんなの当たり前じゃない。[01][04]あたしは、ハニーがすべてなのよ。[nl]ハニーが白と言えば白に、黒といえば[nl]黒になるに決まってるでしょう？[01][04]ホントに、おばかさんなんだから～。[nl]でも、心配してくれたのね、うれしい鶚",
-  "en": ""
+  "en": "Oh, Honey, you're so silly. What are you saying, after[nl]all this? That goes without saying![01][04]You're everything to me, Honey. If you say white, it's[nl]white, and if you say black, it's black, of course![01][04]You really are such a dummyyy. But you were worried[nl]about me, weren't you? I'm so happy♥"
  },
  {
   "id": "AV02_01.05.1a42",
   "box": "name",
   "jp": "[04]土行孫",
-  "en": ""
+  "en": "[04]Dokoson"
  },
  {
   "id": "AV02_01.05.1a53",
   "box": "say",
   "speaker": "土行孫",
   "jp": "（……おい、楊喘！　おまえの言った通りに[nl]　したのに、逆効果じゃねえかよ！　なんとか[nl]　しろよな！！）",
-  "en": ""
+  "en": "(...Hey, Yozen! I did just like you told me, and it totally[nl]backfired! Do somethin' about it, will ya!!)"
  },
  {
   "id": "AV02_01.05.1ad9",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.05.1ae8",
   "box": "say",
   "speaker": "楊喘",
   "jp": "あ、あの……セン玉、せっかく盛り上がってる[nl]のに申し訳ないのですが、土行孫には、まだ、[nl]ひとつだけ大事な任務が残っているのです。[01][04]一旦、崑崙山に戻り、長年の課題だったトンネル[nl]完成を、元始天尊さまに報告しなくてはならない[nl]のです。[01][04]ですから、しばらく式はおあずけということに[nl]してください。[01][04]そして、彼が戻ってくるまでの間は、崑崙側の[nl]スパイとして働いていただけませんか？[nl]ねえ、土行孫。それがベストですよね？",
-  "en": ""
+  "en": "E-Excuse me... Sengyoku, I hate to interrupt when[nl]you're having such fun, but Dokoson still has one[nl]important duty left.[01][04]He must return to the Kongrong Mountains and report[nl]to Genshi Tenson-sama that the tunnel he spent so[nl]many years digging is finally complete.[01][04]So please, let us put the wedding on hold for a while.[01][04]And until he returns, would you serve as a spy for[nl]Kongrong? Well, Dokoson? That would be for the best,[nl]wouldn't it?"
  },
  {
   "id": "AV02_01.05.1ca8",
   "box": "name",
   "jp": "[04]土行孫",
-  "en": ""
+  "en": "[04]Dokoson"
  },
  {
   "id": "AV02_01.05.1cb9",
   "box": "say",
   "speaker": "土行孫",
   "jp": "あ、ああ……そ、そうしてくれると、[nl]おいらもウレシイなぁ……セン玉ちゃん……[nl]だ、ダメかな……？",
-  "en": ""
+  "en": "Y-Yeah... I-I'd be real happy if you did that for me...[nl]Sengyoku-chan... W-Would that be okay...?"
  },
  {
   "id": "AV02_01.05.1d39",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.05.1d4a",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "ハニーがそう言うなら……あたし、がんばる！[nl]がんばって、崑崙山のスパイとしてがんばるわ！[nl]だから、ハニー、早くあたしを迎えに来てね鶚[01][04]じゃあ、あたしは早速、次のスパイ大作戦を[nl]開始するわ……じゃあね、ハニー！",
-  "en": ""
+  "en": "If you say so, Honey... I'll do it! I'll give it my all as a[nl]spy for the Kongrong Mountains! So hurry back and[nl]get me, Honey♥[01][04]And now... my next Operation S-P-Y is a go!! Bye-bye,[nl]Honey!"
  },
  {
   "id": "AV02_01.05.1e3c",
   "box": "name",
   "jp": "[04]土行孫",
-  "en": ""
+  "en": "[04]Dokoson"
  },
  {
   "id": "AV02_01.05.1e4d",
   "box": "say",
   "speaker": "土行孫",
   "jp": "こ、これで良かったのかよ……[nl]なんか、問題を先送りにしただけのような[nl]気がするのは、おいらだけか……",
-  "en": ""
+  "en": "Y-You sure this was the right move...? Am I the only[nl]one who feels like we just put the problem off till[nl]later...?"
  },
  {
   "id": "AV02_01.05.1ed1",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.05.1ee0",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ふふっ……どうでしょう？[nl]案外、お似合いだと、僕は思いますよ……[01][04]まあ、時間をかけてゆっくり愛を育てて[nl]みてはいかがですか？[01][04]では、僕はこれで……失礼します。[nl]また会いましょう、ハニー鶚",
-  "en": ""
+  "en": "Heh... Who can say? I think you may turn out to be a[nl]surprisingly good match...[01][04]Well, why not take your time and let your love grow[nl]slowly?[01][04]With that, I must be going... Farewell. Until we meet[nl]again, Honey♥"
  },
  {
   "id": "AV02_01.05.1fc8",
   "box": "name",
   "jp": "[04]土行孫",
-  "en": ""
+  "en": "[04]Dokoson"
  },
  {
   "id": "AV02_01.05.1fd9",
   "box": "say",
   "speaker": "土行孫",
   "jp": "だ、誰がハニーだ！[nl]コラ、待て、この女装好き道士～！！",
-  "en": ""
+  "en": "Wh-Who're you callin' Honey!? Hey, get back here, you[nl]dress-lovin' doshiii!!"
  },
  {
   "id": "AV02_01.05.2052",
   "box": "name",
   "jp": "[04]劉環",
-  "en": ""
+  "en": "[04]Ryukan"
  },
  {
   "id": "AV02_01.05.2061",
   "box": "say",
   "speaker": "劉環",
   "jp": "はーっはははは……俺たちの愛のパワーの前に[nl]かなう敵はない！！　必ず愛は勝つ！！",
-  "en": ""
+  "en": "Haaah-hahahaha... No foe can stand before the power[nl]of our love!! Love conquers all!!"
  },
  {
   "id": "AV02_01.05.20d1",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.05.20e0",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ふっ……キミの愛の力ってそんなものかい。[nl]見てごらん、セン玉の目は、傷ついた土行孫[nl]のことばかり追ってる……[01][04]なぜなら、僕も土行孫も戦う前のコンディション[nl]の調整不足だったからさ……カンペキな僕たちを[nl]倒さない限り、真の愛は勝ち取れないよ……",
-  "en": ""
+  "en": "Heh... Is that all the power of your love amounts to?[nl]Take a look. Sengyoku has eyes for no one but the[nl]wounded Dokoson...[01][04]You see, neither Dokoson nor I were in proper[nl]condition before this fight... Until you defeat us at our[nl]very best, you will never win true love..."
  },
  {
   "id": "AV02_01.05.21f4",
   "box": "name",
   "jp": "[04]劉環",
-  "en": ""
+  "en": "[04]Ryukan"
  },
  {
   "id": "AV02_01.05.2203",
   "box": "say",
   "speaker": "劉環",
   "jp": "くっそー、だったら、もう１回チャンスを[nl]やろうじゃないか！！　さっさと修行でも[nl]何でもして、出直して来い！！",
-  "en": ""
+  "en": "Damn it, then I'll give you one more chance!! Hurry up[nl]and go train or whatever it is you do, then come back[nl]and try again!!"
  },
  {
   "id": "AV02_01.05.2b24",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_01.05.2b5a",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_01.05.2baf",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_01.05.2bd7",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_01.05.2cc4",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_01.06.0027",
   "box": "name",
   "jp": "[04]懼留孫大法師",
-  "en": ""
+  "en": "[04]Kuryuson Daihoshi"
  },
  {
   "id": "AV02_01.06.003e",
   "box": "say",
   "speaker": "懼留孫大法師",
   "jp": "おお、よく来た。どうぢゃ、計画は順調か？[nl]何か進展があったときは、こまめに記録屋に[nl]顔を出して、記録しておくのぢゃ。",
-  "en": ""
+  "en": "Oh, there you are. Well now, is the project coming[nl]along? Whenever you make progress, drop by the[nl]Record Keeper and have it recorded, yes, yes."
  },
  {
   "id": "AV02_01.06.0110",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.06.0116",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.06.011c",
   "box": "plaque",
   "jp": "記録",
-  "en": ""
+  "en": "Record"
  },
  {
   "id": "AV02_01.06.0122",
   "box": "plaque",
   "jp": "ひみつ",
-  "en": ""
+  "en": "Secret"
  },
  {
   "id": "AV02_01.06.012a",
   "box": "plaque",
   "jp": "セーブ",
-  "en": ""
+  "en": "Save"
  },
  {
   "id": "AV02_01.06.0132",
   "box": "plaque",
   "jp": "ロード",
-  "en": ""
+  "en": "Load"
  },
  {
   "id": "AV02_01.06.014d",
   "box": "name",
   "jp": "[04]懼留孫大法師",
-  "en": ""
+  "en": "[04]Kuryuson Daihoshi"
  },
  {
   "id": "AV02_01.06.0164",
   "box": "say",
   "speaker": "懼留孫大法師",
   "jp": "楊喘よ……おぬしの実力は崑崙一ぢゃ。[nl]戦闘能力には何も心配はないが……女への変身は[nl]クセになったらマズい……注意するのぢゃ！",
-  "en": ""
+  "en": "Yozen, my boy... your skill is the finest in Kongrong.[nl]Your fighting doesn't worry me one bit, but... turning[nl]into women could become a nasty habit...[01][04]Do be careful, yes!"
  },
  {
   "id": "AV02_01.06.023a",
   "box": "name",
   "jp": "[04]懼留孫大法師",
-  "en": ""
+  "en": "[04]Kuryuson Daihoshi"
  },
  {
   "id": "AV02_01.06.0251",
   "box": "say",
   "speaker": "懼留孫大法師",
   "jp": "『ひみつ』に挑戦するとな？[nl]よかろう……では、さっそく開始ぢゃ！！",
-  "en": ""
+  "en": "You want to take on the 'Secret' challenge, do you?[nl]Very well... then let us begin at once!!"
  },
  {
   "id": "AV02_01.06.02d8",
   "box": "name",
   "jp": "[04]懼留孫大法師",
-  "en": ""
+  "en": "[04]Kuryuson Daihoshi"
  },
  {
   "id": "AV02_01.06.02ef",
   "box": "say",
   "speaker": "懼留孫大法師",
   "jp": "ううむ……正解ぢゃ！！[nl]よくやったのう！！[nl]では、アレを授けるとしよう！！",
-  "en": ""
+  "en": "Hmmm... Correct!! Well done, my boy!! Then I shall[nl]bestow you-know-what upon you!!"
  },
  {
   "id": "AV02_01.06.0352",
   "box": "say",
   "speaker": "懼留孫大法師",
   "jp": "[0a 0100000000]を手に入れた!",
-  "en": ""
+  "en": "Obtained [0a 0100000000]!"
  },
  {
   "id": "AV02_01.06.0394",
   "box": "name",
   "jp": "[04]懼留孫大法師",
-  "en": ""
+  "en": "[04]Kuryuson Daihoshi"
  },
  {
   "id": "AV02_01.06.03ab",
   "box": "say",
   "speaker": "懼留孫大法師",
   "jp": "ああ……不正解……残念、残念ぢゃよ……[nl]ぢゃが、気を落とさず、次の機会にがんばる[nl]のぢゃよ……",
-  "en": ""
+  "en": "Ahh... wrong answer... A pity, yes, a great pity... But[nl]don't lose heart, my boy, and do try again next time..."
  },
  {
   "id": "AV02_01.06.0c9a",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_01.06.0cd0",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_01.06.0d25",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_01.06.0d4d",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_01.06.0e3a",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_01.07.0077",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.0086",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.07.00d3",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.07.00d9",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.07.00f2",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.0101",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.07.013b",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.014a",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.07.01c3",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.01d2",
   "box": "say",
   "speaker": "楊喘",
   "jp": "結局、土行孫がどこにいるのかさえわからない。[01][04]なんだか似たような顔の女の子がアレコレ聞いて[nl]はいたけど……まさか、あの子、スパイ！？[01][04]だとすると村の人はどこに……あっ！[nl]この民家で聞こえた物音はもしや？",
-  "en": ""
+  "en": "I still have no idea where Dokoson is.[01][04]Those girls who kept asking me questions looked so[nl]much alike... Could they all have been the same girl?[nl]A spy!?[01][04]Then where are the villagers...? Ah! That noise I heard[nl]in this house... Could it be...?"
  },
  {
   "id": "AV02_01.07.02dd",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.02ec",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.07.0339",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.07.033f",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.07.0358",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.0367",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.07.03a1",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.03b0",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.07.0423",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.07.0429",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.07.0442",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.07.0453",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "こんにちは、道士さまッ！[nl]土行孫さん？……道士さまは、土行孫さんって人[nl]に会いにココに来たんですか？[01][04]道士さまの目的って、土行孫って人に会うコト[nl]なんですか？[01][04]それとも……何か重大な任務があるんですか？[nl]たとえば『Ｈ』な何かとか？　教えて教えて～鶚[nl]教えてくれたら、私、何でも協力します鶚",
-  "en": ""
+  "en": "Hello there, Doshi-sama! Dokoson-san? ...Did you come[nl]here to meet somebody called Dokoson-san?[01][04]Is that your purpose, Doshi-sama? Meeting this[nl]Dokoson person?[01][04]Or... are you on some super important mission?[nl]Something starting with \"H,\" maybe? Something... hot?[nl]Tell me, tell me♥[01][04]If you do, I'll help you with anything♥"
  },
  {
   "id": "AV02_01.07.0597",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.05a6",
   "box": "say",
   "speaker": "楊喘",
   "jp": "赤ん坊とカワイイ女の子には勝てませんね。[nl]ほんの触りだけ教えましょう。ナイショですよ。[01][04]ボクの目的は『Ｈ』がすべてです……あ、誤解が[nl]あるといけませんね。『Ｈ計画』としましょう。[01][04]この『Ｈ計画』というのは、人間界に巣食う、[nl]邪悪な仙人……某Ｃ王の奥さんで、絶世の美女と[nl]いわれる某Ｄ己を倒す計画です。[01][04]強敵ゆえに、僕の他にも何人か崑崙の仙道が[nl]動いていますよ……彼らの名前はヒミツですが。[nl]この位で許してくれませんか？",
-  "en": ""
+  "en": "I can never say no to babies or cute girls. Just the[nl]bare essentials, then. This stays between us.[01][04]I'm here for one thing and one thing only... \"H.\" Ah, I[nl]wouldn't want you to get the wrong idea. Let us call it[nl]\"Project H.\"[01][04]The aim of \"Project H\" is to defeat an evil sennin[nl]lurking in the human world...[01][04]A certain D-kki, wife of a certain King C and reputedly a[nl]peerless beauty.[01][04]She is a formidable foe, so several other Kongrong[nl]sendo are on the move as well... Their names are a[nl]secret, though. Will you let me off with that?"
  },
  {
   "id": "AV02_01.07.076e",
   "box": "name",
   "jp": "[04]鄧筅玉",
-  "en": ""
+  "en": "[04]Sengyoku To"
  },
  {
   "id": "AV02_01.07.077f",
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "メモメモ……『Ｈ』な目的で、ＣがＤになって、[nl]崑崙の仲間が協力してる……と。バッチリね。",
-  "en": ""
+  "en": "Note to self... he's after something hot, C turns into D,[nl]and his Kongrong pals are helping out. Got it all!"
  },
  {
   "id": "AV02_01.07.07f7",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.0806",
   "box": "say",
   "speaker": "楊喘",
   "jp": "あっ、キミ……！！　ううん、何だかスゴく変な[nl]誤解をされたような気が……仕方ありませんね。[nl]他を当たってみましょう。",
-  "en": ""
+  "en": "Ah, wait, you...!! Hmm, I get the feeling I have been[nl]misunderstood in some terribly strange way... Oh, well.[nl]Let me try someone else."
  },
  {
   "id": "AV02_01.07.0897",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ガタッ",
-  "en": ""
+  "en": "Clatter!"
  },
  {
   "id": "AV02_01.07.08b7",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.08c6",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ん？　いま何か音が……いや、気のせいですね。[nl]やれやれ、僕も疲れているのでしょうかね……[01][04]封神計画が終わったら、玉鼎真人さまを誘って[nl]温泉にでも行ってゆっくりするとしましょう。[nl]もちろん、キミも一緒だよ、哮天犬。",
-  "en": ""
+  "en": "Hm? Did I just hear something...? No, I must have[nl]imagined it. Dear me, perhaps I'm getting tired...[01][04]Once the Hoshin Project is over, I think I'll invite[nl]Gyokutei Shinjin-sama to a hot spring for a nice long[nl]rest. You'll come along, too, of course, Kotenken."
  },
  {
   "id": "AV02_01.07.09bc",
   "box": "name",
   "jp": "[04]哮天犬",
-  "en": ""
+  "en": "[04]Kotenken"
  },
  {
   "id": "AV02_01.07.09cd",
   "box": "say",
   "speaker": "哮天犬",
   "jp": "ワン！",
-  "en": ""
+  "en": "Woof!"
  },
  {
   "id": "AV02_01.07.09f3",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.0a02",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.07.0a89",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.07.0a8f",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.07.0aa8",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.0ab7",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.07.0af1",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.0b00",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.07.0b79",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.0b88",
   "box": "say",
   "speaker": "楊喘",
   "jp": "結局、土行孫がどこにいるのかさえわからない。[01][04]なんだか似たような顔の女の子がアレコレ聞いて[nl]はいたけど……まさか、あの子、スパイ！？[01][04]だとすると村の人はどこに……あっ！[nl]この民家で聞こえた物音はもしや？",
-  "en": ""
+  "en": "I still have no idea where Dokoson is.[01][04]Those girls who kept asking me questions looked so[nl]much alike... Could they all have been the same girl?[nl]A spy!?[01][04]Then where are the villagers...? Ah! That noise I heard[nl]in this house... Could it be...?"
  },
  {
   "id": "AV02_01.07.0c93",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.0ca2",
   "box": "say",
   "speaker": "楊喘",
   "jp": "すいません、どなたかいませんか？",
-  "en": ""
+  "en": "Excuse me, is anyone here?"
  },
  {
   "id": "AV02_01.07.0cd5",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ガタガタッ",
-  "en": ""
+  "en": "Clatter, clatter!"
  },
  {
   "id": "AV02_01.07.0cf9",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.0d08",
   "box": "say",
   "speaker": "楊喘",
   "jp": "いるのですね？　もしかして、縛られて[nl]物陰に押し込められてたりしますか？",
-  "en": ""
+  "en": "There is someone, isn't there? Would you by any[nl]chance be tied up and stuffed away out of sight?"
  },
  {
   "id": "AV02_01.07.0d63",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ガタガタッ",
-  "en": ""
+  "en": "Clatter, clatter!"
  },
  {
   "id": "AV02_01.07.0d87",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.0d96",
   "box": "say",
   "speaker": "楊喘",
   "jp": "あっ、そっちですか……そんなところに！[nl]いま助けますから、心配しないでください！[01][04]……と、ヨイショ。これで、縄もほどけました。[nl]大丈夫ですか？",
-  "en": ""
+  "en": "Ah, over there... How did you end up in there!? I'll[nl]have you out in a moment, so please don't worry![01][04]...And, heave-ho! There, the ropes are off. Are you all[nl]right?"
  },
  {
   "id": "AV02_01.07.0e63",
   "box": "name",
   "jp": "[04]？？？",
-  "en": ""
+  "en": "[04]???"
  },
  {
   "id": "AV02_01.07.0e74",
   "box": "say",
   "speaker": "？？？",
   "jp": "あ、……ありがとうございます！！[01][04]キャピキャピな女の人が[nl]訪ねてきたと思ったら、[nl]いきなり変な石をぶつけられて……",
-  "en": ""
+  "en": "Oh... Th-Thank you so much!![01][04]This bubbly young lady came to call, and the next[nl]thing I knew, she hit me with some funny rock..."
  },
  {
   "id": "AV02_01.07.0f15",
   "box": "name",
   "jp": "[04]ばあさん",
-  "en": ""
+  "en": "[04]Granny"
  },
  {
   "id": "AV02_01.07.0f28",
   "box": "say",
   "speaker": "ばあさん",
   "jp": "気づいたら、縛られて[nl]こんな事になってしうもた……",
-  "en": ""
+  "en": "When I came to, I was all tied up like this..."
  },
  {
   "id": "AV02_01.07.0f7a",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.0f89",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ぎゃっ！！　お…おばあさん……[nl]……その濃い眉顔はいったい！？",
-  "en": ""
+  "en": "Gyah!! M... Ma'am... Whatever happened to your face!?[nl]Those thick eyebrows!?"
  },
  {
   "id": "AV02_01.07.0fe7",
   "box": "name",
   "jp": "[04]ばあさん",
-  "en": ""
+  "en": "[04]Granny"
  },
  {
   "id": "AV02_01.07.0ffa",
   "box": "say",
   "speaker": "ばあさん",
   "jp": "ん？　あたしの顔がどうかしたかの……？",
-  "en": ""
+  "en": "Hm? Something the matter with my face, dearie...?"
  },
  {
   "id": "AV02_01.07.1040",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.104f",
   "box": "say",
   "speaker": "楊喘",
   "jp": "い、いや……[nl]ちょっとメイクが、キツイというか……",
-  "en": ""
+  "en": "N-No... It's just that your makeup is a little, well,[nl]strong..."
  },
  {
   "id": "AV02_01.07.10a1",
   "box": "name",
   "jp": "[04]ばあさん",
-  "en": ""
+  "en": "[04]Granny"
  },
  {
   "id": "AV02_01.07.10b4",
   "box": "say",
   "speaker": "ばあさん",
   "jp": "ふぉほほほっ、いくつになっても女は女……[nl]装いだけは忘れんようにせんとね…[nl]でも、ちょっと濃すぎたかしら？[01][04]ところで、お兄さん……[nl]石をぶつけられたところ、[nl]アザになってないかい！？[01][04]どうも、顔がバサバサするんだよ……",
-  "en": ""
+  "en": "Fohohoho, a woman's a woman at any age... One must[nl]never forget to look one's best... Did I lay it on a little[nl]too thick, though?[01][04]Say, young man... I haven't got a bruise where that[nl]rock hit me, have I!?[01][04]My face feels all bristly, somehow..."
  },
  {
   "id": "AV02_01.07.11b2",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.11c1",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ア、アザはないみたいですが……[nl]（これは、石の宝貝の仕業にちがいない…）",
-  "en": ""
+  "en": "I-I don't see any bruise, but... (This has to be the work[nl]of a stone paope...)"
  },
  {
   "id": "AV02_01.07.1229",
   "box": "name",
   "jp": "[04]ばあさん",
-  "en": ""
+  "en": "[04]Granny"
  },
  {
   "id": "AV02_01.07.123c",
   "box": "say",
   "speaker": "ばあさん",
   "jp": "はあ、良かった良かった。　あんたが[nl]助けてくれんかったら、あたしゃ、[nl]ずーっと縛られっぱなしだったかもしれん。[01][04]あたしにできる事なら、あれやこれや……[nl]何でも言うてくだされ。",
-  "en": ""
+  "en": "Ahh, thank goodness. If you hadn't saved me, dearie, I[nl]might have been tied up forever and ever.[01][04]If there's anything an old girl like me can do for you,[nl]this or that... you just say the word."
  },
  {
   "id": "AV02_01.07.130c",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.131b",
   "box": "say",
   "speaker": "楊喘",
   "jp": "いや、あの……お礼なんてそんな……",
-  "en": ""
+  "en": "No, really... There's no need to thank me..."
  },
  {
   "id": "AV02_01.07.1357",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.1366",
   "box": "say",
   "speaker": "楊喘",
   "jp": "あっ、そうだ！",
-  "en": ""
+  "en": "Ah, of course!"
  },
  {
   "id": "AV02_01.07.1394",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.07.13a3",
   "box": "say",
   "speaker": "楊喘",
   "jp": "こ、この男のことを知りませんか？",
-  "en": ""
+  "en": "D-Do you happen to know this man?"
  },
  {
   "id": "AV02_01.07.13e3",
   "box": "name",
   "jp": "[04]ばあさん",
-  "en": ""
+  "en": "[04]Granny"
  },
  {
   "id": "AV02_01.07.13f6",
   "box": "say",
   "speaker": "ばあさん",
   "jp": "ずいぶんと、ヘタッぴーな絵じゃのう……[nl]じゃが、この不細工ヅラ、どこかで見たことが…[01][04]おお、これはあのナンパ大好きモグラの[nl]土行孫じゃな。[nl]あたしも何度か誘われたんよ。[01][04]何だか最近は、[nl]全くトンネル内から出てこないようじゃが……",
-  "en": ""
+  "en": "My, what a dreadful little drawing... But that ugly mug,[nl]I've seen it somewhere...[01][04]Ohh, it's Dokoson, that mole who chases every skirt he[nl]sees. He's asked me out a few times, too, you know.[01][04]Though lately he never seems to come out of that[nl]tunnel at all..."
  },
  {
   "id": "AV02_01.07.1513",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.07.1519",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.07.1532",
   "box": "name",
   "jp": "[04]ばあさん",
-  "en": ""
+  "en": "[04]Granny"
  },
  {
   "id": "AV02_01.07.1545",
   "box": "say",
   "speaker": "ばあさん",
   "jp": "ふん、あんなすけべモグラ…[nl]もてるわけがなかろうて。[nl]それにしても……[01][04]兄さんは、見れば見るほど[nl]ええオトコじゃのう……[nl]あたしも、もう少し若ければ……うふ。",
-  "en": ""
+  "en": "Hmph, as if a dirty-minded mole like that could ever[nl]get a girl. But my, oh my...[01][04]The more I look at you, young man, the handsomer[nl]you get... If only I were a few years younger...[nl]Teehee."
  },
  {
   "id": "AV02_01.07.1e80",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_01.07.1eb6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_01.07.1f0b",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_01.07.1f33",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_01.07.2020",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_01.08.005f",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.0072",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "楊喘、どうだ？[nl]軽く汗を流していかないか？",
-  "en": ""
+  "en": "Yozen, how about it? Care to work up a little sweat[nl]before you go?"
  },
  {
   "id": "AV02_01.08.00bc",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.00cb",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_01.08.011f",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_01.08.0129",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_01.08.012f",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV02_01.08.014c",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.015b",
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": ""
+  "en": "Please, Teacher!! I am ready to begin at any time!!"
  },
  {
   "id": "AV02_01.08.02cb",
   "box": "say",
   "speaker": "楊喘",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_01.08.0313",
   "box": "say",
   "speaker": "楊喘",
   "jp": "宝貝「墳土杵」を入手！",
-  "en": ""
+  "en": "Obtained the paope Fundosho!"
  },
  {
   "id": "AV02_01.08.035d",
   "box": "say",
   "speaker": "楊喘",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_01.08.03a5",
   "box": "say",
   "speaker": "楊喘",
   "jp": "宝貝「旗門」を入手！",
-  "en": ""
+  "en": "Obtained the paope Kimon!"
  },
  {
   "id": "AV02_01.08.03ed",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV02_01.08.0439",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「巨大月餅」を入手！",
-  "en": ""
+  "en": "Obtained a Giant Mooncake!"
  },
  {
   "id": "AV02_01.08.0489",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_01.08.04d9",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙丹」を入手！",
-  "en": ""
+  "en": "Obtained a Sentan!"
  },
  {
   "id": "AV02_01.08.052a",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.053d",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "よくやったな、楊喘。[nl]この調子で次もがんばるがよい。",
-  "en": ""
+  "en": "Well done, Yozen. Keep it up next time, too."
  },
  {
   "id": "AV02_01.08.05aa",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.05bd",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "どうした、楊喘？[nl]そんなことでは、金鰲島の妖怪仙人どもに[nl]足元をすくわれるぞ。もう一度やって行くか？",
-  "en": ""
+  "en": "What is the matter, Yozen? At this rate, the yokai[nl]sennin of Kingo Island will trip you up. Care to give it[nl]another try?"
  },
  {
   "id": "AV02_01.08.0641",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.0650",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_01.08.0689",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.0698",
   "box": "say",
   "speaker": "楊喘",
   "jp": "すいませんが、詳しい修行方法を[nl]教えていただけませんか？",
-  "en": ""
+  "en": "Forgive me, but could you explain the training in[nl]detail?"
  },
  {
   "id": "AV02_01.08.06f0",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.0703",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "わかった。説明しよう。[01][04]これまで通り、おまえの宝貝・哮天犬で[nl]ターゲットを狙い撃ちする修行だ。[01][04]９つ並んだパネルが回転し、間違った絵柄が[nl]現れる。方向キーで狙いをつけ、○ボタンで[nl]撃ち抜くのだ。[01][04]制限時間内に６５枚撃つことができれば成功だ。[nl]ただし、正しい絵のパネルを撃つとミスとなり、[nl]体力（仙桃）を失う。",
-  "en": ""
+  "en": "Very well. Let me explain.[01][04]As before, you will train by shooting targets with your[nl]paope, Kotenken.[01][04]Nine panels in a grid will spin and show wrong pictures.[nl]Aim with the directional buttons and shoot them down[nl]with the ○ button.[01][04]Shoot 65 panels within the time limit and you succeed.[nl]But if you shoot a panel with the right picture, it is a[nl]miss and costs you health (a Sento)."
  },
  {
   "id": "AV02_01.08.0857",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.086a",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "仙桃がなくなったり、時間内に６５枚の[nl]パネルを撃てなければ修行は失敗だ。[01][04]また、修行中に良い成績をあげれば、[nl]特別ステージに挑戦することもできる。[nl]説明は以上だ。わかったか？",
-  "en": ""
+  "en": "If you run out of Sento, or can't shoot 65 panels in[nl]time, the training is a failure.[01][04]And if you do well in training, you may also try a[nl]special stage. That is all. Do you understand?"
  },
  {
   "id": "AV02_01.08.093a",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.0949",
   "box": "say",
   "speaker": "楊喘",
   "jp": "はい、師匠。[nl]ミスをせずに、６５枚撃てば良いのですね。",
-  "en": ""
+  "en": "Yes, Teacher. The aim is to shoot 65 panels without a[nl]miss, correct?"
  },
  {
   "id": "AV02_01.08.099f",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.09b2",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "そうだ。[nl]くれぐれもパネルを良く見て撃つのだぞ。",
-  "en": ""
+  "en": "Correct. Be sure to look closely at the panels before[nl]you shoot."
  },
  {
   "id": "AV02_01.08.0a02",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.0a11",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_01.08.0a4a",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.0a59",
   "box": "say",
   "speaker": "楊喘",
   "jp": "すいません、師匠。[nl]今回はやめておきます。[nl]またよろしくお願いします。",
-  "en": ""
+  "en": "I am sorry, Teacher. I will pass this time. I hope to[nl]train with you again soon."
  },
  {
   "id": "AV02_01.08.0ad2",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.0ae5",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "よく来たな、楊喘。羅漢村からの道中、[nl]まともな修行もできなかったであろう？[nl]久しぶりに腕試しをして行くがよい。",
-  "en": ""
+  "en": "Welcome, Yozen. You can't have had much proper[nl]training on the road from Rakan Village, can you? It[nl]has been a while, so stay and test your skills."
  },
  {
   "id": "AV02_01.08.0b73",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.0b82",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_01.08.0bdb",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_01.08.0be5",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_01.08.0bfe",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.0c0d",
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": ""
+  "en": "Please, Teacher!! I am ready to begin at any time!!"
  },
  {
   "id": "AV02_01.08.0d7d",
   "box": "say",
   "speaker": "楊喘",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_01.08.0dc5",
   "box": "say",
   "speaker": "楊喘",
   "jp": "宝貝「墳土杵」を入手！",
-  "en": ""
+  "en": "Obtained the paope Fundosho!"
  },
  {
   "id": "AV02_01.08.0e0f",
   "box": "say",
   "speaker": "楊喘",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_01.08.0e57",
   "box": "say",
   "speaker": "楊喘",
   "jp": "宝貝「旗門」を入手！",
-  "en": ""
+  "en": "Obtained the paope Kimon!"
  },
  {
   "id": "AV02_01.08.0e9f",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV02_01.08.0eeb",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「巨大月餅」を入手！",
-  "en": ""
+  "en": "Obtained a Giant Mooncake!"
  },
  {
   "id": "AV02_01.08.0f3b",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_01.08.0f8b",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙丹」を入手！",
-  "en": ""
+  "en": "Obtained a Sentan!"
  },
  {
   "id": "AV02_01.08.0fdc",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.0fef",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "よくやったな、楊喘。[nl]この調子でこれからも修行に励むがよい。[nl]さすがは私の愛弟子だ……",
-  "en": ""
+  "en": "Well done, Yozen. Keep training just like this. You do[nl]me proud, my beloved pupil..."
  },
  {
   "id": "AV02_01.08.1065",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.1074",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ありがとうございます、師匠！！",
-  "en": ""
+  "en": "Thank you very much, Teacher!!"
  },
  {
   "id": "AV02_01.08.10cb",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.10da",
   "box": "say",
   "speaker": "楊喘",
   "jp": "しまった……僕としたことが……[nl]すいません、師匠……",
-  "en": ""
+  "en": "Oh no... How could I, of all people... I am sorry,[nl]Teacher..."
  },
  {
   "id": "AV02_01.08.112e",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.1141",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "ルールが変わったのだ。[nl]気にすることはない。[nl]同じ失敗を繰り返さなければよいのだ。",
-  "en": ""
+  "en": "The rules have changed. Don't let it bother you. Just[nl]take care not to repeat the same mistake."
  },
  {
   "id": "AV02_01.08.11b7",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.11c6",
   "box": "say",
   "speaker": "楊喘",
   "jp": "すいませんが、詳しい修行方法を[nl]教えていただけませんか？",
-  "en": ""
+  "en": "Forgive me, but could you explain the training in[nl]detail?"
  },
  {
   "id": "AV02_01.08.121e",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.1231",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "わかった。説明しよう。[01][04]これまで通り、おまえの宝貝・哮天犬で[nl]ターゲットを狙い撃ちする修行だ。[01][04]９つ並んだパネルが回転し、間違った絵柄が[nl]現れる。方向キーで狙いをつけ、○ボタンで[nl]撃ち抜くのだ。[01][04]制限時間内に６５枚撃つことができれば成功だ。[nl]ただし、正しい絵のパネルを撃つとミスとなり、[nl]体力（仙桃）を失う。",
-  "en": ""
+  "en": "Very well. Let me explain.[01][04]As before, you will train by shooting targets with your[nl]paope, Kotenken.[01][04]Nine panels in a grid will spin and show wrong pictures.[nl]Aim with the directional buttons and shoot them down[nl]with the ○ button.[01][04]Shoot 65 panels within the time limit and you succeed.[nl]But if you shoot a panel with the right picture, it is a[nl]miss and costs you health (a Sento)."
  },
  {
   "id": "AV02_01.08.1385",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.1398",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "仙桃がなくなったり、時間内に６５枚の[nl]パネルを撃てなければ修行は失敗だ。[01][04]また、修行中に良い成績をあげれば、[nl]特別ステージに挑戦することもできる。[nl]説明は以上だ。わかったか？",
-  "en": ""
+  "en": "If you run out of Sento, or can't shoot 65 panels in[nl]time, the training is a failure.[01][04]And if you do well in training, you may also try a[nl]special stage. That is all. Do you understand?"
  },
  {
   "id": "AV02_01.08.1468",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.1477",
   "box": "say",
   "speaker": "楊喘",
   "jp": "はい、師匠。[nl]ミスをせずに、６５枚撃てば良いのですね。",
-  "en": ""
+  "en": "Yes, Teacher. The aim is to shoot 65 panels without a[nl]miss, correct?"
  },
  {
   "id": "AV02_01.08.14cd",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.14e0",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "そうだ。[nl]くれぐれもパネルを良く見て撃つのだぞ。",
-  "en": ""
+  "en": "Correct. Be sure to look closely at the panels before[nl]you shoot."
  },
  {
   "id": "AV02_01.08.1530",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.153f",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_01.08.1587",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.1596",
   "box": "say",
   "speaker": "楊喘",
   "jp": "師匠……僕はまだまだ未熟者です。[nl]稽古をつけてください、お願いします！",
-  "en": ""
+  "en": "Teacher... I still have much to learn. Please, train me!"
  },
  {
   "id": "AV02_01.08.15fc",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.160f",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "おまえの実力で負けるとは思えん。[nl]どこかに油断があったのだ。[nl]修行をして、その甘さを捨て去るのだ。",
-  "en": ""
+  "en": "With your skill, I can hardly believe you lost. You must[nl]have let your guard down. Train until you have rid[nl]yourself of that complacency."
  },
  {
   "id": "AV02_01.08.1691",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.16a0",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_01.08.16f4",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_01.08.16fe",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_01.08.1704",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV02_01.08.1721",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.1730",
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": ""
+  "en": "Please, Teacher!! I am ready to begin at any time!!"
  },
  {
   "id": "AV02_01.08.17b2",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.17c1",
   "box": "say",
   "speaker": "楊喘",
   "jp": "すいませんが、詳しい修行方法を[nl]教えていただけませんか？",
-  "en": ""
+  "en": "Forgive me, but could you explain the training in[nl]detail?"
  },
  {
   "id": "AV02_01.08.1819",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.182c",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "わかった。説明しよう。[01][04]これまで通り、おまえの宝貝・哮天犬で[nl]ターゲットを狙い撃ちする修行だ。[01][04]９つ並んだパネルが回転し、間違った絵柄が[nl]現れる。方向キーで狙いをつけ、○ボタンで[nl]撃ち抜くのだ。[01][04]制限時間内に６５枚撃つことができれば成功だ。[nl]ただし、正しい絵のパネルを撃つとミスとなり、[nl]体力（仙桃）を失う。",
-  "en": ""
+  "en": "Very well. Let me explain.[01][04]As before, you will train by shooting targets with your[nl]paope, Kotenken.[01][04]Nine panels in a grid will spin and show wrong pictures.[nl]Aim with the directional buttons and shoot them down[nl]with the ○ button.[01][04]Shoot 65 panels within the time limit and you succeed.[nl]But if you shoot a panel with the right picture, it is a[nl]miss and costs you health (a Sento)."
  },
  {
   "id": "AV02_01.08.1980",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.1993",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "仙桃がなくなったり、時間内に６５枚の[nl]パネルを撃てなければ修行は失敗だ。[01][04]また、修行中に良い成績をあげれば、[nl]特別ステージに挑戦することもできる。[nl]説明は以上だ。わかったか？",
-  "en": ""
+  "en": "If you run out of Sento, or can't shoot 65 panels in[nl]time, the training is a failure.[01][04]And if you do well in training, you may also try a[nl]special stage. That is all. Do you understand?"
  },
  {
   "id": "AV02_01.08.1a63",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.1a72",
   "box": "say",
   "speaker": "楊喘",
   "jp": "はい、師匠。[nl]ミスをせずに、６５枚撃てば良いのですね。",
-  "en": ""
+  "en": "Yes, Teacher. The aim is to shoot 65 panels without a[nl]miss, correct?"
  },
  {
   "id": "AV02_01.08.1ac8",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.1adb",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "そうだ。[nl]くれぐれもパネルを良く見て撃つのだぞ。",
-  "en": ""
+  "en": "Correct. Be sure to look closely at the panels before[nl]you shoot."
  },
  {
   "id": "AV02_01.08.1b2b",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.1b3a",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_01.08.1b73",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.1b82",
   "box": "say",
   "speaker": "楊喘",
   "jp": "すいません、師匠。[nl]今回はやめておきます。[nl]またよろしくお願いします。",
-  "en": ""
+  "en": "I am sorry, Teacher. I will pass this time. I hope to[nl]train with you again soon."
  },
  {
   "id": "AV02_01.08.1cda",
   "box": "say",
   "speaker": "楊喘",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_01.08.1d22",
   "box": "say",
   "speaker": "楊喘",
   "jp": "宝貝「墳土杵」を入手！",
-  "en": ""
+  "en": "Obtained the paope Fundosho!"
  },
  {
   "id": "AV02_01.08.1d6c",
   "box": "say",
   "speaker": "楊喘",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_01.08.1db4",
   "box": "say",
   "speaker": "楊喘",
   "jp": "宝貝「旗門」を入手！",
-  "en": ""
+  "en": "Obtained the paope Kimon!"
  },
  {
   "id": "AV02_01.08.1dfc",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV02_01.08.1e48",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「巨大月餅」を入手！",
-  "en": ""
+  "en": "Obtained a Giant Mooncake!"
  },
  {
   "id": "AV02_01.08.1e98",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_01.08.1ee8",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙丹」を入手！",
-  "en": ""
+  "en": "Obtained a Sentan!"
  },
  {
   "id": "AV02_01.08.1f33",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.1f46",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "よくやったな、楊喘。[nl]この調子で次もがんばるがよい。",
-  "en": ""
+  "en": "Well done, Yozen. Keep it up next time, too."
  },
  {
   "id": "AV02_01.08.1fb3",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_01.08.1fc6",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "どうした、楊喘？[nl]そんなことでは、金鰲島の妖怪仙人どもに[nl]足元をすくわれるぞ。もう一度やって行くか？",
-  "en": ""
+  "en": "What is the matter, Yozen? At this rate, the yokai[nl]sennin of Kingo Island will trip you up. Care to give it[nl]another try?"
  },
  {
   "id": "AV02_01.08.204a",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.08.2059",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_01.08.2904",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_01.08.293a",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_01.08.298f",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_01.08.29b7",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_01.08.2aa4",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_01.09.003f",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.09.004e",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.09.009b",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.09.00a1",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.09.00ba",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.09.00c9",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.09.0103",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.09.0112",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.09.018b",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.09.019a",
   "box": "say",
   "speaker": "楊喘",
   "jp": "結局、土行孫がどこにいるのかさえわからない。[01][04]なんだか似たような顔の女の子がアレコレ聞いて[nl]はいたけど……まさか、あの子、スパイ！？[01][04]だとすると村の人はどこに……あっ！[nl]あの民家で聞こえた物音はもしや？",
-  "en": ""
+  "en": "I still have no idea where Dokoson is.[01][04]Those girls who kept asking me questions looked so[nl]much alike... Could they all have been the same girl?[nl]A spy!?[01][04]Then where are the villagers...? Ah! That noise I heard[nl]in that house... Could it be...?"
  },
  {
   "id": "AV02_01.09.02a5",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.09.02b4",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.09.0301",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_01.09.0307",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_01.09.0320",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.09.032f",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_01.09.0369",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_01.09.0378",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_01.09.0c2b",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_01.09.0c61",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_01.09.0cb6",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_01.09.0cde",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_01.09.0dcb",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  }
 ]

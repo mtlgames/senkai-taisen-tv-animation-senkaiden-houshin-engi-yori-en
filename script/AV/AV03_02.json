@@ -3,470 +3,470 @@
   "id": "AV03_02.01.0026",
   "box": "win0f_0",
   "jp": "[04][06 050004000600]臨潼関を後にした拿澤は、[nl]一路西の穿雲関へ向かおうとした。[nl]ところが……",
-  "en": ""
+  "en": "[04][06 050004000600]Leaving Rindo Pass behind him, Nataku set off[nl]due west, straight for Senun Pass.[nl]But then..."
  },
  {
   "id": "AV03_02.01.00b9",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.01.00c8",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ん、何か来る……あれは！",
-  "en": ""
+  "en": "Hm? Something's coming... That's...!"
  },
  {
   "id": "AV03_02.01.0122",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV03_02.01.0131",
   "box": "say",
   "speaker": "武吉",
   "jp": "ナータークーさーん！！[nl]拿澤さんですよねーーっ！！[nl]待ってくださーい！！",
-  "en": ""
+  "en": "Naaataaakuuu-saaan!! You are Nataku-san, right!?[nl]Please waaait!!"
  },
  {
   "id": "AV03_02.01.01bf",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.01.01ce",
   "box": "say",
   "speaker": "拿澤",
   "jp": "キサマ……！！",
-  "en": ""
+  "en": "You...!!"
  },
  {
   "id": "AV03_02.01.0202",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV03_02.01.0211",
   "box": "say",
   "speaker": "武吉",
   "jp": "す、すいません！！　あわててて……！！[nl]今、あなたが出て来た臨潼関で、大変な戦いが[nl]起こってます。魔家四将が現れました！！[01][04]黄飛虎さんたちが戦ってますが、空に出現した[nl]巨大な宝貝にたちうちできないのです！！[nl]拿澤さんの力を貸してください！！",
-  "en": ""
+  "en": "S-sorry!! I was in such a hurry...!! There's a terrible[nl]battle at Rindo Pass, right where you just came from.[nl]The Maka Yonsho have shown up!![01][04]Hiko Ko-san and his family are fighting them, but[nl]they're no match for the giant paope that appeared in[nl]the sky!![01][04]Please lend us your strength, Nataku-san!!"
  },
  {
   "id": "AV03_02.01.031d",
   "box": "name",
   "jp": "[04]武吉",
-  "en": ""
+  "en": "[04]Bukichi"
  },
  {
   "id": "AV03_02.01.032c",
   "box": "say",
   "speaker": "武吉",
   "jp": "あ、ごあいさつが遅れました。[nl]僕、太公望さまの一番弟子で武吉と言います。[01][04]太公望様からの「汜水関で待つ」という[nl]伝言を伝えるために来たんですけど、[nl]途中で戦いに巻き込まれてしまって……[01][04]でも、拿澤さんだってこと、[nl]すぐにわかりましたよ。カッコイイんだもん！",
-  "en": ""
+  "en": "Oh, I haven't even introduced myself. I'm Bukichi,[nl]Taikobo-sama's number one disciple.[01][04]I came to deliver Taikobo-sama's message, \"I'll be[nl]waiting at Shisui Pass,\" but I got caught up in the[nl]battle on the way...[01][04]But I knew you were Nataku-san right away! I mean,[nl]you look so cool!"
  },
  {
   "id": "AV03_02.01.0450",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.01.045f",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……おしゃべりだな。[nl]空とぶ宝貝……おもしろい。",
-  "en": ""
+  "en": "...You talk a lot. A flying paope... Interesting."
  },
  {
   "id": "AV03_02.01.04f6",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.01.0505",
   "box": "say",
   "speaker": "拿澤",
   "jp": "デカイおもちゃがある……[nl]だが、1匹だけだ。",
-  "en": ""
+  "en": "A big toy... But there's only one."
  },
  {
   "id": "AV03_02.01.0572",
   "box": "name",
   "jp": "[04]魔礼寿",
-  "en": ""
+  "en": "[04]Mareiju"
  },
  {
   "id": "AV03_02.01.0583",
   "box": "say",
   "speaker": "魔礼寿",
   "jp": "そんな簡単に決めつけるのはどうかな？[nl]花狐貂が１つだけだと思ったら大間違いだよ。",
-  "en": ""
+  "en": "Are you sure you should jump to conclusions? If you[nl]think there's only one Kakoten, you're making a big[nl]mistake."
  },
  {
   "id": "AV03_02.01.05ed",
   "box": "name",
   "jp": "[04]魔礼寿",
-  "en": ""
+  "en": "[04]Mareiju"
  },
  {
   "id": "AV03_02.01.05fe",
   "box": "say",
   "speaker": "魔礼寿",
   "jp": "僕、魔礼寿の花狐貂（かこてん）は、[nl]そんなに甘くないよ。",
-  "en": ""
+  "en": "I'm Mareiju. You won't beat my Kakoten that easily."
  },
  {
   "id": "AV03_02.01.0678",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.01.0687",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ふん……キサマごと全部破壊する！",
-  "en": ""
+  "en": "Hmph... I'll destroy them all. And you with them!"
  },
  {
   "id": "AV03_02.01.0f65",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_02.01.0f9b",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_02.01.0ff0",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_02.01.1018",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_02.01.1105",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_02.02.001a",
   "box": "say",
   "jp": "拿澤を操作して、花狐貂を破壊するゲームです。[nl]○ボタンを押すと乾坤圏を発射します。[01][04]花狐貂が口を開けたときを狙って、[nl]弾を撃ちこんでください。[01][04]画面左上に表示されている、[nl]霊珠がなくなるとゲームオーバーです。",
-  "en": ""
+  "en": "In this game, you control Nataku and destroy the[nl]Kakoten. Press the ○ button to fire the Kenkonken.[01][04]Wait until a Kakoten opens its mouth, then shoot[nl]inside.[01][04]The Reiju are shown at the top left of the screen.[nl]When they run out, the game is over."
  },
  {
   "id": "AV03_02.02.0158",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.02.0167",
   "box": "say",
   "speaker": "拿澤",
   "jp": "これで終わりだ！！",
-  "en": ""
+  "en": "This is the end!!"
  },
  {
   "id": "AV03_02.02.01e3",
   "box": "name",
   "jp": "[04]魔礼寿",
-  "en": ""
+  "en": "[04]Mareiju"
  },
  {
   "id": "AV03_02.02.01f4",
   "box": "say",
   "speaker": "魔礼寿",
   "jp": "うわっ……",
-  "en": ""
+  "en": "Whoa..."
  },
  {
   "id": "AV03_02.02.0268",
   "box": "name",
   "jp": "[04]魔礼寿",
-  "en": ""
+  "en": "[04]Mareiju"
  },
  {
   "id": "AV03_02.02.0279",
   "box": "say",
   "speaker": "魔礼寿",
   "jp": "く、くそっ……[nl]花狐貂の発進部分が……[nl]く、くそっ、ひとまず退散だ……",
-  "en": ""
+  "en": "D-damn... The Kakoten launch bay is... D-damn it, I'd[nl]better retreat for now..."
  },
  {
   "id": "AV03_02.02.02df",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.02.02ee",
   "box": "say",
   "speaker": "拿澤",
   "jp": "所詮はオモチャか……",
-  "en": ""
+  "en": "Just toys after all..."
  },
  {
   "id": "AV03_02.02.033b",
   "box": "say",
   "speaker": "拿澤",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV03_02.02.036f",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV03_02.02.03ab",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV03_02.02.0414",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_02.02.0427",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "お見事！！　さすが、私の拿澤。[nl]金磚も乾坤圏も、その他の宝貝も絶好調の[nl]ようだね。",
-  "en": ""
+  "en": "Magnificent!! That's my Nataku. The Kinsen, the[nl]Kenkonken and all your other paope seem to be in[nl]tip-top shape."
  },
  {
   "id": "AV03_02.02.0499",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.02.04a8",
   "box": "say",
   "speaker": "拿澤",
   "jp": "キサマ……うせろ。[nl]オレはヤツらを倒しに戻る。",
-  "en": ""
+  "en": "You... Get lost. I'm going back to beat them."
  },
  {
   "id": "AV03_02.02.04f6",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_02.02.0509",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "その必要はない。今ごろ、武成王や黄天化たちが[nl]魔家四将を倒しているはずだ。キミの出番はもう[nl]終わったんだよ。[01][04]それより、もっとイイコトしないか？[nl]花狐貂全滅のごほうびに、キミの体と宝貝を[nl]強化改造してあげよう。",
-  "en": ""
+  "en": "No need. By now, the Buseio, Tenka Ko and the others[nl]should be finishing off the Maka Yonsho. Your part in[nl]this is over.[01][04]Why don't we do something more fun? As a reward for[nl]wiping out the Kakoten, I'll upgrade your body and[nl]your paope."
  },
  {
   "id": "AV03_02.02.05fd",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.02.060c",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……さっきのクジラを全て跳ね返せる[nl]ぐらいに強くしろ。いいな。",
-  "en": ""
+  "en": "...Make me strong enough to knock back every one of[nl]those whales. Got it?"
  },
  {
   "id": "AV03_02.02.0682",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.02.0691",
   "box": "say",
   "speaker": "拿澤",
   "jp": "くそっ……数が多すぎる……！！",
-  "en": ""
+  "en": "Damn... Too many of them...!!"
  },
  {
   "id": "AV03_02.02.06c9",
   "box": "name",
   "jp": "[04]魔礼寿",
-  "en": ""
+  "en": "[04]Mareiju"
  },
  {
   "id": "AV03_02.02.06da",
   "box": "say",
   "speaker": "魔礼寿",
   "jp": "口ほどでもなかったね。[nl]さよなら、宝貝人間くん！！",
-  "en": ""
+  "en": "So much for all that big talk. Goodbye, paope[nl]human-kun!!"
  },
  {
   "id": "AV03_02.02.0726",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.02.0735",
   "box": "say",
   "speaker": "拿澤",
   "jp": "…………くっ！！",
-  "en": ""
+  "en": "...Ngh!!"
  },
  {
   "id": "AV03_02.02.0782",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.02.0791",
   "box": "say",
   "speaker": "拿澤",
   "jp": "くそっ……[nl]ここまでか……",
-  "en": ""
+  "en": "Damn... Is this it...?"
  },
  {
   "id": "AV03_02.02.07f6",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_02.02.0809",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "……よし、これで改造は終わりだ。[nl]目を覚ますがいい、私の拿澤。",
-  "en": ""
+  "en": "...There, that completes the upgrade. Open your eyes,[nl]my Nataku."
  },
  {
   "id": "AV03_02.02.0867",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.02.0876",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……身内づらするな！！",
-  "en": ""
+  "en": "...Don't act like family!!"
  },
  {
   "id": "AV03_02.02.08ac",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_02.02.08bf",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "ふ、ふん……！！　結局、私がいなければ、[nl]宝貝の強化も、ケガの修理もできないんだよ。[nl]少しは感謝したらどうだい？",
-  "en": ""
+  "en": "H-hmph...!! When all's said and done, without me[nl]there'd be nobody to upgrade your paope or repair[nl]your injuries. How about a little gratitude?"
  },
  {
   "id": "AV03_02.02.094f",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.02.095e",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……修理や強化ができなければ、[nl]キサマなど用はない。感謝しろ。[nl]それより、戦いはどうなった？",
-  "en": ""
+  "en": "...Without repairs and upgrades, you're useless to me.[nl]You should be thanking me. Now, what happened in[nl]the battle?"
  },
  {
   "id": "AV03_02.02.09da",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_02.02.09ed",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "終わったようだ。[nl]さすがは黄一家といったところだな。[nl]さあ、キミは任務に戻るがいい。",
-  "en": ""
+  "en": "It seems to be over. That's the Ko family for you. Now[nl]then, back to your mission."
  },
  {
   "id": "AV03_02.02.0a61",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_02.02.0a70",
   "box": "say",
   "speaker": "拿澤",
   "jp": "キサマに言われなくてもわかっている。[nl]オレはもっと強いヤツと戦いに行く。",
-  "en": ""
+  "en": "I don't need you to tell me that. I'm going to fight[nl]someone stronger."
  },
  {
   "id": "AV03_02.02.0ae2",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_02.02.0af5",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "拿澤……キミの存在理由は戦うこと……[nl]私はキミが崑崙のため……いや、世界のために[nl]戦うことを願うよ……",
-  "en": ""
+  "en": "Nataku... Fighting is the reason you exist... I only hope[nl]you'll fight for Kongrong... no, for the whole world..."
  },
  {
   "id": "AV03_02.02.13fb",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_02.02.1431",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_02.02.1486",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_02.02.14ae",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_02.02.159b",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  }
 ]

@@ -3,4444 +3,4444 @@
   "id": "AV03_00.00.00be",
   "box": "win0f_2",
   "jp": "これが……[nl]こんな化け物が私たちの子供だと……[nl]こんな化け物が……化け物が……！！",
-  "en": ""
+  "en": "This... This monster is our child...? A monster like this...[nl]A monster... a monster...!!"
  },
  {
   "id": "AV03_00.00.011e",
   "box": "win0f_2",
   "jp": "殷氏に知られる前に、始末してくれる……！！",
-  "en": ""
+  "en": "I'll get rid of it... before Inshi finds out...!!"
  },
  {
   "id": "AV03_00.00.01db",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.00.01ea",
   "box": "say",
   "speaker": "拿澤",
   "jp": "………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.00.028b",
   "box": "win0f_2",
   "jp": "殷氏よ、こんな化け物に関わるのはよせ！！[01][04]こいつは私たちの子供なんかじゃない。[nl]こいつは、おまえの腹を使って作られた[nl]人造人間……　宝貝人間なのだ！！",
-  "en": ""
+  "en": "Inshi, have nothing to do with that monster!![01][04]This thing is no child of ours. It's an artificial human,[nl]made using your womb... It's a paope human!!"
  },
  {
   "id": "AV03_00.00.0339",
   "box": "win0f_2",
   "jp": "あなたが何と言おうと、拿澤は私たちの息子！[nl]愛情を持って、良い人間に育てなくては[nl]いけないのよ！！",
-  "en": ""
+  "en": "Whatever you say, dear, Nataku is our son! We have to[nl]raise him with love, and make a good person of him!!"
  },
  {
   "id": "AV03_00.00.0442",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.00.0451",
   "box": "say",
   "speaker": "拿澤",
   "jp": "化け物、宝貝人間、か……。",
-  "en": ""
+  "en": "A monster. A paope human, huh..."
  },
  {
   "id": "AV03_00.00.053c",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.00.054b",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……むっ！？　敵か？",
-  "en": ""
+  "en": "...Hm!? An enemy?"
  },
  {
   "id": "AV03_00.00.0598",
   "box": "name",
   "jp": "[04]白鶴童子",
-  "en": ""
+  "en": "[04]Hakutsuru Doji"
  },
  {
   "id": "AV03_00.00.05ab",
   "box": "say",
   "speaker": "白鶴童子",
   "jp": "待って待って！　攻撃しないで！！",
-  "en": ""
+  "en": "Wait, wait! Please don't attack!!"
  },
  {
   "id": "AV03_00.00.0604",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.00.0613",
   "box": "say",
   "speaker": "拿澤",
   "jp": "なんだ、白鶴童子か……つまらん。[nl]戦いの練習にもならん。",
-  "en": ""
+  "en": "Oh. Hakutsuru Doji... Boring. You're not even good for[nl]practice."
  },
  {
   "id": "AV03_00.00.0684",
   "box": "name",
   "jp": "[04]白鶴童子",
-  "en": ""
+  "en": "[04]Hakutsuru Doji"
  },
  {
   "id": "AV03_00.00.0697",
   "box": "say",
   "speaker": "白鶴童子",
   "jp": "まあ、そう言わないで。[nl]キミにぴったりの仕事があるんだ。[nl]強いヤツがウヨウヨしてる、楽しい仕事が……。",
-  "en": ""
+  "en": "Now, now, don't be like that. I have a job that's just[nl]perfect for you. A fun job, simply crawling with strong[nl]foes..."
  },
  {
   "id": "AV03_00.00.0730",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.00.073f",
   "box": "say",
   "speaker": "拿澤",
   "jp": "………",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.00.103b",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.00.1071",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.00.10c6",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.00.10ee",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.00.11db",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_00.01.003f",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.01.004e",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.01.0087",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV03_00.01.008d",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV03_00.01.00a6",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.01.00b5",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ふん、誰もいないか……",
-  "en": ""
+  "en": "Hmph. Nobody here..."
  },
  {
   "id": "AV03_00.01.00e5",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.01.00f4",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.01.0136",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.01.0147",
   "box": "say",
   "speaker": "雷震子",
   "jp": "聞いたぜ、殷氏が誘拐されたって？[nl]敵は妖怪仙人だ……助太刀するぜ！！",
-  "en": ""
+  "en": "I heard Inshi got kidnapped! You're up against yokai[nl]sennin... I'm gonna help ya out!!"
  },
  {
   "id": "AV03_00.01.0a2b",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.01.0a61",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.01.0ab6",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.01.0ade",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.01.0bcb",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_00.02.0027",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.02.0036",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.02.006f",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV03_00.02.0075",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV03_00.02.008e",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.02.009d",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ふん、誰もいないか……",
-  "en": ""
+  "en": "Hmph. Nobody here..."
  },
  {
   "id": "AV03_00.02.00cd",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.02.00dc",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.02.097b",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.02.09b1",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.02.0a06",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.02.0a2e",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.02.0b1b",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_00.03.0057",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.03.0066",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.03.009f",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV03_00.03.00a5",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV03_00.03.00be",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.03.00cd",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ふん、誰もいないか……",
-  "en": ""
+  "en": "Hmph. Nobody here..."
  },
  {
   "id": "AV03_00.03.00fd",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.03.010c",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.03.0148",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.03.0157",
   "box": "say",
   "speaker": "拿澤",
   "jp": "…[02 01001e00]…[02 01001e00]…[02 01001e00]",
-  "en": ""
+  "en": "...[02 01001e00]...[02 01001e00]...[02 01001e00]"
  },
  {
   "id": "AV03_00.03.0189",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.03.0198",
   "box": "say",
   "speaker": "拿澤",
   "jp": "李靖……",
-  "en": ""
+  "en": "Sei Li..."
  },
  {
   "id": "AV03_00.03.01c0",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.03.01cf",
   "box": "say",
   "speaker": "李靖",
   "jp": "ナ、拿澤！！……何しに来たんだ！？[nl]お、おまえは崑崙山で修行中のハズだろう！？",
-  "en": ""
+  "en": "N-Nataku!! ...What are you doing here!? Y-you're[nl]supposed to be training in the Kongrong Mountains!"
  },
  {
   "id": "AV03_00.03.023d",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.03.024c",
   "box": "say",
   "speaker": "拿澤",
   "jp": "自分の家に帰ってきて、何が悪い。[nl]キサマ、殺す！！",
-  "en": ""
+  "en": "I came home. What's wrong with that? You die!!"
  },
  {
   "id": "AV03_00.03.029e",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.03.02ad",
   "box": "say",
   "speaker": "李靖",
   "jp": "……あ、いや、やめろ。話せばわかる……[nl]その物騒な宝貝……[01][04]ひぃぃぃぃぃぃぃっ！！[nl]こ、殺されるぅぅぅぅぅッ！！",
-  "en": ""
+  "en": "...Ah, no, stop that. We can talk this over... That[nl]dangerous paope of yours...[01][04]Eeeeeeeek!! H-he's going to kill meeeee!!"
  },
  {
   "id": "AV03_00.03.033f",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.03.034e",
   "box": "say",
   "speaker": "殷氏",
   "jp": "なにを騒いでるの、あなた……あら！！[nl]拿澤じゃないの～！　おかえりなさぁい鶚[nl]突然出かけちゃったから、心配してたのよ。[01][04]でも、帰ってくるなり２人でじゃれちゃって、[nl]ホント仲がいいんだからぁ。",
-  "en": ""
+  "en": "What's all this noise, dear...? Oh!! If it isn't Nataku![nl]Welcome hooome♥ You left so suddenly, I was[nl]worried about you.[01][04]And the minute you're back, you two are roughhousing[nl]already. My, you really do get along well."
  },
  {
   "id": "AV03_00.03.042e",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.03.043d",
   "box": "say",
   "speaker": "李靖",
   "jp": "殷氏よ、何を言ってるんだ？[nl]私は危うく殺されるところだったんだよ！！",
-  "en": ""
+  "en": "Inshi, what are you talking about? I was this close to[nl]being killed!!"
  },
  {
   "id": "AV03_00.03.04a1",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.03.04b0",
   "box": "say",
   "speaker": "殷氏",
   "jp": "やーだ、この人ったら！[nl]拿澤だって、本気じゃないわよ。[nl]ね、拿澤？",
-  "en": ""
+  "en": "Oh, stop it, you silly man! Nataku was only playing.[nl]Weren't you, Nataku?"
  },
  {
   "id": "AV03_00.03.0512",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.03.0521",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……用事で、人間界に降りてきた。[nl]ついでに、母上にあいさつに来ただけだ。",
-  "en": ""
+  "en": "...I have business in the human world. I only came to[nl]see you while I'm here, Mother."
  },
  {
   "id": "AV03_00.03.0589",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.03.0598",
   "box": "say",
   "speaker": "殷氏",
   "jp": "あら、どうしたの？　旅行にでも行くつもり？？",
-  "en": ""
+  "en": "Oh, what's happening? Are you going on a trip or[nl]something??"
  },
  {
   "id": "AV03_00.03.05e4",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.03.05f3",
   "box": "say",
   "speaker": "拿澤",
   "jp": "太公望という道士に会いに行く。[nl]デカくて強いヤツらしいが……",
-  "en": ""
+  "en": "I'm going to meet Taikobo. A doshi. I hear he's big and[nl]strong..."
  },
  {
   "id": "AV03_00.03.064f",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.03.065e",
   "box": "say",
   "speaker": "李靖",
   "jp": "おお、太公望どのなら先日、ここに来た。[nl]お供の霊獣のために薬を探しておったが……",
-  "en": ""
+  "en": "Ah, Taikobo-dono came by here the other day. He was[nl]looking for medicine for the spirit beast he travels[nl]with..."
  },
  {
   "id": "AV03_00.03.06ce",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.03.06dd",
   "box": "say",
   "speaker": "拿澤",
   "jp": "キサマには聞いてない。[nl]母上、太公望という道士は……",
-  "en": ""
+  "en": "I didn't ask you. Mother, this doshi Taikobo..."
  },
  {
   "id": "AV03_00.03.0731",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.03.0740",
   "box": "say",
   "speaker": "殷氏",
   "jp": "来たわよん。[nl]カバさんみたいなカワイイ霊獣を連れてたわ。[01][04]カバさんがカゼひいたみたいで、薬屋さんに[nl]行くって言ってたけど……",
-  "en": ""
+  "en": "Oh, he was here, all right. He had the cutest spirit[nl]beast with him, just like a hippo.[01][04]The poor hippo seemed to have caught a cold, so he[nl]said they were off to the medicine shop..."
  },
  {
   "id": "AV03_00.03.07de",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.03.07ed",
   "box": "say",
   "speaker": "李靖",
   "jp": "そ、そうだ……薬屋には、太乙真人さまも[nl]来ているという話だ。修行の場所を作った[nl]とかなんとか……",
-  "en": ""
+  "en": "Th-that's right... And I hear Taiitsu Shinjin-sama is at[nl]the medicine shop, too. He's built a training ground[nl]there, or some such thing..."
  },
  {
   "id": "AV03_00.03.086d",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.03.087c",
   "box": "say",
   "speaker": "拿澤",
   "jp": "母上、ありがとう。",
-  "en": ""
+  "en": "Thank you, Mother."
  },
  {
   "id": "AV03_00.03.08c3",
   "box": "choice",
   "jp": "このまま、まっすぐ薬屋に行く",
-  "en": ""
+  "en": "Go straight to the medicine shop"
  },
  {
   "id": "AV03_00.03.08e1",
   "box": "choice",
   "jp": "李靖を殺してから、薬屋に行く",
-  "en": ""
+  "en": "Kill Sei Li, then go to the medicine shop"
  },
  {
   "id": "AV03_00.03.0918",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.03.0927",
   "box": "say",
   "speaker": "殷氏",
   "jp": "それがいいわ。",
-  "en": ""
+  "en": "That sounds good."
  },
  {
   "id": "AV03_00.03.095a",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.03.0969",
   "box": "say",
   "speaker": "李靖",
   "jp": "ひぃぃぃぃぃぃぃっ！！[nl]やっぱり、私を殺す気だあ～～っ！！",
-  "en": ""
+  "en": "Eeeeeeeek!! I knew it, you do mean to kill meee!!"
  },
  {
   "id": "AV03_00.03.09c3",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.03.09d2",
   "box": "say",
   "speaker": "殷氏",
   "jp": "だめよ、拿澤。パパをいぢめちゃ……",
-  "en": ""
+  "en": "Now, now, Nataku. No picking on Papa..."
  },
  {
   "id": "AV03_00.03.0a13",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.03.0a22",
   "box": "say",
   "speaker": "殷氏",
   "jp": "拿澤、元気でやるのよ。[nl]ごはんをちゃんと食べるのよ。寝る前には歯を[nl]みがくのよ。宿題は忘れずにやるのよ。[01][04]それからねぇ、それからねぇ……[nl]人には優しくするのよ。",
-  "en": ""
+  "en": "Take care of yourself, Nataku. Be sure to eat properly.[nl]And brush your teeth before bed. And don't forget to[nl]do your homework.[01][04]And let's see, what else, what else... Be kind to[nl]people."
  },
  {
   "id": "AV03_00.03.0ae4",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.03.0af3",
   "box": "say",
   "speaker": "李靖",
   "jp": "私には……ち、父親の私にはあいさつはなしか？[nl]こ、これでもおまえを育てた……",
-  "en": ""
+  "en": "What about me...? D-don't I get a goodbye, as your[nl]father? A-after all, I did raise you, and..."
  },
  {
   "id": "AV03_00.03.0b69",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.03.0b78",
   "box": "say",
   "speaker": "拿澤",
   "jp": "今度会ったら殺す。[nl]他のヤツに殺されないようにしておけ。",
-  "en": ""
+  "en": "Next time, I kill you. Don't let anyone else do it first."
  },
  {
   "id": "AV03_00.03.0bf8",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.03.0c07",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……どこに行ったのだ？[nl]母上がいない……[nl]李靖も…………",
-  "en": ""
+  "en": "...Where did they go? Mother's not here... Sei Li isn't[nl]here either..."
  },
  {
   "id": "AV03_00.03.0c5f",
   "box": "name",
   "jp": "[04]兵士",
-  "en": ""
+  "en": "[04]Soldier"
  },
  {
   "id": "AV03_00.03.0c6e",
   "box": "say",
   "speaker": "兵士",
   "jp": "あっ、　大変です！！[nl]殷氏さまが、何者かにさらわれました！！[01][04]ついさっきのことです！！[nl]陳塘関の門から、九龍川の方へ向かう[nl]怪しい２人組が目撃されています！！",
-  "en": ""
+  "en": "Ah, it's terrible!! Somebody has kidnapped Inshi-sama!![01][04]It happened just now!! Two suspicious characters were[nl]seen heading from the gate of Chinto Pass toward the[nl]Kuryu River!!"
  },
  {
   "id": "AV03_00.03.0d38",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.03.0d47",
   "box": "say",
   "speaker": "拿澤",
   "jp": "母上が……さらわれた！？",
-  "en": ""
+  "en": "Mother... kidnapped!?"
  },
  {
   "id": "AV03_00.03.0d94",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV03_00.03.0d9a",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV03_00.03.0db9",
   "box": "name",
   "jp": "[04]兵士",
-  "en": ""
+  "en": "[04]Soldier"
  },
  {
   "id": "AV03_00.03.0dc8",
   "box": "say",
   "speaker": "兵士",
   "jp": "陳塘関の門から、九龍川の方へ向かう[nl]怪しい２人組が目撃されています！！",
-  "en": ""
+  "en": "Two suspicious characters were seen heading from the[nl]gate of Chinto Pass toward the Kuryu River!!"
  },
  {
   "id": "AV03_00.03.0e2e",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.03.0e3d",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.03.16dc",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.03.1712",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.03.1767",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.03.178f",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.03.187c",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_00.04.0027",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.04.0036",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.04.006f",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV03_00.04.0075",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV03_00.04.008e",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.04.009d",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ふん、誰もいないか……",
-  "en": ""
+  "en": "Hmph. Nobody here..."
  },
  {
   "id": "AV03_00.04.00cd",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.04.00dc",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.04.097b",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.04.09b1",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.04.0a06",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.04.0a2e",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.04.0b1b",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_00.05.005f",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.0072",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "よく来たね、拿澤。[nl]まあ、修行をしていきなさい。[nl]どうだ？　弟子思いの師匠だろう？",
-  "en": ""
+  "en": "So glad you came, Nataku. Do stay and train a while.[nl]Well? Aren't I a teacher who cares for his pupil?"
  },
  {
   "id": "AV03_00.05.00e4",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.00f3",
   "box": "say",
   "speaker": "拿澤",
   "jp": "黙れ。[nl]さっさと修行を始めろ。",
-  "en": ""
+  "en": "Shut up. Start the training."
  },
  {
   "id": "AV03_00.05.0131",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.0144",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "は、はい……",
-  "en": ""
+  "en": "Y-yes, sir..."
  },
  {
   "id": "AV03_00.05.01a5",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV03_00.05.01af",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV03_00.05.01b5",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV03_00.05.01de",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.01ed",
   "box": "say",
   "speaker": "拿澤",
   "jp": "よし！　準備ＯＫだ。",
-  "en": ""
+  "en": "Good. I'm ready."
  },
  {
   "id": "AV03_00.05.0252",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.0261",
   "box": "say",
   "speaker": "拿澤",
   "jp": "その前に修行方法を教えろ！",
-  "en": ""
+  "en": "First, tell me how it works."
  },
  {
   "id": "AV03_00.05.029b",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.02ae",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "ルールは簡単！[nl]普通のバトルと同じように戦って[nl]敵を倒すだけだよ。[01][04]ただし、時間制限があるんだ。[nl]今回の修行は、３ターン以内に[nl]敵を倒すんだ。",
-  "en": ""
+  "en": "The rules are simple! Just fight as you would in a[nl]normal battle and beat the enemy.[01][04]There's a time limit, though. In this training, you have[nl]to beat the enemy within 3 turns."
  },
  {
   "id": "AV03_00.05.035e",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.036d",
   "box": "say",
   "speaker": "拿澤",
   "jp": "３ターン以内に倒せばいいんだな？",
-  "en": ""
+  "en": "Beat him within 3 turns. That's all?"
  },
  {
   "id": "AV03_00.05.03ad",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.03c0",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "その通りだよ、拿澤。",
-  "en": ""
+  "en": "That's right, Nataku."
  },
  {
   "id": "AV03_00.05.03f9",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.0408",
   "box": "say",
   "speaker": "拿澤",
   "jp": "いや、やっぱりやめておく。",
-  "en": ""
+  "en": "No. Forget it."
  },
  {
   "id": "AV03_00.05.053e",
   "box": "say",
   "speaker": "拿澤",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV03_00.05.0586",
   "box": "say",
   "speaker": "拿澤",
   "jp": "宝貝「旋渦鑑」を入手！",
-  "en": ""
+  "en": "Obtained the paope Senkakan!"
  },
  {
   "id": "AV03_00.05.05d0",
   "box": "say",
   "speaker": "拿澤",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV03_00.05.0618",
   "box": "say",
   "speaker": "拿澤",
   "jp": "宝貝「陰陽鏡」を入手！",
-  "en": ""
+  "en": "Obtained the paope Onmyokyo!"
  },
  {
   "id": "AV03_00.05.0662",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV03_00.05.06ae",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「月餅」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Mooncake\"!"
  },
  {
   "id": "AV03_00.05.06fa",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV03_00.05.0746",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV03_00.05.079b",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.07ae",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "さすが、拿澤。[nl]クリアだよ！",
-  "en": ""
+  "en": "That's my Nataku. You cleared it!"
  },
  {
   "id": "AV03_00.05.0803",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.0816",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "うーん、惜しかったね……[nl]もういちどやってみるかい？",
-  "en": ""
+  "en": "Hmm, so close... Want to give it another try?"
  },
  {
   "id": "AV03_00.05.0888",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.089b",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "宝貝の開発・修理は私におまかせあれ！[nl]私の名は、崑崙十二仙にして最高の発明家……[nl]太乙真人！！　待っていたよ、拿澤！",
-  "en": ""
+  "en": "Paope built, paope repaired! Leave it all to me! I am[nl]one of the Twelve Elite Sennin of Kongrong and the[nl]finest inventor of all... Taiitsu Shinjin!![01][04]I've been waiting for you, Nataku!"
  },
  {
   "id": "AV03_00.05.0939",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.0948",
   "box": "say",
   "speaker": "拿澤",
   "jp": "キサマ、ここで何をしている？",
-  "en": ""
+  "en": "You. What are you doing here?"
  },
  {
   "id": "AV03_00.05.098e",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.09a1",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "敵を見るような目はよさないか。[nl]私はキミの生みの親なんだよ……",
-  "en": ""
+  "en": "Would you stop looking at me like I'm the enemy? I'm[nl]the one who gave you life, you know..."
  },
  {
   "id": "AV03_00.05.0a09",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.0a18",
   "box": "say",
   "speaker": "拿澤",
   "jp": "黙れ。さもなくば殺す！",
-  "en": ""
+  "en": "Quiet. Or you die!"
  },
  {
   "id": "AV03_00.05.0a58",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.0a6b",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "ま、待って！……拿澤よ、私はキミの事を[nl]思って修行場を作ったんだ。どうだ、殺す気[nl]どころか、私に感謝したくなって来ただろう？",
-  "en": ""
+  "en": "W-wait! ...Nataku, my dear boy, I built this training[nl]ground with you in mind. Well? Now you don't want to[nl]kill me, you want to thank me, right?"
  },
  {
   "id": "AV03_00.05.0b11",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.0b20",
   "box": "say",
   "speaker": "拿澤",
   "jp": "さっさと修行場へ案内しろ。",
-  "en": ""
+  "en": "Take me to the training ground. Now."
  },
  {
   "id": "AV03_00.05.0b64",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.0b77",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "は、はい……！",
-  "en": ""
+  "en": "Y-yes, sir...!"
  },
  {
   "id": "AV03_00.05.0bd9",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV03_00.05.0be3",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV03_00.05.0c08",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.0c17",
   "box": "say",
   "speaker": "拿澤",
   "jp": "よし！　準備ＯＫだ。",
-  "en": ""
+  "en": "Good. I'm ready."
  },
  {
   "id": "AV03_00.05.0c7c",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.0c8b",
   "box": "say",
   "speaker": "拿澤",
   "jp": "その前に修行方法を教えろ！",
-  "en": ""
+  "en": "First, tell me how it works."
  },
  {
   "id": "AV03_00.05.0cc5",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.0cd8",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "ルールは簡単！[nl]普通のバトルと同じように戦って[nl]敵を倒すだけだよ。[01][04]ただし、時間制限があるんだ。[nl]今回の修行は、３ターン以内に[nl]敵を倒すんだ。",
-  "en": ""
+  "en": "The rules are simple! Just fight as you would in a[nl]normal battle and beat the enemy.[01][04]There's a time limit, though. In this training, you have[nl]to beat the enemy within 3 turns."
  },
  {
   "id": "AV03_00.05.0d88",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.0d97",
   "box": "say",
   "speaker": "拿澤",
   "jp": "３ターン以内に倒せばいいんだな？",
-  "en": ""
+  "en": "Beat him within 3 turns. That's all?"
  },
  {
   "id": "AV03_00.05.0dd7",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.0dea",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "その通りだよ、拿澤。",
-  "en": ""
+  "en": "That's right, Nataku."
  },
  {
   "id": "AV03_00.05.0f15",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV03_00.05.0f5d",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "宝貝「旋渦鑑」を入手！",
-  "en": ""
+  "en": "Obtained the paope Senkakan!"
  },
  {
   "id": "AV03_00.05.0fa7",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV03_00.05.0fef",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "宝貝「陰陽鏡」を入手！",
-  "en": ""
+  "en": "Obtained the paope Onmyokyo!"
  },
  {
   "id": "AV03_00.05.1039",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV03_00.05.1085",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "アイテム「月餅」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Mooncake\"!"
  },
  {
   "id": "AV03_00.05.10d1",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV03_00.05.111d",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV03_00.05.1172",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.1185",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "おめでとう、拿澤！！[nl]やったね！！",
-  "en": ""
+  "en": "Congratulations, Nataku!! You did it!!"
  },
  {
   "id": "AV03_00.05.11c7",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.11d6",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ふん……",
-  "en": ""
+  "en": "Hmph..."
  },
  {
   "id": "AV03_00.05.11fe",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.1211",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "太公望なら宿屋に泊まっていると聞いたよ。[nl]早速会いに行って、合流したまえ。[nl]くれぐれも、仲良くするんだよ。",
-  "en": ""
+  "en": "As for Taikobo, I hear he's staying at the inn. Go and[nl]see him right away, and join up with him. And do be[nl]sure to get along."
  },
  {
   "id": "AV03_00.05.12be",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.12d1",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "おしかったね、拿澤……",
-  "en": ""
+  "en": "So close, Nataku..."
  },
  {
   "id": "AV03_00.05.1311",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.1320",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ふん……",
-  "en": ""
+  "en": "Hmph..."
  },
  {
   "id": "AV03_00.05.1348",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.135b",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "た、太公望なら宿屋に泊まっていると聞いたよ。[nl]早速会いに行って、合流したまえ。[nl]くれぐれも、仲良くするんだよ。",
-  "en": ""
+  "en": "A-as for Taikobo, I hear he's staying at the inn. Go and[nl]see him right away, and join up with him. And do be[nl]sure to get along."
  },
  {
   "id": "AV03_00.05.1406",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.1415",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ちっ……",
-  "en": ""
+  "en": "Tch..."
  },
  {
   "id": "AV03_00.05.143d",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.1450",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "拿澤、きっとまだ修行が必要なんだよ。[nl]さあ、もういちど、がんばって！",
-  "en": ""
+  "en": "Nataku, I'm sure you just need a bit more training.[nl]Come on, give it another try!"
  },
  {
   "id": "AV03_00.05.14c6",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.14d9",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "どうする、さっそく始めるかい？",
-  "en": ""
+  "en": "What do you say, shall we start right away?"
  },
  {
   "id": "AV03_00.05.1531",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV03_00.05.153b",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV03_00.05.1541",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV03_00.05.156a",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.1579",
   "box": "say",
   "speaker": "拿澤",
   "jp": "よし！　準備ＯＫだ。",
-  "en": ""
+  "en": "Good. I'm ready."
  },
  {
   "id": "AV03_00.05.15de",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.15ed",
   "box": "say",
   "speaker": "拿澤",
   "jp": "その前に修行方法を教えろ！",
-  "en": ""
+  "en": "First, tell me how it works."
  },
  {
   "id": "AV03_00.05.1627",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.163a",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "ルールは簡単！[nl]普通のバトルと同じように戦って[nl]敵を倒すだけだよ。[01][04]ただし、時間制限があるんだ。[nl]今回の修行は、３ターン以内に[nl]敵を倒すんだ。",
-  "en": ""
+  "en": "The rules are simple! Just fight as you would in a[nl]normal battle and beat the enemy.[01][04]There's a time limit, though. In this training, you have[nl]to beat the enemy within 3 turns."
  },
  {
   "id": "AV03_00.05.16ea",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.16f9",
   "box": "say",
   "speaker": "拿澤",
   "jp": "３ターン以内に倒せばいいんだな？",
-  "en": ""
+  "en": "Beat him within 3 turns. That's all?"
  },
  {
   "id": "AV03_00.05.1739",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.174c",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "その通りだよ、拿澤。",
-  "en": ""
+  "en": "That's right, Nataku."
  },
  {
   "id": "AV03_00.05.1785",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.05.1794",
   "box": "say",
   "speaker": "拿澤",
   "jp": "いや、やっぱりやめておく。",
-  "en": ""
+  "en": "No. Forget it."
  },
  {
   "id": "AV03_00.05.18ca",
   "box": "say",
   "speaker": "拿澤",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV03_00.05.1912",
   "box": "say",
   "speaker": "拿澤",
   "jp": "宝貝「旋渦鑑」を入手！",
-  "en": ""
+  "en": "Obtained the paope Senkakan!"
  },
  {
   "id": "AV03_00.05.195c",
   "box": "say",
   "speaker": "拿澤",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV03_00.05.19a4",
   "box": "say",
   "speaker": "拿澤",
   "jp": "宝貝「陰陽鏡」を入手！",
-  "en": ""
+  "en": "Obtained the paope Onmyokyo!"
  },
  {
   "id": "AV03_00.05.19ee",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV03_00.05.1a3a",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「月餅」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Mooncake\"!"
  },
  {
   "id": "AV03_00.05.1a86",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV03_00.05.1ad2",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV03_00.05.1b27",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.1b3a",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "さすが、拿澤。[nl]クリアだよ！",
-  "en": ""
+  "en": "That's my Nataku. You cleared it!"
  },
  {
   "id": "AV03_00.05.1b8f",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.05.1ba2",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "うーん、惜しかったね……[nl]もういちどやってみるかい？",
-  "en": ""
+  "en": "Hmm, so close... Want to give it another try?"
  },
  {
   "id": "AV03_00.05.2471",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.05.24a7",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.05.24fc",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.05.2524",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.05.2611",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_00.06.0027",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.06.0036",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.06.006f",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV03_00.06.0075",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV03_00.06.008e",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.06.009d",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ふん、誰もいないか……",
-  "en": ""
+  "en": "Hmph. Nobody here..."
  },
  {
   "id": "AV03_00.06.00cd",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.06.00dc",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.06.097b",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.06.09b1",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.06.0a06",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.06.0a2e",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.06.0b1b",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_00.07.0057",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.0066",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.07.009f",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV03_00.07.00a5",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV03_00.07.00be",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.00cd",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ふん、誰もいないか……",
-  "en": ""
+  "en": "Hmph. Nobody here..."
  },
  {
   "id": "AV03_00.07.00fd",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.010c",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.07.016b",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV03_00.07.0171",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV03_00.07.0194",
   "box": "name",
   "jp": "[04]おばさん",
-  "en": ""
+  "en": "[04]Woman"
  },
  {
   "id": "AV03_00.07.01a7",
   "box": "say",
   "speaker": "おばさん",
   "jp": "タイコウボウ？……ああ、大公望さまですね？[nl]ええ、いらっしゃってますよ。[nl]ただいま、お呼びいたしますね。",
-  "en": ""
+  "en": "Tai... kobo? ...Oh, you must mean Daikobo-sama. Yes,[nl]he's staying with us. I'll call him for you right away."
  },
  {
   "id": "AV03_00.07.022f",
   "box": "name",
   "jp": "[04]大公望",
-  "en": ""
+  "en": "[04]Daikobo"
  },
  {
   "id": "AV03_00.07.0240",
   "box": "say",
   "speaker": "大公望",
   "jp": "おお俺ささささまが、だだ大公望だだ……[nl]おおおまえか、おお俺ささささまを、よよ[nl]呼んだだだのははは……",
-  "en": ""
+  "en": "I-I-I'm the one and o-o-only D-D-Daikobo... S-s-so[nl]you're the one who c-c-called for m-m-me..."
  },
  {
   "id": "AV03_00.07.02c6",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.02d5",
   "box": "say",
   "speaker": "拿澤",
   "jp": "キサマが太公望か……[nl]思ったよりも小さいな……[nl]強いヤツのにおいもしない。キサマ、本物か？",
-  "en": ""
+  "en": "So you're Taikobo... Smaller than I thought... And you[nl]don't smell strong. Are you the real one?"
  },
  {
   "id": "AV03_00.07.034f",
   "box": "name",
   "jp": "[04]大公望",
-  "en": ""
+  "en": "[04]Daikobo"
  },
  {
   "id": "AV03_00.07.0360",
   "box": "say",
   "speaker": "大公望",
   "jp": "んだ……ほほ本物だ……おおまえ、だれだ？",
-  "en": ""
+  "en": "Y-yup... I'm the r-r-real one... Wh-who are you?"
  },
  {
   "id": "AV03_00.07.03a8",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.03b7",
   "box": "say",
   "speaker": "拿澤",
   "jp": "俺は……拿澤。",
-  "en": ""
+  "en": "I am... Nataku."
  },
  {
   "id": "AV03_00.07.03eb",
   "box": "name",
   "jp": "[04]大公望",
-  "en": ""
+  "en": "[04]Daikobo"
  },
  {
   "id": "AV03_00.07.03fc",
   "box": "say",
   "speaker": "大公望",
   "jp": "なな拿澤だとお！？[nl]だだ妲己さささまのめ命令だだ……コロス！！[nl]いい行くぞぞぞぉぉ！！　ぱ・んーだ！！",
-  "en": ""
+  "en": "N-N-Nataku!? D-D-Dakki-sama gave me m-my orders...[nl]You DIE!! H-h-here I cooome!! Pan... daaa!!"
  },
  {
   "id": "AV03_00.07.0482",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.0491",
   "box": "say",
   "speaker": "拿澤",
   "jp": "太公望が妲己の命令？？[nl]キサマ……！？",
-  "en": ""
+  "en": "Taikobo takes orders from Dakki?? You...!?"
  },
  {
   "id": "AV03_00.07.051c",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.052b",
   "box": "say",
   "speaker": "拿澤",
   "jp": "誰を殺すだと？　ふざけるな！！[nl]崑崙がキサマにあの計画を任せたというのか……[nl]元始天尊め……",
-  "en": ""
+  "en": "I die? Don't make me laugh!! Kongrong trusted you[nl]with that plan...? Damn you, Genshi Tenson..."
  },
  {
   "id": "AV03_00.07.05a1",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.05b0",
   "box": "say",
   "speaker": "拿澤",
   "jp": "………………",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.07.05dc",
   "box": "name",
   "jp": "[04]大公望",
-  "en": ""
+  "en": "[04]Daikobo"
  },
  {
   "id": "AV03_00.07.05ed",
   "box": "say",
   "speaker": "大公望",
   "jp": "いいい命だだけは……たた助けてくくれ……[nl]おお俺が、わわ悪かったた……",
-  "en": ""
+  "en": "S-s-spare my l-life... H-help, p-please... I-I was[nl]wr-wrong..."
  },
  {
   "id": "AV03_00.07.0653",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.0662",
   "box": "say",
   "speaker": "拿澤",
   "jp": "だめだ……殺す！",
-  "en": ""
+  "en": "No... You die!"
  },
  {
   "id": "AV03_00.07.0692",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.07.06a1",
   "box": "say",
   "speaker": "殷氏",
   "jp": "そこまでよ、拿澤！！[nl]言ったばかりでしょう？[nl]人には優しくするのよって……[01][04]それに、この人は太公望さまじゃないわよ。[nl]宿屋さんの台帳見たらすぐわかるでしょう？[01][04]『太公望』じゃなくて……『大公望』……[nl]『ダイコウボウ』さんよ。点が一個少ないわ。[nl]ただの、ニセモノなのよ。[01][04]子供ダマシの手に乗っちゃダメ。[nl]わかったら、こんな安っぽい詐欺師さんは[nl]見逃してあげなさい。ね、拿澤？",
-  "en": ""
+  "en": "That's enough, Nataku!! Didn't I just tell you? Be kind[nl]to people...[01][04]Besides, this man isn't Taikobo-sama. You'd have[nl]known that right away if you'd looked at the inn's[nl]register.[01][04]It doesn't say 'Taikobo'... It says 'Daikobo'... He's[nl]Daikobo-san. It's one letter off. He's nothing but[nl]a fake.[01][04]You mustn't fall for such a childish trick. So, now that[nl]you know, let this cheap little swindler go. All right,[nl]Nataku?"
  },
  {
   "id": "AV03_00.07.083b",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.084a",
   "box": "say",
   "speaker": "拿澤",
   "jp": "フン、つまらん……弱すぎる。[nl]消えろ……",
-  "en": ""
+  "en": "Hmph. Boring... Too weak. Get lost..."
  },
  {
   "id": "AV03_00.07.0892",
   "box": "name",
   "jp": "[04]大公望",
-  "en": ""
+  "en": "[04]Daikobo"
  },
  {
   "id": "AV03_00.07.08a3",
   "box": "say",
   "speaker": "大公望",
   "jp": "ひええええっ……[nl]ああありがとござましたあ……",
-  "en": ""
+  "en": "Eeeeeek... Th-th-thank you k-kindlyyy..."
  },
  {
   "id": "AV03_00.07.08f1",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.07.0900",
   "box": "say",
   "speaker": "殷氏",
   "jp": "やっぱり、本当は優しい子なのね、拿澤は。[nl]お母さんは知ってるんですからね鶚[nl]じゃあ、がんばって太公望さんに会うのよ。",
-  "en": ""
+  "en": "See, you really are a kind boy, Nataku. Your mother[nl]knows these things♥ Now, off you go, and good luck[nl]finding Taikobo-san."
  },
  {
   "id": "AV03_00.07.0994",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.09a3",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……優しい、か。",
-  "en": ""
+  "en": "...Kind, huh."
  },
  {
   "id": "AV03_00.07.09cd",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.09dc",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ん？……",
-  "en": ""
+  "en": "Hm...?"
  },
  {
   "id": "AV03_00.07.0a19",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV03_00.07.0a1f",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV03_00.07.0a38",
   "box": "name",
   "jp": "[04]おばさん",
-  "en": ""
+  "en": "[04]Woman"
  },
  {
   "id": "AV03_00.07.0a4b",
   "box": "say",
   "speaker": "おばさん",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.07.0a6f",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.0a7e",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.07.0b12",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.0b21",
   "box": "say",
   "speaker": "拿澤",
   "jp": "あの羽……スピード……太公望！？[nl]あの方向……稲妻ヶ岳か……",
-  "en": ""
+  "en": "Those wings... That speed... Taikobo!? He's headed[nl]for... Lightning Peak..."
  },
  {
   "id": "AV03_00.07.0bbe",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.0bcd",
   "box": "say",
   "speaker": "拿澤",
   "jp": "覚えていろ……",
-  "en": ""
+  "en": "You'll pay for this..."
  },
  {
   "id": "AV03_00.07.0c0e",
   "box": "name",
   "jp": "[04]大公望",
-  "en": ""
+  "en": "[04]Daikobo"
  },
  {
   "id": "AV03_00.07.0c1f",
   "box": "say",
   "speaker": "大公望",
   "jp": "おおおまえ、まままた来たなな……[nl]ムム無駄だだだ……ここ今度こそそそ……[nl]コロス！！",
-  "en": ""
+  "en": "Y-y-you're b-back again, huh... It's n-n-no use...[nl]Th-this time, you... DIE!!"
  },
  {
   "id": "AV03_00.07.0cc8",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.0cd7",
   "box": "say",
   "speaker": "拿澤",
   "jp": "誰を殺すだと？　ふざけるな！！[nl]崑崙がキサマにあの計画を任せたというのか……[nl]元始天尊め……",
-  "en": ""
+  "en": "I die? Don't make me laugh!! Kongrong trusted you[nl]with that plan...? Damn you, Genshi Tenson..."
  },
  {
   "id": "AV03_00.07.0d4d",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.0d5c",
   "box": "say",
   "speaker": "拿澤",
   "jp": "………………",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.07.0d88",
   "box": "name",
   "jp": "[04]大公望",
-  "en": ""
+  "en": "[04]Daikobo"
  },
  {
   "id": "AV03_00.07.0d99",
   "box": "say",
   "speaker": "大公望",
   "jp": "いいい命だだけは……たた助けてくくれ……[nl]おお俺が、わわ悪かったた……",
-  "en": ""
+  "en": "S-s-spare my l-life... H-help, p-please... I-I was[nl]wr-wrong..."
  },
  {
   "id": "AV03_00.07.0dff",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.0e0e",
   "box": "say",
   "speaker": "拿澤",
   "jp": "だめだ……殺す！",
-  "en": ""
+  "en": "No... You die!"
  },
  {
   "id": "AV03_00.07.0e3e",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.07.0e4d",
   "box": "say",
   "speaker": "殷氏",
   "jp": "そこまでよ、拿澤！！[nl]言ったばかりでしょう？[nl]人には優しくするのよって……[01][04]それに、この人は太公望さまじゃないわよ。[nl]宿屋さんの台帳見たらすぐわかるでしょう？[01][04]『太公望』じゃなくて……『大公望』……[nl]『ダイコウボウ』さんよ。点が一個少ないわ。[nl]ただの、ニセモノなのよ。[01][04]子供ダマシの手に乗っちゃダメ。[nl]わかったら、こんな安っぽい詐欺師さんは[nl]見逃してあげなさい。ね、拿澤？",
-  "en": ""
+  "en": "That's enough, Nataku!! Didn't I just tell you? Be kind[nl]to people...[01][04]Besides, this man isn't Taikobo-sama. You'd have[nl]known that right away if you'd looked at the inn's[nl]register.[01][04]It doesn't say 'Taikobo'... It says 'Daikobo'... He's[nl]Daikobo-san. It's one letter off. He's nothing but[nl]a fake.[01][04]You mustn't fall for such a childish trick. So, now that[nl]you know, let this cheap little swindler go. All right,[nl]Nataku?"
  },
  {
   "id": "AV03_00.07.0fe7",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.0ff6",
   "box": "say",
   "speaker": "拿澤",
   "jp": "フン、つまらん……弱すぎる。[nl]消えろ……",
-  "en": ""
+  "en": "Hmph. Boring... Too weak. Get lost..."
  },
  {
   "id": "AV03_00.07.103e",
   "box": "name",
   "jp": "[04]大公望",
-  "en": ""
+  "en": "[04]Daikobo"
  },
  {
   "id": "AV03_00.07.104f",
   "box": "say",
   "speaker": "大公望",
   "jp": "ひええええっ……[nl]ああありがとござましたあ……",
-  "en": ""
+  "en": "Eeeeeek... Th-th-thank you k-kindlyyy..."
  },
  {
   "id": "AV03_00.07.109d",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.07.10ac",
   "box": "say",
   "speaker": "殷氏",
   "jp": "やっぱり、本当は優しい子なのね、拿澤は。[nl]お母さんは知ってるんですからね鶚[nl]じゃあ、がんばって太公望さんに会うのよ。",
-  "en": ""
+  "en": "See, you really are a kind boy, Nataku. Your mother[nl]knows these things♥ Now, off you go, and good luck[nl]finding Taikobo-san."
  },
  {
   "id": "AV03_00.07.1140",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.114f",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……優しい、か。",
-  "en": ""
+  "en": "...Kind, huh."
  },
  {
   "id": "AV03_00.07.1179",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.1188",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ん？……",
-  "en": ""
+  "en": "Hm...?"
  },
  {
   "id": "AV03_00.07.11c5",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV03_00.07.11cb",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV03_00.07.11e4",
   "box": "name",
   "jp": "[04]おばさん",
-  "en": ""
+  "en": "[04]Woman"
  },
  {
   "id": "AV03_00.07.11f7",
   "box": "say",
   "speaker": "おばさん",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.07.120d",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.121c",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.07.12aa",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.12b9",
   "box": "say",
   "speaker": "拿澤",
   "jp": "あの羽……スピード……太公望！？[nl]あの方向……稲妻ヶ岳か……",
-  "en": ""
+  "en": "Those wings... That speed... Taikobo!? He's headed[nl]for... Lightning Peak..."
  },
  {
   "id": "AV03_00.07.1356",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.07.1365",
   "box": "say",
   "speaker": "拿澤",
   "jp": "覚えていろ……",
-  "en": ""
+  "en": "You'll pay for this..."
  },
  {
   "id": "AV03_00.07.1c09",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.07.1c3f",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.07.1c94",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.07.1cbc",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.07.1da9",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_00.08.002e",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.08.003d",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……強いヤツのにおいがする。[nl]この上にいるのか……",
-  "en": ""
+  "en": "...I smell someone strong. Up there, maybe..."
  },
  {
   "id": "AV03_00.08.0905",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.08.093b",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.08.0990",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.08.09b8",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.08.0aa5",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_00.09.0027",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.09.0036",
   "box": "say",
   "speaker": "拿澤",
   "jp": "誰もいないのか……",
-  "en": ""
+  "en": "Nobody here...?"
  },
  {
   "id": "AV03_00.09.0062",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.09.0071",
   "box": "say",
   "speaker": "拿澤",
   "jp": "においがするのに……隠れてるのか？[nl]出て来い！",
-  "en": ""
+  "en": "But I smell him... Are you hiding? Come out!"
  },
  {
   "id": "AV03_00.09.00b9",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.09.00c8",
   "box": "say",
   "speaker": "拿澤",
   "jp": "………………[nl]本当にいな……",
-  "en": ""
+  "en": "...So there's really no one he..."
  },
  {
   "id": "AV03_00.09.0104",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.09.0115",
   "box": "say",
   "speaker": "雷震子",
   "jp": "何だ、テメェは！！[nl]オレ様の土地に勝手に入り込みやがって！！",
-  "en": ""
+  "en": "Who the heck are ya!? Bargin' onto my turf like ya own[nl]the place!!"
  },
  {
   "id": "AV03_00.09.0171",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.09.0180",
   "box": "say",
   "speaker": "拿澤",
   "jp": "おまえが、太公望か……[nl]少し小さいが、羽は大きいな……[nl]それに強いヤツのにおいがする。",
-  "en": ""
+  "en": "So you're Taikobo... A little small, but your wings are[nl]big... And you smell strong."
  },
  {
   "id": "AV03_00.09.01f6",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.09.0207",
   "box": "say",
   "speaker": "雷震子",
   "jp": "太公望がなんだって？[nl]テメェも金鰲島の刺客か！！　アッタマ来た！[nl]悪党、オモテ出ろっ！　ぶっ殺してやらぁ！",
-  "en": ""
+  "en": "What's this about Taikobo? So you're another assassin[nl]from Kingo Island!! Now I'm mad! Step outside, ya[nl]crook! I'm gonna kill ya!"
  },
  {
   "id": "AV03_00.09.0375",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.09.0386",
   "box": "say",
   "speaker": "雷震子",
   "jp": "くらうか！",
-  "en": ""
+  "en": "Ya missed me!"
  },
  {
   "id": "AV03_00.09.03db",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.09.03ea",
   "box": "say",
   "speaker": "拿澤",
   "jp": "おまえ、強いな。[nl]話に聞いた太公望とは違うが……",
-  "en": ""
+  "en": "You're strong. But you're not like the Taikobo I heard[nl]about..."
  },
  {
   "id": "AV03_00.09.043a",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.09.044b",
   "box": "say",
   "speaker": "雷震子",
   "jp": "オレ様は雷震子だ。太公望じゃねぇ。[nl]オメエこそ、いったい何者なんだ？",
-  "en": ""
+  "en": "The name's Raishinshi. I ain't Taikobo. Who the heck[nl]are YOU, anyway?"
  },
  {
   "id": "AV03_00.09.04af",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.09.04be",
   "box": "say",
   "speaker": "拿澤",
   "jp": "拿澤だ……[nl]太公望と合流して封神計画を手伝えと、[nl]元始天尊に言われた。[01][04]ここに太公望がいると思った。[nl]……悪かった。",
-  "en": ""
+  "en": "Nataku... Genshi Tenson sent me. I'm to join Taikobo.[nl]Help with the Hoshin Project.[01][04]I thought Taikobo was here. ...Sorry."
  },
  {
   "id": "AV03_00.09.0554",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.09.0565",
   "box": "say",
   "speaker": "雷震子",
   "jp": "……へえ、素直に謝れるんじゃねえか。[nl]よし、許してやる！！　それに、オメェの[nl]ことは太公望から聞いてるしな。",
-  "en": ""
+  "en": "...Huh, so ya can say you're sorry like a good boy.[nl]Okay, I forgive ya!! Besides, Taikobo told me about ya."
  },
  {
   "id": "AV03_00.09.05f1",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.09.0600",
   "box": "say",
   "speaker": "拿澤",
   "jp": "なぜだ……[nl]どいつもこいつも、太公望の味方をする。[nl]そんなに強いのか？",
-  "en": ""
+  "en": "Why...? Every one of you takes Taikobo's side. Is he[nl]that strong?"
  },
  {
   "id": "AV03_00.09.0666",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.09.0677",
   "box": "say",
   "speaker": "雷震子",
   "jp": "……強いって言うか……デケェよ、アイツは。[nl]デケェ……うん、そう、大きい。",
-  "en": ""
+  "en": "...Strong? Nah, more like... He's big, that guy. Real[nl]big... Yeah, that's it. Big."
  },
  {
   "id": "AV03_00.09.06e1",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.09.06f0",
   "box": "say",
   "speaker": "拿澤",
   "jp": "？？？……わからん。",
-  "en": ""
+  "en": "??? ...I don't get it."
  },
  {
   "id": "AV03_00.09.0724",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.09.0735",
   "box": "say",
   "speaker": "雷震子",
   "jp": "ははは……まあ、会えばわからぁな。[nl]太公望は２～３日前、旅立ったぜ。[nl]西岐に向かうって言ってた。[01][04]それより、オメェ、オヤジと仲悪いんだってな？[nl]なんでだよ？　そんなにオヤジが嫌いか？",
-  "en": ""
+  "en": "Hahaha... Well, ya will when ya meet him. Taikobo left[nl]two, three days ago. Said he was headin' for Seiki.[01][04]Never mind that, though. I hear ya don't get along[nl]with your old man. How come? Ya hate him that much?"
  },
  {
   "id": "AV03_00.09.080d",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.09.081c",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……あいつは、李靖はオレを忌み嫌っている。[nl]オレは、宝貝人間として生まれた……[01][04]母上の宿した肉の塊に、太乙真人が『霊珠』を[nl]埋め込み、作られた人造人間なのだ……[01][04]生まれながらにこんな武器を身につけていたオレ[nl]だ……あいつがオレを自分の子と見れないことは[nl]理解できる……",
-  "en": ""
+  "en": "...He loathes me. Sei Li does. I was born a paope[nl]human...[01][04]Mother carried a lump of flesh. Taiitsu Shinjin put the[nl]'Reiju' inside. That's how he made me. An artificial[nl]human...[01][04]I was born with these weapons... He can't see me as[nl]his son. I understand why..."
  },
  {
   "id": "AV03_00.09.094c",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.09.095d",
   "box": "say",
   "speaker": "雷震子",
   "jp": "オレ様もおんなじようなもんだったぜ。[nl]捨て子だったオレ様を、西伯候・姫昌が拾って[nl]養子にしてくれたんだ。[01][04]自分の子じゃないのに、オヤジはオレ様を大切に[nl]育ててくれた。オレ様はオヤジの力になりたいと[nl]思った……それを、仙人にスカウトされて……[01][04]修行してた時、ダマされて改造されちまった[nl]……こんなバケモノの姿にな……[nl]だから、師匠の目を盗んで人間界に戻って来た。",
-  "en": ""
+  "en": "Heh, same kinda deal with me. I was a foundlin'. Sho[nl]Ki, the Lord of the West, picked me up and[nl]adopted me.[01][04]I wasn't his own kid, but the old man raised me like I[nl]was somethin' precious. I wanted to do somethin' for[nl]him... Then a sennin scouted me...[01][04]And when I was trainin', I got tricked and altered...[nl]into this monster ya see here... So I gave my teacher[nl]the slip and came back to the human world."
  },
  {
   "id": "AV03_00.09.0ae3",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.09.0af4",
   "box": "say",
   "speaker": "雷震子",
   "jp": "でもよ、こんなじゃ、オヤジに会いに行くことも[nl]できねェ。だから、せめて強くなって名を馳せて[nl]から……って思ってた。[01][04]ホントはオメェも、そうなんじゃねぇのか？[nl]だってよ、本気になりゃあ、オメェなら一発で[nl]人間なんて殺せるハズじゃねぇかよ。",
-  "en": ""
+  "en": "But lookin' like this, I can't even go see my old man. So[nl]I figured, first I'd get strong and make a name for[nl]myself, at least...[01][04]Ain't it really the same with you? I mean, if ya got[nl]serious, you could kill a human with one shot, right?"
  },
  {
   "id": "AV03_00.09.0c02",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.09.0c11",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……あいつは、仙界で修行したことがある。[nl]オマエの父親とは違う……",
-  "en": ""
+  "en": "...He once trained in the Sennin World. He's not like[nl]your father..."
  },
  {
   "id": "AV03_00.09.0c73",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.09.0c84",
   "box": "say",
   "speaker": "雷震子",
   "jp": "そっか……オマエは強すぎるのかも知れねェな。[nl]オヤジってのは、息子にはいばりてぇんだよ。[nl]ウソだと思って、いっぺん甘えてみな。[01][04]どーせ、オヤジに別れのあいさつもなしに、出て[nl]きたクチだろ？　一言だけでいいから、あいさつ[nl]していけよ。ホントは嫌いじゃねぇんだろ？",
-  "en": ""
+  "en": "Oh, yeah...? Then maybe you're just too strong. See,[nl]an old man wants to act big in front of his son. Ya[nl]might not buy it, but try leanin' on him for once.[01][04]I bet ya left without even sayin' goodbye to him,[nl]right? Just one word'll do, so go say it. Ya don't really[nl]hate him, do ya?"
  },
  {
   "id": "AV03_00.09.0daa",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.09.0db9",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……家に戻る。[nl]言っておくが、母上に用があるのを[nl]思い出しただけだ。勘違いするな。",
-  "en": ""
+  "en": "...I'm going home. I remembered something. I need to[nl]speak to Mother. Don't get the wrong idea."
  },
  {
   "id": "AV03_00.09.0e35",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.09.0e46",
   "box": "say",
   "speaker": "雷震子",
   "jp": "ああ、もちろんだ。[nl]ついでにオヤジにもあいさつするのを[nl]忘れんなよ。じゃあな。",
-  "en": ""
+  "en": "Yeah, sure thing. But while you're at it, don't forget to[nl]say bye to your old man, too. See ya."
  },
  {
   "id": "AV03_00.09.1744",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.09.177a",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.09.17cf",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.09.17f7",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.09.18e4",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_00.0a.0057",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.0066",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.0a.009f",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV03_00.0a.00a5",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV03_00.0a.00be",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.00cd",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ふん、誰もいないか……",
-  "en": ""
+  "en": "Hmph. Nobody here..."
  },
  {
   "id": "AV03_00.0a.00fd",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.010c",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.0a.0148",
   "box": "name",
   "jp": "[04]黄倉",
-  "en": ""
+  "en": "[04]Koso"
  },
  {
   "id": "AV03_00.0a.0157",
   "box": "say",
   "speaker": "黄倉",
   "jp": "おや、追いついたか……ちょうどいい。[nl]死んでもらうぞ、宝貝人間！！[nl]お美しい妲己さまのために……",
-  "en": ""
+  "en": "Well, you've caught up with us... Good timing. You are[nl]going to die, paope human!! For the lovely[nl]Dakki-sama..."
  },
  {
   "id": "AV03_00.0a.01d7",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.0a.01e6",
   "box": "say",
   "speaker": "殷氏",
   "jp": "！",
-  "en": ""
+  "en": "!"
  },
  {
   "id": "AV03_00.0a.0208",
   "box": "name",
   "jp": "[04]高丙",
-  "en": ""
+  "en": "[04]Kohei"
  },
  {
   "id": "AV03_00.0a.0217",
   "box": "say",
   "speaker": "高丙",
   "jp": "ささっきは、よ、よくも[nl]コ、コ、コ、コ、コケにしてくれたなもう！",
-  "en": ""
+  "en": "Y-y-you made a f-fool of me back there!"
  },
  {
   "id": "AV03_00.0a.0277",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.0286",
   "box": "say",
   "speaker": "拿澤",
   "jp": "母上……[nl]李靖はどうした？",
-  "en": ""
+  "en": "Mother... Where's Sei Li?"
  },
  {
   "id": "AV03_00.0a.02c0",
   "box": "name",
   "jp": "[04]黄倉",
-  "en": ""
+  "en": "[04]Koso"
  },
  {
   "id": "AV03_00.0a.02cf",
   "box": "say",
   "speaker": "黄倉",
   "jp": "李靖？　ふん、知らんな。",
-  "en": ""
+  "en": "Sei Li? Hmph, how should I know?"
  },
  {
   "id": "AV03_00.0a.0307",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.0316",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……母上を返せ。[nl]そうすれば、命だけは助けてやる。",
-  "en": ""
+  "en": "...Give Mother back. Then I'll let you live."
  },
  {
   "id": "AV03_00.0a.0368",
   "box": "name",
   "jp": "[04]黄倉",
-  "en": ""
+  "en": "[04]Koso"
  },
  {
   "id": "AV03_00.0a.0377",
   "box": "say",
   "speaker": "黄倉",
   "jp": "口の利き方を知らない小僧だな。[nl]オレたちは、おまえの母親を人質にしてるんだ。[nl]どうなってもいいのか？",
-  "en": ""
+  "en": "This brat doesn't know how to talk to his betters.[nl]We're holding your mother hostage, you know. Don't[nl]you care what happens to her?"
  },
  {
   "id": "AV03_00.0a.03fb",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.040a",
   "box": "say",
   "speaker": "拿澤",
   "jp": "…………[nl]母上に指一本触れるな。",
-  "en": ""
+  "en": "...Don't lay a finger on Mother."
  },
  {
   "id": "AV03_00.0a.044a",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.045b",
   "box": "say",
   "speaker": "雷震子",
   "jp": "やいやい、テメェら、仙人２人がかりで[nl]人質まで取りやがって、キタネェぞ！！[nl]正々堂々と戦いやがれ！！",
-  "en": ""
+  "en": "Hey, hey, hey! Two sennin gangin' up on him, and ya[nl]took a hostage, too? That's dirty!! Fight fair and[nl]square!!"
  },
  {
   "id": "AV03_00.0a.04df",
   "box": "name",
   "jp": "[04]黄倉",
-  "en": ""
+  "en": "[04]Koso"
  },
  {
   "id": "AV03_00.0a.04ee",
   "box": "say",
   "speaker": "黄倉",
   "jp": "ん、改造人間コウモリ男までオマケで来たか。[nl]……ベタなやり方は嫌いなのだが、宝貝人間は[nl]相当できると聞く。甘く見るわけにはいかん。[01][04]おっと、動くなよ。[nl]ヘタなことをすれば、宝貝人間の大事な大事な[nl]母上さまが死ぬことになるぞ……",
-  "en": ""
+  "en": "Oh, and we get the amazing Bat Mutant as a bonus. ...I[nl]do hate doing it the corny way, but they say the[nl]paope human is quite good.[01][04]We can't afford to take him lightly.[01][04]Whoa, don't move. Try anything funny, and the paope[nl]human's dear, dear mother is going to die..."
  },
  {
   "id": "AV03_00.0a.05f2",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.0a.0601",
   "box": "say",
   "speaker": "殷氏",
   "jp": "拿澤！！[nl]私たちにかまわず、この悪党を倒しなさい！！[nl]あなたは死んではいけないわ！！[01][04]太公望さんと一緒に、この世のために働くのよ！[nl]そのためなら、母さんは死んでもかまいません！",
-  "en": ""
+  "en": "Nataku!! Don't worry about us! Defeat these villains!![nl]You mustn't die!![01][04]You must help Taikobo-san make this world a better[nl]place! For that, I'm willing to give my life!"
  },
  {
   "id": "AV03_00.0a.06d3",
   "box": "name",
   "jp": "[04]黄倉",
-  "en": ""
+  "en": "[04]Koso"
  },
  {
   "id": "AV03_00.0a.06e2",
   "box": "say",
   "speaker": "黄倉",
   "jp": "フフフ……拿澤よ、はたしてキサマは[nl]オレたちを攻撃できるのかな……[nl]宝貝人間にも感情はあるんだろう？？",
-  "en": ""
+  "en": "Heh heh heh... Well, Nataku, can you really bring[nl]yourself to attack us...? Even a paope human has[nl]feelings, right??"
  },
  {
   "id": "AV03_00.0a.0768",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.0777",
   "box": "say",
   "speaker": "拿澤",
   "jp": "…………",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV03_00.0a.079f",
   "box": "name",
   "jp": "[04]高丙",
-  "en": ""
+  "en": "[04]Kohei"
  },
  {
   "id": "AV03_00.0a.07ae",
   "box": "say",
   "speaker": "高丙",
   "jp": "ま、まさか、ほほんとうに[nl]おおお親ごと撃つ気じゃ……！？",
-  "en": ""
+  "en": "Y-you're not r-r-really going to shoot your[nl]p-p-parents, too...!?"
  },
  {
   "id": "AV03_00.0a.0806",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.0a.0815",
   "box": "say",
   "speaker": "李靖",
   "jp": "殷氏ーーーーーっ！！！",
-  "en": ""
+  "en": "Inshiiiii!!!"
  },
  {
   "id": "AV03_00.0a.0852",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.0861",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……今だ！！",
-  "en": ""
+  "en": "...Now!!"
  },
  {
   "id": "AV03_00.0a.0895",
   "box": "name",
   "jp": "[04]黄倉＆李靖",
-  "en": ""
+  "en": "[04]Koso & Sei Li"
  },
  {
   "id": "AV03_00.0a.08aa",
   "box": "say",
   "speaker": "黄倉＆李靖",
   "jp": "ぐわああっ！",
-  "en": ""
+  "en": "Gwaaah!"
  },
  {
   "id": "AV03_00.0a.08f9",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.0a.0908",
   "box": "say",
   "speaker": "李靖",
   "jp": "ひぃぃぃぃぃぃぃぃっ！！[nl]や、やっぱりオマエは私の子供じゃない！！[nl]親まで一緒に殺す気かぁぁぁぁぁっ！！",
-  "en": ""
+  "en": "Eeeeeeeek!! I-I knew it! You're no child of mine!! Were[nl]you trying to kill your own parents tooooo!?"
  },
  {
   "id": "AV03_00.0a.0990",
   "box": "name",
   "jp": "[04]黄倉",
-  "en": ""
+  "en": "[04]Koso"
  },
  {
   "id": "AV03_00.0a.099f",
   "box": "say",
   "speaker": "黄倉",
   "jp": "し、信じられん！！[nl]実の親を攻撃するとは……仕方あるまい。[nl]高丙、やるぞ！！",
-  "en": ""
+  "en": "I-I don't believe it!! He attacked his own parents... We[nl]have no choice. Kohei, let's take him!!"
  },
  {
   "id": "AV03_00.0a.0a0b",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.0a1c",
   "box": "say",
   "speaker": "雷震子",
   "jp": "そうこなくっちゃ！！[nl]最初っから正々堂々、勝負しやがれってんだ！！[nl]行くぜぇ、悪党コンビめぇ！！",
-  "en": ""
+  "en": "Now we're talkin'!! Ya should've fought fair and square[nl]from the start!! Here we go, ya crooked duo!!"
  },
  {
   "id": "AV03_00.0a.0ae7",
   "box": "say",
   "speaker": "雷震子",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV03_00.0a.0b1b",
   "box": "say",
   "speaker": "雷震子",
   "jp": "雷震子はレベルアップ！",
-  "en": ""
+  "en": "Raishinshi leveled up!"
  },
  {
   "id": "AV03_00.0a.0b51",
   "box": "say",
   "speaker": "雷震子",
   "jp": "宝貝「解縛帯」を入手！",
-  "en": ""
+  "en": "Obtained the paope \"Kaibakutai\"!"
  },
  {
   "id": "AV03_00.0a.0b87",
   "box": "say",
   "speaker": "雷震子",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV03_00.0a.0bbf",
   "box": "say",
   "speaker": "雷震子",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV03_00.0a.0c1f",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.0c2e",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……やったか。[nl]………………母上……ケガは？",
-  "en": ""
+  "en": "...Did I get them? ...Mother... Are you hurt?"
  },
  {
   "id": "AV03_00.0a.0c7a",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.0a.0c89",
   "box": "say",
   "speaker": "殷氏",
   "jp": "大丈夫よ。ありがとう。[nl]それから、雷震子さんもね。[01][04]あなた、見たわね？　拿澤は私たちを助けるため[nl]にあんなに必死で戦ってくれたのよ。[nl]これでも、まだ、あなたは拿澤を悪く言うの？",
-  "en": ""
+  "en": "I'm fine. Thank you. And thank you too, Raishinshi-san.[01][04]You saw how hard Nataku fought to save us, didn't[nl]you, dear? Can you still speak ill of him after that?"
  },
  {
   "id": "AV03_00.0a.0d5b",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.0a.0d6a",
   "box": "say",
   "speaker": "李靖",
   "jp": "フン！！　な、拿澤……おまえみたいな化け物が[nl]いなければ、私もかあさんもこんな目にあわずに[nl]すんだんだ……",
-  "en": ""
+  "en": "Hmph!! N-Nataku... If it weren't for a monster like you,[nl]your mother and I would never have had to go[nl]through this..."
  },
  {
   "id": "AV03_00.0a.0df4",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.0e05",
   "box": "say",
   "speaker": "雷震子",
   "jp": "ふーん……素直じゃないねぇ……よし！[01][04]拿澤、オメェの言ってた意味がわかったぜ！！[nl]このオヤジは普通じゃねえ！！　バカオヤジだ！[nl]殺れ、殺っちまえよ！！　捕まえててやる！！[01][04]……できねぇか？　やっぱりな。[nl]オメェは、オヤジのことを憎みきれてねぇんだ！[nl]でなかったら、とっくの昔に殺してるハズだ！",
-  "en": ""
+  "en": "Hmmm... Can't just come out and say it, huh... Okay![01][04]Nataku, now I get what ya meant!! This old man ain't[nl]normal!! He's a damn fool! Do it, go on and kill him!! I'll[nl]hold him for ya!![01][04]...Can't do it, huh? Knew it. Ya can't really hate your[nl]old man, not all the way! If ya did, you'd have killed[nl]him ages ago!"
  },
  {
   "id": "AV03_00.0a.0f4d",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.0f5c",
   "box": "say",
   "speaker": "拿澤",
   "jp": "違う！！[nl]そいつは、逃げるのがうまいんだ！！[nl]オレは李靖を憎んでる！！",
-  "en": ""
+  "en": "Wrong!! He's good at running away!! I hate Sei Li!!"
  },
  {
   "id": "AV03_00.0a.0fbc",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.0fcb",
   "box": "say",
   "speaker": "拿澤",
   "jp": "殺す……殺す！！",
-  "en": ""
+  "en": "I'll kill you... I'll kill you!!"
  },
  {
   "id": "AV03_00.0a.105e",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.0a.106d",
   "box": "say",
   "speaker": "李靖",
   "jp": "…………拿澤……",
-  "en": ""
+  "en": "...Nataku..."
  },
  {
   "id": "AV03_00.0a.109d",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.10ae",
   "box": "say",
   "speaker": "雷震子",
   "jp": "どうした？　そんな近くから撃ってんのに、[nl]一発も当たらねぇのかよ？　ちゃんと狙え！！[nl]ほら、どうした、拿澤！！[01][04]オレ様の言った通りなんだろ？　乾坤圏をムダに[nl]撃ってエネルギーが切れれば、オメェは死ぬだけ[nl]だぞ！！　素直になれよ、拿澤！！",
-  "en": ""
+  "en": "What's wrong? You're shootin' from that close and ya[nl]can't land even one? Take aim, dammit!! C'mon, what's[nl]wrong, Nataku!![01][04]It's just like I said, ain't it? Keep wastin' shots with the[nl]Kenkonken till your energy runs out, and you're the[nl]one who dies!! Be honest with yourself, Nataku!!"
  },
  {
   "id": "AV03_00.0a.11bc",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.11cb",
   "box": "say",
   "speaker": "拿澤",
   "jp": "違う……違う違う違う違う！！",
-  "en": ""
+  "en": "No... No, no, no, NO!!"
  },
  {
   "id": "AV03_00.0a.12d9",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.0a.12e8",
   "box": "say",
   "speaker": "殷氏",
   "jp": "やめて！！[01][04]もうおよしなさい、拿澤……[nl]あなたを失っても、この人を失っても[nl]私は悲しいわ……",
-  "en": ""
+  "en": "Stop it!![01][04]That's enough now, Nataku... Losing you would break[nl]my heart... So would losing him..."
  },
  {
   "id": "AV03_00.0a.1366",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.1375",
   "box": "say",
   "speaker": "拿澤",
   "jp": "………………[nl]……母……上……",
-  "en": ""
+  "en": "...M-Mother..."
  },
  {
   "id": "AV03_00.0a.13b3",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.13c4",
   "box": "say",
   "speaker": "雷震子",
   "jp": "母は強し……ってヤツか。[nl]ったく、かなわねぇな……",
-  "en": ""
+  "en": "Nobody's stronger than a mother... is that it? Sheesh, I[nl]can't compete with that..."
  },
  {
   "id": "AV03_00.0a.1416",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.1425",
   "box": "say",
   "speaker": "拿澤",
   "jp": "雷震子……１つ聞きたい……[nl]オレは何なのだ？[01][04]……オレは、そこの２人にとって、[nl]一体何なのだ……？[nl]宝貝から作られたオレは何なのだ……",
-  "en": ""
+  "en": "Raishinshi... One question... What am I?[01][04]...What am I to those two...? I was made from a paope.[nl]What am I...?"
  },
  {
   "id": "AV03_00.0a.14cd",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.14de",
   "box": "say",
   "speaker": "雷震子",
   "jp": "やっとその質問が出たな……[nl]おまえがそう言うだろうって、太公望が[nl]答案を置いていった。そいつを読むぜ。",
-  "en": ""
+  "en": "Ya finally asked it... Taikobo figured ya would, so he[nl]left ya the answer. I'm gonna read it out."
  },
  {
   "id": "AV03_00.0a.1599",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV03_00.0a.15aa",
   "box": "say",
   "speaker": "太公望",
   "jp": "『……人間の子供は、ある時期、父親を憎むもの[nl]　なのだ。父親を殺し、母親を得ようと考える。[nl]　エディプス・コンプレックスというやつだ』[01][04]『そして、お腹を痛めた母親とは違い……父親は[nl]　常に「この子は本当に自分の子なのか」と疑い[nl]　続ける……と仙界で教わった』[01][04]『例え、おぬしの体が今、何であろうと……[nl]　おぬしたちが親子である事実に変わりはない、[nl]　と思うのはわしだけであろうか！？』",
-  "en": ""
+  "en": "'...Human children, you see, go through a time when[nl]they hate their father. They think of killing him and[nl]winning their mother.[01][04]It is called an Oedipus complex.'[01][04]'And a father, unlike the mother who bore the pain...[nl]never stops asking himself, \"Is this child truly mine?\"...[nl]Or so I was taught in the Sennin World.'[01][04]'Yet whatever your body may be made of now... you[nl]are parent and child, and nothing changes that fact. Or[nl]am I the only one who thinks so, hmm!?'"
  },
  {
   "id": "AV03_00.0a.178b",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.179c",
   "box": "say",
   "speaker": "雷震子",
   "jp": "……ということだ。[nl]オレ様も、太公望に同感だ。[nl]オメェら親子は、意地っぱりでそっくりだ！[01][04]それに、こうやって顔を合わせられるだけでも[nl]幸せだと思うぜ。オレ様に言わせればな。",
-  "en": ""
+  "en": "...So there ya have it. I'm with Taikobo on this one.[nl]You're parent and child, all right! You're both stubborn[nl]as mules![01][04]And ya know, I think you're lucky just to be able to[nl]see each other face to face like this. If ya ask me,[nl]that is."
  },
  {
   "id": "AV03_00.0a.186a",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.1879",
   "box": "say",
   "speaker": "拿澤",
   "jp": "………………[nl]おまえの……太公望の話はちんぷんかんぷんだ。",
-  "en": ""
+  "en": "...I don't get it. What you said... What Taikobo said..."
  },
  {
   "id": "AV03_00.0a.18d3",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.18e4",
   "box": "say",
   "speaker": "雷震子",
   "jp": "自慢じゃねぇけど、オレ様もさっぱりだ。[nl]意味はオメェ自身で考えてくれよな。",
-  "en": ""
+  "en": "It ain't somethin' to brag about, but I don't get a word[nl]of it, either. Work out what it means for[nl]yourself, okay?"
  },
  {
   "id": "AV03_00.0a.194e",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.195d",
   "box": "say",
   "speaker": "拿澤",
   "jp": "わかったのは、母上が李靖を殺すなと[nl]言ったことだけだ……だから殺さない。",
-  "en": ""
+  "en": "I understood one thing. Mother told me not to kill Sei[nl]Li... So I won't."
  },
  {
   "id": "AV03_00.0a.19c5",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.19d6",
   "box": "say",
   "speaker": "雷震子",
   "jp": "それでいいんじゃねぇのか？[nl]とにかく、オレ様の仕事は以上でおしまいだ。[nl]あとはオメェら親子の問題だぜ。",
-  "en": ""
+  "en": "That'll do for now, won't it? Anyway, that's my job[nl]done. The rest is between you and your folks."
  },
  {
   "id": "AV03_00.0a.1a5c",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.0a.1a6b",
   "box": "say",
   "speaker": "殷氏",
   "jp": "そうよ、雷震子さんの言うとおりだわ！！[nl]さあ、お家に帰って、拿澤のお別れパーティーを[nl]しましょう！！　ねっ鶚[01][04]しばらく会えないんだから、豪華にやるわよ！[nl]あなたも拿澤も文句は言わせないわよ！！",
-  "en": ""
+  "en": "That's right, it's just as Raishinshi-san says!! Now, let's[nl]all go home and throw Nataku a farewell[nl]party!! Okay♥[01][04]We won't see him for a while, so we'll make it a grand[nl]one! And I won't hear any complaints, dear, not from[nl]you and not from Nataku!!"
  },
  {
   "id": "AV03_00.0a.1b4d",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.0a.1b5c",
   "box": "say",
   "speaker": "殷氏",
   "jp": "……きゃあ！！",
-  "en": ""
+  "en": "...Eeek!!"
  },
  {
   "id": "AV03_00.0a.1b8a",
   "box": "name",
   "jp": "[04]呂岳",
-  "en": ""
+  "en": "[04]Ryogaku"
  },
  {
   "id": "AV03_00.0a.1b99",
   "box": "say",
   "speaker": "呂岳",
   "jp": "ひゃははは！！[nl]小生は呂岳様だ！　ウィルス使いの呂岳様だ！[nl]ヘーッヒッヒッ！！[01][04]親子、カンゲキの仲直りを邪魔してわるいが、[nl]この奥さまはいただいて行くぜ！！",
-  "en": ""
+  "en": "Hyaaa-hahaha!! Yours truly is the great Ryogaku![nl]Ryogaku-sama, master of viruses! Heee-heehee!![01][04]Sorry to interrupt this touching little family[nl]reconciliation, but I'll be taking the missus with me!!"
  },
  {
   "id": "AV03_00.0a.1c57",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.1c66",
   "box": "say",
   "speaker": "拿澤",
   "jp": "キサマ、母上に何をする！！[nl]母上を放せ！！",
-  "en": ""
+  "en": "You! What are you doing to Mother!? Let her go!!"
  },
  {
   "id": "AV03_00.0a.1cb0",
   "box": "name",
   "jp": "[04]呂岳",
-  "en": ""
+  "en": "[04]Ryogaku"
  },
  {
   "id": "AV03_00.0a.1cbf",
   "box": "say",
   "speaker": "呂岳",
   "jp": "おーっと、大事な奥さまに傷をつけてはコトだ。[nl]戦うのは、また今度ネ。ばっははーい！！[nl]ひゃーははははは……これ、プレゼント！",
-  "en": ""
+  "en": "Whoopsie, can't go putting a scratch on the precious[nl]missus. We'll fight some other time, 'kay? Bye-bye,[nl]boys and girls!! Hyaaa-hahahaha...[01][04]Here's a present!"
  },
  {
   "id": "AV03_00.0a.1d95",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.1da6",
   "box": "say",
   "speaker": "雷震子",
   "jp": "……に、逃がしたか！！[nl]あのやろう……ふざけやがってー！！[nl]どうする、拿澤、おっさん？",
-  "en": ""
+  "en": "...D-did he get away!? That creep... He's makin' fools[nl]of us!! What do we do, Nataku, old man?"
  },
  {
   "id": "AV03_00.0a.1e1c",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.0a.1e2b",
   "box": "say",
   "speaker": "李靖",
   "jp": "もちろん……ヤツを追跡し、殷氏を取り戻す。[nl]私と……拿澤の２人で……私たち自身の手で。[01][04]雷震子、すまないが、キミは陳塘関に残って、[nl]私の代わりを務めてくれ。いつ妲己の手下が[nl]襲って来るともわからない。いいな。",
-  "en": ""
+  "en": "What else...? We go after him. I'll... Nataku and I will[nl]bring Inshi back. Just the two of us.[01][04]Raishinshi, I'm sorry to ask, but please stay at Chinto[nl]Pass and take my place. There's no telling when[nl]Dakki's men may attack. All right?"
  },
  {
   "id": "AV03_00.0a.1f1d",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.1f2e",
   "box": "say",
   "speaker": "雷震子",
   "jp": "あ、ああ……いいけど、おっさん、あんた……[nl]拿澤と一緒に戦えるのか？　大丈夫なのかよ？",
-  "en": ""
+  "en": "Y-yeah... Sure, but, old man... can ya fight side by side[nl]with Nataku? Are ya gonna be okay?"
  },
  {
   "id": "AV03_00.0a.1fa4",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.0a.1fb3",
   "box": "say",
   "speaker": "李靖",
   "jp": "実を言うと……昔、あまりにも修行がつらくて[nl]私は仙界から逃げてきたんだ……情けない男だ。[nl]だが、もう逃げない。逃げたくない。[01][04]それに……私にだって、プライドはある。[nl]このままでは、父親としてのメンツが立たん。[nl]拿澤に、できるところをみせつけてやる！！",
-  "en": ""
+  "en": "To tell you the truth... long ago, the training was so[nl]hard that I ran away from the Sennin World... I'm a[nl]pathetic man. But I won't run anymore.[01][04]I don't want to run.[01][04]Besides... even I have my pride. If I left it at this, I[nl]couldn't hold my head up as a father. I'll show Nataku[nl]what I can do!!"
  },
  {
   "id": "AV03_00.0a.20cf",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.20e0",
   "box": "say",
   "speaker": "雷震子",
   "jp": "……わかった。[nl]おっさん、あんたの留守番はオレ様に任せとけ。[nl]それから……死ぬなよ。",
-  "en": ""
+  "en": "...Got it. Leave it to me to mind the place for ya, old[nl]man. And hey... don't die."
  },
  {
   "id": "AV03_00.0a.2154",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.0a.2163",
   "box": "say",
   "speaker": "李靖",
   "jp": "ありがとう……雷震子。[nl]行くぞ、拿澤！！　必ず母さんを助けるのだ！！",
-  "en": ""
+  "en": "Thank you... Raishinshi. Let's go, Nataku!! We're going[nl]to save your mother, no matter what!!"
  },
  {
   "id": "AV03_00.0a.21d1",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.21e0",
   "box": "say",
   "speaker": "拿澤",
   "jp": "………………ふん。",
-  "en": ""
+  "en": "...Hmph."
  },
  {
   "id": "AV03_00.0a.222f",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.2240",
   "box": "say",
   "speaker": "雷震子",
   "jp": "ちっ……意外とやるぜ、コイツら……[nl]拿澤ー！！　オレ様が時間稼ぎしてる間に、[nl]オメェは傷を治してパワーアップして来い！[01][04]親のことなら心配いらねぇ！！[nl]オレに任せろ！！　早く行け、拿澤！！",
-  "en": ""
+  "en": "Damn... These guys are better than I thought...[nl]Nataku!! I'll buy ya some time, so go get patched up[nl]and powered up, then come back![01][04]Don't worry about your folks!! Leave 'em to me!! Get[nl]goin', Nataku!!"
  },
  {
   "id": "AV03_00.0a.232f",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.2340",
   "box": "say",
   "speaker": "雷震子",
   "jp": "遅かったじゃねぇかよ、拿澤！！[nl]待ってたぜ！！",
-  "en": ""
+  "en": "What took ya so long, Nataku!! I've been waitin'[nl]for ya!!"
  },
  {
   "id": "AV03_00.0a.2388",
   "box": "name",
   "jp": "[04]黄倉",
-  "en": ""
+  "en": "[04]Koso"
  },
  {
   "id": "AV03_00.0a.2397",
   "box": "say",
   "speaker": "黄倉",
   "jp": "宝貝人間には学習能力がないのか？[nl]何度修理してきても結果は同じだぜ！！[nl]高丙、もう一回遊んでやろうぜ！！",
-  "en": ""
+  "en": "Can't a paope human learn? You can come back[nl]repaired as often as you like, it'll end the same way!![nl]Kohei, let's play with him one more time!!"
  },
  {
   "id": "AV03_00.0a.2460",
   "box": "say",
   "speaker": "黄倉",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV03_00.0a.2494",
   "box": "say",
   "speaker": "黄倉",
   "jp": "雷震子はレベルアップ！",
-  "en": ""
+  "en": "Raishinshi leveled up!"
  },
  {
   "id": "AV03_00.0a.24ca",
   "box": "say",
   "speaker": "黄倉",
   "jp": "宝貝「解縛帯」を入手！",
-  "en": ""
+  "en": "Obtained the paope \"Kaibakutai\"!"
  },
  {
   "id": "AV03_00.0a.2500",
   "box": "say",
   "speaker": "黄倉",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV03_00.0a.2538",
   "box": "say",
   "speaker": "黄倉",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV03_00.0a.2598",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.25a7",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……やったか。[nl]………………母上……ケガは？",
-  "en": ""
+  "en": "...Did I get them? ...Mother... Are you hurt?"
  },
  {
   "id": "AV03_00.0a.25f3",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.0a.2602",
   "box": "say",
   "speaker": "殷氏",
   "jp": "大丈夫よ。ありがとう。[nl]それから、雷震子さんもね。[01][04]あなた、見たわね？　拿澤は私たちを助けるため[nl]にあんなに必死で戦ってくれたのよ。[nl]これでも、まだ、あなたは拿澤を悪く言うの？",
-  "en": ""
+  "en": "I'm fine. Thank you. And thank you too, Raishinshi-san.[01][04]You saw how hard Nataku fought to save us, didn't[nl]you, dear? Can you still speak ill of him after that?"
  },
  {
   "id": "AV03_00.0a.26d4",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.0a.26e3",
   "box": "say",
   "speaker": "李靖",
   "jp": "フン！！　な、拿澤……おまえみたいな化け物が[nl]いなければ、私もかあさんもこんな目にあわずに[nl]すんだんだ……",
-  "en": ""
+  "en": "Hmph!! N-Nataku... If it weren't for a monster like you,[nl]your mother and I would never have had to go[nl]through this..."
  },
  {
   "id": "AV03_00.0a.276d",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.277e",
   "box": "say",
   "speaker": "雷震子",
   "jp": "ふーん……素直じゃないねぇ……よし！[01][04]拿澤、オメェの言ってた意味がわかったぜ！！[nl]このオヤジは普通じゃねえ！！　バカオヤジだ！[nl]殺れ、殺っちまえよ！！　捕まえててやる！！[01][04]……できねぇか？　やっぱりな。[nl]オメェは、オヤジのことを憎みきれてねぇんだ！[nl]でなかったら、とっくの昔に殺してるハズだ！",
-  "en": ""
+  "en": "Hmmm... Can't just come out and say it, huh... Okay![01][04]Nataku, now I get what ya meant!! This old man ain't[nl]normal!! He's a damn fool! Do it, go on and kill him!! I'll[nl]hold him for ya!![01][04]...Can't do it, huh? Knew it. Ya can't really hate your[nl]old man, not all the way! If ya did, you'd have killed[nl]him ages ago!"
  },
  {
   "id": "AV03_00.0a.28c6",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.28d5",
   "box": "say",
   "speaker": "拿澤",
   "jp": "違う！！[nl]そいつは、逃げるのがうまいんだ！！[nl]オレは李靖を憎んでる！！",
-  "en": ""
+  "en": "Wrong!! He's good at running away!! I hate Sei Li!!"
  },
  {
   "id": "AV03_00.0a.2935",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.2944",
   "box": "say",
   "speaker": "拿澤",
   "jp": "殺す……殺す！！",
-  "en": ""
+  "en": "I'll kill you... I'll kill you!!"
  },
  {
   "id": "AV03_00.0a.29d7",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.0a.29e6",
   "box": "say",
   "speaker": "李靖",
   "jp": "…………拿澤……",
-  "en": ""
+  "en": "...Nataku..."
  },
  {
   "id": "AV03_00.0a.2a16",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.2a27",
   "box": "say",
   "speaker": "雷震子",
   "jp": "どうした？　そんな近くから撃ってんのに、[nl]一発も当たらねぇのかよ？　ちゃんと狙え！！[nl]ほら、どうした、拿澤！！[01][04]オレ様の言った通りなんだろ？　乾坤圏をムダに[nl]撃ってエネルギーが切れれば、オメェは死ぬだけ[nl]だぞ！！　素直になれよ、拿澤！！",
-  "en": ""
+  "en": "What's wrong? You're shootin' from that close and ya[nl]can't land even one? Take aim, dammit!! C'mon, what's[nl]wrong, Nataku!![01][04]It's just like I said, ain't it? Keep wastin' shots with the[nl]Kenkonken till your energy runs out, and you're the[nl]one who dies!! Be honest with yourself, Nataku!!"
  },
  {
   "id": "AV03_00.0a.2b35",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.2b44",
   "box": "say",
   "speaker": "拿澤",
   "jp": "違う……違う違う違う違う！！",
-  "en": ""
+  "en": "No... No, no, no, NO!!"
  },
  {
   "id": "AV03_00.0a.2b80",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.0a.2b8f",
   "box": "say",
   "speaker": "殷氏",
   "jp": "やめて！！[01][04]もうおよしなさい、拿澤……[nl]あなたを失っても、この人を失っても[nl]私は悲しいわ……",
-  "en": ""
+  "en": "Stop it!![01][04]That's enough now, Nataku... Losing you would break[nl]my heart... So would losing him..."
  },
  {
   "id": "AV03_00.0a.2c0d",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.2c1c",
   "box": "say",
   "speaker": "拿澤",
   "jp": "………………[nl]……母……上……",
-  "en": ""
+  "en": "...M-Mother..."
  },
  {
   "id": "AV03_00.0a.2c5a",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.2c6b",
   "box": "say",
   "speaker": "雷震子",
   "jp": "母は強し……ってヤツか。[nl]ったく、かなわねぇな……",
-  "en": ""
+  "en": "Nobody's stronger than a mother... is that it? Sheesh, I[nl]can't compete with that..."
  },
  {
   "id": "AV03_00.0a.2cbd",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.2ccc",
   "box": "say",
   "speaker": "拿澤",
   "jp": "雷震子……１つ聞きたい……[nl]オレは何なのだ？[01][04]……オレは、そこの２人にとって、[nl]一体何なのだ……？[nl]宝貝から作られたオレは何なのだ……",
-  "en": ""
+  "en": "Raishinshi... One question... What am I?[01][04]...What am I to those two...? I was made from a paope.[nl]What am I...?"
  },
  {
   "id": "AV03_00.0a.2d74",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.2d85",
   "box": "say",
   "speaker": "雷震子",
   "jp": "ニヤリ。やっとその質問が出たな……[nl]おまえがそう言うだろうって、太公望が[nl]答案を置いていった。そいつを読むぜ。",
-  "en": ""
+  "en": "Grin. Ya finally asked it... Taikobo figured ya would, so[nl]he left ya the answer. I'm gonna read it out."
  },
  {
   "id": "AV03_00.0a.2e48",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV03_00.0a.2e59",
   "box": "say",
   "speaker": "太公望",
   "jp": "『……人間の子供は、ある時期、父親を憎むもの[nl]　なのだ。父親を殺し、母親を得ようと考える。[nl]　エディプス・コンプレックスというやつだ』[01][04]『そして、お腹を痛めた母親とは違い……父親は[nl]　常に「この子は本当に自分の子なのか」と疑い[nl]　続ける……と仙界で教わった』[01][04]『例え、おぬしの体が今、何であろうと……[nl]　おぬしたちが親子である事実に変わりはない、[nl]　と思うのはわしだけであろうか！？』",
-  "en": ""
+  "en": "'...Human children, you see, go through a time when[nl]they hate their father. They think of killing him and[nl]winning their mother.[01][04]It is called an Oedipus complex.'[01][04]'And a father, unlike the mother who bore the pain...[nl]never stops asking himself, \"Is this child truly mine?\"...[nl]Or so I was taught in the Sennin World.'[01][04]'Yet whatever your body may be made of now... you[nl]are parent and child, and nothing changes that fact. Or[nl]am I the only one who thinks so, hmm!?'"
  },
  {
   "id": "AV03_00.0a.303a",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.304b",
   "box": "say",
   "speaker": "雷震子",
   "jp": "……ということだ。[nl]オレ様も、太公望に同感だ。[nl]オメェら親子は、意地っぱりでそっくりだ！[01][04]それに、こうやって顔を合わせられるだけでも[nl]幸せだと思うぜ。オレ様に言わせればな。",
-  "en": ""
+  "en": "...So there ya have it. I'm with Taikobo on this one.[nl]You're parent and child, all right! You're both stubborn[nl]as mules![01][04]And ya know, I think you're lucky just to be able to[nl]see each other face to face like this. If ya ask me,[nl]that is."
  },
  {
   "id": "AV03_00.0a.3119",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.3128",
   "box": "say",
   "speaker": "拿澤",
   "jp": "………………[nl]おまえの……太公望の話はちんぷんかんぷんだ。",
-  "en": ""
+  "en": "...I don't get it. What you said... What Taikobo said..."
  },
  {
   "id": "AV03_00.0a.3182",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.3193",
   "box": "say",
   "speaker": "雷震子",
   "jp": "自慢じゃねぇけど、オレ様もさっぱりだ。[nl]意味はオメェ自身で考えてくれよな。",
-  "en": ""
+  "en": "It ain't somethin' to brag about, but I don't get a word[nl]of it, either. Work out what it means for[nl]yourself, okay?"
  },
  {
   "id": "AV03_00.0a.31fd",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.320c",
   "box": "say",
   "speaker": "拿澤",
   "jp": "わかったのは、母上が李靖を殺すなと[nl]言ったことだけだ……だから殺さない。",
-  "en": ""
+  "en": "I understood one thing. Mother told me not to kill Sei[nl]Li... So I won't."
  },
  {
   "id": "AV03_00.0a.3274",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.3285",
   "box": "say",
   "speaker": "雷震子",
   "jp": "それでいいんじゃねぇのか？[nl]とにかく、オレ様の仕事は以上でおしまいだ。[nl]あとはオメェら親子の問題だぜ。",
-  "en": ""
+  "en": "That'll do for now, won't it? Anyway, that's my job[nl]done. The rest is between you and your folks."
  },
  {
   "id": "AV03_00.0a.330b",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.0a.331a",
   "box": "say",
   "speaker": "殷氏",
   "jp": "そうよ、雷震子さんの言うとおりだわ！！[nl]さあ、お家に帰って、拿澤のお別れパーティーを[nl]しましょう！！　ねっ鶚[01][04]しばらく会えないんだから、豪華にやるわよ！[nl]あなたも拿澤も文句は言わせないわよ！！",
-  "en": ""
+  "en": "That's right, it's just as Raishinshi-san says!! Now, let's[nl]all go home and throw Nataku a farewell[nl]party!! Okay♥[01][04]We won't see him for a while, so we'll make it a grand[nl]one! And I won't hear any complaints, dear, not from[nl]you and not from Nataku!!"
  },
  {
   "id": "AV03_00.0a.33f6",
   "box": "name",
   "jp": "[04]殷氏",
-  "en": ""
+  "en": "[04]Inshi"
  },
  {
   "id": "AV03_00.0a.3405",
   "box": "say",
   "speaker": "殷氏",
   "jp": "……きゃあ！！",
-  "en": ""
+  "en": "...Eeek!!"
  },
  {
   "id": "AV03_00.0a.3433",
   "box": "name",
   "jp": "[04]呂岳",
-  "en": ""
+  "en": "[04]Ryogaku"
  },
  {
   "id": "AV03_00.0a.3442",
   "box": "say",
   "speaker": "呂岳",
   "jp": "ひゃははは！！[nl]小生は呂岳様だ！　ウィルス使いの呂岳様だ！[nl]ヘーッヒッヒッ！！[01][04]親子、カンゲキの仲直りを邪魔してわるいが、[nl]この奥さまはいただいて行くぜ！！",
-  "en": ""
+  "en": "Hyaaa-hahaha!! Yours truly is the great Ryogaku![nl]Ryogaku-sama, master of viruses! Heee-heehee!![01][04]Sorry to interrupt this touching little family[nl]reconciliation, but I'll be taking the missus with me!!"
  },
  {
   "id": "AV03_00.0a.3500",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.350f",
   "box": "say",
   "speaker": "拿澤",
   "jp": "キサマ、母上に何をする！！[nl]母上を放せ！！",
-  "en": ""
+  "en": "You! What are you doing to Mother!? Let her go!!"
  },
  {
   "id": "AV03_00.0a.3559",
   "box": "name",
   "jp": "[04]呂岳",
-  "en": ""
+  "en": "[04]Ryogaku"
  },
  {
   "id": "AV03_00.0a.3568",
   "box": "say",
   "speaker": "呂岳",
   "jp": "おーっと、大事な奥さまに傷をつけてはコトだ。[nl]戦うのは、また今度ネ。ばっははーい！！[nl]ひゃーははははは……これ、プレゼント！",
-  "en": ""
+  "en": "Whoopsie, can't go putting a scratch on the precious[nl]missus. We'll fight some other time, 'kay? Bye-bye,[nl]boys and girls!! Hyaaa-hahahaha...[01][04]Here's a present!"
  },
  {
   "id": "AV03_00.0a.363e",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.364f",
   "box": "say",
   "speaker": "雷震子",
   "jp": "……に、逃がしたか！！[nl]あのやろう……ふざけやがってー！！[nl]どうする、拿澤、おっさん？",
-  "en": ""
+  "en": "...D-did he get away!? That creep... He's makin' fools[nl]of us!! What do we do, Nataku, old man?"
  },
  {
   "id": "AV03_00.0a.36c5",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.0a.36d4",
   "box": "say",
   "speaker": "李靖",
   "jp": "もちろん……ヤツを追跡し、殷氏を取り戻す。[nl]私と……拿澤の２人で……私たち自身の手で。[01][04]雷震子、すまないが、キミは陳塘関に残って、[nl]私の代わりを務めてくれ。いつ妲己の手下が[nl]襲って来るともわからない。いいな。",
-  "en": ""
+  "en": "What else...? We go after him. I'll... Nataku and I will[nl]bring Inshi back. Just the two of us.[01][04]Raishinshi, I'm sorry to ask, but please stay at Chinto[nl]Pass and take my place. There's no telling when[nl]Dakki's men may attack. All right?"
  },
  {
   "id": "AV03_00.0a.37c6",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.37d7",
   "box": "say",
   "speaker": "雷震子",
   "jp": "あ、ああ……いいけど、おっさん、あんた……[nl]拿澤と一緒に戦えるのか？　大丈夫なのかよ？",
-  "en": ""
+  "en": "Y-yeah... Sure, but, old man... can ya fight side by side[nl]with Nataku? Are ya gonna be okay?"
  },
  {
   "id": "AV03_00.0a.384d",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.0a.385c",
   "box": "say",
   "speaker": "李靖",
   "jp": "実を言うと……昔、あまりにも修行がつらくて[nl]私は仙界から逃げてきたんだ……情けない男だ。[nl]だが、もう逃げない。逃げたくない。[01][04]それに……私にだって、プライドはある。[nl]このままでは、父親としてのメンツが立たん。[nl]拿澤に、できるところをみせつけてやる！！",
-  "en": ""
+  "en": "To tell you the truth... long ago, the training was so[nl]hard that I ran away from the Sennin World... I'm a[nl]pathetic man. But I won't run anymore.[01][04]I don't want to run.[01][04]Besides... even I have my pride. If I left it at this, I[nl]couldn't hold my head up as a father. I'll show Nataku[nl]what I can do!!"
  },
  {
   "id": "AV03_00.0a.3978",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.3989",
   "box": "say",
   "speaker": "雷震子",
   "jp": "……わかった。[nl]おっさん、あんたの留守番はオレ様に任せとけ。[nl]それから……死ぬなよ。",
-  "en": ""
+  "en": "...Got it. Leave it to me to mind the place for ya, old[nl]man. And hey... don't die."
  },
  {
   "id": "AV03_00.0a.39fd",
   "box": "name",
   "jp": "[04]李靖",
-  "en": ""
+  "en": "[04]Sei Li"
  },
  {
   "id": "AV03_00.0a.3a0c",
   "box": "say",
   "speaker": "李靖",
   "jp": "ありがとう……雷震子。[nl]行くぞ、拿澤！！　必ず母さんを助けるのだ！！",
-  "en": ""
+  "en": "Thank you... Raishinshi. Let's go, Nataku!! We're going[nl]to save your mother, no matter what!!"
  },
  {
   "id": "AV03_00.0a.3a7a",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.0a.3a89",
   "box": "say",
   "speaker": "拿澤",
   "jp": "………………ふん。",
-  "en": ""
+  "en": "...Hmph."
  },
  {
   "id": "AV03_00.0a.3ad8",
   "box": "name",
   "jp": "[04]雷震子",
-  "en": ""
+  "en": "[04]Raishinshi"
  },
  {
   "id": "AV03_00.0a.3ae9",
   "box": "say",
   "speaker": "雷震子",
   "jp": "ちっ……意外とやるぜ、コイツら……[nl]拿澤ー！！　オレ様が時間稼ぎしてる間に、[nl]オメェは傷を治してパワーアップして来い！[01][04]親のことなら心配いらねぇ！！[nl]オレに任せろ！！　早く行け、拿澤！！",
-  "en": ""
+  "en": "Damn... These guys are better than I thought...[nl]Nataku!! I'll buy ya some time, so go get patched up[nl]and powered up, then come back![01][04]Don't worry about your folks!! Leave 'em to me!! Get[nl]goin', Nataku!!"
  },
  {
   "id": "AV03_00.0a.443b",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.0a.4471",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.0a.44c6",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.0a.44ee",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.0a.45db",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_00.0b.0021",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV03_00.0b.0032",
   "box": "say",
   "speaker": "四不象",
   "jp": "ここは使わないっス。",
-  "en": ""
+  "en": "We're not using this place."
  },
  {
   "id": "AV03_00.0b.08dc",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.0b.0912",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.0b.0967",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.0b.098f",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.0b.0a7c",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_00.0c.0027",
   "box": "name",
   "jp": "[04]広成子",
-  "en": ""
+  "en": "[04]Koseishi"
  },
  {
   "id": "AV03_00.0c.0038",
   "box": "say",
   "speaker": "広成子",
   "jp": "おつとめご苦労！！　よく来たなっ！！[nl]記録して行くか？　それとも、機密……いや、[nl]『ひみつ』に挑戦して行くかっ！？",
-  "en": ""
+  "en": "Good work, soldier!! Glad you could make it!! Here to[nl]file a record? Or will you take on the classified... no,[nl]the 'Secret'!?"
  },
  {
   "id": "AV03_00.0c.0108",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV03_00.0c.010e",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV03_00.0c.0114",
   "box": "plaque",
   "jp": "記録",
-  "en": ""
+  "en": "Record"
  },
  {
   "id": "AV03_00.0c.011a",
   "box": "plaque",
   "jp": "ひみつ",
-  "en": ""
+  "en": "Secret"
  },
  {
   "id": "AV03_00.0c.0122",
   "box": "plaque",
   "jp": "セーブ",
-  "en": ""
+  "en": "Save"
  },
  {
   "id": "AV03_00.0c.012a",
   "box": "plaque",
   "jp": "ロード",
-  "en": ""
+  "en": "Load"
  },
  {
   "id": "AV03_00.0c.0145",
   "box": "name",
   "jp": "[04]広成子",
-  "en": ""
+  "en": "[04]Koseishi"
  },
  {
   "id": "AV03_00.0c.0156",
   "box": "say",
   "speaker": "広成子",
   "jp": "拿澤、キミの戦闘力はすばらしい。この計画が[nl]終わったらぜひ、我が崑崙軍に入ってくれ。[nl]高待遇で待ってるぞ！！　武運を祈る！！",
-  "en": ""
+  "en": "Nataku, your fighting strength is outstanding. When[nl]this project is over, be sure to enlist in our Kongrong[nl]army. We offer excellent terms!![01][04]Good luck in battle!!"
  },
  {
   "id": "AV03_00.0c.022c",
   "box": "name",
   "jp": "[04]広成子",
-  "en": ""
+  "en": "[04]Koseishi"
  },
  {
   "id": "AV03_00.0c.023d",
   "box": "say",
   "speaker": "広成子",
   "jp": "よし、『ひみつ』に挑戦するんだな！[nl]戦闘態勢につけ！！　レディー……ゴー！！",
-  "en": ""
+  "en": "Very well, so you'll take on the 'Secret'! Battle[nl]stations!! Ready... GO!!"
  },
  {
   "id": "AV03_00.0c.02ce",
   "box": "name",
   "jp": "[04]広成子",
-  "en": ""
+  "en": "[04]Koseishi"
  },
  {
   "id": "AV03_00.0c.02df",
   "box": "say",
   "speaker": "広成子",
   "jp": "合格だ！！[nl]貴君の功績をたたえて、コレを授与する！！[nl]受け取るがよい！！",
-  "en": ""
+  "en": "You pass, soldier!! In honor of your achievement, I[nl]hereby award you this!! Step up and take it!!"
  },
  {
   "id": "AV03_00.0c.0340",
   "box": "say",
   "speaker": "広成子",
   "jp": "[0a 0100000000]を手に入れた!",
-  "en": ""
+  "en": "Obtained [0a 0100000000]!"
  },
  {
   "id": "AV03_00.0c.0382",
   "box": "name",
   "jp": "[04]広成子",
-  "en": ""
+  "en": "[04]Koseishi"
  },
  {
   "id": "AV03_00.0c.0393",
   "box": "say",
   "speaker": "広成子",
   "jp": "不正解だと……[nl]キサマ小官を愚弄する気かーっ！！！[nl]何もやれん！！　また次回だ！！",
-  "en": ""
+  "en": "WRONG!? Are you making a mockery of a superior[nl]officer!!! No award for you!! Try again next time!![nl]Dismissed!!"
  },
  {
   "id": "AV03_00.0c.0c76",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.0c.0cac",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.0c.0d01",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.0c.0d29",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.0c.0e16",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_00.0d.0021",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV03_00.0d.0032",
   "box": "say",
   "speaker": "四不象",
   "jp": "ここは使わないっス。",
-  "en": ""
+  "en": "We're not using this place."
  },
  {
   "id": "AV03_00.0d.08dc",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.0d.0912",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.0d.0967",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.0d.098f",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.0d.0a7c",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV03_00.63.002a",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV03_00.63.003d",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "よく来たな、拿澤よ。[nl]どうじゃ、修行は順調か？",
-  "en": ""
+  "en": "Good of you to come, Nataku, my boy. Well, is your[nl]training going smoothly, hmm?"
  },
  {
   "id": "AV03_00.63.0085",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.63.0094",
   "box": "say",
   "speaker": "拿澤",
   "jp": "要件だけを話せ。",
-  "en": ""
+  "en": "Just tell me what you want."
  },
  {
   "id": "AV03_00.63.00c4",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.63.00d7",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "やれやれ、相変わらずだな……。[nl]ダメじゃないか、元始天尊さまに[nl]そんな口のきき方をしたら。",
-  "en": ""
+  "en": "Dear, oh dear, you haven't changed a bit... You can't[nl]go talking to Genshi Tenson-sama like that."
  },
  {
   "id": "AV03_00.63.0151",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.63.0160",
   "box": "say",
   "speaker": "拿澤",
   "jp": "太乙真人、キサマ、何様のつもりだ？[nl]オレを子供みたいに扱うな。",
-  "en": ""
+  "en": "Taiitsu Shinjin. Who do you think you are? Don't treat[nl]me like a child."
  },
  {
   "id": "AV03_00.63.01be",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.63.01d1",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "おいおい、まさか、師匠の私を本気で[nl]攻撃しようというのか……？",
-  "en": ""
+  "en": "Hey, hey, you're not seriously going to attack me, your[nl]own teacher, are you...?"
  },
  {
   "id": "AV03_00.63.022f",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.63.0242",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "うわああ！[nl]や、やめないか、こんなところで！！[nl]わ、私が悪かった……。",
-  "en": ""
+  "en": "Waaah! S-stop that, not in here!! I-I'm sorry, it was my[nl]fault..."
  },
  {
   "id": "AV03_00.63.02a2",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.63.02b1",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……引っ込んでろ。",
-  "en": ""
+  "en": "...Stay out of it."
  },
  {
   "id": "AV03_00.63.02dd",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV03_00.63.02f0",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "なかなか威勢がいいのう。[nl]そんなおぬしの力を存分に生かしてみぬか？[nl]『封神計画』でな……。",
-  "en": ""
+  "en": "Such spirit, hmm? Would you not like to put that power[nl]of yours to full use? In the 'Hoshin Project'..."
  },
  {
   "id": "AV03_00.63.0364",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.63.0373",
   "box": "say",
   "speaker": "拿澤",
   "jp": "封神計画だと？",
-  "en": ""
+  "en": "The Hoshin Project?"
  },
  {
   "id": "AV03_00.63.039b",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.63.03ae",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "妲己をはじめとする邪悪な妖怪仙人たちを[nl]人間界から追い出し、新たに作った神界に[nl]封じ込めようという計画だ。",
-  "en": ""
+  "en": "It's a plan to drive Dakki and the other evil yokai[nl]sennin out of the human world and lock them away in[nl]a newly made Divine World."
  },
  {
   "id": "AV03_00.63.0432",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV03_00.63.0445",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "そして、すでにその任務を開始したわしの弟子、[nl]太公望を助けてやって欲しいのだ。",
-  "en": ""
+  "en": "And I would like you to help Taikobo, a disciple of[nl]mine, who has already set out on that mission."
  },
  {
   "id": "AV03_00.63.04ad",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.63.04bc",
   "box": "say",
   "speaker": "拿澤",
   "jp": "オレには関係ない。[nl]オレは、強いヤツと戦いたい。それだけだ。",
-  "en": ""
+  "en": "That's nothing to me. I want to fight the strong.[nl]That's all."
  },
  {
   "id": "AV03_00.63.0512",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV03_00.63.0525",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "ならば、なおさら太公望に会わねばならんのう。[nl]太公望はおぬしよりも強いぞ。[nl]そして、大きい……",
-  "en": ""
+  "en": "Then you have all the more reason to meet Taikobo,[nl]my boy. Taikobo is stronger than you are. And he is[nl]big..."
  },
  {
   "id": "AV03_00.63.059d",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.63.05ac",
   "box": "say",
   "speaker": "拿澤",
   "jp": "なに？　オレよりデカくて強いだと？",
-  "en": ""
+  "en": "What? Bigger and stronger than me?"
  },
  {
   "id": "AV03_00.63.05ed",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV03_00.63.0600",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "会えばわかる。[nl]さあ、どうする、拿澤よ？",
-  "en": ""
+  "en": "You will understand when you meet him. Well, what[nl]will you do, Nataku?"
  },
  {
   "id": "AV03_00.63.0642",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV03_00.63.0651",
   "box": "say",
   "speaker": "拿澤",
   "jp": "後で行き先を教えろ！",
-  "en": ""
+  "en": "Later, tell me where he is!"
  },
  {
   "id": "AV03_00.63.069e",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV03_00.63.06b1",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "ふぅ、本当に困った奴だ。[nl]頭の中には、戦いのことしかないのか……。",
-  "en": ""
+  "en": "Phew, he really is a handful. Is there nothing in that[nl]head of his but fighting...?"
  },
  {
   "id": "AV03_00.63.070d",
   "box": "name",
   "jp": "[04]白鶴童子",
-  "en": ""
+  "en": "[04]Hakutsuru Doji"
  },
  {
   "id": "AV03_00.63.0720",
   "box": "say",
   "speaker": "白鶴童子",
   "jp": "元始天尊さま、拿澤にあんなコト言って、[nl]太公望師叔は大丈夫なんでしょうか？",
-  "en": ""
+  "en": "Genshi Tenson-sama, after what you told Nataku, will[nl]Taikobo Susu be all right?"
  },
  {
   "id": "AV03_00.63.0784",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV03_00.63.0797",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "大丈夫じゃ……たぶん……と思うが……[nl]やっぱり、まずかったかのう？",
-  "en": ""
+  "en": "He will be fine... probably... or so I think, but... Perhaps[nl]that was a mistake after all, hmm?"
  },
  {
   "id": "AV03_00.63.1065",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV03_00.63.109b",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV03_00.63.10f0",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV03_00.63.1118",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV03_00.63.1205",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  }
 ]

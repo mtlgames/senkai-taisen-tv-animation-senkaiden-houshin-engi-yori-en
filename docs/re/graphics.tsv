@@ -1,135 +1,135 @@
-id	kind	text	file	offset	size	copies
-00010	ui	時間 (minigame timer)	MINIHK/TIM/MGP_KH00.TIM	0x0	256x256	1
-00011	ui	終了! / 参 弐 壱 / 開始!	MINIHK/TIM/MOJI.TIM	0x0	256x256	4
-00014	sign-in-background	天石	MINIKT/TIM/HASIRA.TIM	0x0	256x256	3
-00015	ui	到着 / 再挑戦? はい いいえ / 制覇! / 生命力のMAX / 仙力のMAX / 仙 (peach icon)	MINIKT/TIM/HOU01_2.TIM	0x0	256x256	2
-00016	ui	参 弐 壱 / 開始!	MINIKT/TIM/HOU02_2.TIM	0x0	256x256	2
-00027	sign-in-background	封	MINIKT/TIM/OBJ.BIN	0x0:0+0x0	112x64	4
-00040	ui	合計 / 完璧 (and two more stylised words)	MINIKT/TIM/OBJ.BIN	0x0:13+0x0	256x256	4
-00050	title	仙界大戦 title screen with credits	MINISP/TIM/SPEV1.BIN	0x0:2+0x0	320x240	2
-00051	title	プレイステーション 仙界大戦 ... 鋭意制作中 (preview card)	MINISP/TIM/SPEV1.BIN	0x0:3+0x0	320x240	1
-00057	ui	修行開始 / 説明 / 話す	MINISP/TIM/SPEV1.BIN	0x0:10+0x0	80x72	1
-00063	ui	スタートボタンを押すっス	MINISP/TIM/SPEV1.BIN	0x0:16+0x0	168x16	1
-00064	ui	到着 / 完璧 / 再挑戦? はい いいえ / 制覇! / 生命力のMAX / 仙力のMAX	MINISP/TIM/SYS01.BIN	0x0:0+0x0	256x256	2
-00065	ui	参 弐 壱 / 開始!	MINISP/TIM/SYS01.BIN	0x0:1+0x0	256x256	3
-00066	ui	時刻	MINISP/TIM/SYS01.BIN	0x0:2+0x0	48x48	3
-00069	ui	到着 / 再挑戦? はい いいえ / 制覇! 完璧! / 生命力のMAX / 仙力のMAX	MINISP/TIM/SYS03.BIN	0x0:0+0x0	256x256	1
-00090	ui	時間 / 正解枚数 (panel game; nearly black in its first palette)	MINIYZ/TIM/SYSTEM/MGP_YZ.TIM	0x0	256x256	1
-00126	sign-in-background	gate plaque	SCP/1/AV01_00.BIN	0xad000:0+0x0	320x240	6
-00153	sign-in-background	gate plaque	SCP/1/AV01_00.BIN	0x1e8000:0+0x0	320x240	3
-00168	sign-in-background	shop signs	SCP/1/AV01_00.BIN	0x2f4000:0+0x0	320x240	1
-00169	sign-in-background	井村 (banner)	SCP/1/AV01_00.BIN	0x2f4000:2+0x0	320x240	2
-00197	sfx	風	SCP/1/AV01_01.BIN	0x2000:10+0x0	320x240	4
-00208	sign-in-background	medicine-shop plaque	SCP/1/AV01_01.BIN	0x16f000:0+0x0	320x240	9
-00254	other	(collar patch, about 5 characters)	SCP/1/AV01_02.BIN	0x3a2000:8+0x0	320x240	3
-00257	sign-in-background	日入酉 / 鶏鳴丑 / ...如	SCP/1/AV01_03.BIN	0x2800:3+0x0	336x256	53
-00261	poster	目指せ優勝!ハートフルサッカー新連載!! / YO!オレが太公望に代わる新主人公・夢小路サトルっ。よろしくっ!! / 国立アンニュイ学園 / 第1回 ライバルがいっぱい!の巻 / 原作 C・公明 漫画 新藤崎竜	SCP/1/AV01_03.BIN	0x2800:10+0x0	320x240	2
-00262	poster	いっけねぇ遅刻だーっ / お約束!冒頭の起床ネタ!! / ボム / ドッ / オレ夢小路サトル(15)	SCP/1/AV01_03.BIN	0x2800:11+0x0	320x240	2
-00287	ui	成人証明書	SCP/1/AV01_03.BIN	0x2b2800:6+0x0	320x240	2
-00288	ui	成人証明書 / あなたはたった今から	SCP/1/AV01_03.BIN	0x2b2800:7+0x0	320x240	2
-00289	ui	成人証明書 / あなたはたった今から大人になりました。	SCP/1/AV01_03.BIN	0x2b2800:8+0x0	320x240	2
-00290	ui	成人証明書 / あなたはたった今から大人になりました。以上。	SCP/1/AV01_03.BIN	0x2b2800:9+0x0	320x240	2
-00291	ui	成人証明書 / あなたはたった今から大人になりました。以上。 / リトン パイ	SCP/1/AV01_03.BIN	0x2b2800:10+0x0	320x240	2
-00292	ui	成人証明書 / あなたはたった今から大人になりました。以上。 / リトン パイ / スープーパパ	SCP/1/AV01_03.BIN	0x2b2800:11+0x0	320x240	3
-00316	other	當 (lower part cut off)	SCP/2/AV02_00.BIN	0x1cb000:6+0x0	320x240	4
-00334	sign-in-background	山華堂	SCP/2/AV02_01.BIN	0x3f800:0+0x0	336x256	2
-00343	sign-in-background	祝開通! 雛還洞 (banner and stall signs)	SCP/2/AV02_01.BIN	0xed800:8+0x0	336x256	3
-00348	poster	第1回 妲己影武者コンテスト	SCP/2/AV02_02.BIN	0x39800:3+0x0	324x240	3
-00349	sign-in-background	井村 (banner)	SCP/2/AV02_02.BIN	0xc0000:2+0x0	320x240	2
-00431	sfx	ウズウズ	SCP/3/AV03_00.BIN	0x3ac800:5+0x0	320x240	4
-00432	poster	第○回 妲己影武者コンテスト / らぶりー / だっき様命! / あなたも妲己様の影武者になってみない? / 優勝目指して朝歌へGO!! / 日時 ○月○日 / 臨潼関特設ステージ / LOVE	SCP/3/AV03_01.BIN	0x3e000:3+0x0	320x240	3
-00437	other	呂岳	SCP/3/AV03_01.BIN	0x18f000:10+0x0	320x240	3
-00438	other	昏迷 / 散瘀 / 発躁 / 頭痛	SCP/3/AV03_01.BIN	0x18f000:11+0x0	320x240	2
-00439	other	呂岳	SCP/3/AV03_01.BIN	0x18f000:12+0x0	320x240	3
-00441	other	呂岳	SCP/3/AV03_01.BIN	0x18f000:16+0x0	320x240	3
-00457	sfx	ぷしゅー	SCP/3/AV03_02.BIN	0x7f800:11+0x0	320x240	4
-00460	sfx	ロリロリ / V	SCP/3/AV03_03.BIN	0xea800:4+0x0	320x240	4
-00461	other	(character on costume)	SCP/3/AV03_03.BIN	0xea800:6+0x0	320x240	2
-00484	other	蜈蜂袋	SCP/4/AV04_01.BIN	0x23d000:10+0x0	320x240	5
-00517	other	泡	SCP/5/AV05_00.BIN	0x2800:15+0x0	320x240	4
-00518	other	泡	SCP/5/AV05_00.BIN	0x2800:16+0x0	320x240	3
-00538	sign-in-background	...如律令 / (seal-script characters)	SCP/5/AV05_00.BIN	0x539000:0+0x0	336x256	2
-00597	title	仙界大戦 title screen with credits	SCP/9/AV09_00.BIN	0x1d5000:1+0x0	320x240	1
-00600	ui	安能務訳『封神演義』講談社文庫刊より / 原作 藤崎竜 ... (opening credit card)	SCP/9/AV09_00.BIN	0x1d5000:6+0x0	320x240	1
-00642	ui	崑崙	TIM/AMAP/AM.BIN	0x202000:0+0x0	640x240	1
-00643	ui	朝歌 / 羌族の村 / 陳塘関 / 臨潼関 / 界牌関 / 羅渓村 / 睡蓮村 / 穿雲関 / 澠池城 / 金鰲島 / 汜水関 / 西岐	TIM/AMAP/AM.BIN	0x202000:1+0x0	128x256	1
-00670	sign-in-background	急唵 / 勅律 / 黨 / (other talismans)	TIM/BTL/BG.BIN	0x157800:0+0x0	768x256	1
-00731	other	雷 / 風	TIM/BTL/BT2.BIN	0x4a800:0+0x0	180x144	3
-00732	other	雷 / 風	TIM/BTL/BT2.BIN	0x4a800:1+0x0	180x144	3
-00733	other	雷 / 風	TIM/BTL/BT2.BIN	0x4a800:2+0x0	180x144	3
-00736	other	雷 / 風	TIM/BTL/BT2.BIN	0x50000:2+0x0	180x144	3
-00737	other	雷 / 風	TIM/BTL/BT2.BIN	0x50000:3+0x0	180x144	3
-00738	other	雷 / 風	TIM/BTL/BT2.BIN	0x50000:4+0x0	180x144	3
-00739	other	雷 / 風	TIM/BTL/BT2.BIN	0x50000:5+0x0	180x144	3
-01072	title	~TVアニメーション仙界伝封神演義より~	TIM/MBG.TIM	0x0	320x240	1
-01074	ui	おつかれさまでした。 / スタートボタンを押すと タイトル画面にもどります / 仙	TIM/RESET.TIM	0x0	320x240	1
-01084	title	仙界大戦 / ーせんかいたいせんー / TVアニメーション仙界伝封神演義より / ©安能務・藤崎竜/集英社・テレビ東京・封神プロジェクト	TIM/S01.BIN	0x0:4+0x0	320x240	1
-01086	ui	地 水 火 風 体 / 宝 術 霊 / 防 具 能 武 技 / 一 二 三 / 命 仙 / 攻	TIM/S03.BIN	0x0:1+0x0	256x256	1
-01087	sfx	ガードッ! / マヒ!!	TIM/S03.BIN	0x0:2+0x0	256x256	1
-01088	ui	地 水 火 風 体 / 宝 術 霊 / 防 具 能 武 技 / 一 二 三 / 命 仙 / 攻	TIM/S03.BIN	0x0:3+0x0	256x256	1
-01090	title	第一章	TIM/S04.BIN	0x0:1+0x0	80x32	1
-01091	title	封神の始まり	TIM/S04.BIN	0x0:2+0x0	232x32	1
-01092	title	第二章	TIM/S04.BIN	0x0:3+0x0	80x32	1
-01093	title	崑崙の天才道士	TIM/S04.BIN	0x0:4+0x0	232x32	1
-01094	title	第三章	TIM/S04.BIN	0x0:5+0x0	80x32	1
-01095	title	宝貝人間	TIM/S04.BIN	0x0:6+0x0	232x32	1
-01096	title	第四章	TIM/S04.BIN	0x0:7+0x0	80x32	1
-01097	title	殷の武成王	TIM/S04.BIN	0x0:8+0x0	232x32	1
-01098	title	第五章	TIM/S04.BIN	0x0:9+0x0	80x32	1
-01099	title	二番目の弟子	TIM/S04.BIN	0x0:10+0x0	232x32	1
-01100	title	第六章	TIM/S04.BIN	0x0:11+0x0	80x32	1
-01101	title	金鰲島の十天君	TIM/S04.BIN	0x0:12+0x0	232x32	1
-01102	title	最終章	TIM/S04.BIN	0x0:13+0x0	80x32	1
-01103	title	仙界大戦	TIM/S04.BIN	0x0:14+0x0	232x32	1
-01105	ui	封神之書	TIM/S05.BIN	0x0:1+0x0	48x208	1
-01107	ui	陳桐	TIM/S05.BIN	0x0:3+0x0	32x110	1
-01108	ui	方弼	TIM/S05.BIN	0x0:4+0x0	32x110	1
-01109	ui	方相	TIM/S05.BIN	0x0:5+0x0	32x110	1
-01110	ui	張桂芳	TIM/S05.BIN	0x0:6+0x0	32x110	1
-01111	ui	風林	TIM/S05.BIN	0x0:7+0x0	32x110	1
-01112	ui	魔礼青	TIM/S05.BIN	0x0:8+0x0	32x110	1
-01113	ui	趙公明	TIM/S05.BIN	0x0:9+0x0	32x110	1
-01114	ui	サトル	TIM/S05.BIN	0x0:10+0x0	32x110	1
-01115	ui	劉環	TIM/S05.BIN	0x0:11+0x0	32x110	1
-01116	ui	楊任	TIM/S05.BIN	0x0:12+0x0	32x110	1
-01117	ui	高丙	TIM/S05.BIN	0x0:13+0x0	32x110	1
-01118	ui	黄倉	TIM/S05.BIN	0x0:14+0x0	32x117	1
-01119	ui	馬元	TIM/S05.BIN	0x0:15+0x0	32x110	1
-01120	ui	高継能	TIM/S05.BIN	0x0:16+0x0	32x110	1
-01121	ui	余化	TIM/S05.BIN	0x0:17+0x0	32x110	1
-01122	ui	陳奇	TIM/S05.BIN	0x0:18+0x0	32x110	1
-01123	ui	丘引	TIM/S05.BIN	0x0:19+0x0	32x110	1
-01124	ui	魔礼青	TIM/S05.BIN	0x0:20+0x0	32x110	1
-01125	ui	魔礼寿	TIM/S05.BIN	0x0:21+0x0	32x110	1
-01126	ui	魔礼海	TIM/S05.BIN	0x0:22+0x0	32x110	1
-01127	ui	魔礼紅	TIM/S05.BIN	0x0:23+0x0	32x110	1
-01128	ui	王魔	TIM/S05.BIN	0x0:24+0x0	32x110	1
-01129	ui	李興覇	TIM/S05.BIN	0x0:25+0x0	32x110	1
-01130	ui	楊森	TIM/S05.BIN	0x0:26+0x0	32x110	1
-01131	ui	高友乾	TIM/S05.BIN	0x0:27+0x0	32x110	1
-01132	ui	姚天君	TIM/S05.BIN	0x0:28+0x0	32x110	1
-01133	ui	孫天君	TIM/S05.BIN	0x0:29+0x0	32x110	1
-01134	ui	金光聖母	TIM/S05.BIN	0x0:30+0x0	32x110	1
-01135	ui	袁天君	TIM/S05.BIN	0x0:31+0x0	32x110	1
-01136	ui	張天君	TIM/S05.BIN	0x0:32+0x0	32x110	1
-01137	ui	王天君	TIM/S05.BIN	0x0:33+0x0	32x110	1
-01138	ui	聞仲	TIM/S05.BIN	0x0:34+0x0	32x110	1
-01139	ui	申公豹	TIM/S05.BIN	0x0:35+0x0	32x110	1
-01140	ui	黒点虎	TIM/S05.BIN	0x0:36+0x0	32x110	1
-01141	ui	胡喜媚	TIM/S05.BIN	0x0:37+0x0	32x110	1
-01142	ui	王貴人	TIM/S05.BIN	0x0:38+0x0	32x110	1
-01143	ui	妲己	TIM/S05.BIN	0x0:39+0x0	32x110	1
-01144	ui	董天君	TIM/S05.BIN	0x0:40+0x0	32x110	1
-01145	ui	黒麒麟	TIM/S05.BIN	0x0:41+0x0	32x110	1
-01146	ui	呂岳	TIM/S05.BIN	0x0:42+0x0	32x110	1
-01147	ui	戦闘準備 / 装備変更 / 敵の技量 / 戦闘開始	TIM/S06.BIN	0x0:0+0x0	256x256	1
-01148	ui	地 水 火 風 体 / 宝 術 霊 / 防 具 能 武 技 / 一 二 三 / 命 仙 / 攻	TIM/S06.BIN	0x0:1+0x0	256x256	1
-01214	ui	終了	TIM/S08.BIN	0x0:11+0x0	128x48	1
-01216	other	(collar patch, about 5 characters)	TIM/S09.BIN	0x0:1+0x0	320x240	1
-01221	other	(collar patch, about 5 characters)	TIM/S09.BIN	0x0:7+0x0	320x240	1
-01222	other	(collar patch, about 5 characters)	TIM/S09.BIN	0x0:8+0x0	320x240	1
-01223	other	(collar patch, about 5 characters)	TIM/S09.BIN	0x0:9+0x0	320x240	1
-01227	ui	R2ボタン / L2ボタン / R1ボタン / L1ボタン	TIM/S12.BIN	0x0	192x64	1
-01228	title	第一章 封神の始まり / 第二章 崑崙の天才道士 / 第三章 宝貝人間 / 第四章 殷の武成王 / 第五章 二番目の弟子	TIM/S13.BIN	0x0:0+0x0	240x120	1
-01230	sign-in-background	崑崙	TIM/S14.BIN	0x0:2+0x0	320x192	1
-01234	sign-in-background	封	TIM/S14.BIN	0x0:6+0x0	336x192	1
+id	kind	text	file	offset	size	copies	en
+00010	ui	時間 (minigame timer)	MINIHK/TIM/MGP_KH00.TIM	0x0	256x256	1	Time
+00011	ui	終了! / 参 弐 壱 / 開始!	MINIHK/TIM/MOJI.TIM	0x0	256x256	4	Finished! / 3 2 1 / Start!
+00014	sign-in-background	天石	MINIKT/TIM/HASIRA.TIM	0x0	256x256	3	Skystone (on the pillar's plaque)
+00015	ui	到着 / 再挑戦? はい いいえ / 制覇! / 生命力のMAX / 仙力のMAX / 仙 (peach icon)	MINIKT/TIM/HOU01_2.TIM	0x0	256x256	2	Goal! / Try again? Yes No / Cleared! / Perfect! / Max HP / Max SP (Level Up! and the numbers stay)
+00016	ui	参 弐 壱 / 開始!	MINIKT/TIM/HOU02_2.TIM	0x0	256x256	2	3 2 1 / Start!
+00027	sign-in-background	封	MINIKT/TIM/OBJ.BIN	0x0:0+0x0	112x64	4	kept: one-character seal carved in the rock (the seal of the Hoshin Project)
+00040	ui	合計 / 完璧 (and two more stylised words)	MINIKT/TIM/OBJ.BIN	0x0:13+0x0	256x256	4	Total / Perfect! / Score (each word in every size and style the sheet has)
+00050	title	仙界大戦 title screen with credits	MINISP/TIM/SPEV1.BIN	0x0:2+0x0	320x240	2	(the logo stays, D5) From the TV Animation Senkaiden Hoshin Engi / (c)Tsutomu Ano, Ryu Fujisaki/Shueisha, TV Tokyo, Hoshin Project 1999
+00051	title	プレイステーション 仙界大戦 ... 鋭意制作中 (preview card)	MINISP/TIM/SPEV1.BIN	0x0:3+0x0	320x240	1	PlayStation / Senkai Taisen / From the TV Animation Senkaiden Hoshin Engi / Now in Production
+00057	ui	修行開始 / 説明 / 話す	MINISP/TIM/SPEV1.BIN	0x0:10+0x0	80x72	1	Start / Rules / Talk
+00063	ui	スタートボタンを押すっス	MINISP/TIM/SPEV1.BIN	0x0:16+0x0	168x16	1	Press the START button!
+00064	ui	到着 / 完璧 / 再挑戦? はい いいえ / 制覇! / 生命力のMAX / 仙力のMAX	MINISP/TIM/SYS01.BIN	0x0:0+0x0	256x256	2	Goal! / Try again? Yes No / Cleared! / Perfect! / Max HP / Max SP (Level Up! and the numbers stay)
+00065	ui	参 弐 壱 / 開始!	MINISP/TIM/SYS01.BIN	0x0:1+0x0	256x256	3	3 2 1 / Start!
+00066	ui	時刻	MINISP/TIM/SYS01.BIN	0x0:2+0x0	48x48	3	Time
+00069	ui	到着 / 再挑戦? はい いいえ / 制覇! 完璧! / 生命力のMAX / 仙力のMAX	MINISP/TIM/SYS03.BIN	0x0:0+0x0	256x256	1	Goal! / Try again? Yes No / Cleared! / Perfect! / Max HP / Max SP (Level Up! and the numbers stay)
+00090	ui	時間 / 正解枚数 (panel game; nearly black in its first palette)	MINIYZ/TIM/SYSTEM/MGP_YZ.TIM	0x0	256x256	1	Time / Matches
+00126	sign-in-background	gate plaque	SCP/1/AV01_00.BIN	0xad000:0+0x0	320x240	6	Choka (gate plaque)
+00153	sign-in-background	gate plaque	SCP/1/AV01_00.BIN	0x1e8000:0+0x0	320x240	3	Palace (gate plaque)
+00168	sign-in-background	shop signs	SCP/1/AV01_00.BIN	0x2f4000:0+0x0	320x240	1	Grain / Pottery / Welcome Hall / Sale (stall signs)
+00169	sign-in-background	井村 (banner)	SCP/1/AV01_00.BIN	0x2f4000:2+0x0	320x240	2	Donmuraya (banner)
+00197	sfx	風	SCP/1/AV01_01.BIN	0x2000:10+0x0	320x240	4	Whoosh
+00208	sign-in-background	medicine-shop plaque	SCP/1/AV01_01.BIN	0x16f000:0+0x0	320x240	9	Medicine (shop plaque)
+00254	other	(collar patch, about 5 characters)	SCP/1/AV01_02.BIN	0x3a2000:8+0x0	320x240	3	kept: costume emblem, drawn art
+00257	sign-in-background	日入酉 / 鶏鳴丑 / ...如	SCP/1/AV01_03.BIN	0x2800:3+0x0	336x256	53	kept: decorative seal script running over a distorted sphere
+00261	poster	目指せ優勝!ハートフルサッカー新連載!! / YO!オレが太公望に代わる新主人公・夢小路サトルっ。よろしくっ!! / 国立アンニュイ学園 / 第1回 ライバルがいっぱい!の巻 / 原作 C・公明 漫画 新藤崎竜	SCP/1/AV01_03.BIN	0x2800:10+0x0	320x240	2	Go for the win! / A heartful soccer / story starts now!! | YO! I'm Satoru Yumekoji, the new hero taking over from Taikobo. Good to meet ya!! | National Ennui Academy | No. 1: Rivals, Rivals Everywhere! | Story: C. Komei   Art: Ryu Shinfujisaki
+00262	poster	いっけねぇ遅刻だーっ / お約束!冒頭の起床ネタ!! / ボム / ドッ / オレ夢小路サトル(15)	SCP/1/AV01_03.BIN	0x2800:11+0x0	320x240	2	Oh no, I'm late!! / The classic! The wake-up opening!! / BOOM / DOOM / I'm Satoru Yumekoji (15) / the other balloons: read them in the zoomed picture
+00287	ui	成人証明書	SCP/1/AV01_03.BIN	0x2b2800:6+0x0	320x240	2	Certificate of Adulthood
+00288	ui	成人証明書 / あなたはたった今から	SCP/1/AV01_03.BIN	0x2b2800:7+0x0	320x240	2	Certificate of Adulthood / As of this very moment,
+00289	ui	成人証明書 / あなたはたった今から大人になりました。	SCP/1/AV01_03.BIN	0x2b2800:8+0x0	320x240	2	Certificate of Adulthood / As of this very moment, you are an adult.
+00290	ui	成人証明書 / あなたはたった今から大人になりました。以上。	SCP/1/AV01_03.BIN	0x2b2800:9+0x0	320x240	2	Certificate of Adulthood / As of this very moment, you are an adult. The end.
+00291	ui	成人証明書 / あなたはたった今から大人になりました。以上。 / リトン パイ	SCP/1/AV01_03.BIN	0x2b2800:10+0x0	320x240	2	Certificate of Adulthood / As of this very moment, you are an adult. The end. / Written by
+00292	ui	成人証明書 / あなたはたった今から大人になりました。以上。 / リトン パイ / スープーパパ	SCP/1/AV01_03.BIN	0x2b2800:11+0x0	320x240	3	Certificate of Adulthood / As of this very moment, you are an adult. The end. / Written by / Supu Papa
+00316	other	當 (lower part cut off)	SCP/2/AV02_00.BIN	0x1cb000:6+0x0	320x240	4	kept: costume emblem, drawn art
+00334	sign-in-background	山華堂	SCP/2/AV02_01.BIN	0x3f800:0+0x0	336x256	2	Sankado (shop sign)
+00343	sign-in-background	祝開通! 雛還洞 (banner and stall signs)	SCP/2/AV02_01.BIN	0xed800:8+0x0	336x256	3	Now open! Suiren Cave (banner) / Doko Mochi (stall) / Sankado's own Doko Mochi (stand) / Suiren 8km (post)
+00348	poster	第1回 妲己影武者コンテスト	SCP/2/AV02_02.BIN	0x39800:3+0x0	324x240	3	1st Empress Dakki Body Double Contest / Why don't YOU become Dakki-sama's double? / I'll be waiting♥ / Win it all: GO to Choka!! / Date: Yin Calendar, O/O / Special stage at Rindo Pass
+00349	sign-in-background	井村 (banner)	SCP/2/AV02_02.BIN	0xc0000:2+0x0	320x240	2	Donmuraya (banner)
+00431	sfx	ウズウズ	SCP/3/AV03_00.BIN	0x3ac800:5+0x0	320x240	4	Itch itch
+00432	poster	第○回 妲己影武者コンテスト / らぶりー / だっき様命! / あなたも妲己様の影武者になってみない? / 優勝目指して朝歌へGO!! / 日時 ○月○日 / 臨潼関特設ステージ / LOVE	SCP/3/AV03_01.BIN	0x3e000:3+0x0	320x240	3	1st Empress Dakki Body Double Contest / Why don't YOU become Dakki-sama's double? / I'll be waiting♥ / Win it all: GO to Choka!! / Date: Yin Calendar, O/O / Special stage at Rindo Pass / scrawled over it: Lovely♥ / Dakki-sama 4ever! / LOVE (stays)
+00437	other	呂岳	SCP/3/AV03_01.BIN	0x18f000:10+0x0	320x240	3	Ryogaku (name tag, down the tag)
+00438	other	昏迷 / 散瘀 / 発躁 / 頭痛	SCP/3/AV03_01.BIN	0x18f000:11+0x0	320x240	2	Coma / Rash / Frenzy / Headache
+00439	other	呂岳	SCP/3/AV03_01.BIN	0x18f000:12+0x0	320x240	3	Ryogaku (name tag, down the tag)
+00441	other	呂岳	SCP/3/AV03_01.BIN	0x18f000:16+0x0	320x240	3	Ryogaku (name tag, down the tag)
+00457	sfx	ぷしゅー	SCP/3/AV03_02.BIN	0x7f800:11+0x0	320x240	4	Pssshhh
+00460	sfx	ロリロリ / V	SCP/3/AV03_03.BIN	0xea800:4+0x0	320x240	4	Lolly lolly
+00461	other	(character on costume)	SCP/3/AV03_03.BIN	0xea800:6+0x0	320x240	2	kept: costume emblem, drawn art
+00484	other	蜈蜂袋	SCP/4/AV04_01.BIN	0x23d000:10+0x0	320x240	5	Goho Bag
+00517	other	泡	SCP/5/AV05_00.BIN	0x2800:15+0x0	320x240	4	kept: costume emblem, drawn art
+00518	other	泡	SCP/5/AV05_00.BIN	0x2800:16+0x0	320x240	3	kept: costume emblem, drawn art
+00538	sign-in-background	...如律令 / (seal-script characters)	SCP/5/AV05_00.BIN	0x539000:0+0x0	336x256	2	kept: decorative seal script running over a distorted sphere
+00597	title	仙界大戦 title screen with credits	SCP/9/AV09_00.BIN	0x1d5000:1+0x0	320x240	1	(the logo stays, D5) From the TV Animation Senkaiden Hoshin Engi / (c)Tsutomu Ano, Ryu Fujisaki/Shueisha, TV Tokyo, Hoshin Project 1999
+00600	ui	安能務訳『封神演義』講談社文庫刊より / 原作 藤崎竜 ... (opening credit card)	SCP/9/AV09_00.BIN	0x1d5000:6+0x0	320x240	1	Based on 'Hoshin Engi,' translated by Tsutomu Ano (Kodansha Bunko) / Original story: Ryu Fujisaki, 'Hoshin Engi' (Weekly Shonen Jump, Shueisha)
+00642	ui	崑崙	TIM/AMAP/AM.BIN	0x202000:0+0x0	640x240	1	Kongrong (carved on the floating rock)
+00643	ui	朝歌 / 羌族の村 / 陳塘関 / 臨潼関 / 界牌関 / 羅渓村 / 睡蓮村 / 穿雲関 / 澠池城 / 金鰲島 / 汜水関 / 西岐	TIM/AMAP/AM.BIN	0x202000:1+0x0	128x256	1	Choka / Kyo Village / Chinto Pass / Rindo Pass / Kaihai Pass / Rakan Village / Suiren Village / Senun Pass / Menchi Castle / Kingo Island / Shisui Pass / Seiki: from the glossary
+00670	sign-in-background	急唵 / 勅律 / 黨 / (other talismans)	TIM/BTL/BG.BIN	0x157800:0+0x0	768x256	1	kept: talisman script on the battle backgrounds, decoration
+00731	other	雷 / 風	TIM/BTL/BT2.BIN	0x4a800:0+0x0	180x144	3	kept: the marks on Raishinshi's wings, part of the character design
+00732	other	雷 / 風	TIM/BTL/BT2.BIN	0x4a800:1+0x0	180x144	3	kept: the marks on Raishinshi's wings, part of the character design
+00733	other	雷 / 風	TIM/BTL/BT2.BIN	0x4a800:2+0x0	180x144	3	kept: the marks on Raishinshi's wings, part of the character design
+00736	other	雷 / 風	TIM/BTL/BT2.BIN	0x50000:2+0x0	180x144	3	kept: the marks on Raishinshi's wings, part of the character design
+00737	other	雷 / 風	TIM/BTL/BT2.BIN	0x50000:3+0x0	180x144	3	kept: the marks on Raishinshi's wings, part of the character design
+00738	other	雷 / 風	TIM/BTL/BT2.BIN	0x50000:4+0x0	180x144	3	kept: the marks on Raishinshi's wings, part of the character design
+00739	other	雷 / 風	TIM/BTL/BT2.BIN	0x50000:5+0x0	180x144	3	kept: the marks on Raishinshi's wings, part of the character design
+01072	title	~TVアニメーション仙界伝封神演義より~	TIM/MBG.TIM	0x0	320x240	1	~From the TV Animation Senkaiden Hoshin Engi~
+01074	ui	おつかれさまでした。 / スタートボタンを押すと タイトル画面にもどります / 仙	TIM/RESET.TIM	0x0	320x240	1	Thank you for playing. / Press the START button to / return to the title screen
+01084	title	仙界大戦 / ーせんかいたいせんー / TVアニメーション仙界伝封神演義より / ©安能務・藤崎竜/集英社・テレビ東京・封神プロジェクト	TIM/S01.BIN	0x0:4+0x0	320x240	1	(the logo stays, D5) From the TV Animation Senkaiden Hoshin Engi / (c)Tsutomu Ano, Ryu Fujisaki/Shueisha, TV Tokyo, Hoshin Project
+01086	ui	地 水 火 風 体 / 宝 術 霊 / 防 具 能 武 技 / 一 二 三 / 命 仙 / 攻	TIM/S03.BIN	0x0:1+0x0	256x256	1	地水火風体 = pictograms mountain, drop, flame, swirl, body / the round icons = pictograms by meaning: 宝 gem, 術 star, 霊 paw, 防 shield, 具 ring, 能 up arrow, 武 sword, 技 fist / 一二三 = 1 2 3 / 命 仙 = HP SP / 攻 防 = Atk Def
+01087	sfx	ガードッ! / マヒ!!	TIM/S03.BIN	0x0:2+0x0	256x256	1	Guard! / Stunned!! (MISS! stays)
+01088	ui	地 水 火 風 体 / 宝 術 霊 / 防 具 能 武 技 / 一 二 三 / 命 仙 / 攻	TIM/S03.BIN	0x0:3+0x0	256x256	1	地水火風体 = pictograms mountain, drop, flame, swirl, body / the round icons = pictograms by meaning: 宝 gem, 術 star, 霊 paw, 防 shield, 具 ring, 能 up arrow, 武 sword, 技 fist / 一二三 = 1 2 3 / 命 仙 = HP SP / 攻 防 = Atk Def
+01090	title	第一章	TIM/S04.BIN	0x0:1+0x0	80x32	1	Chapter 1
+01091	title	封神の始まり	TIM/S04.BIN	0x0:2+0x0	232x32	1	The Hoshin Project Begins
+01092	title	第二章	TIM/S04.BIN	0x0:3+0x0	80x32	1	Chapter 2
+01093	title	崑崙の天才道士	TIM/S04.BIN	0x0:4+0x0	232x32	1	The Genius Doshi of Kongrong
+01094	title	第三章	TIM/S04.BIN	0x0:5+0x0	80x32	1	Chapter 3
+01095	title	宝貝人間	TIM/S04.BIN	0x0:6+0x0	232x32	1	The Paope Human
+01096	title	第四章	TIM/S04.BIN	0x0:7+0x0	80x32	1	Chapter 4
+01097	title	殷の武成王	TIM/S04.BIN	0x0:8+0x0	232x32	1	The Buseio of Yin
+01098	title	第五章	TIM/S04.BIN	0x0:9+0x0	80x32	1	Chapter 5
+01099	title	二番目の弟子	TIM/S04.BIN	0x0:10+0x0	232x32	1	The Second Disciple
+01100	title	第六章	TIM/S04.BIN	0x0:11+0x0	80x32	1	Chapter 6
+01101	title	金鰲島の十天君	TIM/S04.BIN	0x0:12+0x0	232x32	1	The Juttenkun of Kingo Island
+01102	title	最終章	TIM/S04.BIN	0x0:13+0x0	80x32	1	Finale
+01103	title	仙界大戦	TIM/S04.BIN	0x0:14+0x0	232x32	1	Sennin World War
+01105	ui	封神之書	TIM/S05.BIN	0x0:1+0x0	48x208	1	Hoshin List
+01107	ui	陳桐	TIM/S05.BIN	0x0:3+0x0	32x110	1	Chinto
+01108	ui	方弼	TIM/S05.BIN	0x0:4+0x0	32x110	1	Hohitsu
+01109	ui	方相	TIM/S05.BIN	0x0:5+0x0	32x110	1	Hoso
+01110	ui	張桂芳	TIM/S05.BIN	0x0:6+0x0	32x110	1	Chokeiho
+01111	ui	風林	TIM/S05.BIN	0x0:7+0x0	32x110	1	Furin
+01112	ui	魔礼青	TIM/S05.BIN	0x0:8+0x0	32x110	1	Mareisei
+01113	ui	趙公明	TIM/S05.BIN	0x0:9+0x0	32x110	1	Chokomei
+01114	ui	サトル	TIM/S05.BIN	0x0:10+0x0	32x110	1	Satoru
+01115	ui	劉環	TIM/S05.BIN	0x0:11+0x0	32x110	1	Ryukan
+01116	ui	楊任	TIM/S05.BIN	0x0:12+0x0	32x110	1	Yojin
+01117	ui	高丙	TIM/S05.BIN	0x0:13+0x0	32x110	1	Kohei
+01118	ui	黄倉	TIM/S05.BIN	0x0:14+0x0	32x117	1	Koso
+01119	ui	馬元	TIM/S05.BIN	0x0:15+0x0	32x110	1	Bagen
+01120	ui	高継能	TIM/S05.BIN	0x0:16+0x0	32x110	1	Kokeino
+01121	ui	余化	TIM/S05.BIN	0x0:17+0x0	32x110	1	Yoka
+01122	ui	陳奇	TIM/S05.BIN	0x0:18+0x0	32x110	1	Chinki
+01123	ui	丘引	TIM/S05.BIN	0x0:19+0x0	32x110	1	Kyuin
+01124	ui	魔礼青	TIM/S05.BIN	0x0:20+0x0	32x110	1	Mareisei
+01125	ui	魔礼寿	TIM/S05.BIN	0x0:21+0x0	32x110	1	Mareiju
+01126	ui	魔礼海	TIM/S05.BIN	0x0:22+0x0	32x110	1	Mareikai
+01127	ui	魔礼紅	TIM/S05.BIN	0x0:23+0x0	32x110	1	Mareiko
+01128	ui	王魔	TIM/S05.BIN	0x0:24+0x0	32x110	1	Oma
+01129	ui	李興覇	TIM/S05.BIN	0x0:25+0x0	32x110	1	Rikoha
+01130	ui	楊森	TIM/S05.BIN	0x0:26+0x0	32x110	1	Yoshin
+01131	ui	高友乾	TIM/S05.BIN	0x0:27+0x0	32x110	1	Koyuken
+01132	ui	姚天君	TIM/S05.BIN	0x0:28+0x0	32x110	1	Yotenkun
+01133	ui	孫天君	TIM/S05.BIN	0x0:29+0x0	32x110	1	Sontenkun
+01134	ui	金光聖母	TIM/S05.BIN	0x0:30+0x0	32x110	1	Kinko Seibo
+01135	ui	袁天君	TIM/S05.BIN	0x0:31+0x0	32x110	1	Entenkun
+01136	ui	張天君	TIM/S05.BIN	0x0:32+0x0	32x110	1	Chotenkun
+01137	ui	王天君	TIM/S05.BIN	0x0:33+0x0	32x110	1	Otenkun
+01138	ui	聞仲	TIM/S05.BIN	0x0:34+0x0	32x110	1	Bunchu
+01139	ui	申公豹	TIM/S05.BIN	0x0:35+0x0	32x110	1	Shinkohyo
+01140	ui	黒点虎	TIM/S05.BIN	0x0:36+0x0	32x110	1	Kokutenko
+01141	ui	胡喜媚	TIM/S05.BIN	0x0:37+0x0	32x110	1	Kokibi
+01142	ui	王貴人	TIM/S05.BIN	0x0:38+0x0	32x110	1	Okijin
+01143	ui	妲己	TIM/S05.BIN	0x0:39+0x0	32x110	1	Dakki
+01144	ui	董天君	TIM/S05.BIN	0x0:40+0x0	32x110	1	Totenkun
+01145	ui	黒麒麟	TIM/S05.BIN	0x0:41+0x0	32x110	1	Kokukirin
+01146	ui	呂岳	TIM/S05.BIN	0x0:42+0x0	32x110	1	Ryogaku
+01147	ui	戦闘準備 / 装備変更 / 敵の技量 / 戦闘開始	TIM/S06.BIN	0x0:0+0x0	256x256	1	Battle Preparation / Change Equipment / Enemy Skills / Start Battle
+01148	ui	地 水 火 風 体 / 宝 術 霊 / 防 具 能 武 技 / 一 二 三 / 命 仙 / 攻	TIM/S06.BIN	0x0:1+0x0	256x256	1	地水火風体 = pictograms mountain, drop, flame, swirl, body / the round icons = pictograms by meaning: 宝 gem, 術 star, 霊 paw, 防 shield, 具 ring, 能 up arrow, 武 sword, 技 fist / 一二三 = 1 2 3 / 命 仙 = HP SP / 攻 防 = Atk Def
+01214	ui	終了	TIM/S08.BIN	0x0:11+0x0	128x48	1	The End
+01216	other	(collar patch, about 5 characters)	TIM/S09.BIN	0x0:1+0x0	320x240	1	kept: costume emblem, drawn art
+01221	other	(collar patch, about 5 characters)	TIM/S09.BIN	0x0:7+0x0	320x240	1	kept: costume emblem, drawn art
+01222	other	(collar patch, about 5 characters)	TIM/S09.BIN	0x0:8+0x0	320x240	1	kept: costume emblem, drawn art
+01223	other	(collar patch, about 5 characters)	TIM/S09.BIN	0x0:9+0x0	320x240	1	kept: costume emblem, drawn art
+01227	ui	R2ボタン / L2ボタン / R1ボタン / L1ボタン	TIM/S12.BIN	0x0	192x64	1	R2 / L2 / R1 / L1
+01228	title	第一章 封神の始まり / 第二章 崑崙の天才道士 / 第三章 宝貝人間 / 第四章 殷の武成王 / 第五章 二番目の弟子	TIM/S13.BIN	0x0:0+0x0	240x120	1	1 The Hoshin Project Begins / 2 The Genius Doshi of Kongrong / 3 The Paope Human / 4 The Buseio of Yin / 5 The Second Disciple
+01230	sign-in-background	崑崙	TIM/S14.BIN	0x0:2+0x0	320x192	1	Kongrong (carved in the rock)
+01234	sign-in-background	封	TIM/S14.BIN	0x0:6+0x0	336x192	1	kept: one-character seal carved in the rock (the seal of the Hoshin Project)

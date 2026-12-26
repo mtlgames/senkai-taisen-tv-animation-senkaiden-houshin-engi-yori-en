@@ -102,7 +102,10 @@ def main():
     ap.add_argument("--sheet", type=int, default=0)
     ap.add_argument("--out", default="work/qa/tour")
     a = ap.parse_args()
-    roms = [r.split("=", 1) if "=" in r else (r, ORIG) for r in a.rom or ["orig"]]
+    known = {line.split("\t")[0] for line in (ROOT / "tools/debug/scenes.tsv").read_text(encoding="utf-8").splitlines()}
+    if unknown := [s for s in a.scenes if s not in known]:
+        ap.error(f"not in tools/debug/scenes.tsv (the game would show a black screen): {' '.join(unknown)}")
+    roms =[r.split("=", 1) if "=" in r else (r, ORIG) for r in a.rom or ["orig"]]
     with ThreadPoolExecutor(a.jobs) as pool:
         states = dict(zip((n for n, _ in roms), pool.map(lambda r: base_state(*r), roms)))
         jobs = [(s, n, r, states[n], a) for s in a.scenes for n, r in roms]

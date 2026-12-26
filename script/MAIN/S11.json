@@ -27,264 +27,264 @@
   "id": "S11.0946",
   "box": "table",
   "jp": "はい　いいえ",
-  "en": ""
+  "en": "Yes No"
  },
  {
   "id": "S11.0954",
   "box": "table",
   "jp": "セーブ",
-  "en": ""
+  "en": "Save"
  },
  {
   "id": "S11.0970",
   "box": "table",
   "jp": "ロード",
-  "en": ""
+  "en": "Load"
  },
  {
   "id": "S11.0978",
   "box": "table",
   "jp": "メモリーカードにセーブします。",
-  "en": ""
+  "en": "Saving to a MEMORY CARD."
  },
  {
   "id": "S11.0998",
   "box": "table",
   "jp": "×ボタンで中止します。",
-  "en": ""
+  "en": "Press the × button to cancel."
  },
  {
   "id": "S11.09b0",
   "box": "table",
   "jp": "メモリーカードにセーブします。",
-  "en": ""
+  "en": "Saving to a MEMORY CARD."
  },
  {
   "id": "S11.09d0",
   "box": "table",
   "jp": "セーブするファイルを選んでください。",
-  "en": ""
+  "en": "Choose a file to save to."
  },
  {
   "id": "S11.09f6",
   "box": "table",
   "jp": "メモリーカードをチェックしています。",
-  "en": ""
+  "en": "Checking the MEMORY CARD."
  },
  {
   "id": "S11.0a1e",
   "box": "table",
   "jp": "チェックに失敗しました。",
-  "en": ""
+  "en": "The check failed."
  },
  {
   "id": "S11.0a3a",
   "box": "table",
   "jp": "メモリーカードが差し込まれていません。",
-  "en": ""
+  "en": "No MEMORY CARD is inserted."
  },
  {
   "id": "S11.0a64",
   "box": "table",
   "jp": "このメモリーカードには仙界大戦の",
-  "en": ""
+  "en": "This MEMORY CARD has no Senkai Taisen"
  },
  {
   "id": "S11.0a86",
   "box": "table",
   "jp": "セーブデータがありません。",
-  "en": ""
+  "en": "save data."
  },
  {
   "id": "S11.0aa2",
   "box": "table",
   "jp": "メモリーカードが初期化されていません。",
-  "en": ""
+  "en": "The MEMORY CARD is not formatted."
  },
  {
   "id": "S11.0aca",
   "box": "table",
   "jp": "初期化しますか？",
-  "en": ""
+  "en": "Format it?"
  },
  {
   "id": "S11.0adc",
   "box": "table",
   "jp": "初期化中です。",
-  "en": ""
+  "en": "Formatting."
  },
  {
   "id": "S11.0aec",
   "box": "table",
   "jp": "メモリーカードを抜かないで下さい。",
-  "en": ""
+  "en": "Do not remove the MEMORY CARD."
  },
  {
   "id": "S11.0b10",
   "box": "table",
   "jp": "初期化しました。",
-  "en": ""
+  "en": "Format complete."
  },
  {
   "id": "S11.0b24",
   "box": "table",
   "jp": "初期化に失敗しました。I",
-  "en": ""
+  "en": "Format failed."
  },
  {
   "id": "S11.0b40",
   "box": "table",
   "jp": "セーブを終了しますか？",
-  "en": ""
+  "en": "Stop saving?"
  },
  {
   "id": "S11.0b5a",
   "box": "table",
   "jp": "ロードを終了しますか？",
-  "en": ""
+  "en": "Stop loading?"
  },
  {
   "id": "S11.0b74",
   "box": "table",
   "jp": "空きブロックがありません。",
-  "en": ""
+  "en": "There are no free blocks."
  },
  {
   "id": "S11.0b90",
   "box": "table",
   "jp": "セーブするには１ブロック必要です。",
-  "en": ""
+  "en": "Saving takes 1 block."
  },
  {
   "id": "S11.0bb4",
   "box": "table",
   "jp": "すでにセーブデータが存在します。",
-  "en": ""
+  "en": "There is save data here already."
  },
  {
   "id": "S11.0bd6",
   "box": "table",
   "jp": "上書きしてもよろしいですか？",
-  "en": ""
+  "en": "Overwrite it?"
  },
  {
   "id": "S11.0bf4",
   "box": "table",
   "jp": "ここにセーブしてもよろしいですか？",
-  "en": ""
+  "en": "Save here?"
  },
  {
   "id": "S11.0c1a",
   "box": "table",
   "jp": "セーブ中です。",
-  "en": ""
+  "en": "Saving."
  },
  {
   "id": "S11.0c2a",
   "box": "table",
   "jp": "メモリーカードを抜かないで下さい。",
-  "en": ""
+  "en": "Do not remove the MEMORY CARD."
  },
  {
   "id": "S11.0c4e",
   "box": "table",
   "jp": "セーブしました。",
-  "en": ""
+  "en": "Saved."
  },
  {
   "id": "S11.0c60",
   "box": "table",
   "jp": "このままゲームを続けますか？",
-  "en": ""
+  "en": "Continue the game?"
  },
  {
   "id": "S11.0c7e",
   "box": "table",
   "jp": "セーブに失敗しました。",
-  "en": ""
+  "en": "Saving failed."
  },
  {
   "id": "S11.0c98",
   "box": "table",
   "jp": "セーブを終了しますか？",
-  "en": ""
+  "en": "Stop saving?"
  },
  {
   "id": "S11.0cb2",
   "box": "table",
   "jp": "現在のプレイ状況は消えてしまいます",
-  "en": ""
+  "en": "Your current progress will be lost."
  },
  {
   "id": "S11.0cd6",
   "box": "table",
   "jp": "が、よろしいですか？",
-  "en": ""
+  "en": "Is that all right?"
  },
  {
   "id": "S11.0cec",
   "box": "table",
   "jp": "メモリーカードからロードします。",
-  "en": ""
+  "en": "Loading from a MEMORY CARD."
  },
  {
   "id": "S11.0d0e",
   "box": "table",
   "jp": "×ボタンで中止します。",
-  "en": ""
+  "en": "Press the × button to cancel."
  },
  {
   "id": "S11.0d26",
   "box": "table",
   "jp": "メモリーカードからロードします。",
-  "en": ""
+  "en": "Loading from a MEMORY CARD."
  },
  {
   "id": "S11.0d48",
   "box": "table",
   "jp": "ロードするファイルを選んでください。",
-  "en": ""
+  "en": "Choose a file to load."
  },
  {
   "id": "S11.0d6e",
   "box": "table",
   "jp": "このセーブデータをロードします。",
-  "en": ""
+  "en": "This save data will be loaded."
  },
  {
   "id": "S11.0d90",
   "box": "table",
   "jp": "本当によろしいですか？",
-  "en": ""
+  "en": "Are you sure?"
  },
  {
   "id": "S11.0da8",
   "box": "table",
   "jp": "ロード中です。",
-  "en": ""
+  "en": "Loading."
  },
  {
   "id": "S11.0db8",
   "box": "table",
   "jp": "メモリーカードを抜かないで下さい。",
-  "en": ""
+  "en": "Do not remove the MEMORY CARD."
  },
  {
   "id": "S11.0ddc",
   "box": "table",
   "jp": "ロードしました。",
-  "en": ""
+  "en": "Loaded."
  },
  {
   "id": "S11.0df0",
   "box": "table",
   "jp": "ロードに失敗しました。",
-  "en": ""
+  "en": "Loading failed."
  },
  {
   "id": "S11.0e0a",
   "box": "table",
   "jp": "ロードを終了しますか？",
-  "en": ""
+  "en": "Stop loading?"
  }
 ]

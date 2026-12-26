@@ -82,6 +82,7 @@ EXE = (
 WINDOWS = {"win0e_0": "pause", "win0f_2": "window2", "win0f_3": "map_help"}
 INSERTED = {"[0a 0100050000]": 60, "[0a 0100000000]": 110}  # the widest hero name and reward
 PRINTF = {"%s": 60, "%d": 18}
+SAVE_ROW = (12, 12, 84, 60, 42)  # save list row EXE.006908: file, chapter, place, hero, play time
 PAGE = "[04]"  # clears the box
 YESNO_SECOND = 36  # where the second answer starts: the highlight covers one half
 
@@ -110,7 +111,7 @@ def group(entry):
     name = next((n for lo, hi, n in EXE if lo <= at <= hi), None)
     size = len(textfmt.TOKEN.sub("", entry["jp"]))
     if name == "skill":
-        return "skill_desc" if size >= 17 else "skill_name"
+        return "skill_desc" if size >= 16 else "skill_name"  # names: at most 5
     if name == "item":
         return "item_desc" if size >= 12 else "item_name"
     return name
@@ -151,6 +152,8 @@ def problems(entry, en):
             room = box.last if box.last and n == box.lines - 1 else box.px
             plain = textfmt.TOKEN.sub("", line)
             px = MINIGAME_STEP * len(plain) if name == "minigame" else width(line)
+            if name == "save_list" and line.count("%s") == len(SAVE_ROW):
+                px += sum(SAVE_ROW) - PRINTF["%s"] * len(SAVE_ROW)
             if px > room:
                 out.append(f"{px} px, {name} has {room}: {plain[:40]}")
             if box.size and len(textfmt.encode(line.replace("[nl]", ""))) > box.size:

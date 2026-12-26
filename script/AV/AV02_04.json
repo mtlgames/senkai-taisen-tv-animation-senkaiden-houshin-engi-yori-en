@@ -3,4587 +3,4587 @@
   "id": "AV02_04.01.004a",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_04.01.0050",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_04.01.0069",
   "box": "name",
   "jp": "[04]門番",
-  "en": ""
+  "en": "[04]Gatekeeper"
  },
  {
   "id": "AV02_04.01.0078",
   "box": "say",
   "speaker": "門番",
   "jp": "ここは穿雲関だ。",
-  "en": ""
+  "en": "This is Senun Pass."
  },
  {
   "id": "AV02_04.01.0923",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.01.0959",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.01.09ae",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.01.09d6",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.01.0ac3",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_04.02.0027",
   "box": "name",
   "jp": "[04]懼留孫大法師",
-  "en": ""
+  "en": "[04]Kuryuson Daihoshi"
  },
  {
   "id": "AV02_04.02.003e",
   "box": "say",
   "speaker": "懼留孫大法師",
   "jp": "おお、よく来た。どうぢゃ、計画は順調か？[nl]何か進展があったときは、こまめに記録屋に[nl]顔を出して、記録しておくのぢゃ。",
-  "en": ""
+  "en": "Oh, there you are. Well now, is the project coming[nl]along? Whenever you make progress, drop by the[nl]Record Keeper and have it recorded, yes, yes."
  },
  {
   "id": "AV02_04.02.0110",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_04.02.0116",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_04.02.011c",
   "box": "plaque",
   "jp": "記録",
-  "en": ""
+  "en": "Record"
  },
  {
   "id": "AV02_04.02.0122",
   "box": "plaque",
   "jp": "ひみつ",
-  "en": ""
+  "en": "Secret"
  },
  {
   "id": "AV02_04.02.012a",
   "box": "plaque",
   "jp": "セーブ",
-  "en": ""
+  "en": "Save"
  },
  {
   "id": "AV02_04.02.0132",
   "box": "plaque",
   "jp": "ロード",
-  "en": ""
+  "en": "Load"
  },
  {
   "id": "AV02_04.02.014d",
   "box": "name",
   "jp": "[04]懼留孫大法師",
-  "en": ""
+  "en": "[04]Kuryuson Daihoshi"
  },
  {
   "id": "AV02_04.02.0164",
   "box": "say",
   "speaker": "懼留孫大法師",
   "jp": "楊喘よ……おぬしの実力は崑崙一ぢゃ。[nl]戦闘能力には何も心配はないが……女への変身は[nl]クセになったらマズい……注意するのぢゃ！",
-  "en": ""
+  "en": "Yozen, my boy... your skill is the finest in Kongrong.[nl]Your fighting doesn't worry me one bit, but... turning[nl]into women could become a nasty habit...[01][04]Do be careful, yes!"
  },
  {
   "id": "AV02_04.02.023a",
   "box": "name",
   "jp": "[04]懼留孫大法師",
-  "en": ""
+  "en": "[04]Kuryuson Daihoshi"
  },
  {
   "id": "AV02_04.02.0251",
   "box": "say",
   "speaker": "懼留孫大法師",
   "jp": "『ひみつ』に挑戦するとな？[nl]よかろう……では、さっそく開始ぢゃ！！",
-  "en": ""
+  "en": "You want to take on the 'Secret' challenge, do you?[nl]Very well... then let us begin at once!!"
  },
  {
   "id": "AV02_04.02.02d8",
   "box": "name",
   "jp": "[04]懼留孫大法師",
-  "en": ""
+  "en": "[04]Kuryuson Daihoshi"
  },
  {
   "id": "AV02_04.02.02ef",
   "box": "say",
   "speaker": "懼留孫大法師",
   "jp": "ううむ……正解ぢゃ！！[nl]よくやったのう！！[nl]では、アレを授けるとしよう！！",
-  "en": ""
+  "en": "Hmmm... Correct!! Well done, my boy!! Then I shall[nl]bestow you-know-what upon you!!"
  },
  {
   "id": "AV02_04.02.0352",
   "box": "say",
   "speaker": "懼留孫大法師",
   "jp": "[0a 0100000000]を手に入れた!",
-  "en": ""
+  "en": "Obtained [0a 0100000000]!"
  },
  {
   "id": "AV02_04.02.0394",
   "box": "name",
   "jp": "[04]懼留孫大法師",
-  "en": ""
+  "en": "[04]Kuryuson Daihoshi"
  },
  {
   "id": "AV02_04.02.03ab",
   "box": "say",
   "speaker": "懼留孫大法師",
   "jp": "ああ……不正解……残念、残念ぢゃよ……[nl]ぢゃが、気を落とさず、次の機会にがんばる[nl]のぢゃよ……",
-  "en": ""
+  "en": "Ahh... wrong answer... A pity, yes, a great pity... But[nl]don't lose heart, my boy, and do try again next time..."
  },
  {
   "id": "AV02_04.02.0c9a",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.02.0cd0",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.02.0d25",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.02.0d4d",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.02.0e3a",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_04.03.0027",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.03.003a",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "楊喘、どうだ？[nl]四聖との戦いに備えて[nl]これまでの修行の復習をしてみないか？",
-  "en": ""
+  "en": "Well, Yozen? Would you like to go over your training so[nl]far, to prepare for the fight with the Shisei?"
  },
  {
   "id": "AV02_04.03.00d7",
   "box": "plaque",
   "jp": "修行",
-  "en": ""
+  "en": "Train"
  },
  {
   "id": "AV02_04.03.00dd",
   "box": "plaque",
   "jp": "やめる",
-  "en": ""
+  "en": "Quit"
  },
  {
   "id": "AV02_04.03.00e5",
   "box": "plaque",
   "jp": "羅漢村",
-  "en": ""
+  "en": "Rakan"
  },
  {
   "id": "AV02_04.03.00ed",
   "box": "plaque",
   "jp": "睡蓮村",
-  "en": ""
+  "en": "Suiren"
  },
  {
   "id": "AV02_04.03.00f5",
   "box": "plaque",
   "jp": "臨潼関",
-  "en": ""
+  "en": "Rindo Pass"
  },
  {
   "id": "AV02_04.03.00fd",
   "box": "plaque",
   "jp": "穿雲関",
-  "en": ""
+  "en": "Senun Pass"
  },
  {
   "id": "AV02_04.03.0118",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.03.012b",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "では、修行ステージへ行くがよい。",
-  "en": ""
+  "en": "Then go on to the training stage."
  },
  {
   "id": "AV02_04.03.0197",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.03.01aa",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "では、修行ステージへ行くがよい。",
-  "en": ""
+  "en": "Then go on to the training stage."
  },
  {
   "id": "AV02_04.03.0216",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.03.0229",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "では、修行ステージへ行くがよい。",
-  "en": ""
+  "en": "Then go on to the training stage."
  },
  {
   "id": "AV02_04.03.0295",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.03.02a8",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "では、修行ステージへ行くがよい。",
-  "en": ""
+  "en": "Then go on to the training stage."
  },
  {
   "id": "AV02_04.03.0314",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.03.0327",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "そうか。では、仕方ないな。[nl]ここが必要なときは、いつでも修行をしに[nl]来るがよい。",
-  "en": ""
+  "en": "I see. Very well, another time. Whenever you need this[nl]place, come and train."
  },
  {
   "id": "AV02_04.03.0c0d",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.03.0c43",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.03.0c98",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.03.0cc0",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.03.0dad",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_04.04.0076",
   "box": "name",
   "jp": "[04]王魔",
-  "en": ""
+  "en": "[04]Oma"
  },
  {
   "id": "AV02_04.04.0085",
   "box": "say",
   "speaker": "王魔",
   "jp": "ちっ、ひとりやられたか……[nl]どうやら、本気を出す必要があるな。[nl]いくぞ！！",
-  "en": ""
+  "en": "Tch, they got one of us... It seems we must get[nl]serious. Here we come!!"
  },
  {
   "id": "AV02_04.04.013d",
   "box": "say",
   "speaker": "王魔",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_04.04.0171",
   "box": "say",
   "speaker": "王魔",
   "jp": "「拿澤」に変化できるようになった！",
-  "en": ""
+  "en": "You can now transform into Nataku!"
  },
  {
   "id": "AV02_04.04.01ae",
   "box": "say",
   "speaker": "王魔",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV02_04.04.01e2",
   "box": "say",
   "speaker": "王魔",
   "jp": "黄飛虎はレベルアップ！",
-  "en": ""
+  "en": "Hiko Ko leveled up!"
  },
  {
   "id": "AV02_04.04.0218",
   "box": "say",
   "speaker": "王魔",
   "jp": "宝貝「風千刃」を入手！",
-  "en": ""
+  "en": "Obtained the paope Fusenjin!"
  },
  {
   "id": "AV02_04.04.024e",
   "box": "say",
   "speaker": "王魔",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_04.04.028a",
   "box": "say",
   "speaker": "王魔",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_04.04.02d8",
   "box": "name",
   "jp": "[04]王魔",
-  "en": ""
+  "en": "[04]Oma"
  },
  {
   "id": "AV02_04.04.02e7",
   "box": "say",
   "speaker": "王魔",
   "jp": "ば、ばかな……俺たち四聖が……[nl]やられるとは……！！[nl]ぶ、聞仲さま……",
-  "en": ""
+  "en": "Im-impossible... We, the Shisei... beaten...!![nl]B-Bunchu-sama..."
  },
  {
   "id": "AV02_04.04.0363",
   "box": "name",
   "jp": "[04]李興覇",
-  "en": ""
+  "en": "[04]Rikoha"
  },
  {
   "id": "AV02_04.04.0374",
   "box": "say",
   "speaker": "李興覇",
   "jp": "クッ…不覚……",
-  "en": ""
+  "en": "Kh... I was careless..."
  },
  {
   "id": "AV02_04.04.03b8",
   "box": "name",
   "jp": "[04]楊森",
-  "en": ""
+  "en": "[04]Yoshin"
  },
  {
   "id": "AV02_04.04.03c7",
   "box": "say",
   "speaker": "楊森",
   "jp": "われら四聖がやられるとは！？",
-  "en": ""
+  "en": "We, the Shisei, defeated!?"
  },
  {
   "id": "AV02_04.04.0419",
   "box": "name",
   "jp": "[04]高友乾",
-  "en": ""
+  "en": "[04]Koyuken"
  },
  {
   "id": "AV02_04.04.042a",
   "box": "say",
   "speaker": "高友乾",
   "jp": "聞仲さま、お許しを！",
-  "en": ""
+  "en": "Bunchu-sama, forgive us!"
  },
  {
   "id": "AV02_04.04.049d",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.04.04ae",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "やったぜ！！　あの四聖を倒したんだ！！",
-  "en": ""
+  "en": "We did it!! We beat the Shisei!!"
  },
  {
   "id": "AV02_04.04.0507",
   "box": "name",
   "jp": "[04]謎の声",
-  "en": ""
+  "en": "[04]Mysterious Voice"
  },
  {
   "id": "AV02_04.04.0518",
   "box": "say",
   "speaker": "謎の声",
   "jp": "喜ぶのは早い！！",
-  "en": ""
+  "en": "You celebrate too soon!!"
  },
  {
   "id": "AV02_04.04.055b",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.04.056c",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "そ、その声は……！？",
-  "en": ""
+  "en": "Th-that voice...!?"
  },
  {
   "id": "AV02_04.04.05d1",
   "box": "name",
   "jp": "[04]王魔",
-  "en": ""
+  "en": "[04]Oma"
  },
  {
   "id": "AV02_04.04.05e0",
   "box": "say",
   "speaker": "王魔",
   "jp": "はははは……天才道士・楊喘、宝貝人間・拿澤、[nl]武成王・黄飛虎がそろってもその程度か！！[nl]聞仲さまの懸念はきゆうだったようだな。",
-  "en": ""
+  "en": "Hahahaha... Yozen the genius doshi, Nataku the paope[nl]human and Hiko Ko the Buseio, all together, and that is[nl]the best you can do!![01][04]It seems Bunchu-sama had nothing to fear."
  },
  {
   "id": "AV02_04.04.0678",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.04.0687",
   "box": "say",
   "speaker": "楊喘",
   "jp": "僕たちは……[nl]四聖の力を甘く見ていたというのか……",
-  "en": ""
+  "en": "Did we... underestimate the power of the Shisei...?"
  },
  {
   "id": "AV02_04.04.06d3",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.04.06e4",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "コンビネーションが合わなかっただけだぜ！！[nl]初対面から間もねぇんだからよ！！",
-  "en": ""
+  "en": "Our teamwork was off, that's all!! We only just met,[nl]y'know!!"
  },
  {
   "id": "AV02_04.04.074a",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.04.0759",
   "box": "say",
   "speaker": "拿澤",
   "jp": "………………",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV02_04.04.077f",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV02_04.04.0790",
   "box": "say",
   "speaker": "黄天化",
   "jp": "みんな、ここは俺っちと天祥に任せるさ！！[nl]ここで足止めしておくからさ！！[nl]さあ、急いで作戦練って来るさ！！",
-  "en": ""
+  "en": "Everybody, leave this to me and Tensho, yeah!! We'll[nl]keep 'em busy here!! So hurry up and go work out a[nl]plan!!"
  },
  {
   "id": "AV02_04.04.0829",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.04.0838",
   "box": "say",
   "speaker": "楊喘",
   "jp": "わかりました……[nl]行きましょう、拿澤、武成王！！",
-  "en": ""
+  "en": "Understood... Let us go, Nataku, Buseio!!"
  },
  {
   "id": "AV02_04.04.10fe",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.04.1134",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.04.1189",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.04.11b1",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.04.129e",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_04.05.004a",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_04.05.0050",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_04.05.0069",
   "box": "name",
   "jp": "[04]通行人",
-  "en": ""
+  "en": "[04]Passerby"
  },
  {
   "id": "AV02_04.05.007a",
   "box": "say",
   "speaker": "通行人",
   "jp": "この街の北には、穿雲荒野があるんだ。",
-  "en": ""
+  "en": "North of this town, you'll find the Senun Wilds."
  },
  {
   "id": "AV02_04.05.0939",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.05.096f",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.05.09c4",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.05.09ec",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.05.0ad9",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_04.06.0027",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.06.0036",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV02_04.06.006f",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_04.06.0075",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_04.06.008e",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.06.009d",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ふん、誰もいないか……",
-  "en": ""
+  "en": "Hmph. Nobody here..."
  },
  {
   "id": "AV02_04.06.00cd",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.06.00dc",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV02_04.06.097b",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.06.09b1",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.06.0a06",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.06.0a2e",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.06.0b1b",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_04.07.0027",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.07.0036",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_04.07.0083",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_04.07.0089",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_04.07.00a2",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.07.00b1",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_04.07.00eb",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.07.00fa",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか？",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_04.07.0142",
   "box": "plaque",
   "jp": "外に出る",
-  "en": ""
+  "en": "Go outside"
  },
  {
   "id": "AV02_04.07.015f",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.07.016e",
   "box": "say",
   "speaker": "楊喘",
   "jp": "よし！　外に出るとしましょう。",
-  "en": ""
+  "en": "Right! Let us go outside."
  },
  {
   "id": "AV02_04.07.0a40",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.07.0a76",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.07.0acb",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.07.0af3",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.07.0be0",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_04.08.00aa",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_04.08.00b0",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_04.08.00c9",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.00d8",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここには、誰もいないようですね。",
-  "en": ""
+  "en": "There seems to be no one here."
  },
  {
   "id": "AV02_04.08.0130",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.0143",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "楊喘、四聖はどんな手を使ってくるか[nl]わからん。おまえなら大丈夫だと思うが油断は[nl]禁物だ。さあ、汗を流して行くがいい。",
-  "en": ""
+  "en": "Yozen, there is no telling what the Shisei will try. I am[nl]sure you will be fine, but never let your guard down.[nl]Now, go and work up a sweat."
  },
  {
   "id": "AV02_04.08.01d7",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.01e6",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_04.08.023a",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_04.08.0244",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_04.08.024a",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV02_04.08.0267",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.0276",
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": ""
+  "en": "Please, Teacher!! I am ready to begin at any time!!"
  },
  {
   "id": "AV02_04.08.03e6",
   "box": "say",
   "speaker": "楊喘",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_04.08.042e",
   "box": "say",
   "speaker": "楊喘",
   "jp": "宝貝「渦雲幡」を入手！",
-  "en": ""
+  "en": "Obtained the paope Kaunhan!"
  },
  {
   "id": "AV02_04.08.0478",
   "box": "say",
   "speaker": "楊喘",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_04.08.04c0",
   "box": "say",
   "speaker": "楊喘",
   "jp": "宝貝「寧心掲弓旗」を入手！",
-  "en": ""
+  "en": "Obtained the paope Neishin Flag!"
  },
  {
   "id": "AV02_04.08.050e",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV02_04.08.055a",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「月餅」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Mooncake\"!"
  },
  {
   "id": "AV02_04.08.05a6",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV02_04.08.05f2",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_04.08.0647",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.065a",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "よくやったな、楊喘。[nl]この調子で次もがんばるがよい。",
-  "en": ""
+  "en": "Well done, Yozen. Keep it up next time, too."
  },
  {
   "id": "AV02_04.08.06d1",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.06e4",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "どうした、楊喘？[nl]そんなことでは、金鰲島の妖怪仙人どもに[nl]足元をすくわれるぞ。もう一度やって行くか？",
-  "en": ""
+  "en": "What is the matter, Yozen? At this rate, the yokai[nl]sennin of Kingo Island will trip you up. Care to give it[nl]another try?"
  },
  {
   "id": "AV02_04.08.0768",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.0777",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_04.08.07b0",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.07bf",
   "box": "say",
   "speaker": "楊喘",
   "jp": "すいませんが、詳しい修行方法を[nl]教えていただけませんか？",
-  "en": ""
+  "en": "Forgive me, but could you explain the training in[nl]detail?"
  },
  {
   "id": "AV02_04.08.0817",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.082a",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "わかった。説明しよう。[01][04]これは、おまえの宝貝・哮天犬で[nl]ターゲットを狙い撃ちする修行だ。[01][04]９つ並んだパネルが回転し、間違った絵柄が[nl]現れる。方向キーで狙いをつけ、○ボタンで[nl]撃ち抜くのだ。[01][04]制限時間内に５０枚撃つことができれば成功だ。[nl]ただし、正しい絵のパネルを撃つとミスとなり、[nl]体力（仙桃）を失う。",
-  "en": ""
+  "en": "Very well. I shall explain.[01][04]In this training, you pick off targets with your paope,[nl]Kotenken.[01][04]Nine panels in a grid will spin around, and wrong[nl]pictures will appear. Aim with the directional buttons[nl]and shoot them with the ○ button.[01][04]Hit 50 panels within the time limit and you succeed. But[nl]shooting a panel with the right picture is a miss, and[nl]costs you strength (Sento)."
  },
  {
   "id": "AV02_04.08.0978",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.098b",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "仙桃がなくなったり、時間内に５０枚の[nl]パネルを撃てなければ修行は失敗だ。[01][04]また、修行中に良い成績をあげれば、[nl]特別ステージに挑戦することもできる。[nl]説明は以上だ。わかったか？",
-  "en": ""
+  "en": "If you run out of Sento, or fail to hit 50 panels in time,[nl]you fail the training.[01][04]Also, if you do well, you can take on a special stage.[nl]That is all. Is it clear?"
  },
  {
   "id": "AV02_04.08.0a5b",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.0a6a",
   "box": "say",
   "speaker": "楊喘",
   "jp": "はい、師匠。[nl]ミスをせずに、５０枚撃てば良いのですね。",
-  "en": ""
+  "en": "Yes, Teacher. I am to hit 50 panels without any misses,[nl]correct?"
  },
  {
   "id": "AV02_04.08.0ac0",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.0ad3",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "そうだ。[nl]くれぐれもパネルを良く見て撃つのだぞ。",
-  "en": ""
+  "en": "Correct. Be sure to look closely at the panels before[nl]you shoot."
  },
  {
   "id": "AV02_04.08.0b23",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.0b32",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_04.08.0b6b",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.0b7a",
   "box": "say",
   "speaker": "楊喘",
   "jp": "すいません、師匠。[nl]今回はやめておきます。[nl]またよろしくお願いします。",
-  "en": ""
+  "en": "I am sorry, Teacher. I will pass this time. I hope to[nl]train with you again soon."
  },
  {
   "id": "AV02_04.08.0bfd",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.0c10",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "楊喘、四聖はどんな手を使ってくるか[nl]わからん。おまえなら大丈夫だと思うが油断は[nl]禁物だ。さあ、汗を流して行くがいい。",
-  "en": ""
+  "en": "Yozen, there is no telling what the Shisei will try. I am[nl]sure you will be fine, but never let your guard down.[nl]Now, go and work up a sweat."
  },
  {
   "id": "AV02_04.08.0ca4",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.0cb3",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_04.08.0d07",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_04.08.0d11",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_04.08.0d17",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV02_04.08.0d34",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.0d43",
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": ""
+  "en": "Please, Teacher!! I am ready to begin at any time!!"
  },
  {
   "id": "AV02_04.08.0eb3",
   "box": "say",
   "speaker": "楊喘",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_04.08.0efb",
   "box": "say",
   "speaker": "楊喘",
   "jp": "宝貝「墳土杵」を入手！",
-  "en": ""
+  "en": "Obtained the paope Fundosho!"
  },
  {
   "id": "AV02_04.08.0f45",
   "box": "say",
   "speaker": "楊喘",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_04.08.0f8d",
   "box": "say",
   "speaker": "楊喘",
   "jp": "宝貝「旗門」を入手！",
-  "en": ""
+  "en": "Obtained the paope Kimon!"
  },
  {
   "id": "AV02_04.08.0fd5",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV02_04.08.1021",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「巨大月餅」を入手！",
-  "en": ""
+  "en": "Obtained a Giant Mooncake!"
  },
  {
   "id": "AV02_04.08.1071",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_04.08.10c1",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙丹」を入手！",
-  "en": ""
+  "en": "Obtained a Sentan!"
  },
  {
   "id": "AV02_04.08.1112",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.1125",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "よくやったな、楊喘。[nl]この調子で次もがんばるがよい。",
-  "en": ""
+  "en": "Well done, Yozen. Keep it up next time, too."
  },
  {
   "id": "AV02_04.08.119c",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.11af",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "どうした、楊喘？[nl]そんなことでは、金鰲島の妖怪仙人どもに[nl]足元をすくわれるぞ。もう一度やって行くか？",
-  "en": ""
+  "en": "What is the matter, Yozen? At this rate, the yokai[nl]sennin of Kingo Island will trip you up. Care to give it[nl]another try?"
  },
  {
   "id": "AV02_04.08.1233",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.1242",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_04.08.127b",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.128a",
   "box": "say",
   "speaker": "楊喘",
   "jp": "すいませんが、詳しい修行方法を[nl]教えていただけませんか？",
-  "en": ""
+  "en": "Forgive me, but could you explain the training in[nl]detail?"
  },
  {
   "id": "AV02_04.08.12e2",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.12f5",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "わかった。説明しよう。[01][04]これまで通り、おまえの宝貝・哮天犬で[nl]ターゲットを狙い撃ちする修行だ。[01][04]９つ並んだパネルが回転し、間違った絵柄が[nl]現れる。方向キーで狙いをつけ、○ボタンで[nl]撃ち抜くのだ。[01][04]制限時間内に６５枚撃つことができれば成功だ。[nl]ただし、正しい絵のパネルを撃つとミスとなり、[nl]体力（仙桃）を失う。",
-  "en": ""
+  "en": "Very well. Let me explain.[01][04]As before, you will train by shooting targets with your[nl]paope, Kotenken.[01][04]Nine panels in a grid will spin and show wrong pictures.[nl]Aim with the directional buttons and shoot them down[nl]with the ○ button.[01][04]Shoot 65 panels within the time limit and you succeed.[nl]But if you shoot a panel with the right picture, it is a[nl]miss and costs you health (a Sento)."
  },
  {
   "id": "AV02_04.08.1449",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.145c",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "仙桃がなくなったり、時間内に６５枚の[nl]パネルを撃てなければ修行は失敗だ。[01][04]また、修行中に良い成績をあげれば、[nl]特別ステージに挑戦することもできる。[nl]説明は以上だ。わかったか？",
-  "en": ""
+  "en": "If you run out of Sento, or can't shoot 65 panels in[nl]time, the training is a failure.[01][04]And if you do well in training, you may also try a[nl]special stage. That is all. Do you understand?"
  },
  {
   "id": "AV02_04.08.152c",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.153b",
   "box": "say",
   "speaker": "楊喘",
   "jp": "はい、師匠。[nl]ミスをせずに、６５枚撃てば良いのですね。",
-  "en": ""
+  "en": "Yes, Teacher. The aim is to shoot 65 panels without a[nl]miss, correct?"
  },
  {
   "id": "AV02_04.08.1591",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.15a4",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "そうだ。[nl]くれぐれもパネルを良く見て撃つのだぞ。",
-  "en": ""
+  "en": "Correct. Be sure to look closely at the panels before[nl]you shoot."
  },
  {
   "id": "AV02_04.08.15f4",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.1603",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_04.08.163c",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.164b",
   "box": "say",
   "speaker": "楊喘",
   "jp": "すいません、師匠。[nl]今回はやめておきます。[nl]またよろしくお願いします。",
-  "en": ""
+  "en": "I am sorry, Teacher. I will pass this time. I hope to[nl]train with you again soon."
  },
  {
   "id": "AV02_04.08.16ce",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.16e1",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "楊喘、四聖はどんな手を使ってくるか[nl]わからん。おまえなら大丈夫だと思うが油断は[nl]禁物だ。さあ、汗を流して行くがいい。",
-  "en": ""
+  "en": "Yozen, there is no telling what the Shisei will try. I am[nl]sure you will be fine, but never let your guard down.[nl]Now, go and work up a sweat."
  },
  {
   "id": "AV02_04.08.1775",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.1784",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_04.08.17d8",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_04.08.17e2",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_04.08.17e8",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV02_04.08.1805",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.1814",
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": ""
+  "en": "Please, Teacher!! I am ready to begin at any time!!"
  },
  {
   "id": "AV02_04.08.1984",
   "box": "say",
   "speaker": "楊喘",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_04.08.19cc",
   "box": "say",
   "speaker": "楊喘",
   "jp": "宝貝「斬仙剣」を入手！",
-  "en": ""
+  "en": "Obtained the paope Zansenken!"
  },
  {
   "id": "AV02_04.08.1a16",
   "box": "say",
   "speaker": "楊喘",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_04.08.1a5e",
   "box": "say",
   "speaker": "楊喘",
   "jp": "宝貝「芯心磨車」を入手！",
-  "en": ""
+  "en": "Obtained the paope Shin Masha!"
  },
  {
   "id": "AV02_04.08.1aaa",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_04.08.1afa",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「銘菓・満月」を入手！",
-  "en": ""
+  "en": "Obtained a Full Moon Cake!"
  },
  {
   "id": "AV02_04.08.1b4c",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙桃エキス」を入手！",
-  "en": ""
+  "en": "Obtained Sento Extract!"
  },
  {
   "id": "AV02_04.08.1b9e",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「銀仙丹」を入手！",
-  "en": ""
+  "en": "Obtained a Silver Sentan!"
  },
  {
   "id": "AV02_04.08.1bf1",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.1c04",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "よくやったな、楊喘。[nl]この調子で次もがんばるがよい。",
-  "en": ""
+  "en": "Well done, Yozen. Keep it up next time, too."
  },
  {
   "id": "AV02_04.08.1c7b",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.1c8e",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "どうした、楊喘？[nl]そんなことでは、金鰲島の妖怪仙人どもに[nl]足元をすくわれるぞ。もう一度やって行くか？",
-  "en": ""
+  "en": "What is the matter, Yozen? At this rate, the yokai[nl]sennin of Kingo Island will trip you up. Care to give it[nl]another try?"
  },
  {
   "id": "AV02_04.08.1d12",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.1d21",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_04.08.1d5a",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.1d69",
   "box": "say",
   "speaker": "楊喘",
   "jp": "すいませんが、詳しい修行方法を[nl]教えていただけませんか？",
-  "en": ""
+  "en": "Forgive me, but could you explain the training in[nl]detail?"
  },
  {
   "id": "AV02_04.08.1dc1",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.1dd4",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "わかった。説明しよう。[01][04]これまで通り、おまえの宝貝・哮天犬で[nl]ターゲットを狙い撃ちする修行だ。[01][04]９つ並んだパネルが回転し、間違った絵柄が[nl]現れる。方向キーで狙いをつけ、○ボタンで[nl]撃ち抜くのだ。[01][04]制限時間内に８０枚撃つことができれば成功だ。[nl]ただし、正しい絵のパネルを撃つとミスとなり、[nl]体力（仙桃）を失う。",
-  "en": ""
+  "en": "Very well. Let me explain.[01][04]As before, you will train by shooting targets with your[nl]paope, Kotenken.[01][04]Nine panels in a grid will spin and show wrong pictures.[nl]Aim with the directional buttons and shoot them down[nl]with the ○ button.[01][04]Shoot 80 panels within the time limit and you succeed.[nl]But if you shoot a panel with the right picture, it is a[nl]miss and costs you health (a Sento)."
  },
  {
   "id": "AV02_04.08.1f28",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.1f3b",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "仙桃がなくなったり、時間内に８０枚の[nl]パネルを撃てなければ修行は失敗だ。[01][04]また、修行中に良い成績をあげれば、[nl]特別ステージに挑戦することもできる。[nl]説明は以上だ。わかったか？",
-  "en": ""
+  "en": "If you run out of Sento, or can't shoot 80 panels in[nl]time, the training is a failure.[01][04]And if you do well in training, you may also try a[nl]special stage. That is all. Do you understand?"
  },
  {
   "id": "AV02_04.08.200b",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.201a",
   "box": "say",
   "speaker": "楊喘",
   "jp": "はい、師匠。[nl]ミスをせずに、８０枚撃てば良いのですね。[nl]少々骨が折れそうですが……",
-  "en": ""
+  "en": "Yes, Teacher. I must shoot 80 panels without a miss,[nl]correct? That sounds like rather hard work, but..."
  },
  {
   "id": "AV02_04.08.208c",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.209f",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "うむ。[nl]だが、おまえならできるはずだ。[nl]くれぐれもパネルを良く見て撃つのだぞ。",
-  "en": ""
+  "en": "Indeed. But I know you can do it. Just be sure to look[nl]at each panel carefully before you shoot."
  },
  {
   "id": "AV02_04.08.210d",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.211c",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_04.08.2155",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.2164",
   "box": "say",
   "speaker": "楊喘",
   "jp": "すいません、師匠。[nl]今回はやめておきます。[nl]またよろしくお願いします。",
-  "en": ""
+  "en": "I am sorry, Teacher. I will pass this time. I hope to[nl]train with you again soon."
  },
  {
   "id": "AV02_04.08.21e7",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.21fa",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "楊喘、四聖はどんな手を使ってくるか[nl]わからん。おまえなら大丈夫だと思うが油断は[nl]禁物だ。さあ、汗を流して行くがいい。",
-  "en": ""
+  "en": "Yozen, there is no telling what the Shisei will try. I am[nl]sure you will be fine, but never let your guard down.[nl]Now, go and work up a sweat."
  },
  {
   "id": "AV02_04.08.228e",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.229d",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_04.08.22f1",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_04.08.22fb",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_04.08.2301",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV02_04.08.231e",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.232d",
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": ""
+  "en": "Please, Teacher!! I am ready to begin at any time!!"
  },
  {
   "id": "AV02_04.08.249d",
   "box": "say",
   "speaker": "楊喘",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_04.08.24e5",
   "box": "say",
   "speaker": "楊喘",
   "jp": "宝貝「七宝妙樹」を入手！",
-  "en": ""
+  "en": "Obtained the paope Shippo Tree!"
  },
  {
   "id": "AV02_04.08.2531",
   "box": "say",
   "speaker": "楊喘",
   "jp": "楊喘はレベルアップ！",
-  "en": ""
+  "en": "Yozen leveled up!"
  },
  {
   "id": "AV02_04.08.2579",
   "box": "say",
   "speaker": "楊喘",
   "jp": "宝貝「導仙珠」を入手！",
-  "en": ""
+  "en": "Obtained the paope Dosenju!"
  },
  {
   "id": "AV02_04.08.25c3",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「銘菓・満月」を入手！",
-  "en": ""
+  "en": "Obtained a Full Moon Cake!"
  },
  {
   "id": "AV02_04.08.2615",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「仙桃・豊満」を入手！",
-  "en": ""
+  "en": "Obtained Homan Sento!"
  },
  {
   "id": "AV02_04.08.2667",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「金仙丹」を入手！",
-  "en": ""
+  "en": "Obtained Gold Sentan!"
  },
  {
   "id": "AV02_04.08.26b5",
   "box": "say",
   "speaker": "楊喘",
   "jp": "アイテム「復活の玉」を入手！",
-  "en": ""
+  "en": "Obtained Revival Orb!"
  },
  {
   "id": "AV02_04.08.270a",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.271d",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "よくやったな、楊喘。[nl]この調子で次もがんばるがよい。",
-  "en": ""
+  "en": "Well done, Yozen. Keep it up next time, too."
  },
  {
   "id": "AV02_04.08.2794",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.27a7",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "どうした、楊喘？[nl]そんなことでは、金鰲島の妖怪仙人どもに[nl]足元をすくわれるぞ。もう一度やって行くか？",
-  "en": ""
+  "en": "What is the matter, Yozen? At this rate, the yokai[nl]sennin of Kingo Island will trip you up. Care to give it[nl]another try?"
  },
  {
   "id": "AV02_04.08.282b",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.283a",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_04.08.2873",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.2882",
   "box": "say",
   "speaker": "楊喘",
   "jp": "すいませんが、詳しい修行方法を[nl]教えていただけませんか？",
-  "en": ""
+  "en": "Forgive me, but could you explain the training in[nl]detail?"
  },
  {
   "id": "AV02_04.08.28da",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.28ed",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "わかった。説明しよう。[01][04]これまで通り、おまえの宝貝・哮天犬で[nl]ターゲットを狙い撃ちする修行だ。[01][04]９つ並んだパネルが回転し、間違った絵柄が[nl]現れる。方向キーで狙いをつけ、○ボタンで[nl]撃ち抜くのだ。[01][04]制限時間内に９５枚撃つことが成功の条件だ。[nl]ただし、正しい絵のパネルを撃つとミスとなり、[nl]体力（仙桃）を失う。",
-  "en": ""
+  "en": "Very well. Let me explain.[01][04]As before, you will train by shooting targets with your[nl]paope, Kotenken.[01][04]Nine panels in a grid will spin and show wrong pictures.[nl]Aim with the directional buttons and shoot them down[nl]with the ○ button.[01][04]To succeed, you must shoot 95 panels within the time[nl]limit. But if you shoot a panel with the right picture, it[nl]is a miss and costs you health (a Sento)."
  },
  {
   "id": "AV02_04.08.2a3f",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.2a52",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "仙桃がなくなったり、時間内に９５枚の[nl]パネルを撃てなければ修行は失敗だ。[01][04]また、修行中に良い成績をあげれば、[nl]特別ステージに挑戦することもできる。[nl]説明は以上だ。わかったか？",
-  "en": ""
+  "en": "If you run out of Sento, or can't shoot 95 panels in[nl]time, the training is a failure.[01][04]And if you do well in training, you may also try a[nl]special stage. That is all. Do you understand?"
  },
  {
   "id": "AV02_04.08.2b22",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.2b31",
   "box": "say",
   "speaker": "楊喘",
   "jp": "はい、師匠。[nl]９５枚とは、これまた厳しい条件ですね。[nl]ですが、これも自分の力を高めるため……",
-  "en": ""
+  "en": "Yes, Teacher. 95 panels is quite a challenge. But if it[nl]will make me stronger..."
  },
  {
   "id": "AV02_04.08.2bad",
   "box": "name",
   "jp": "[04]玉鼎真人",
-  "en": ""
+  "en": "[04]Gyokutei Shinjin"
  },
  {
   "id": "AV02_04.08.2bc0",
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "うむ。[nl]おまえならできるはずだ。[nl]くれぐれもパネルを良く見て撃つのだぞ。",
-  "en": ""
+  "en": "Indeed. I know you can do it. Just be sure to look at[nl]each panel carefully before you shoot."
  },
  {
   "id": "AV02_04.08.2c2d",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.2c3c",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか……",
-  "en": ""
+  "en": "Now, what shall I do..."
  },
  {
   "id": "AV02_04.08.2c75",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.08.2c84",
   "box": "say",
   "speaker": "楊喘",
   "jp": "すいません、師匠。[nl]今回はやめておきます。[nl]またよろしくお願いします。",
-  "en": ""
+  "en": "I am sorry, Teacher. I will pass this time. I hope to[nl]train with you again soon."
  },
  {
   "id": "AV02_04.08.356a",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.08.35a0",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.08.35f5",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.08.361d",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.08.370a",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_04.09.0087",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.009a",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "拿澤……四聖は、キミの求める『強いヤツ』だ。[nl]思う存分戦うためにも、修行を[nl]十分にやっておくといい。さあ、始めよう！",
-  "en": ""
+  "en": "Nataku... The Shisei are the 'strong ones' you've been[nl]looking for. If you want to fight them to your heart's[nl]content, you'd better get plenty of training in.[01][04]Now, let's begin!"
  },
  {
   "id": "AV02_04.09.012e",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.013d",
   "box": "say",
   "speaker": "拿澤",
   "jp": "黙れ。[nl]さっさと修行を始めろ。",
-  "en": ""
+  "en": "Shut up. Start the training."
  },
  {
   "id": "AV02_04.09.017b",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.018e",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "は、はい……",
-  "en": ""
+  "en": "Y-yes, sir..."
  },
  {
   "id": "AV02_04.09.01dc",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_04.09.01e6",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_04.09.01ec",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV02_04.09.0215",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.0224",
   "box": "say",
   "speaker": "拿澤",
   "jp": "よし！　準備ＯＫだ。",
-  "en": ""
+  "en": "Good. I'm ready."
  },
  {
   "id": "AV02_04.09.0289",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.0298",
   "box": "say",
   "speaker": "拿澤",
   "jp": "その前に修行方法を教えろ！",
-  "en": ""
+  "en": "First, tell me how it works."
  },
  {
   "id": "AV02_04.09.02d2",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.02e5",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "ルールは簡単！[nl]普通のバトルと同じように戦って[nl]敵を倒すだけだよ。[01][04]ただし、時間制限があるんだ。[nl]今回の修行は、３ターン以内に[nl]敵を倒すんだ。",
-  "en": ""
+  "en": "The rules are simple! Just fight as you would in a[nl]normal battle and beat the enemy.[01][04]There's a time limit, though. In this training, you have[nl]to beat the enemy within 3 turns."
  },
  {
   "id": "AV02_04.09.0395",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.03a4",
   "box": "say",
   "speaker": "拿澤",
   "jp": "３ターン以内に倒せばいいんだな？",
-  "en": ""
+  "en": "Beat him within 3 turns. That's all?"
  },
  {
   "id": "AV02_04.09.03e4",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.03f7",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "その通りだよ、拿澤。",
-  "en": ""
+  "en": "That's right, Nataku."
  },
  {
   "id": "AV02_04.09.0430",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.043f",
   "box": "say",
   "speaker": "拿澤",
   "jp": "いや、やっぱりやめておく。",
-  "en": ""
+  "en": "No. Forget it."
  },
  {
   "id": "AV02_04.09.057f",
   "box": "say",
   "speaker": "拿澤",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV02_04.09.05c7",
   "box": "say",
   "speaker": "拿澤",
   "jp": "宝貝「旋渦鑑」を入手！",
-  "en": ""
+  "en": "Obtained the paope Senkakan!"
  },
  {
   "id": "AV02_04.09.0611",
   "box": "say",
   "speaker": "拿澤",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV02_04.09.0659",
   "box": "say",
   "speaker": "拿澤",
   "jp": "宝貝「陰陽鏡」を入手！",
-  "en": ""
+  "en": "Obtained the paope Onmyokyo!"
  },
  {
   "id": "AV02_04.09.06a3",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV02_04.09.06ef",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「月餅」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Mooncake\"!"
  },
  {
   "id": "AV02_04.09.073b",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV02_04.09.0787",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_04.09.07dc",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.07ef",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "さすが、拿澤。[nl]クリアだよ！",
-  "en": ""
+  "en": "That's my Nataku. You cleared it!"
  },
  {
   "id": "AV02_04.09.084e",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.0861",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "うーん、惜しかったね……[nl]もういちどやってみるかい？",
-  "en": ""
+  "en": "Hmm, so close... Want to give it another try?"
  },
  {
   "id": "AV02_04.09.08cd",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.08e0",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "拿澤……四聖は、キミの求める『強いヤツ』だ。[nl]思う存分戦うためにも、修行を[nl]十分にやっておくといい。さあ、始めよう！",
-  "en": ""
+  "en": "Nataku... The Shisei are the 'strong ones' you've been[nl]looking for. If you want to fight them to your heart's[nl]content, you'd better get plenty of training in.[01][04]Now, let's begin!"
  },
  {
   "id": "AV02_04.09.0974",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.0983",
   "box": "say",
   "speaker": "拿澤",
   "jp": "黙れ。[nl]さっさと修行を始めろ。",
-  "en": ""
+  "en": "Shut up. Start the training."
  },
  {
   "id": "AV02_04.09.09c1",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.09d4",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "は、はい……",
-  "en": ""
+  "en": "Y-yes, sir..."
  },
  {
   "id": "AV02_04.09.0a1a",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_04.09.0a24",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_04.09.0a2a",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV02_04.09.0a53",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.0a62",
   "box": "say",
   "speaker": "拿澤",
   "jp": "よし！　準備ＯＫだ。",
-  "en": ""
+  "en": "Good. I'm ready."
  },
  {
   "id": "AV02_04.09.0ac7",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.0ad6",
   "box": "say",
   "speaker": "拿澤",
   "jp": "その前に修行方法を教えろ！",
-  "en": ""
+  "en": "First, tell me how it works."
  },
  {
   "id": "AV02_04.09.0b10",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.0b23",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "ルールは簡単！[nl]普通のバトルと同じように戦って[nl]敵を倒すだけだよ。[01][04]ただし、時間制限があるんだ。[nl]今回の修行は、５ターン以内に[nl]敵を倒すんだ。",
-  "en": ""
+  "en": "The rules are simple! Just fight as you would in a[nl]normal battle and beat the enemy.[01][04]There's a time limit, though. In this training, you have[nl]to beat the enemy within 5 turns."
  },
  {
   "id": "AV02_04.09.0bd3",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.0be2",
   "box": "say",
   "speaker": "拿澤",
   "jp": "５ターン以内に倒せばいいんだな？",
-  "en": ""
+  "en": "Beat him within 5 turns. That's all?"
  },
  {
   "id": "AV02_04.09.0c22",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.0c35",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "その通りだよ、拿澤。",
-  "en": ""
+  "en": "That's right, Nataku."
  },
  {
   "id": "AV02_04.09.0c6e",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.0c7d",
   "box": "say",
   "speaker": "拿澤",
   "jp": "いや、やっぱりやめておく。",
-  "en": ""
+  "en": "No. Forget it."
  },
  {
   "id": "AV02_04.09.0dbd",
   "box": "say",
   "speaker": "拿澤",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV02_04.09.0e05",
   "box": "say",
   "speaker": "拿澤",
   "jp": "宝貝「四水弓」を入手！",
-  "en": ""
+  "en": "Obtained the paope Shisuikyu!"
  },
  {
   "id": "AV02_04.09.0e4f",
   "box": "say",
   "speaker": "拿澤",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV02_04.09.0e97",
   "box": "say",
   "speaker": "拿澤",
   "jp": "宝貝「煉心尺」を入手！",
-  "en": ""
+  "en": "Obtained the paope Renshinjaku!"
  },
  {
   "id": "AV02_04.09.0ee1",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV02_04.09.0f2d",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「巨大月餅」を入手！",
-  "en": ""
+  "en": "Obtained a Giant Mooncake!"
  },
  {
   "id": "AV02_04.09.0f7d",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「銀仙丹」を入手！",
-  "en": ""
+  "en": "Obtained a Silver Sentan!"
  },
  {
   "id": "AV02_04.09.0fcb",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「仙桃エキス」を入手！",
-  "en": ""
+  "en": "Obtained Sento Extract!"
  },
  {
   "id": "AV02_04.09.1022",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.1035",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "さすが、拿澤。[nl]クリアだよ！",
-  "en": ""
+  "en": "That's my Nataku. You cleared it!"
  },
  {
   "id": "AV02_04.09.1094",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.10a7",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "うーん、惜しかったね……[nl]もういちどやってみるかい？",
-  "en": ""
+  "en": "Hmm, so close... Want to give it another try?"
  },
  {
   "id": "AV02_04.09.1113",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.1126",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "拿澤……四聖は、キミの求める『強いヤツ』だ。[nl]思う存分戦うためにも、修行を[nl]十分にやっておくといい。さあ、始めよう！",
-  "en": ""
+  "en": "Nataku... The Shisei are the 'strong ones' you've been[nl]looking for. If you want to fight them to your heart's[nl]content, you'd better get plenty of training in.[01][04]Now, let's begin!"
  },
  {
   "id": "AV02_04.09.11ba",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.11c9",
   "box": "say",
   "speaker": "拿澤",
   "jp": "黙れ。[nl]さっさと修行を始めろ。",
-  "en": ""
+  "en": "Shut up. Start the training."
  },
  {
   "id": "AV02_04.09.1207",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.121a",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "は、はい……",
-  "en": ""
+  "en": "Y-yes, sir..."
  },
  {
   "id": "AV02_04.09.1260",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_04.09.126a",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_04.09.1270",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV02_04.09.1299",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.12a8",
   "box": "say",
   "speaker": "拿澤",
   "jp": "よし！　準備ＯＫだ。",
-  "en": ""
+  "en": "Good. I'm ready."
  },
  {
   "id": "AV02_04.09.130d",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.131c",
   "box": "say",
   "speaker": "拿澤",
   "jp": "その前に修行方法を教えろ！",
-  "en": ""
+  "en": "First, tell me how it works."
  },
  {
   "id": "AV02_04.09.1356",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.1369",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "ルールは簡単！[nl]普通のバトルと同じように戦って[nl]敵を倒すだけだよ。[01][04]ただし、時間制限があるんだ。[nl]今回の修行は、７ターン以内に[nl]敵を倒すんだ。",
-  "en": ""
+  "en": "The rules are simple! Just fight as you would in a[nl]normal battle and beat the enemy.[01][04]There's a time limit, though. In this training, you have[nl]to beat the enemy within 7 turns."
  },
  {
   "id": "AV02_04.09.1419",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.1428",
   "box": "say",
   "speaker": "拿澤",
   "jp": "７ターン以内に倒せばいいんだな？",
-  "en": ""
+  "en": "Beat him within 7 turns. That's all?"
  },
  {
   "id": "AV02_04.09.1468",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.147b",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "その通りだよ、拿澤。",
-  "en": ""
+  "en": "That's right, Nataku."
  },
  {
   "id": "AV02_04.09.14b4",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.14c3",
   "box": "say",
   "speaker": "拿澤",
   "jp": "いや、やっぱりやめておく。",
-  "en": ""
+  "en": "No. Forget it."
  },
  {
   "id": "AV02_04.09.1603",
   "box": "say",
   "speaker": "拿澤",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV02_04.09.164b",
   "box": "say",
   "speaker": "拿澤",
   "jp": "宝貝「七星杓」を入手！",
-  "en": ""
+  "en": "Obtained the paope Shichisei!"
  },
  {
   "id": "AV02_04.09.1695",
   "box": "say",
   "speaker": "拿澤",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV02_04.09.16dd",
   "box": "say",
   "speaker": "拿澤",
   "jp": "宝貝「桃仙旗」を入手！",
-  "en": ""
+  "en": "Obtained the paope Tosenki!"
  },
  {
   "id": "AV02_04.09.1727",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_04.09.1777",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「仙丹」を入手！",
-  "en": ""
+  "en": "Obtained a Sentan!"
  },
  {
   "id": "AV02_04.09.17c3",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「銘菓・満月」を入手！",
-  "en": ""
+  "en": "Obtained a Full Moon Cake!"
  },
  {
   "id": "AV02_04.09.1815",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「巨大月餅」を入手！",
-  "en": ""
+  "en": "Obtained a Giant Mooncake!"
  },
  {
   "id": "AV02_04.09.186a",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.187d",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "さすが、拿澤。[nl]クリアだよ！",
-  "en": ""
+  "en": "That's my Nataku. You cleared it!"
  },
  {
   "id": "AV02_04.09.18dc",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.18ef",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "うーん、惜しかったね……[nl]もういちどやってみるかい？",
-  "en": ""
+  "en": "Hmm, so close... Want to give it another try?"
  },
  {
   "id": "AV02_04.09.195b",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.196e",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "拿澤……四聖は、キミの求める『強いヤツ』だ。[nl]思う存分戦うためにも、修行を[nl]十分にやっておくといい。さあ、始めよう！",
-  "en": ""
+  "en": "Nataku... The Shisei are the 'strong ones' you've been[nl]looking for. If you want to fight them to your heart's[nl]content, you'd better get plenty of training in.[01][04]Now, let's begin!"
  },
  {
   "id": "AV02_04.09.1a02",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.1a11",
   "box": "say",
   "speaker": "拿澤",
   "jp": "黙れ。[nl]さっさと修行を始めろ。",
-  "en": ""
+  "en": "Shut up. Start the training."
  },
  {
   "id": "AV02_04.09.1a4f",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.1a62",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "は、はい……",
-  "en": ""
+  "en": "Y-yes, sir..."
  },
  {
   "id": "AV02_04.09.1aa8",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_04.09.1ab2",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_04.09.1ab8",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV02_04.09.1ae1",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.1af0",
   "box": "say",
   "speaker": "拿澤",
   "jp": "よし！　準備ＯＫだ。",
-  "en": ""
+  "en": "Good. I'm ready."
  },
  {
   "id": "AV02_04.09.1b55",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.1b64",
   "box": "say",
   "speaker": "拿澤",
   "jp": "その前に修行方法を教えろ！",
-  "en": ""
+  "en": "First, tell me how it works."
  },
  {
   "id": "AV02_04.09.1b9e",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.1bb1",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "ルールは簡単！[nl]普通のバトルと同じように戦って[nl]敵を倒すだけだよ。[01][04]ただし、時間制限があるんだ。[nl]今回の修行は、７ターン以内に[nl]敵を倒すんだ。",
-  "en": ""
+  "en": "The rules are simple! Just fight as you would in a[nl]normal battle and beat the enemy.[01][04]There's a time limit, though. In this training, you have[nl]to beat the enemy within 7 turns."
  },
  {
   "id": "AV02_04.09.1c61",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.1c70",
   "box": "say",
   "speaker": "拿澤",
   "jp": "７ターン以内に倒せばいいんだな？",
-  "en": ""
+  "en": "Beat him within 7 turns. That's all?"
  },
  {
   "id": "AV02_04.09.1cb0",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.1cc3",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "その通りだよ、拿澤。",
-  "en": ""
+  "en": "That's right, Nataku."
  },
  {
   "id": "AV02_04.09.1cfc",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.09.1d0b",
   "box": "say",
   "speaker": "拿澤",
   "jp": "いや、やっぱりやめておく。",
-  "en": ""
+  "en": "No. Forget it."
  },
  {
   "id": "AV02_04.09.1e4b",
   "box": "say",
   "speaker": "拿澤",
   "jp": "宝貝「火尖鎗」を入手！",
-  "en": ""
+  "en": "Obtained the paope Kasenso!"
  },
  {
   "id": "AV02_04.09.1e95",
   "box": "say",
   "speaker": "拿澤",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV02_04.09.1edd",
   "box": "say",
   "speaker": "拿澤",
   "jp": "宝貝「四象八卦衣」を入手！",
-  "en": ""
+  "en": "Obtained the paope Hakke Robe!"
  },
  {
   "id": "AV02_04.09.1f2b",
   "box": "say",
   "speaker": "拿澤",
   "jp": "拿澤はレベルアップ！",
-  "en": ""
+  "en": "Nataku leveled up!"
  },
  {
   "id": "AV02_04.09.1f73",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「銘菓・満月」を入手！",
-  "en": ""
+  "en": "Obtained a Full Moon Cake!"
  },
  {
   "id": "AV02_04.09.1fc5",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「仙桃・豊満」を入手！",
-  "en": ""
+  "en": "Obtained Homan Sento!"
  },
  {
   "id": "AV02_04.09.2017",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「金仙丹」を入手！",
-  "en": ""
+  "en": "Obtained Gold Sentan!"
  },
  {
   "id": "AV02_04.09.2065",
   "box": "say",
   "speaker": "拿澤",
   "jp": "アイテム「復活の玉」を入手！",
-  "en": ""
+  "en": "Obtained Revival Orb!"
  },
  {
   "id": "AV02_04.09.20ba",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.20cd",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "さすが、拿澤。[nl]クリアだよ！",
-  "en": ""
+  "en": "That's my Nataku. You cleared it!"
  },
  {
   "id": "AV02_04.09.212c",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.09.213f",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "うーん、惜しかったね……[nl]もういちどやってみるかい？",
-  "en": ""
+  "en": "Hmm, so close... Want to give it another try?"
  },
  {
   "id": "AV02_04.09.2a0e",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.09.2a44",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.09.2a99",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.09.2ac1",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.09.2bae",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_04.0a.0027",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.0a.003a",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "拿澤、強敵の出現に備えて[nl]修行をしていかないかい？",
-  "en": ""
+  "en": "Nataku, how about some training, in case a strong[nl]enemy shows up?"
  },
  {
   "id": "AV02_04.0a.00ba",
   "box": "plaque",
   "jp": "修行",
-  "en": ""
+  "en": "Train"
  },
  {
   "id": "AV02_04.0a.00c0",
   "box": "plaque",
   "jp": "やめる",
-  "en": ""
+  "en": "Quit"
  },
  {
   "id": "AV02_04.0a.00c8",
   "box": "plaque",
   "jp": "陳塘関",
-  "en": ""
+  "en": "Chinto Pass"
  },
  {
   "id": "AV02_04.0a.00d0",
   "box": "plaque",
   "jp": "臨潼関",
-  "en": ""
+  "en": "Rindo Pass"
  },
  {
   "id": "AV02_04.0a.00d8",
   "box": "plaque",
   "jp": "穿雲関",
-  "en": ""
+  "en": "Senun Pass"
  },
  {
   "id": "AV02_04.0a.00f3",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.0a.0106",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "じゃあ、修行ステージへいってね。",
-  "en": ""
+  "en": "Then head on over to the training stage."
  },
  {
   "id": "AV02_04.0a.0172",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.0a.0185",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "じゃあ、修行ステージへいってね。",
-  "en": ""
+  "en": "Then head on over to the training stage."
  },
  {
   "id": "AV02_04.0a.01f1",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.0a.0204",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "じゃあ、修行ステージへいってね。",
-  "en": ""
+  "en": "Then head on over to the training stage."
  },
  {
   "id": "AV02_04.0a.0270",
   "box": "name",
   "jp": "[04]太乙真人",
-  "en": ""
+  "en": "[04]Taiitsu Shinjin"
  },
  {
   "id": "AV02_04.0a.0283",
   "box": "say",
   "speaker": "太乙真人",
   "jp": "じゃあ、仕方ないね。[nl]また、ここが必要になったら、[nl]いつでも修行をしに来るといいよ。",
-  "en": ""
+  "en": "Oh well, if you say so. When you need this place again,[nl]come and train anytime."
  },
  {
   "id": "AV02_04.0a.0b6d",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.0a.0ba3",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.0a.0bf8",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.0a.0c20",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.0a.0d0d",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_04.0b.0087",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.009e",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "武成王、四聖は強いぞっ！！[nl]強いヤツと戦うには１に修行、２に修行！！[nl]３、４も、５、６も修行だっ！！",
-  "en": ""
+  "en": "Buseio, the Shisei are strong!! To fight the strong, step[nl]one is training, and step two is training!! Three and[nl]four, five and six, it's all training!!"
  },
  {
   "id": "AV02_04.0b.013c",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_04.0b.0146",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_04.0b.014c",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV02_04.0b.016f",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0b.0180",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "俺ぁ、準備完了だ！！[nl]さあ、おっ始めようぜ！！",
-  "en": ""
+  "en": "I'm all set!! C'mon, let's get this started!!"
  },
  {
   "id": "AV02_04.0b.0204",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0b.0215",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "清虚道徳真君、修行方法を詳しく教えて[nl]もらえないか？",
-  "en": ""
+  "en": "Seikyo Dotoku Shinkun, mind tellin' me just how this[nl]trainin' works?"
  },
  {
   "id": "AV02_04.0b.0269",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.0280",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "わかった。これは、バッティング修行だ！[nl]方向キーの上下左右で矢印を動かして、空中に[nl]浮かぶ黄巾力士を狙いうちするんだっ！[01][04]制限時間内にすべての黄巾力士を破壊できれば[nl]修行は成功だ。ミスは何度したって構わない。[nl]制限時間内に全部破壊できなければ失敗だ。[01][04]打った球は、風向きや風速によって左右に流れ[nl]たり、遠くに飛びすぎたりする。風向きと風速[nl]を計算して矢印の方向を決めるのがコツだ！",
-  "en": ""
+  "en": "You got it. This is batting training! Move the arrow up,[nl]down, left and right with the directional buttons and[nl]take aim at the Kokin Rikishi floating in the air![01][04]Destroy every Kokin Rikishi within the time limit, and[nl]you pass. Miss as often as you like! But if any are left[nl]when time runs out, you fail.[01][04]The ball may drift left or right or fly too far, depending[nl]on the wind. The trick is to work out the wind's[nl]direction and speed before you set the arrow!"
  },
  {
   "id": "AV02_04.0b.0425",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0b.0436",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "いや、やっぱりやめておくぜ。[nl]またの機会によろしく頼む。",
-  "en": ""
+  "en": "Nah, I'll pass after all. Count me in some other time."
  },
  {
   "id": "AV02_04.0b.058a",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "黄飛虎はレベルアップ！",
-  "en": ""
+  "en": "Hiko Ko leveled up!"
  },
  {
   "id": "AV02_04.0b.05d4",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "宝貝「九竜神火罩」を入手！",
-  "en": ""
+  "en": "Obtained the paope Kuryu Shinkato!"
  },
  {
   "id": "AV02_04.0b.0622",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "黄飛虎はレベルアップ！",
-  "en": ""
+  "en": "Hiko Ko leveled up!"
  },
  {
   "id": "AV02_04.0b.066c",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "宝貝「流水九門図」を入手！",
-  "en": ""
+  "en": "Obtained the paope Ryusui Map!"
  },
  {
   "id": "AV02_04.0b.06ba",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV02_04.0b.0706",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「月餅」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Mooncake\"!"
  },
  {
   "id": "AV02_04.0b.0752",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV02_04.0b.079e",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_04.0b.07f3",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.080a",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "ナイスバッティング、武成王！！[nl]修行は成功だ！！",
-  "en": ""
+  "en": "Nice batting, Buseio!! You passed the training!!"
  },
  {
   "id": "AV02_04.0b.087d",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.0894",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "惜しいっ！！　感じは良かったんだが……[nl]どうだい、もう１回やってみるかいっ？",
-  "en": ""
+  "en": "So close!! You had a good feel for it, too... How about[nl]it, want to go one more round?"
  },
  {
   "id": "AV02_04.0b.090e",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.0925",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "武成王、四聖は強いぞっ！！[nl]強いヤツと戦うには１に修行、２に修行！！[nl]３、４も、５、６も修行だっ！！",
-  "en": ""
+  "en": "Buseio, the Shisei are strong!! To fight the strong, step[nl]one is training, and step two is training!! Three and[nl]four, five and six, it's all training!!"
  },
  {
   "id": "AV02_04.0b.09c3",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_04.0b.09cd",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_04.0b.09d3",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV02_04.0b.09f6",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0b.0a07",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "俺ぁ、準備完了だ！！[nl]さあ、おっ始めようぜ！！",
-  "en": ""
+  "en": "I'm all set!! C'mon, let's get this started!!"
  },
  {
   "id": "AV02_04.0b.0a8b",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0b.0a9c",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "清虚道徳真君、修行方法を詳しく教えて[nl]もらえないか？",
-  "en": ""
+  "en": "Seikyo Dotoku Shinkun, mind tellin' me just how this[nl]trainin' works?"
  },
  {
   "id": "AV02_04.0b.0af0",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.0b07",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "わかった。これは、バッティング修行だ！[nl]方向キーの上下左右で矢印を動かして、空中に[nl]浮かぶ黄巾力士を狙いうちするんだっ！[01][04]制限時間内にすべての黄巾力士を破壊できれば[nl]修行は成功だ。ミスは何度したって構わない。[nl]制限時間内に全部破壊できなければ失敗だ。[01][04]打った球は、風向きや風速によって左右に流れ[nl]たり、遠くに飛びすぎたりする。風向きと風速[nl]を計算して矢印の方向を決めるのがコツだ！",
-  "en": ""
+  "en": "You got it. This is batting training! Move the arrow up,[nl]down, left and right with the directional buttons and[nl]take aim at the Kokin Rikishi floating in the air![01][04]Destroy every Kokin Rikishi within the time limit, and[nl]you pass. Miss as often as you like! But if any are left[nl]when time runs out, you fail.[01][04]The ball may drift left or right or fly too far, depending[nl]on the wind. The trick is to work out the wind's[nl]direction and speed before you set the arrow!"
  },
  {
   "id": "AV02_04.0b.0cac",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0b.0cbd",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "いや、やっぱりやめておくぜ。[nl]またの機会によろしく頼む。",
-  "en": ""
+  "en": "Nah, I'll pass after all. Count me in some other time."
  },
  {
   "id": "AV02_04.0b.0e11",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "黄飛虎はレベルアップ！",
-  "en": ""
+  "en": "Hiko Ko leveled up!"
  },
  {
   "id": "AV02_04.0b.0e5b",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "宝貝「瑠璃瓶」を入手！",
-  "en": ""
+  "en": "Obtained the paope Rurihei!"
  },
  {
   "id": "AV02_04.0b.0ea5",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "黄飛虎はレベルアップ！",
-  "en": ""
+  "en": "Hiko Ko leveled up!"
  },
  {
   "id": "AV02_04.0b.0eef",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "宝貝「八卦紫綬」を入手！",
-  "en": ""
+  "en": "Obtained the paope Hakke Shiju!"
  },
  {
   "id": "AV02_04.0b.0f3b",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV02_04.0b.0f87",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「巨大月餅」を入手！",
-  "en": ""
+  "en": "Obtained a Giant Mooncake!"
  },
  {
   "id": "AV02_04.0b.0fd7",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_04.0b.1027",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「仙丹」を入手！",
-  "en": ""
+  "en": "Obtained a Sentan!"
  },
  {
   "id": "AV02_04.0b.1078",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.108f",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "ナイスバッティング、武成王！！[nl]修行は成功だ！！",
-  "en": ""
+  "en": "Nice batting, Buseio!! You passed the training!!"
  },
  {
   "id": "AV02_04.0b.1102",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.1119",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "惜しいっ！！　感じは良かったんだが……[nl]どうだい、もう１回やってみるかいっ？",
-  "en": ""
+  "en": "So close!! You had a good feel for it, too... How about[nl]it, want to go one more round?"
  },
  {
   "id": "AV02_04.0b.1193",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.11aa",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "武成王、四聖は強いぞっ！！[nl]強いヤツと戦うには１に修行、２に修行！！[nl]３、４も、５、６も修行だっ！！",
-  "en": ""
+  "en": "Buseio, the Shisei are strong!! To fight the strong, step[nl]one is training, and step two is training!! Three and[nl]four, five and six, it's all training!!"
  },
  {
   "id": "AV02_04.0b.1248",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_04.0b.1252",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_04.0b.1258",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV02_04.0b.127b",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0b.128c",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "俺ぁ、準備完了だ！！[nl]さあ、おっ始めようぜ！！",
-  "en": ""
+  "en": "I'm all set!! C'mon, let's get this started!!"
  },
  {
   "id": "AV02_04.0b.1310",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0b.1321",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "清虚道徳真君、修行方法を詳しく教えて[nl]もらえないか？",
-  "en": ""
+  "en": "Seikyo Dotoku Shinkun, mind tellin' me just how this[nl]trainin' works?"
  },
  {
   "id": "AV02_04.0b.1375",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.138c",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "わかった。これは、バッティング修行だ！[nl]方向キーの上下左右で矢印を動かして、空中に[nl]浮かぶ黄巾力士を狙いうちするんだっ！[01][04]制限時間内にすべての黄巾力士を破壊できれば[nl]修行は成功だ。ミスは何度したって構わない。[nl]制限時間内に全部破壊できなければ失敗だ。[01][04]打った球は、風向きや風速によって左右に流れ[nl]たり、遠くに飛びすぎたりする。風向きと風速[nl]を計算して矢印の方向を決めるのがコツだ！",
-  "en": ""
+  "en": "You got it. This is batting training! Move the arrow up,[nl]down, left and right with the directional buttons and[nl]take aim at the Kokin Rikishi floating in the air![01][04]Destroy every Kokin Rikishi within the time limit, and[nl]you pass. Miss as often as you like! But if any are left[nl]when time runs out, you fail.[01][04]The ball may drift left or right or fly too far, depending[nl]on the wind. The trick is to work out the wind's[nl]direction and speed before you set the arrow!"
  },
  {
   "id": "AV02_04.0b.1531",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0b.1542",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "いや、やっぱりやめておくぜ。[nl]またの機会によろしく頼む。",
-  "en": ""
+  "en": "Nah, I'll pass after all. Count me in some other time."
  },
  {
   "id": "AV02_04.0b.1696",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "黄飛虎はレベルアップ！",
-  "en": ""
+  "en": "Hiko Ko leveled up!"
  },
  {
   "id": "AV02_04.0b.16e0",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "宝貝「七死八生鍾」を入手！",
-  "en": ""
+  "en": "Obtained the paope Hassho Bell!"
  },
  {
   "id": "AV02_04.0b.172e",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "黄飛虎はレベルアップ！",
-  "en": ""
+  "en": "Hiko Ko leveled up!"
  },
  {
   "id": "AV02_04.0b.1778",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "宝貝「六魂幡」を入手！",
-  "en": ""
+  "en": "Obtained the paope Rikukonhan!"
  },
  {
   "id": "AV02_04.0b.17c2",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_04.0b.1812",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「銘菓・満月」を入手！",
-  "en": ""
+  "en": "Obtained a Full Moon Cake!"
  },
  {
   "id": "AV02_04.0b.1864",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「仙桃エキス」を入手！",
-  "en": ""
+  "en": "Obtained Sento Extract!"
  },
  {
   "id": "AV02_04.0b.18b6",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「銀仙丹」を入手！",
-  "en": ""
+  "en": "Obtained a Silver Sentan!"
  },
  {
   "id": "AV02_04.0b.1909",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.1920",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "ナイスバッティング、武成王！！[nl]修行は成功だ！！",
-  "en": ""
+  "en": "Nice batting, Buseio!! You passed the training!!"
  },
  {
   "id": "AV02_04.0b.1993",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.19aa",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "惜しいっ！！　感じは良かったんだが……[nl]どうだい、もう１回やってみるかいっ？",
-  "en": ""
+  "en": "So close!! You had a good feel for it, too... How about[nl]it, want to go one more round?"
  },
  {
   "id": "AV02_04.0b.1a24",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.1a3b",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "武成王、四聖は強いぞっ！！[nl]強いヤツと戦うには１に修行、２に修行！！[nl]３、４も、５、６も修行だっ！！",
-  "en": ""
+  "en": "Buseio, the Shisei are strong!! To fight the strong, step[nl]one is training, and step two is training!! Three and[nl]four, five and six, it's all training!!"
  },
  {
   "id": "AV02_04.0b.1ad9",
   "box": "plaque",
   "jp": "修行開始",
-  "en": ""
+  "en": "Start"
  },
  {
   "id": "AV02_04.0b.1ae3",
   "box": "plaque",
   "jp": "説明",
-  "en": ""
+  "en": "Explain"
  },
  {
   "id": "AV02_04.0b.1ae9",
   "box": "plaque",
   "jp": "修行終了",
-  "en": ""
+  "en": "Finish"
  },
  {
   "id": "AV02_04.0b.1b0c",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0b.1b1d",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "俺ぁ、準備完了だ！！[nl]さあ、おっ始めようぜ！！",
-  "en": ""
+  "en": "I'm all set!! C'mon, let's get this started!!"
  },
  {
   "id": "AV02_04.0b.1ba1",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0b.1bb2",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "清虚道徳真君、修行方法を詳しく教えて[nl]もらえないか？",
-  "en": ""
+  "en": "Seikyo Dotoku Shinkun, mind tellin' me just how this[nl]trainin' works?"
  },
  {
   "id": "AV02_04.0b.1c06",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.1c1d",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "わかった。これは、バッティング修行だ！[nl]方向キーの上下左右で矢印を動かして、空中に[nl]浮かぶ黄巾力士を狙いうちするんだっ！[01][04]制限時間内にすべての黄巾力士を破壊できれば[nl]修行は成功だ。ミスは何度したって構わない。[nl]制限時間内に全部破壊できなければ失敗だ。[01][04]打った球は、風向きや風速によって左右に流れ[nl]たり、遠くに飛びすぎたりする。風向きと風速[nl]を計算して矢印の方向を決めるのがコツだ！",
-  "en": ""
+  "en": "You got it. This is batting training! Move the arrow up,[nl]down, left and right with the directional buttons and[nl]take aim at the Kokin Rikishi floating in the air![01][04]Destroy every Kokin Rikishi within the time limit, and[nl]you pass. Miss as often as you like! But if any are left[nl]when time runs out, you fail.[01][04]The ball may drift left or right or fly too far, depending[nl]on the wind. The trick is to work out the wind's[nl]direction and speed before you set the arrow!"
  },
  {
   "id": "AV02_04.0b.1dc2",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0b.1dd3",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "いや、やっぱりやめておくぜ。[nl]またの機会によろしく頼む。",
-  "en": ""
+  "en": "Nah, I'll pass after all. Count me in some other time."
  },
  {
   "id": "AV02_04.0b.1f27",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "黄飛虎はレベルアップ！",
-  "en": ""
+  "en": "Hiko Ko leveled up!"
  },
  {
   "id": "AV02_04.0b.1f71",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "宝貝「黄珠封鎮旗」を入手！",
-  "en": ""
+  "en": "Obtained the paope Oju Fuchinki!"
  },
  {
   "id": "AV02_04.0b.1fbf",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "黄飛虎はレベルアップ！",
-  "en": ""
+  "en": "Hiko Ko leveled up!"
  },
  {
   "id": "AV02_04.0b.2009",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "宝貝「花狐貂」を入手！",
-  "en": ""
+  "en": "Obtained the paope Kakoten!"
  },
  {
   "id": "AV02_04.0b.2053",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「銘菓・満月」を入手！",
-  "en": ""
+  "en": "Obtained a Full Moon Cake!"
  },
  {
   "id": "AV02_04.0b.20a5",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「仙桃・豊満」を入手！",
-  "en": ""
+  "en": "Obtained Homan Sento!"
  },
  {
   "id": "AV02_04.0b.20f7",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「金仙丹」を入手！",
-  "en": ""
+  "en": "Obtained Gold Sentan!"
  },
  {
   "id": "AV02_04.0b.2145",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「復活の玉」を入手！",
-  "en": ""
+  "en": "Obtained Revival Orb!"
  },
  {
   "id": "AV02_04.0b.219a",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.21b1",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "ナイスバッティング、武成王！！[nl]修行は成功だ！！",
-  "en": ""
+  "en": "Nice batting, Buseio!! You passed the training!!"
  },
  {
   "id": "AV02_04.0b.2224",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0b.223b",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "惜しいっ！！　感じは良かったんだが……[nl]どうだい、もう１回やってみるかいっ？",
-  "en": ""
+  "en": "So close!! You had a good feel for it, too... How about[nl]it, want to go one more round?"
  },
  {
   "id": "AV02_04.0b.2b18",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.0b.2b4e",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.0b.2ba3",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.0b.2bcb",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.0b.2cb8",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_04.0c.0027",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV02_04.0c.0038",
   "box": "say",
   "speaker": "申公豹",
   "jp": "フフフ……どうですか、黒点虎。面白くなって[nl]きましたね。聞仲が前面に出てきた以上、殷と[nl]西岐の全面戦争は避けられませんよ。",
-  "en": ""
+  "en": "Heh heh heh... What do you say, Kokutenko? It is[nl]getting interesting, is it not?[01][04]Now that Bunchu has come to the fore, there is no[nl]avoiding all-out war between Yin and Seiki."
  },
  {
   "id": "AV02_04.0c.00cc",
   "box": "name",
   "jp": "[04]黒点虎",
-  "en": ""
+  "en": "[04]Kokutenko"
  },
  {
   "id": "AV02_04.0c.00dd",
   "box": "say",
   "speaker": "黒点虎",
   "jp": "………………[nl]申公豹ってさ……ヒマ人だね。",
-  "en": ""
+  "en": "...Shinkohyo, you know... You've got too much time on[nl]your hands."
  },
  {
   "id": "AV02_04.0c.0121",
   "box": "name",
   "jp": "[04]申公豹",
-  "en": ""
+  "en": "[04]Shinkohyo"
  },
  {
   "id": "AV02_04.0c.0132",
   "box": "say",
   "speaker": "申公豹",
   "jp": "………………",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV02_04.0c.017a",
   "box": "name",
   "jp": "[04]聞仲",
-  "en": ""
+  "en": "[04]Bunchu"
  },
  {
   "id": "AV02_04.0c.0189",
   "box": "say",
   "speaker": "聞仲",
   "jp": "…[02 01000f00]…[02 01000f00]…[02 01000f00]…",
-  "en": ""
+  "en": "...[02 01000f00]...[02 01000f00]...[02 01000f00]..."
  },
  {
   "id": "AV02_04.0c.01bd",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV02_04.0c.01cc",
   "box": "say",
   "speaker": "妲己",
   "jp": "おかえりなさ～い鶚　聞仲ちゃん、どうして[nl]武成王にとどめを刺さなかったのん鶚[nl]四聖には自分で抹殺司令を出したのにぃん鶚[01][04]あなたも、殷を裏切るつもりなのかしらん鶚[nl]そんなコトになったら、紂王さまが泣いちゃうわ[nl]よ～ん鶚",
-  "en": ""
+  "en": "Welcome hooome♥ Bunchu-chan, why ever didn't you[nl]finish Buseio off, hmm♥ And after you gave the Shisei[nl]the order to wipe him out yourself♥[01][04]Could it be that you're planning to betray Yin, too♥[nl]Why, King Chu-sama would just cryyy♥"
  },
  {
   "id": "AV02_04.0c.02c0",
   "box": "name",
   "jp": "[04]聞仲",
-  "en": ""
+  "en": "[04]Bunchu"
  },
  {
   "id": "AV02_04.0c.02cf",
   "box": "say",
   "speaker": "聞仲",
   "jp": "黙れ、女狐！！[nl]二度と俺が殷を裏切るなどと口にするな。",
-  "en": ""
+  "en": "Silence, vixen!! Never again say that I would[nl]betray Yin."
  },
  {
   "id": "AV02_04.0c.031f",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV02_04.0c.032e",
   "box": "say",
   "speaker": "妲己",
   "jp": "じゃあ、次はきっと武成王を殺してくれるわよ[nl]ねん？　紂王さまのために鶚",
-  "en": ""
+  "en": "Then next time you'll be sure to kill Buseio, won't[nl]youuu? For King Chu-sama♥"
  },
  {
   "id": "AV02_04.0c.038e",
   "box": "name",
   "jp": "[04]聞仲",
-  "en": ""
+  "en": "[04]Bunchu"
  },
  {
   "id": "AV02_04.0c.039d",
   "box": "say",
   "speaker": "聞仲",
   "jp": "…[02 01001e00]…[02 01001e00]…[02 01001e00]…",
-  "en": ""
+  "en": "...[02 01001e00]...[02 01001e00]...[02 01001e00]..."
  },
  {
   "id": "AV02_04.0c.03d7",
   "box": "name",
   "jp": "[04]妲己",
-  "en": ""
+  "en": "[04]Dakki"
  },
  {
   "id": "AV02_04.0c.03e6",
   "box": "say",
   "speaker": "妲己",
   "jp": "よくってよ、それでよくってよん鶚[nl]聞仲ちゃん……ほほほほほほほ……[nl]あーははははははははっ…………",
-  "en": ""
+  "en": "Very good, that's verrry good♥ Bunchu-chan...[nl]Hohohohoho... Aaah-hahahahahaha..."
  },
  {
   "id": "AV02_04.0c.048e",
   "box": "name",
   "jp": "[04]通天教主",
-  "en": ""
+  "en": "[04]Tsuten Kyoshu"
  },
  {
   "id": "AV02_04.0c.04a1",
   "box": "say",
   "speaker": "通天教主",
   "jp": "おのれ、崑崙の道士どもめ……四聖まで……！！[nl]このままでは済まさんぞ……憶えておれ！！",
-  "en": ""
+  "en": "Curse those Kongrong doshi... Now even the Shisei...!! I[nl]will not let this pass... Mark my words!!"
  },
  {
   "id": "AV02_04.0c.0da1",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.0c.0dd7",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.0c.0e2c",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.0c.0e54",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.0c.0f41",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_04.0d.0027",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0d.003e",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "やあ、武成王！！[nl]修行をしにきたんだね！！",
-  "en": ""
+  "en": "Hey there, Buseio!! You're here to train, aren't you!!"
  },
  {
   "id": "AV02_04.0d.00bb",
   "box": "plaque",
   "jp": "修行",
-  "en": ""
+  "en": "Train"
  },
  {
   "id": "AV02_04.0d.00c1",
   "box": "plaque",
   "jp": "やめる",
-  "en": ""
+  "en": "Quit"
  },
  {
   "id": "AV02_04.0d.00c9",
   "box": "plaque",
   "jp": "痲池城",
-  "en": ""
+  "en": "Menchi"
  },
  {
   "id": "AV02_04.0d.00d1",
   "box": "plaque",
   "jp": "陳塘関",
-  "en": ""
+  "en": "Chinto Pass"
  },
  {
   "id": "AV02_04.0d.00d9",
   "box": "plaque",
   "jp": "臨潼関",
-  "en": ""
+  "en": "Rindo Pass"
  },
  {
   "id": "AV02_04.0d.00e1",
   "box": "plaque",
   "jp": "穿雲関",
-  "en": ""
+  "en": "Senun Pass"
  },
  {
   "id": "AV02_04.0d.00fc",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0d.0113",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "じゃあ、修行ステージへいってくれ！！",
-  "en": ""
+  "en": "Then get on over to the training stage!!"
  },
  {
   "id": "AV02_04.0d.0183",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0d.019a",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "じゃあ、修行ステージへいってくれ！！",
-  "en": ""
+  "en": "Then get on over to the training stage!!"
  },
  {
   "id": "AV02_04.0d.020a",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0d.0221",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "じゃあ、修行ステージへいってくれ！！",
-  "en": ""
+  "en": "Then get on over to the training stage!!"
  },
  {
   "id": "AV02_04.0d.0291",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0d.02a8",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "じゃあ、修行ステージへいってくれ！！",
-  "en": ""
+  "en": "Then get on over to the training stage!!"
  },
  {
   "id": "AV02_04.0d.0318",
   "box": "name",
   "jp": "[04]清虚道徳真君",
-  "en": ""
+  "en": "[04]Seikyo Dotoku Shinkun"
  },
  {
   "id": "AV02_04.0d.032f",
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "それは、残念！！[nl]ここが必要なときは、いつでも修行をしに[nl]来てくれよ！！",
-  "en": ""
+  "en": "Aw, too bad!! When you need this place, come and[nl]train anytime!!"
  },
  {
   "id": "AV02_04.0d.0c0d",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.0d.0c43",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.0d.0c98",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.0d.0cc0",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.0d.0dad",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_04.0e.0045",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0e.0056",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "聞仲…[02 01000f00]…[02 01000f00]…[02 01000f00]…",
-  "en": ""
+  "en": "Bunchu...[02 01000f00]...[02 01000f00]...[02 01000f00]..."
  },
  {
   "id": "AV02_04.0e.008e",
   "box": "name",
   "jp": "[04]聞仲",
-  "en": ""
+  "en": "[04]Bunchu"
  },
  {
   "id": "AV02_04.0e.009d",
   "box": "say",
   "speaker": "聞仲",
   "jp": "…[02 01000f00]…[02 01000f00]…[02 01000f00]…",
-  "en": ""
+  "en": "...[02 01000f00]...[02 01000f00]...[02 01000f00]..."
  },
  {
   "id": "AV02_04.0e.00d1",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.0e.00e0",
   "box": "say",
   "speaker": "楊喘",
   "jp": "聞仲まで前線に出てくるとは……[nl]拿澤、ここはひとつ……",
-  "en": ""
+  "en": "To think that Bunchu himself would come to the front...[nl]Nataku, perhaps we should..."
  },
  {
   "id": "AV02_04.0e.0130",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0e.013f",
   "box": "say",
   "speaker": "拿澤",
   "jp": "言われるまでもない。",
-  "en": ""
+  "en": "You don't need to tell me."
  },
  {
   "id": "AV02_04.0e.016d",
   "box": "name",
   "jp": "[04]聞仲",
-  "en": ""
+  "en": "[04]Bunchu"
  },
  {
   "id": "AV02_04.0e.017c",
   "box": "say",
   "speaker": "聞仲",
   "jp": "まとめてかかって来い……[nl]俺は四聖のようにはいかんぞ。",
-  "en": ""
+  "en": "Come at me together... I will not go down as the[nl]Shisei did."
  },
  {
   "id": "AV02_04.0e.01f5",
   "box": "name",
   "jp": "[04]聞仲",
-  "en": ""
+  "en": "[04]Bunchu"
  },
  {
   "id": "AV02_04.0e.0204",
   "box": "say",
   "speaker": "聞仲",
   "jp": "児戯だな。[nl]貴様らの力はその程度か……",
-  "en": ""
+  "en": "Child's play. Is that all the power you have...?"
  },
  {
   "id": "AV02_04.0e.0244",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.0e.0253",
   "box": "say",
   "speaker": "楊喘",
   "jp": "なんと言うパワーだ……[nl]噂には聞いていたが、これほどまでとは……",
-  "en": ""
+  "en": "What power... I had heard the rumors, but I never[nl]imagined this..."
  },
  {
   "id": "AV02_04.0e.02ad",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0e.02bc",
   "box": "say",
   "speaker": "拿澤",
   "jp": "………………[nl]まだ……やれる……",
-  "en": ""
+  "en": "...I can... still fight..."
  },
  {
   "id": "AV02_04.0e.02f6",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0e.0307",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "聞仲[02 01003c00]…[02 01003c00]…",
-  "en": ""
+  "en": "Bunchu[02 01003c00]...[02 01003c00]..."
  },
  {
   "id": "AV02_04.0e.0335",
   "box": "name",
   "jp": "[04]聞仲",
-  "en": ""
+  "en": "[04]Bunchu"
  },
  {
   "id": "AV02_04.0e.0344",
   "box": "say",
   "speaker": "聞仲",
   "jp": "飛虎、今日は見逃してやる。手負いのおまえたち[nl]と戦うのは、俺のプライドが許さん。傷を治して[nl]おけ。次に会った時は、全力で倒す。",
-  "en": ""
+  "en": "Hiko. I will spare you today. My pride forbids me to[nl]fight wounded men. See to your injuries. Next time we[nl]meet, I will strike you down with all my strength."
  },
  {
   "id": "AV02_04.0e.03e2",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0e.03f3",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "………………[nl]聞仲……おまえは……",
-  "en": ""
+  "en": "...Bunchu... You..."
  },
  {
   "id": "AV02_04.0e.042f",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0e.043e",
   "box": "say",
   "speaker": "拿澤",
   "jp": "逃がさん！！[nl]オレはまだやれる。仮面の男を倒す！！",
-  "en": ""
+  "en": "You won't get away!! I can still fight. I'll beat the[nl]masked man!!"
  },
  {
   "id": "AV02_04.0e.048a",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV02_04.0e.049b",
   "box": "say",
   "speaker": "黄天化",
   "jp": "待て、宝貝人間！！　その傷じゃ……いや、無傷[nl]だったとしても、今のままじゃ聞仲に勝つことは[nl]できないさ！！　犬死には許さないさ！！",
-  "en": ""
+  "en": "Hold it, paope human!! With those wounds... Nah, even[nl]without a scratch on you, you can't beat Bunchu the[nl]way you are now!![01][04]I won't let you throw your life away!!"
  },
  {
   "id": "AV02_04.0e.0537",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0e.0546",
   "box": "say",
   "speaker": "拿澤",
   "jp": "どけ！！[nl]キサマに指図される筋合いはない。",
-  "en": ""
+  "en": "Move!! I don't take orders from you."
  },
  {
   "id": "AV02_04.0e.058a",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV02_04.0e.059b",
   "box": "say",
   "speaker": "黄天化",
   "jp": "どうしても行くってんなら、[nl]俺っちを倒してからにしてもらうさ！！",
-  "en": ""
+  "en": "If you're set on goin', you'll have to go through me[nl]first!!"
  },
  {
   "id": "AV02_04.0e.05f5",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0e.0604",
   "box": "say",
   "speaker": "拿澤",
   "jp": "いいだろう……",
-  "en": ""
+  "en": "Fine by me..."
  },
  {
   "id": "AV02_04.0e.062c",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.0e.063b",
   "box": "say",
   "speaker": "楊喘",
   "jp": "２人とも、何をばか言ってるんです！！[nl]仲間割れしている場合じゃない！！　今は態勢を[nl]整えて、太公望師叔に合流する方が大事です！",
-  "en": ""
+  "en": "What nonsense is this, you two!? This is no time to[nl]fight among ourselves!! What matters now is to[nl]regroup and join up with Taikobo Susu!"
  },
  {
   "id": "AV02_04.0e.06d3",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0e.06e2",
   "box": "say",
   "speaker": "拿澤",
   "jp": "キサマはひっこんでいろ。",
-  "en": ""
+  "en": "You stay out of this."
  },
  {
   "id": "AV02_04.0e.0746",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV02_04.0e.0757",
   "box": "say",
   "speaker": "黄天化",
   "jp": "ホラ、俺っちでもこんなに簡単にハネ返せるさ！[nl]そんな弱った体で聞仲を倒せるハズないさ！！[nl]これでも、まだ追うって言うなら……",
-  "en": ""
+  "en": "See? Even I can knock you back this easy! No way[nl]you'll beat Bunchu, weak as you are!! If you still say[nl]you're goin' after him..."
  },
  {
   "id": "AV02_04.0e.0800",
   "box": "name",
   "jp": "[04]黄天祥",
-  "en": ""
+  "en": "[04]Tensho Ko"
  },
  {
   "id": "AV02_04.0e.0811",
   "box": "say",
   "speaker": "黄天祥",
   "jp": "待って！！　天化兄さま、もうやめなよ！！[nl]兄さまがケガしたらボクやだよ！[nl]死んだ母さまだって悲しむよ！！",
-  "en": ""
+  "en": "Wait!! Stop it, Brother Tenka!! I don't want you to get[nl]hurt! Mom may be gone, but she'd be sad, too!!"
  },
  {
   "id": "AV02_04.0e.0893",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0e.08a2",
   "box": "say",
   "speaker": "拿澤",
   "jp": "おまえ……母親がいないのか？",
-  "en": ""
+  "en": "You... lost your mother?"
  },
  {
   "id": "AV02_04.0e.08d8",
   "box": "name",
   "jp": "[04]黄天祥",
-  "en": ""
+  "en": "[04]Tensho Ko"
  },
  {
   "id": "AV02_04.0e.08e9",
   "box": "say",
   "speaker": "黄天祥",
   "jp": "う……うん。[nl]妲己のせいで……死んだ……",
-  "en": ""
+  "en": "Y-Yeah... She died... because of Dakki..."
  },
  {
   "id": "AV02_04.0e.092b",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0e.093a",
   "box": "say",
   "speaker": "拿澤",
   "jp": "…[02 01001e00]…[02 01001e00]…[02 01001e00]…今日は、母親に免じて、おまえの兄の[nl]言う通りにしてやろう。",
-  "en": ""
+  "en": "...[02 01001e00]...[02 01001e00]...[02 01001e00]...I'll do as your brother says. Just for today. For[nl]your mother's sake."
  },
  {
   "id": "AV02_04.0e.09a8",
   "box": "name",
   "jp": "[04]黄天祥",
-  "en": ""
+  "en": "[04]Tensho Ko"
  },
  {
   "id": "AV02_04.0e.09b9",
   "box": "say",
   "speaker": "黄天祥",
   "jp": "ほ……本当！？　ありがとう！！[nl]拿澤にーちゃん！！　わーい、わーい！！",
-  "en": ""
+  "en": "R-Really!? Thank you, Big Brother Nataku!! Yay, yay!!"
  },
  {
   "id": "AV02_04.0e.0a19",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.0e.0a28",
   "box": "say",
   "speaker": "楊喘",
   "jp": "……やれやれ。[nl]一時はどうなるかと思いましたが……",
-  "en": ""
+  "en": "...Good grief. For a moment there, I wondered how this[nl]would end..."
  },
  {
   "id": "AV02_04.0e.0a74",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0e.0a85",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "ああ……さっき、聞仲が本気を出していたら、[nl]間違いなく俺たちは全滅していた……[nl]一刻も早く太公望どのと合流しねぇとな……",
-  "en": ""
+  "en": "Yeah... If Bunchu had gone all out back there, we'd[nl]have been wiped out, no question... We gotta join up[nl]with Taikobo-dono as fast as we can..."
  },
  {
   "id": "AV02_04.0e.0b17",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.0e.0b26",
   "box": "say",
   "speaker": "楊喘",
   "jp": "いよいよ、決戦の時は近づいて来たということ[nl]ですね。急ぎましょう、師叔の待つ汜水関へ！",
-  "en": ""
+  "en": "So the decisive battle is drawing near at last. Let us[nl]hurry to Shisui Pass, where Susu is waiting!"
  },
  {
   "id": "AV02_04.0e.0b96",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0e.0ba7",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "そうだな……",
-  "en": ""
+  "en": "Yeah, you're right..."
  },
  {
   "id": "AV02_04.0e.0bcd",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0e.0bde",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "（聞仲……次に会う時は、俺かおまえのどちら[nl]　かが死ぬ……それでも、俺は……）",
-  "en": ""
+  "en": "(Bunchu... Next time we meet, one of us is gonna die.[nl]You or me... And even so, I...)"
  },
  {
   "id": "AV02_04.0e.14e9",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.0e.151f",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.0e.1574",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.0e.159c",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.0e.1689",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_04.0f.006f",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0f.007e",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV02_04.0f.00b7",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_04.0f.00bd",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_04.0f.00d6",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0f.00e5",
   "box": "say",
   "speaker": "拿澤",
   "jp": "ふん、誰もいないか……",
-  "en": ""
+  "en": "Hmph. Nobody here..."
  },
  {
   "id": "AV02_04.0f.0115",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0f.0124",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV02_04.0f.0166",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.0f.0175",
   "box": "say",
   "speaker": "楊喘",
   "jp": "くそっ、見失ったか……[nl]ヤツはどこだ……ん、上かッ？",
-  "en": ""
+  "en": "Damn, did I lose him...? Where did he go...? Hm, up[nl]there!?"
  },
  {
   "id": "AV02_04.0f.01f5",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0f.0204",
   "box": "say",
   "speaker": "拿澤",
   "jp": "…………",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV02_04.0f.0245",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.0f.0254",
   "box": "say",
   "speaker": "楊喘",
   "jp": "キミは……拿澤じゃないか？",
-  "en": ""
+  "en": "You are... Nataku, are you not?"
  },
  {
   "id": "AV02_04.0f.0298",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0f.02a7",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……誰だ、おまえ？",
-  "en": ""
+  "en": "...Who are you?"
  },
  {
   "id": "AV02_04.0f.02e3",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.0f.02f2",
   "box": "say",
   "speaker": "楊喘",
   "jp": "崑崙の道士・楊喘、キミの仲間だ。[nl]僕は今、九竜島の四聖を追って来たんだ。",
-  "en": ""
+  "en": "Yozen, a doshi of Kongrong. I'm on your side. I have[nl]come here after the Shisei of Kuryu Island."
  },
  {
   "id": "AV02_04.0f.0364",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0f.0373",
   "box": "say",
   "speaker": "拿澤",
   "jp": "……お前、強いな。",
-  "en": ""
+  "en": "...You're strong."
  },
  {
   "id": "AV02_04.0f.03af",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.0f.03be",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ええ、強いですよ。",
-  "en": ""
+  "en": "Yes, I am."
  },
  {
   "id": "AV02_04.0f.03fa",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0f.0409",
   "box": "say",
   "speaker": "拿澤",
   "jp": "いつか戦ってみたいものだな……",
-  "en": ""
+  "en": "Someday, I want to fight you..."
  },
  {
   "id": "AV02_04.0f.0464",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.0f.0473",
   "box": "say",
   "speaker": "楊喘",
   "jp": "！！",
-  "en": ""
+  "en": "!!"
  },
  {
   "id": "AV02_04.0f.04a1",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0f.04b0",
   "box": "say",
   "speaker": "拿澤",
   "jp": "！！",
-  "en": ""
+  "en": "!!"
  },
  {
   "id": "AV02_04.0f.04de",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.0f.04ed",
   "box": "say",
   "speaker": "楊喘",
   "jp": "違う、彼らは敵じゃない。",
-  "en": ""
+  "en": "No, those people are not our enemies."
  },
  {
   "id": "AV02_04.0f.052f",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV02_04.0f.0540",
   "box": "say",
   "speaker": "黄天化",
   "jp": "あらぁ、四聖かと思ったら、楊喘？[nl]ちょうどいいや、紹介するぜ。[nl]ウチのおやじとファミリー大集合さ。",
-  "en": ""
+  "en": "Whoa, I thought you were the Shisei! Yozen, huh?[nl]Perfect timing. Lemme introduce you to Pops. Got the[nl]whole family here, yeah!"
  },
  {
   "id": "AV02_04.0f.05cc",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.0f.05db",
   "box": "say",
   "speaker": "楊喘",
   "jp": "お父上？……[nl]じゃあ、その人は……！",
-  "en": ""
+  "en": "Your father...? Then this man is...!"
  },
  {
   "id": "AV02_04.0f.0629",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0f.063a",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "あいさつは後だ！　来るぞ！",
-  "en": ""
+  "en": "Save the hellos for later! Here they come!"
  },
  {
   "id": "AV02_04.0f.0756",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV02_04.0f.0767",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "待たせたな、天化！！[nl]もう大丈夫だ！！　今度こそ四聖を倒すぜ！！",
-  "en": ""
+  "en": "Sorry to keep ya waitin', Tenka!! It's okay now!! This[nl]time we're takin' the Shisei down!!"
  },
  {
   "id": "AV02_04.0f.07c1",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_04.0f.07d0",
   "box": "say",
   "speaker": "楊喘",
   "jp": "何度も負けるわけにはいきません。[nl]太公望に会わせる顔がなくなります。",
-  "en": ""
+  "en": "I cannot afford to keep losing. I would never be able[nl]to look Taikobo in the face."
  },
  {
   "id": "AV02_04.0f.082e",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV02_04.0f.083d",
   "box": "say",
   "speaker": "拿澤",
   "jp": "フン……今度こそ、倒す！！",
-  "en": ""
+  "en": "Hmph... This time, they go down!!"
  },
  {
   "id": "AV02_04.0f.110b",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_04.0f.1141",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_04.0f.1196",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_04.0f.11be",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_04.0f.12ab",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  }
 ]

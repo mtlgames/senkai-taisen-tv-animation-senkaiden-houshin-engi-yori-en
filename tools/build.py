@@ -141,6 +141,9 @@ def build(kind):
     else:
         texts = {} if kind == "jp" else marker.texts(kind)
     changed, report, used = insert.write_all(files, texts, exe)
+    if kind == "en":
+        import gfx
+        changed = gfx.apply(files, changed)
     layout, grown = layout_for(changed, files)
     print(f"{len(texts)} strings, {len(changed)} files changed, {grown} sectors grown, string pool {used} bytes")
     for ident, need, room in report.long:

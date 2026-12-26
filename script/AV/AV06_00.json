@@ -3,1003 +3,1003 @@
   "id": "AV06_00.01.0062",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV06_00.01.0068",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV06_00.01.0081",
   "box": "name",
   "jp": "[04]門番",
-  "en": ""
+  "en": "[04]Gatekeeper"
  },
  {
   "id": "AV06_00.01.0090",
   "box": "say",
   "speaker": "門番",
   "jp": "ここは汜水関だ。",
-  "en": ""
+  "en": "This is Shisui Pass."
  },
  {
   "id": "AV06_00.01.00d8",
   "box": "name",
   "jp": "[04]通天教主",
-  "en": ""
+  "en": "[04]Tsuten Kyoshu"
  },
  {
   "id": "AV06_00.01.00eb",
   "box": "say",
   "speaker": "通天教主",
   "jp": "……魔家四将、四聖、その上、趙公明まで封神[nl]されるとは！　このままでは金鰲島の名折れだ。[nl]……やはりここは聞仲に……",
-  "en": ""
+  "en": "...The Maka Yonsho, the Shisei, and now even[nl]Chokomei, all sealed! What a disgrace to Kingo Island...[nl]I must turn to Bunchu after all..."
  },
  {
   "id": "AV06_00.01.0192",
   "box": "name",
   "jp": "[04]謎の影",
-  "en": ""
+  "en": "[04]Mysterious Shadow"
  },
  {
   "id": "AV06_00.01.01a3",
   "box": "say",
   "speaker": "謎の影",
   "jp": "バッカじゃん！？　ゴミみてぇ……[nl]崑崙のクソどもにビビってんじゃないって。[01][04]お偉い聞仲が出る前に[nl]オレらが返り討ちにしてやるぜ……",
-  "en": ""
+  "en": "Are you stupid!? What trash... Don't go wetting[nl]yourself over that Kongrong scum.[01][04]Before the high and mighty Bunchu has to show up,[nl]we'll give 'em what's coming to 'em..."
  },
  {
   "id": "AV06_00.01.0254",
   "box": "name",
   "jp": "[04]通天教主",
-  "en": ""
+  "en": "[04]Tsuten Kyoshu"
  },
  {
   "id": "AV06_00.01.0267",
   "box": "say",
   "speaker": "通天教主",
   "jp": "お、おまえは……！！",
-  "en": ""
+  "en": "Y-you...!!"
  },
  {
   "id": "AV06_00.01.02a8",
   "box": "name",
   "jp": "[04]謎の影",
-  "en": ""
+  "en": "[04]Mysterious Shadow"
  },
  {
   "id": "AV06_00.01.02b9",
   "box": "say",
   "speaker": "謎の影",
   "jp": "まあ、みてな……[nl]太公望なんざ、プチッとつぶしてやる。[nl]ムシケラのようになぁ……[01]［[04]もっとも、何もつぶすのは[nl]太公望だけとは限らねえけどなあ……",
-  "en": ""
+  "en": "Just you watch... I'll squash that Taikobo with one[nl]little pop. Like a bug...[01] [04](Then again, who says[nl]Taikobo's the only one I'll be squashing...?)"
  },
  {
   "id": "AV06_00.01.03a1",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV06_00.01.03b2",
   "box": "say",
   "speaker": "太公望",
   "jp": "遅いのう……[nl]どこかでサボッてるんじゃあるまいな。",
-  "en": ""
+  "en": "They are late, hmm... I do hope they are not slacking[nl]off somewhere."
  },
  {
   "id": "AV06_00.01.041d",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV06_00.01.042e",
   "box": "say",
   "speaker": "四不象",
   "jp": "御主人じゃあるまいし～！",
-  "en": ""
+  "en": "They're not you, Master!"
  },
  {
   "id": "AV06_00.01.047f",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV06_00.01.0490",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "その通りだぜ！",
-  "en": ""
+  "en": "You said it!"
  },
  {
   "id": "AV06_00.01.04ca",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV06_00.01.04d9",
   "box": "say",
   "speaker": "楊喘",
   "jp": "おひさしぶりです、太公望師叔。",
-  "en": ""
+  "en": "It has been a while, Taikobo Susu."
  },
  {
   "id": "AV06_00.01.0521",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV06_00.01.0532",
   "box": "say",
   "speaker": "太公望",
   "jp": "おお、武成王に楊喘！！",
-  "en": ""
+  "en": "Oho, Buseio! And Yozen, too!!"
  },
  {
   "id": "AV06_00.01.056c",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV06_00.01.057b",
   "box": "say",
   "speaker": "楊喘",
   "jp": "拿澤も来てますよ。",
-  "en": ""
+  "en": "Nataku is here as well."
  },
  {
   "id": "AV06_00.01.05b1",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV06_00.01.05c0",
   "box": "say",
   "speaker": "拿澤",
   "jp": "どこだ、デカくて強い太公望は？",
-  "en": ""
+  "en": "Where is he? The big, strong Taikobo."
  },
  {
   "id": "AV06_00.01.0617",
   "box": "name",
   "jp": "[04]四不象",
-  "en": ""
+  "en": "[04]Supushan"
  },
  {
   "id": "AV06_00.01.0628",
   "box": "say",
   "speaker": "四不象",
   "jp": "わぁ！！[nl]みんな御主人よりカッコよくて強そうっスね！！[nl]よかったっすね、御主人！！",
-  "en": ""
+  "en": "Wow!! They all look way cooler and stronger than you,[nl]Master!! Lucky for you, huh, Master!?"
  },
  {
   "id": "AV06_00.01.06b3",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV06_00.01.06c4",
   "box": "say",
   "speaker": "太公望",
   "jp": "『わしより』は余計だっつーの！[nl]それから、あと一人来ることに[nl]なっておるんだが、誰か知らんかのう？",
-  "en": ""
+  "en": "You can leave out the \"than you\" part, dammit! Now[nl]then, there should be one more on his way. Has[nl]anyone seen him, hmm?"
  },
  {
   "id": "AV06_00.01.0770",
   "box": "say",
   "speaker": "太公望",
   "jp": "もう来てるぜ。",
-  "en": ""
+  "en": "He's already here."
  },
  {
   "id": "AV06_00.01.07b5",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV06_00.01.07c6",
   "box": "say",
   "speaker": "太公望",
   "jp": "えっ？",
-  "en": ""
+  "en": "Eh?"
  },
  {
   "id": "AV06_00.01.080b",
   "box": "say",
   "speaker": "太公望",
   "jp": "オレは、烈破蒼尚寵児。",
-  "en": ""
+  "en": "I'm Reppa Sosho Choji."
  },
  {
   "id": "AV06_00.01.0850",
   "box": "say",
   "speaker": "太公望",
   "jp": "こいつは相棒の霊獣、泡天魚だ。",
-  "en": ""
+  "en": "And this here's my partner, the spirit beast Hotengyo."
  },
  {
   "id": "AV06_00.01.089d",
   "box": "say",
   "speaker": "太公望",
   "jp": "みんな、よろしくな！",
-  "en": ""
+  "en": "Good to meet ya, everybody!"
  },
  {
   "id": "AV06_00.01.08db",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV06_00.01.08ec",
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ、どうやら、これで全員揃ったようだのう。[nl]これより、わしらは西岐へ向かい、姫昌と手を[nl]結んで妲己に蝕まれた殷を討つ！",
-  "en": ""
+  "en": "Hmm, it seems that makes all of us. From here we head[nl]for Seiki, join forces with Sho Ki, and bring down the[nl]Yin dynasty that Dakki has corrupted from within!"
  },
  {
   "id": "AV06_00.01.0988",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV06_00.01.0999",
   "box": "say",
   "speaker": "太公望",
   "jp": "妲己も総力戦を挑んでくるに違いない。[nl]苦しい戦いになるであろう。[nl]だが、このメンバーならやれる！",
-  "en": ""
+  "en": "Dakki is sure to throw everything she has at us. It will[nl]be a hard fight. But with this team, we can do it!"
  },
  {
   "id": "AV06_00.01.0a1d",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV06_00.01.0a2e",
   "box": "say",
   "speaker": "太公望",
   "jp": "決して死んではならぬ。[nl]生き残って皆で勝利を掴むのだ！",
-  "en": ""
+  "en": "No one is to die. We shall live through this and seize[nl]victory together!"
  },
  {
   "id": "AV06_00.01.0a88",
   "box": "name",
   "jp": "[04]全員",
-  "en": ""
+  "en": "[04]Everyone"
  },
  {
   "id": "AV06_00.01.0a97",
   "box": "say",
   "speaker": "全員",
   "jp": "おう！！",
-  "en": ""
+  "en": "Yeah!!"
  },
  {
   "id": "AV06_00.01.0af7",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV06_00.01.0b08",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "な、なんだ、ありゃあ！？[nl]おい、俺ぁ夢でも見てるのかよ！？",
-  "en": ""
+  "en": "Wh-what the heck is that!? Hey, am I dreamin' here!?"
  },
  {
   "id": "AV06_00.01.0b6f",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "夢でも幻でもないぜ、武成王さん。[nl]あれは……あれが、金鰲島だ！！",
-  "en": ""
+  "en": "It ain't a dream, and it ain't a mirage, Buseio-san.[nl]That's... that's Kingo Island!!"
  },
  {
   "id": "AV06_00.01.0bc9",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV06_00.01.0bda",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "金鰲島……[nl]なんで、そんなモンがここに……！？",
-  "en": ""
+  "en": "Kingo Island...? What's a thing like that doin' here...!?"
  },
  {
   "id": "AV06_00.01.0c22",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV06_00.01.0c33",
   "box": "say",
   "speaker": "太公望",
   "jp": "本気でわしらを倒す気になったのだ！！[nl]どうしても、わしらが西岐と手を組むのを[nl]阻止したいようだのう……",
-  "en": ""
+  "en": "They mean to crush us in earnest!! It seems they will[nl]do anything to keep us from joining hands with Seiki,[nl]hmm..."
  },
  {
   "id": "AV06_00.01.0cb3",
   "box": "name",
   "jp": "[04]拿澤",
-  "en": ""
+  "en": "[04]Nataku"
  },
  {
   "id": "AV06_00.01.0cc2",
   "box": "say",
   "speaker": "拿澤",
   "jp": "何か来る。[nl]１、２、３……９、１０。",
-  "en": ""
+  "en": "Something is coming. One, two, three... nine, ten."
  },
  {
   "id": "AV06_00.01.0d24",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV06_00.01.0d33",
   "box": "say",
   "speaker": "楊喘",
   "jp": "十天君……[nl]崑崙十二仙に匹敵する力を持つと言われる[nl]金鰲島の大幹部です。遂に来たか……",
-  "en": ""
+  "en": "The Juttenkun... Kingo Island's highest officers. They[nl]are said to rival the Twelve Elite Sennin of Kongrong.[nl]So they have come at last..."
  },
  {
   "id": "AV06_00.01.0dac",
   "box": "name",
   "jp": "[04]王天君",
-  "en": ""
+  "en": "[04]Otenkun"
  },
  {
   "id": "AV06_00.01.0dbd",
   "box": "say",
   "speaker": "王天君",
   "jp": "よく聞け。この汜水関は、完全にオレらが[nl]取りこんだ。バリアドーム型結界を張った……[nl]てめぇらを逃がさず殺すためになぁ！！[01][04]でもってよぉ、てめぇらがズルしねぇように、[nl]スペシャルゲストを呼んどいてやったぜ。[nl]来いよ、カワイコちゃん……",
-  "en": ""
+  "en": "Listen up. Shisui Pass is all ours now. We've put a[nl]barrier dome over the whole place... so we can kill you[nl]without a single one getting away!![01][04]And y'know what? Just so you don't try to cheat, I've[nl]brought along a special guest. C'mere, cutie pie..."
  },
  {
   "id": "AV06_00.01.0ec1",
   "box": "name",
   "jp": "[04]竜吉公主",
-  "en": ""
+  "en": "[04]Ryukitsu Koshu"
  },
  {
   "id": "AV06_00.01.0ed4",
   "box": "say",
   "speaker": "竜吉公主",
   "jp": "………………",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "AV06_00.01.0efa",
   "box": "name",
   "jp": "[04]王天君",
-  "en": ""
+  "en": "[04]Otenkun"
  },
  {
   "id": "AV06_00.01.0f0b",
   "box": "say",
   "speaker": "王天君",
   "jp": "ご存知、病弱の美女仙人・竜吉公主だ！[nl]これが何を意味するかわかってるよなぁ？",
-  "en": ""
+  "en": "You all know her, the beautiful but sickly sennin[nl]Ryukitsu Koshu! And you know what this means,[nl]don't you?"
  },
  {
   "id": "AV06_00.01.0f7a",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV06_00.01.0f8b",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "竜吉公主！！",
-  "en": ""
+  "en": "Ryukitsu Koshu!!"
  },
  {
   "id": "AV06_00.01.0fb1",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV06_00.01.0fc0",
   "box": "say",
   "speaker": "楊喘",
   "jp": "王天君！　君が彼女と戦えば[nl]どちらも無傷では済まない事ぐらい[nl]知っているだろう！？",
-  "en": ""
+  "en": "Otenkun! Surely you know that if you fight her, neither[nl]of you will come away unharmed!?"
  },
  {
   "id": "AV06_00.01.1035",
   "box": "name",
   "jp": "[04]王天君",
-  "en": ""
+  "en": "[04]Otenkun"
  },
  {
   "id": "AV06_00.01.1046",
   "box": "say",
   "speaker": "王天君",
   "jp": "だから、バカだって言うんだよ、てめぇは！！[nl]竜吉は浄界でしか生きられねえ仙女だ。金鰲の[nl]汚れまくった空気を吸ってりゃ死ぬんだよ。[01][04]つまり、オレが手を出す必要なんてねぇ！[nl]こうやって身動きできない状態で放って[nl]おけば、勝手にくたばりやがるんだよ！",
-  "en": ""
+  "en": "See, that's why I say you're an idiot!! Ryukitsu can[nl]only live in purified air. Let her breathe Kingo Island's[nl]nice, filthy air, and she dies.[01][04]I don't even have to lay a finger on her! Just leave[nl]her tied up like this, and she'll croak all on her own!"
  },
  {
   "id": "AV06_00.01.115f",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV06_00.01.1170",
   "box": "say",
   "speaker": "太公望",
   "jp": "竜吉公主！！　大丈夫か！！",
-  "en": ""
+  "en": "Ryukitsu Koshu!! Are you all right!?"
  },
  {
   "id": "AV06_00.01.11ad",
   "box": "name",
   "jp": "[04]竜吉公主",
-  "en": ""
+  "en": "[04]Ryukitsu Koshu"
  },
  {
   "id": "AV06_00.01.11c0",
   "box": "say",
   "speaker": "竜吉公主",
   "jp": "私を気にする必要はない。[nl]十天君を倒すことだけに専念するのじゃ！！",
-  "en": ""
+  "en": "You need not concern yourselves with me. Think only[nl]of defeating the Juttenkun!!"
  },
  {
   "id": "AV06_00.01.121c",
   "box": "name",
   "jp": "[04]王天君",
-  "en": ""
+  "en": "[04]Otenkun"
  },
  {
   "id": "AV06_00.01.122d",
   "box": "say",
   "speaker": "王天君",
   "jp": "だせっ……イマドキ、マンガでもそんなクサイ[nl]セリフ言わねぇぞ。だが、その強がりが、どこ[nl]までもつかなぁ？？　苦しいよなぁ、竜吉！[01][04]竜吉公主を助けたかったら、ここまで来て、[nl]オレらを倒すことだ。テメェらのくそみてぇな[nl]友情ごっこの続きを見せてみろ。じゃあな！",
-  "en": ""
+  "en": "Lame... Not even a comic book would use a line that[nl]corny these days. But how long can you keep up the[nl]tough act?? Hurts, doesn't it, Ryukitsu?[01][04]If you wanna save Ryukitsu Koshu, come on up here[nl]and beat us. Let's see some more of your crappy little[nl]friendship game. Later!"
  },
  {
   "id": "AV06_00.01.136b",
   "box": "say",
   "speaker": "王天君",
   "jp": "十天君だかノーテンキ君だかしらねぇけど、いま[nl]すぐ乗り込んで、ブッつぶしてやろうぜ！！[nl]あの美人さんも助けなきゃな！！",
-  "en": ""
+  "en": "Juttenkun, Nuttenkun, whatever! Let's get up there[nl]right now and flatten 'em!! We gotta save that pretty[nl]lady, too!!"
  },
  {
   "id": "AV06_00.01.1405",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV06_00.01.1416",
   "box": "say",
   "speaker": "太公望",
   "jp": "待て、[0a 0100050000]。竜吉の命がかかっておる！！[nl]敵の能力も、戦法も何もわからん。[nl]わしらは万全の態勢で挑まねばならぬ。[01][04]各自、早急に準備にかかるのだ！[nl]街を出て橋を２つ渡ると荒野がある。[nl]そこから金鰲島に乗り込むぞ！[01][04]万全の態勢が整った時点で、金鰲島に突入する！",
-  "en": ""
+  "en": "Wait, [0a 0100050000]. Ryukitsu's life is at stake!! We know[nl]nothing of the enemy's powers or tactics. We must be[nl]fully prepared before we face them.[01][04]Everyone, get ready at once! Leave town and cross[nl]two bridges, and you will come to a wasteland. That is[nl]where we board Kingo Island![01][04]The moment we are fully prepared, we storm Kingo[nl]Island!"
  },
  {
   "id": "AV06_00.01.1dc6",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV06_00.01.1dfc",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV06_00.01.1e51",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV06_00.01.1e79",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV06_00.01.1f66",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV06_00.02.004a",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV06_00.02.0050",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV06_00.02.0069",
   "box": "name",
   "jp": "[04]おばあさん",
-  "en": ""
+  "en": "[04]Old Woman"
  },
  {
   "id": "AV06_00.02.007e",
   "box": "say",
   "speaker": "おばあさん",
   "jp": "金鰲、恐ろしや。[nl]まだ死にとうない……",
-  "en": ""
+  "en": "Kingo... how dreadful. I don't want to die yet..."
  },
  {
   "id": "AV06_00.02.093f",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV06_00.02.0975",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV06_00.02.09ca",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV06_00.02.09f2",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV06_00.02.0adf",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV06_00.03.004a",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV06_00.03.0050",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV06_00.03.0069",
   "box": "name",
   "jp": "[04]少年",
-  "en": ""
+  "en": "[04]Boy"
  },
  {
   "id": "AV06_00.03.0078",
   "box": "say",
   "speaker": "少年",
   "jp": "わーい、かっこいい。円盤みたいだね。[nl]ボクも乗りたいなあ……よし決めた！[nl]大きくなったら、金鰲島の運転手になる！！",
-  "en": ""
+  "en": "Yaaay, that's so cool! It's like a flying saucer! I wanna[nl]ride it, too... I know! When I grow up, I'm gonna be the[nl]driver of Kingo Island!!"
  },
  {
   "id": "AV06_00.03.0985",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV06_00.03.09bb",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV06_00.03.0a10",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV06_00.03.0a38",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV06_00.03.0b25",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV06_00.04.004a",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV06_00.04.0050",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV06_00.04.0069",
   "box": "name",
   "jp": "[04]兵士",
-  "en": ""
+  "en": "[04]Soldier"
  },
  {
   "id": "AV06_00.04.0078",
   "box": "say",
   "speaker": "兵士",
   "jp": "汜水関はどうなってしまうのでしょうか？",
-  "en": ""
+  "en": "What's going to become of Shisui Pass?"
  },
  {
   "id": "AV06_00.04.0939",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV06_00.04.096f",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV06_00.04.09c4",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV06_00.04.09ec",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV06_00.04.0ad9",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV06_00.05.0027",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV06_00.05.0038",
   "box": "say",
   "speaker": "赤精子",
   "jp": "よく来たな。ここは見てのとおり、記録屋だ。[nl]崑崙と直結して、ここまでの結果を保存できる[nl]ようにしておいたゼ。利用してやってくれ。",
-  "en": ""
+  "en": "Glad you made it. As you can see, this is the Record[nl]Keeper's place. I've got it hooked up straight to[nl]Kongrong, so you can save how far you've come.[01][04]Make good use of it, yeah?"
  },
  {
   "id": "AV06_00.05.0116",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV06_00.05.011c",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV06_00.05.0122",
   "box": "plaque",
   "jp": "記録",
-  "en": ""
+  "en": "Record"
  },
  {
   "id": "AV06_00.05.0128",
   "box": "plaque",
   "jp": "ひみつ",
-  "en": ""
+  "en": "Secret"
  },
  {
   "id": "AV06_00.05.0130",
   "box": "plaque",
   "jp": "セーブ",
-  "en": ""
+  "en": "Save"
  },
  {
   "id": "AV06_00.05.0138",
   "box": "plaque",
   "jp": "ロード",
-  "en": ""
+  "en": "Load"
  },
  {
   "id": "AV06_00.05.0153",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV06_00.05.0164",
   "box": "say",
   "speaker": "赤精子",
   "jp": "がんばれよ、太公望。おまえならきっと妲己も[nl]倒せるゼ。がんばれよ！！　オレも物陰から[nl]密かに応援してるゼ！！",
-  "en": ""
+  "en": "Hang in there, Taikobo. I just know you can beat Dakki,[nl]yeah? Go for it!! I'll be cheering you on in secret from[nl]the shadows!!"
  },
  {
   "id": "AV06_00.05.022a",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV06_00.05.023b",
   "box": "say",
   "speaker": "赤精子",
   "jp": "『ひみつ』だな……わかった。[nl]早速、挑戦してみな。おまえの仕入れた[nl]パスワードをよく思い出すんだゼ！！",
-  "en": ""
+  "en": "A 'Secret', huh... Got it. Go on, give it a shot. Think back[nl]hard on that password you picked up, yeah?"
  },
  {
   "id": "AV06_00.05.02e6",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV06_00.05.02f7",
   "box": "say",
   "speaker": "赤精子",
   "jp": "その通りだゼ！！　よくやったな。[nl]よっしゃ、例のブツを出すか……これだ！！",
-  "en": ""
+  "en": "You got it!! Nice going. All right, time to bring out the[nl]goods... Here!!"
  },
  {
   "id": "AV06_00.05.035a",
   "box": "say",
   "speaker": "赤精子",
   "jp": "[0a 0100000000]を手に入れた!",
-  "en": ""
+  "en": "Obtained [0a 0100000000]!"
  },
  {
   "id": "AV06_00.05.039c",
   "box": "name",
   "jp": "[04]赤精子",
-  "en": ""
+  "en": "[04]Sekiseishi"
  },
  {
   "id": "AV06_00.05.03ad",
   "box": "say",
   "speaker": "赤精子",
   "jp": "……間違いだゼ。これじゃあ、ちょーっと、[nl]例のブツを渡すワケには行かないゼ。[nl]もう一度パスワードをよく思い出せ！！",
-  "en": ""
+  "en": "...Wrong, pal. I juuust can't hand over the goods for[nl]that. Think back hard on that password one more[nl]time!!"
  },
  {
   "id": "AV06_00.05.0cb0",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV06_00.05.0ce6",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV06_00.05.0d3b",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV06_00.05.0d63",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV06_00.05.0e50",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV06_00.06.004a",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV06_00.06.0050",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV06_00.06.0069",
   "box": "name",
   "jp": "[04]ウエイトレス",
-  "en": ""
+  "en": "[04]Waitress"
  },
  {
   "id": "AV06_00.06.0080",
   "box": "say",
   "speaker": "ウエイトレス",
   "jp": "あの島がいつ落ちてくるかと思うと[nl]食事どころじゃないわ、モグモグ……",
-  "en": ""
+  "en": "When I think that island could fall on us any minute, I[nl]just can't eat a thing. Munch munch..."
  },
  {
   "id": "AV06_00.06.095f",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV06_00.06.0995",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV06_00.06.09ea",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV06_00.06.0a12",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV06_00.06.0aff",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV06_00.07.0062",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV06_00.07.0068",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV06_00.07.0081",
   "box": "name",
   "jp": "[04]行商人",
-  "en": ""
+  "en": "[04]Peddler"
  },
  {
   "id": "AV06_00.07.0092",
   "box": "say",
   "speaker": "行商人",
   "jp": "この先は、汜水関ですね。",
-  "en": ""
+  "en": "Shisui Pass is just up ahead."
  },
  {
   "id": "AV06_00.07.00f7",
   "box": "name",
   "jp": "[04]泡天魚",
-  "en": ""
+  "en": "[04]Hotengyo"
  },
  {
   "id": "AV06_00.07.0108",
   "box": "say",
   "speaker": "泡天魚",
   "jp": "太公望はん、ここが金鰲島入口へのアクセス[nl]ポイントでっせ。準備は整いましたか？",
-  "en": ""
+  "en": "Taikobo-han, this here's the access point for the Kingo[nl]Island entrance, I tell ya. You all set?"
  },
  {
   "id": "AV06_00.07.0186",
   "box": "choice",
   "jp": "うむ、準備万端だ。行くぞ！！",
-  "en": ""
+  "en": "Yes, we are fully prepared. Let's go!!"
  },
  {
   "id": "AV06_00.07.01a4",
   "box": "choice",
   "jp": "いや、まだ準備が足りん。",
-  "en": ""
+  "en": "No, we still need to prepare."
  },
  {
   "id": "AV06_00.07.01e6",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV06_00.07.01f7",
   "box": "say",
   "speaker": "太公望",
   "jp": "よし、準備万端だ。我らが竜吉公主を[nl]取り戻しに行こう！！",
-  "en": ""
+  "en": "Good, we are fully prepared. Let us go and bring[nl]Ryukitsu Koshu home!!"
  },
  {
   "id": "AV06_00.07.027c",
   "box": "name",
   "jp": "[04]太公望",
-  "en": ""
+  "en": "[04]Taikobo"
  },
  {
   "id": "AV06_00.07.028d",
   "box": "say",
   "speaker": "太公望",
   "jp": "このままでは、十天君に勝つことはできぬ。[nl]もっと力をつけねば……",
-  "en": ""
+  "en": "As we are, we cannot beat the Juttenkun. We must[nl]grow stronger..."
  },
  {
   "id": "AV06_00.07.02fc",
   "box": "name",
   "jp": "[04]泡天魚",
-  "en": ""
+  "en": "[04]Hotengyo"
  },
  {
   "id": "AV06_00.07.030d",
   "box": "say",
   "speaker": "泡天魚",
   "jp": "そうでっか。ほな、みなさん、準備の続きを[nl]してくださいな。",
-  "en": ""
+  "en": "That so? Then you folks go right on gettin' ready,[nl]y'hear?"
  },
  {
   "id": "AV06_00.07.0bdd",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV06_00.07.0c13",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV06_00.07.0c68",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV06_00.07.0c90",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV06_00.07.0d7d",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  }
 ]

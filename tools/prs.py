@@ -43,6 +43,74 @@ def decompress(src):
     return bytes(out)
 
 
+def _match(src, i):
+    """(longest length, start) of an earlier copy of src[i:], over the 0x800 ring; length 0 if under 2.
+    A copy must end before i: the game's decoder does not repeat bytes it is still writing."""
+    low, best, at = max(0, i - 0x7FF), 0, 0
+    length = 2
+    while length <= 17 and i + length <= len(src):
+        p = src.rfind(src[i:i + length], low, i)
+        if p < 0:
+            break
+        # the same place may go on matching: take all of it before searching again
+        while length < 17 and i + length < len(src) and p + length < i and src[p + length] == src[i + length]:
+            length += 1
+        best, at = length, p
+        length += 1
+    return best, at
+
+
+def compress(src):
+    """The shortest stream for src (dynamic programming from the end; only literal-run headers are estimated)."""
+    n = len(src)
+    runs = []  # per period: how many bytes from i on repeat the byte `period` earlier
+    for period in (1, 2, 3, 4):
+        same = [0] * (n + 1)
+        for i in range(n - period - 1, -1, -1):
+            same[i] = same[i + 1] + 1 if src[i] == src[i + period] else 0
+        runs.append(same)
+    cost = [0] * (n + 1)
+    lit = [0] * (n + 1)  # length of the literal run that starts here, when a literal is chosen
+    step = [None] * n
+    for i in range(n - 1, -1, -1):
+        run = lit[i + 1] % 64
+        best, how = cost[i + 1] + 1 + (0 if run else 1), None
+        length, at = _match(src, i)
+        for k in range(2, length + 1):
+            if cost[i + k] + 2 < best:
+                best, how = cost[i + k] + 2, ("m", k, i - at)
+        for period in (1, 2, 3, 4):
+            most = min(runs[period - 1][i] // period + 1, 2049) if runs[period - 1][i] else 1
+            for count in {most, min(most, 9)} if most > 1 else ():
+                price = cost[i + count * period] + period + (1 if count <= 9 else 2)
+                if price < best:
+                    best, how = price, ("r", count, period)
+        cost[i], step[i] = best, how
+        lit[i] = lit[i + 1] + 1 if how is None else 0
+    out, i = bytearray(), 0
+    while i < n:
+        if step[i] is None:
+            k = i
+            while k < n and step[k] is None and k - i < 64:
+                k += 1
+            out.append(0x80 | k - i - 1)
+            out += src[i:k]
+            i = k
+        elif step[i][0] == "m":
+            _, length, dist = step[i]
+            out += bytes((dist >> 4, (dist & 15) << 4 | length - 2))
+            i += length
+        else:
+            _, count, period = step[i]
+            if count <= 9:
+                out.append(0xC0 | period - 1 << 3 | count - 2)
+            else:
+                out += bytes((0xE0 | period - 1 << 3 | count - 2 >> 8, count - 2 & 0xFF))
+            out += src[i:i + period]
+            i += count * period
+    return bytes(out)
+
+
 def items(buf, base):
     """Yield (index, item_offset, data) for the archive whose magic is at buf[base]."""
     count = struct.unpack_from("<I", buf, base + 8)[0]

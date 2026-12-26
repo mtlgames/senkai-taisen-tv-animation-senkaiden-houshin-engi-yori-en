@@ -3,1003 +3,1003 @@
   "id": "AV04_06.01.0063",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV04_06.01.0069",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV04_06.01.006f",
   "box": "plaque",
   "jp": "進む",
-  "en": ""
+  "en": "Go on"
  },
  {
   "id": "AV04_06.01.0075",
   "box": "plaque",
   "jp": "戻る",
-  "en": ""
+  "en": "Go back"
  },
  {
   "id": "AV04_06.01.008e",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.01.009f",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "こっちへ行くと出口方面だな。",
-  "en": ""
+  "en": "Looks like the exit's this way."
  },
  {
   "id": "AV04_06.01.09a3",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV04_06.01.09d9",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV04_06.01.0a2e",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV04_06.01.0a56",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV04_06.01.0b43",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV04_06.02.0063",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV04_06.02.0069",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV04_06.02.006f",
   "box": "plaque",
   "jp": "進む",
-  "en": ""
+  "en": "Go on"
  },
  {
   "id": "AV04_06.02.0075",
   "box": "plaque",
   "jp": "戻る",
-  "en": ""
+  "en": "Go back"
  },
  {
   "id": "AV04_06.02.008e",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.02.009f",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "こっちへ行くと出口方面だな。",
-  "en": ""
+  "en": "Looks like the exit's this way."
  },
  {
   "id": "AV04_06.02.09a3",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV04_06.02.09d9",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV04_06.02.0a2e",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV04_06.02.0a56",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV04_06.02.0b43",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV04_06.03.006f",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.03.0080",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "ここには誰もいないようだ…",
-  "en": ""
+  "en": "Looks like nobody's here..."
  },
  {
   "id": "AV04_06.03.012b",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.03.013c",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "くそっ……俺は何をやってんだ！！　こんなヤツ[nl]らに負けるたぁ……武成王の名折れだ！",
-  "en": ""
+  "en": "Damn it... What the hell am I doin'!? Losin' to the likes[nl]of them... I'm a disgrace to the name of Buseio!"
  },
  {
   "id": "AV04_06.03.01b2",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV04_06.03.01c3",
   "box": "say",
   "speaker": "黄天化",
   "jp": "おやじ、俺っちがここは食い止めるさ。[nl]外に出て、態勢を立て直してくるさ！！",
-  "en": ""
+  "en": "Pops, I'll hold 'em off here, no sweat. You head[nl]outside and pull yourself together!!"
  },
  {
   "id": "AV04_06.03.023c",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.03.024d",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "わかった……すぐ戻る！！[nl]頼むぞ、天化！！",
-  "en": ""
+  "en": "Got it... I'll be right back!! I'm countin' on you, Tenka!!"
  },
  {
   "id": "AV04_06.03.02b5",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "黄飛虎はレベルアップ！",
-  "en": ""
+  "en": "Hiko Ko leveled up!"
  },
  {
   "id": "AV04_06.03.02eb",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "黄天化はレベルアップ！",
-  "en": ""
+  "en": "Tenka Ko leveled up!"
  },
  {
   "id": "AV04_06.03.0321",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "妖精「飛刀」を入手！",
-  "en": ""
+  "en": "Obtained the yosei \"Hito\"!"
  },
  {
   "id": "AV04_06.03.0355",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "宝貝「化血神刀」を入手！",
-  "en": ""
+  "en": "Obtained the paope Kaketsu!"
  },
  {
   "id": "AV04_06.03.038d",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV04_06.03.03c5",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "アイテム「仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Sento\"!"
  },
  {
   "id": "AV04_06.03.0420",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.03.0431",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "やったか……助かったぜ、天化。[nl]よくきてくれた。ところで、どうしておまえが[nl]こんなところにいたんだ？？",
-  "en": ""
+  "en": "Did we get 'em...? You saved my hide, Tenka. I'm glad[nl]you came. But what were you doin' in a place like[nl]this??"
  },
  {
   "id": "AV04_06.03.04b1",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV04_06.03.04c2",
   "box": "say",
   "speaker": "黄天化",
   "jp": "ああ、そのこと……実は……",
-  "en": ""
+  "en": "Oh, that... Well, see..."
  },
  {
   "id": "AV04_06.03.0559",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV04_06.03.056c",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "……というわけなのじゃ。[nl]黄天化よ、おぬしの父・黄飛虎を助け、[nl]共に西岐へ向かってくれんかのう？",
-  "en": ""
+  "en": "...And that, my boy, is how matters stand. Tenka Ko,[nl]will you go to the aid of your father, Hiko Ko, and[nl]travel with him to Seiki, hmm?"
  },
  {
   "id": "AV04_06.03.05f0",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV04_06.03.0601",
   "box": "say",
   "speaker": "黄天化",
   "jp": "聞くまでもないぜ。おやじや家族のピンチを[nl]放っとく、俺っちじゃないさー！！",
-  "en": ""
+  "en": "You don't even gotta ask. Pops and the family are in[nl]trouble, and I'd just sit around? That ain't me,[nl]no way!!"
  },
  {
   "id": "AV04_06.03.066f",
   "box": "name",
   "jp": "[04]元始天尊",
-  "en": ""
+  "en": "[04]Genshi Tenson"
  },
  {
   "id": "AV04_06.03.0682",
   "box": "say",
   "speaker": "元始天尊",
   "jp": "うむ。では、頼んだぞ黄天化よ。",
-  "en": ""
+  "en": "Mm. Then I leave it in your hands, Tenka Ko."
  },
  {
   "id": "AV04_06.03.06c4",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV04_06.03.06d5",
   "box": "say",
   "speaker": "黄天化",
   "jp": "へへっ、俺っちにまかせておくさっ！！",
-  "en": ""
+  "en": "Heh, leave it to me, yeah!!"
  },
  {
   "id": "AV04_06.03.0773",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV04_06.03.0784",
   "box": "say",
   "speaker": "黄天化",
   "jp": "……ってわけさ。[nl]もちろん、その時に、おふくろの話も聞いた。[nl]できた人だった……[01][04]仙界で修行してたってのに、俺っちはおふくろを[nl]助けてやれなかった……情けねぇ。俺っち、絶対[nl]妲己を許さねぇかんね！！",
-  "en": ""
+  "en": "...So that's the story. That's when I heard about Mom,[nl]too. She was one fine lady...[01][04]All that trainin' in the Sennin World, and I couldn't[nl]even save my own mom... Some son I am. I'll never[nl]forgive Dakki for this!!"
  },
  {
   "id": "AV04_06.03.0866",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.03.0877",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "天化……だが、おめぇは、大事な家族を救った。[nl]おめぇが助けた小さいのは、新しい弟・天祥だ。",
-  "en": ""
+  "en": "Tenka... But you did save somebody in this family. That[nl]little squirt you helped is Tensho, your new little[nl]brother."
  },
  {
   "id": "AV04_06.03.08eb",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV04_06.03.08fc",
   "box": "say",
   "speaker": "黄天化",
   "jp": "ありゃまー、知らなかったさ。[nl]俺っち、知らずに弟助けてたんだな。[nl]やっぱ、家族って感じがするさ。",
-  "en": ""
+  "en": "Well, whaddaya know. I saved my own brother and[nl]had no clue. Guess that's family for ya, yeah."
  },
  {
   "id": "AV04_06.03.0980",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.03.0991",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "そうだな。おまえも帰ってきてくれたことだし、[nl]これで無敵の黄ファミリー勢ぞろいだな。[nl]よし、宿へ行くぞ！！",
-  "en": ""
+  "en": "You said it. And now that you're back with us, the[nl]invincible Ko Family is all here. All right, let's head to[nl]the inn!!"
  },
  {
   "id": "AV04_06.03.0a4c",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.03.0a5d",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "待たせたな、天化！！[nl]今度は、さっきみてぇに情けねぇザマは見せん！",
-  "en": ""
+  "en": "Sorry to keep you waitin', Tenka!! I ain't gonna[nl]embarrass myself like that again!"
  },
  {
   "id": "AV04_06.03.0ab9",
   "box": "name",
   "jp": "[04]余化",
-  "en": ""
+  "en": "[04]Yoka"
  },
  {
   "id": "AV04_06.03.0ac8",
   "box": "say",
   "speaker": "余化",
   "jp": "ほほう……大した自信ですね。[nl]それでは、今度こそ、あの世に送って[nl]あげましょう。",
-  "en": ""
+  "en": "Oh ho... Such confidence. In that case, allow me to[nl]send you to the next world, and this time for good."
  },
  {
   "id": "AV04_06.03.13a9",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV04_06.03.13df",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV04_06.03.1434",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV04_06.03.145c",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV04_06.03.1549",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV04_06.04.0027",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.04.0038",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "ん？　壁に何か書いてあるぞ…",
-  "en": ""
+  "en": "Hm? There's somethin' written on the wall..."
  },
  {
   "id": "AV04_06.04.006e",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.04.007f",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "マンボウナンバー５…[nl]上右下左上左下右上",
-  "en": ""
+  "en": "Mambo No. 5... Up, Right, Down, Left, Up, Left, Down,[nl]Right, Up."
  },
  {
   "id": "AV04_06.04.00c1",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.04.00d2",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "なんだこりゃあ？",
-  "en": ""
+  "en": "What the heck's this?"
  },
  {
   "id": "AV04_06.04.0978",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV04_06.04.09ae",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV04_06.04.0a03",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV04_06.04.0a2b",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV04_06.04.0b18",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV04_06.05.0020",
   "box": "say",
   "jp": "宝箱があります。[nl]開けますか？",
-  "en": ""
+  "en": "There is a treasure chest. Open it?"
  },
  {
   "id": "AV04_06.05.006e",
   "box": "plaque",
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "AV04_06.05.0074",
   "box": "plaque",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "AV04_06.05.00b3",
   "box": "say",
   "jp": "「タカノツメ」を入手！",
-  "en": ""
+  "en": "Obtained Hawk's Claw!"
  },
  {
   "id": "AV04_06.05.00e9",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.05.00fa",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "おおっ、これは、唐辛子の最高級ブランド[nl]「タカノツメ」じゃねえか！！[01][04]これさえあればどんな激辛料理も[nl]思いのままだぜ！！",
-  "en": ""
+  "en": "Whoa, this is Hawk's Claw, the finest brand of chili[nl]pepper there is!![01][04]With this, I can whip up any mega-hot dish I want!!"
  },
  {
   "id": "AV04_06.05.01b0",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "宝箱は、空っぽだった……",
-  "en": ""
+  "en": "The treasure chest was empty..."
  },
  {
   "id": "AV04_06.05.0a88",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV04_06.05.0abe",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV04_06.05.0b13",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV04_06.05.0b3b",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV04_06.05.0c28",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV04_06.06.003f",
   "box": "name",
   "jp": "[04]余化",
-  "en": ""
+  "en": "[04]Yoka"
  },
  {
   "id": "AV04_06.06.004e",
   "box": "say",
   "speaker": "余化",
   "jp": "おや……まだ生きておられたのですね、武成王。[nl]仙桃で酔っぱらったところをトドメをさすよう、[nl]手下の者には伝えておいたのですが……",
-  "en": ""
+  "en": "My, my... So you are still alive, Buseio. And I had left[nl]my underling instructions to finish you once you were[nl]drunk on Sento..."
  },
  {
   "id": "AV04_06.06.00e8",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.06.00f9",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "テ、テメェは……余化！？[nl]殷の将軍だったテメェが俺の刺客か……テメェが[nl]妖怪仙人だったとは、全然気づかなかったぜ！",
-  "en": ""
+  "en": "Y-you... You're Yoka!? A general of Yin, and you're the[nl]one out to kill me... I never had a clue you were a[nl]yokai sennin!"
  },
  {
   "id": "AV04_06.06.0185",
   "box": "name",
   "jp": "[04]余化",
-  "en": ""
+  "en": "[04]Yoka"
  },
  {
   "id": "AV04_06.06.0194",
   "box": "say",
   "speaker": "余化",
   "jp": "我が師匠・趙公明さまの方針でして……人間界で[nl]経験を積むのも修行のうちだと。",
-  "en": ""
+  "en": "Such is the policy of my Teacher, Chokomei-sama...[nl]Gaining experience in the human world is part of one's[nl]training, he says."
  },
  {
   "id": "AV04_06.06.01fa",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.06.020b",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "かつての同朋とはいえ、ウチの小僧どもを狙った[nl]とあっちゃあ、許すわけには行かねぇ！！[nl]勝負だ！！",
-  "en": ""
+  "en": "Old comrade or not, you went after my boys, and that[nl]I can't forgive!! Let's settle this!!"
  },
  {
   "id": "AV04_06.06.0285",
   "box": "name",
   "jp": "[04]余化",
-  "en": ""
+  "en": "[04]Yoka"
  },
  {
   "id": "AV04_06.06.0294",
   "box": "say",
   "speaker": "余化",
   "jp": "お待ちを……素手で戦うなど、野蛮人のすること[nl]です。私の剣コレクションの中でも、最も巨大で[nl]レアなこの刀をお貸しします。どうぞ……",
-  "en": ""
+  "en": "One moment, please... Fighting bare-handed is for[nl]savages. Allow me to lend you this blade, the largest[nl]and rarest in my sword collection. Here you are..."
  },
  {
   "id": "AV04_06.06.0336",
   "box": "name",
   "jp": "[04]賈氏",
-  "en": ""
+  "en": "[04]Kashi"
  },
  {
   "id": "AV04_06.06.0345",
   "box": "say",
   "speaker": "賈氏",
   "jp": "やめて、あなた……",
-  "en": ""
+  "en": "Stop, my dear..."
  },
  {
   "id": "AV04_06.06.037b",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.06.038c",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "この……声は……",
-  "en": ""
+  "en": "That... That voice..."
  },
  {
   "id": "AV04_06.06.03c0",
   "box": "name",
   "jp": "[04]賈氏",
-  "en": ""
+  "en": "[04]Kashi"
  },
  {
   "id": "AV04_06.06.03cf",
   "box": "say",
   "speaker": "賈氏",
   "jp": "やめて下さい、あなた！[nl]余化さまはあなたの祖国、殷の国の将軍では[nl]ありませんか！！",
-  "en": ""
+  "en": "Please stop, my dear! Is Yoka-sama not a general of[nl]Yin, your own homeland!?"
  },
  {
   "id": "AV04_06.06.0445",
   "box": "name",
   "jp": "[04]賈氏",
-  "en": ""
+  "en": "[04]Kashi"
  },
  {
   "id": "AV04_06.06.0454",
   "box": "say",
   "speaker": "賈氏",
   "jp": "私は、殷の武成王の妻……[nl]他国の武人の妻にはなりたくありません。[nl]お願いです、目を覚ましてください……",
-  "en": ""
+  "en": "I am the wife of the Buseio of Yin... I do not want to be[nl]the wife of another country's warrior. I beg you, open[nl]your eyes..."
  },
  {
   "id": "AV04_06.06.04de",
   "box": "name",
   "jp": "[04]紂王",
-  "en": ""
+  "en": "[04]King Chu"
  },
  {
   "id": "AV04_06.06.04ed",
   "box": "say",
   "speaker": "紂王",
   "jp": "戻ってくれ武成王。[nl]余はどんな償いでもしよう……",
-  "en": ""
+  "en": "Come back to me, Buseio. I will make any amends you[nl]ask..."
  },
  {
   "id": "AV04_06.06.0541",
   "box": "name",
   "jp": "[04]聞仲",
-  "en": ""
+  "en": "[04]Bunchu"
  },
  {
   "id": "AV04_06.06.0550",
   "box": "say",
   "speaker": "聞仲",
   "jp": "戻れ、飛虎……[nl]殷のため、再び私と共に戦おうぞ。",
-  "en": ""
+  "en": "Come back, Hiko... For Yin, let us fight side by side[nl]once more."
  },
  {
   "id": "AV04_06.06.05a4",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.06.05b5",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "賈氏……陛下。[nl]聞仲まで……",
-  "en": ""
+  "en": "Kashi... Your Majesty. Even Bunchu..."
  },
  {
   "id": "AV04_06.06.05ef",
   "box": "name",
   "jp": "[04]賈氏",
-  "en": ""
+  "en": "[04]Kashi"
  },
  {
   "id": "AV04_06.06.05fe",
   "box": "say",
   "speaker": "賈氏",
   "jp": "あなた……どうしても戦うと言うのなら、[nl]私を斬ってからにしてください！！[nl]さあ、私を！！",
-  "en": ""
+  "en": "My dear... If you must fight, then cut me down first!![nl]Go on, strike me!!"
  },
  {
   "id": "AV04_06.06.0670",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.06.0681",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "俺は……俺は……[nl]うをををををををををっ！！",
-  "en": ""
+  "en": "I... I... Uoooooooooooh!!"
  },
  {
   "id": "AV04_06.06.06f2",
   "box": "name",
   "jp": "[04]賈氏",
-  "en": ""
+  "en": "[04]Kashi"
  },
  {
   "id": "AV04_06.06.0701",
   "box": "say",
   "speaker": "賈氏",
   "jp": "きゃあぁぁぁぁ……",
-  "en": ""
+  "en": "Aaaaaaah..."
  },
  {
   "id": "AV04_06.06.072d",
   "box": "name",
   "jp": "[04]余化",
-  "en": ""
+  "en": "[04]Yoka"
  },
  {
   "id": "AV04_06.06.073c",
   "box": "say",
   "speaker": "余化",
   "jp": "じ、自分の妻を切るとは……そげんこつヒドか[nl]コトできるヤツがおったとは……",
-  "en": ""
+  "en": "C-cut down his own wife... Ain't never seen a fella do[nl]a thing that low-down..."
  },
  {
   "id": "AV04_06.06.07a6",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.06.07b7",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "飛刀（ひとう）か……。[nl]なかなかおもしれぇ能力を持った剣だな。[nl]久しぶりにいいもん見せてもらったぜ。[01][04]だが、こんな幻に惑わされる程、[nl]俺は若くはねぇ……",
-  "en": ""
+  "en": "So this is Hito... A sword with a pretty interestin'[nl]power. Been a while since I saw a sight that beautiful.[01][04]But I'm too old to fall for an illusion like that..."
  },
  {
   "id": "AV04_06.06.0869",
   "box": "name",
   "jp": "[04]賈氏の声",
-  "en": ""
+  "en": "[04]Kashi's Voice"
  },
  {
   "id": "AV04_06.06.087c",
   "box": "say",
   "speaker": "賈氏の声",
   "jp": "あなた……己の良しとする道を進んでください。[nl]私はいつまでも、あなたを見守っています……",
-  "en": ""
+  "en": "My dear... Follow the road you believe is right. I will[nl]be watching over you, always..."
  },
  {
   "id": "AV04_06.06.08f8",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.06.0909",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "えっ……？",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "AV04_06.06.0937",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.06.0948",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "ああ。本物のおまえならわかってくれる、[nl]そう信じていた……我が妻、賈氏よ……",
-  "en": ""
+  "en": "Yeah. The real you would understand. I always[nl]believed that... Kashi, my wife..."
  },
  {
   "id": "AV04_06.06.09b8",
   "box": "name",
   "jp": "[04]高継能",
-  "en": ""
+  "en": "[04]Kokeino"
  },
  {
   "id": "AV04_06.06.09c9",
   "box": "say",
   "speaker": "高継能",
   "jp": "ヴヴーッ！！[nl]ヴヴヴヴー！！",
-  "en": ""
+  "en": "Vrrrr!! Vrrrrrrr!!"
  },
  {
   "id": "AV04_06.06.09ff",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.06.0a10",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "し、しまった……油断したか！！[nl]うわっ、なんだ、こいつ！！",
-  "en": ""
+  "en": "D-damn... I let my guard down!! Whoa, what is this[nl]thing!?"
  },
  {
   "id": "AV04_06.06.0a64",
   "box": "name",
   "jp": "[04]高継能",
-  "en": ""
+  "en": "[04]Kokeino"
  },
  {
   "id": "AV04_06.06.0a75",
   "box": "say",
   "speaker": "高継能",
   "jp": "ヴヴーッ！！[nl]ヴヴヴヴー！！",
-  "en": ""
+  "en": "Vrrrr!! Vrrrrrrr!!"
  },
  {
   "id": "AV04_06.06.0b89",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.06.0b9a",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "お、お前は！！",
-  "en": ""
+  "en": "Y-you're...!!"
  },
  {
   "id": "AV04_06.06.0bcc",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV04_06.06.0bdd",
   "box": "say",
   "speaker": "黄天化",
   "jp": "生まれは殷の名門、黄一族。",
-  "en": ""
+  "en": "Born to the Ko clan, one of the great families of Yin."
  },
  {
   "id": "AV04_06.06.0c1b",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV04_06.06.0c2c",
   "box": "say",
   "speaker": "黄天化",
   "jp": "崑崙山は清虚道徳真君が弟子！[nl]クールでタフな正義の剣士・黄天化とは……[nl]へへっ、俺っちのことさー！",
-  "en": ""
+  "en": "Disciple of Seikyo Dotoku Shinkun of the Kongrong[nl]Mountains! The cool, tough swordsman of justice,[nl]Tenka Ko... Heh, yeah, that's me!"
  },
  {
   "id": "AV04_06.06.0ccb",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV04_06.06.0cdc",
   "box": "say",
   "speaker": "黄天化",
   "jp": "よぉー！[nl]オヤジ、久しぶりッ。[nl]元気にしてたかー！？",
-  "en": ""
+  "en": "Yo, Pops! Long time no see. How ya been!?"
  },
  {
   "id": "AV04_06.06.0d2c",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV04_06.06.0d3d",
   "box": "say",
   "speaker": "黄天化",
   "jp": "ずいぶんフケたなー。",
-  "en": ""
+  "en": "Man, you got old."
  },
  {
   "id": "AV04_06.06.0d6f",
   "box": "name",
   "jp": "[04]黄飛虎",
-  "en": ""
+  "en": "[04]Hiko Ko"
  },
  {
   "id": "AV04_06.06.0d80",
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "天化！！[nl]まさか、天祥を助けたのはおまえか！？[nl]どうしておまえがここに？？",
-  "en": ""
+  "en": "Tenka!! Don't tell me you're the one who saved[nl]Tensho!? What're you doin' here??"
  },
  {
   "id": "AV04_06.06.0de4",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV04_06.06.0df5",
   "box": "say",
   "speaker": "黄天化",
   "jp": "あの余化っておっさんを追っかけてたんだけど[nl]洞窟ん中で迷っちゃったさー！　そういえば、[nl]途中でちっこいのを助けたな……",
-  "en": ""
+  "en": "I was after that Yoka geezer, but I kinda got lost in[nl]this cave, yeah! Come to think of it, I did save some[nl]little squirt on the way..."
  },
  {
   "id": "AV04_06.06.0e8b",
   "box": "name",
   "jp": "[04]余化",
-  "en": ""
+  "en": "[04]Yoka"
  },
  {
   "id": "AV04_06.06.0e9a",
   "box": "say",
   "speaker": "余化",
   "jp": "親子、久しぶりの感動のご対面ですが、それを[nl]のんびり眺めているほど、私は気が長くないの[nl]です。あの世で続きをやってください！",
-  "en": ""
+  "en": "A touching reunion of father and son, but I am not[nl]patient enough to stand here and enjoy the view.[nl]Kindly continue it in the next world!"
  },
  {
   "id": "AV04_06.06.0f40",
   "box": "name",
   "jp": "[04]黄天化",
-  "en": ""
+  "en": "[04]Tenka Ko"
  },
  {
   "id": "AV04_06.06.0f51",
   "box": "say",
   "speaker": "黄天化",
   "jp": "おやじ、そういうことみたいだから、[nl]あいつ、倒してからゆっくり事情を話すさ！！[nl]行くさ、妖怪仙人よぉ！！",
-  "en": ""
+  "en": "Looks like that's how it is, Pops, so let's beat him first[nl]and I'll fill ya in after!! Here we go, yokai sennin!!"
  },
  {
   "id": "AV04_06.06.186d",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV04_06.06.18a3",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV04_06.06.18f8",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV04_06.06.1920",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV04_06.06.1a0d",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  }
 ]

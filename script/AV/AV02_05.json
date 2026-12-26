@@ -3,564 +3,564 @@
   "id": "AV02_05.01.0063",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_05.01.0069",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_05.01.006f",
   "box": "plaque",
   "jp": "奥へ進む",
-  "en": ""
+  "en": "Go deeper"
  },
  {
   "id": "AV02_05.01.0079",
   "box": "plaque",
   "jp": "外へ出る",
-  "en": ""
+  "en": "Go outside"
  },
  {
   "id": "AV02_05.01.0096",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_05.01.00a5",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここは、出口のようですね。",
-  "en": ""
+  "en": "This appears to be the exit."
  },
  {
   "id": "AV02_05.01.0992",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_05.01.09c8",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_05.01.0a1d",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_05.01.0a45",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_05.01.0b32",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_05.02.004a",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_05.02.0050",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_05.02.0069",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_05.02.0078",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここは、分れ道のようですね。",
-  "en": ""
+  "en": "This appears to be a fork in the path."
  },
  {
   "id": "AV02_05.02.092f",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_05.02.0965",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_05.02.09ba",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_05.02.09e2",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_05.02.0acf",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_05.03.004a",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_05.03.0050",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_05.03.0069",
   "box": "name",
   "jp": "[04]村人",
-  "en": ""
+  "en": "[04]Villager"
  },
  {
   "id": "AV02_05.03.0078",
   "box": "say",
   "speaker": "村人",
   "jp": "道に迷ってしまった……[nl]ここは行き止まりだよ。",
-  "en": ""
+  "en": "I've gone and gotten lost... This is a dead end."
  },
  {
   "id": "AV02_05.03.0941",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_05.03.0977",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_05.03.09cc",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_05.03.09f4",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_05.03.0ae1",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_05.04.0063",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_05.04.0069",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_05.04.006f",
   "box": "plaque",
   "jp": "進む",
-  "en": ""
+  "en": "Go on"
  },
  {
   "id": "AV02_05.04.0075",
   "box": "plaque",
   "jp": "戻る",
-  "en": ""
+  "en": "Go back"
  },
  {
   "id": "AV02_05.04.008e",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_05.04.009d",
   "box": "say",
   "speaker": "楊喘",
   "jp": "先へ進みましょうか……",
-  "en": ""
+  "en": "Shall I move on...?"
  },
  {
   "id": "AV02_05.04.0986",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_05.04.09bc",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_05.04.0a11",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_05.04.0a39",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_05.04.0b26",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_05.05.0027",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_05.05.0036",
   "box": "say",
   "speaker": "楊喘",
   "jp": "おや、見たことのない宝貝がありますね。[nl]これは…、このボタンはなんだろう？",
-  "en": ""
+  "en": "Oh? Here is a paope I have never seen before. Now,[nl]this... What could this button be for?"
  },
  {
   "id": "AV02_05.05.0093",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ボタンを押しますか？",
-  "en": ""
+  "en": "Press the button?"
  },
  {
   "id": "AV02_05.05.00dc",
   "box": "plaque",
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "AV02_05.05.00e2",
   "box": "plaque",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "AV02_05.05.0158",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_05.05.0167",
   "box": "say",
   "speaker": "楊喘",
   "jp": "なんだったんだろう？[nl]ぼくが映っていたような……",
-  "en": ""
+  "en": "What was that about? I could have sworn I saw[nl]myself in it..."
  },
  {
   "id": "AV02_05.05.01b6",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_05.05.01c5",
   "box": "say",
   "speaker": "楊喘",
   "jp": "道草をしているヒマはないですね。",
-  "en": ""
+  "en": "I have no time to dawdle."
  },
  {
   "id": "AV02_05.05.021a",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_05.05.0220",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_05.05.0239",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_05.05.0248",
   "box": "say",
   "speaker": "楊喘",
   "jp": "ここは？[nl]一体………",
-  "en": ""
+  "en": "Where am I? What on earth..."
  },
  {
   "id": "AV02_05.05.0276",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_05.05.0285",
   "box": "say",
   "speaker": "楊喘",
   "jp": "さて、どうしましょうか。",
-  "en": ""
+  "en": "Now then, what shall I do?"
  },
  {
   "id": "AV02_05.05.0b4d",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_05.05.0b83",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_05.05.0bd8",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_05.05.0c00",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_05.05.0ced",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_05.06.0063",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_05.06.0069",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_05.06.006f",
   "box": "plaque",
   "jp": "進む",
-  "en": ""
+  "en": "Go on"
  },
  {
   "id": "AV02_05.06.0075",
   "box": "plaque",
   "jp": "戻る",
-  "en": ""
+  "en": "Go back"
  },
  {
   "id": "AV02_05.06.008e",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_05.06.009d",
   "box": "say",
   "speaker": "楊喘",
   "jp": "先へ進みましょうか……",
-  "en": ""
+  "en": "Shall I move on...?"
  },
  {
   "id": "AV02_05.06.0986",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_05.06.09bc",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_05.06.0a11",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_05.06.0a39",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_05.06.0b26",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_05.07.0063",
   "box": "plaque",
   "jp": "話す",
-  "en": ""
+  "en": "Talk"
  },
  {
   "id": "AV02_05.07.0069",
   "box": "plaque",
   "jp": "移動",
-  "en": ""
+  "en": "Move"
  },
  {
   "id": "AV02_05.07.006f",
   "box": "plaque",
   "jp": "進む",
-  "en": ""
+  "en": "Go on"
  },
  {
   "id": "AV02_05.07.0075",
   "box": "plaque",
   "jp": "戻る",
-  "en": ""
+  "en": "Go back"
  },
  {
   "id": "AV02_05.07.008e",
   "box": "name",
   "jp": "[04]楊喘",
-  "en": ""
+  "en": "[04]Yozen"
  },
  {
   "id": "AV02_05.07.009d",
   "box": "say",
   "speaker": "楊喘",
   "jp": "先へ進みましょうか……",
-  "en": ""
+  "en": "Shall I move on...?"
  },
  {
   "id": "AV02_05.07.0986",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_05.07.09bc",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_05.07.0a11",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_05.07.0a39",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_05.07.0b26",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  },
  {
   "id": "AV02_05.08.0020",
   "box": "say",
   "jp": "宝箱があります。[nl]開けますか？",
-  "en": ""
+  "en": "There is a treasure chest. Open it?"
  },
  {
   "id": "AV02_05.08.006e",
   "box": "plaque",
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "AV02_05.08.0074",
   "box": "plaque",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "AV02_05.08.00bd",
   "box": "say",
   "jp": "アイテム「巨大仙桃」を入手！",
-  "en": ""
+  "en": "Obtained the item \"Giant Sento\"!"
  },
  {
   "id": "AV02_05.08.0116",
   "box": "say",
   "jp": "宝箱は、空っぽだった……",
-  "en": ""
+  "en": "The treasure chest was empty..."
  },
  {
   "id": "AV02_05.08.09ee",
   "box": "win0e_0",
   "jp": "■■（裏）ＴＶムービーテスト■■",
-  "en": ""
+  "en": "(Extra) TV Movie Test"
  },
  {
   "id": "AV02_05.08.0a24",
   "box": "win0e_0",
   "jp": "■■（裏）ＧＡＭＥムービーテスト■■",
-  "en": ""
+  "en": "(Extra) GAME Movie Test"
  },
  {
   "id": "AV02_05.08.0a79",
   "box": "win0e_0",
   "jp": "ＳＥＬＥＣＴボタンを押すと",
-  "en": ""
+  "en": "Press the SELECT button"
  },
  {
   "id": "AV02_05.08.0aa1",
   "box": "win0e_0",
   "jp": "ゲームを再開します",
-  "en": ""
+  "en": "to resume the game"
  },
  {
   "id": "AV02_05.08.0b8e",
   "box": "win0e_0",
   "jp": "ＭＯＶ＃＝",
-  "en": ""
+  "en": "MOV#="
  }
 ]

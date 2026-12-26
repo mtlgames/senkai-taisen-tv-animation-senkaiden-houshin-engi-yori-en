@@ -9,3 +9,10 @@
 - references/platform-ps1.md: memory-card titles can be parsed back by the load menu by byte position. Check before translating them.
 - references/emulator-qa.md: the driver uses the Lua global KEYS itself: name a warp script's own variable differently.
 - assets/batches.py: scripts with name plates and shared scenes repeat a lot (5,959 distinct of 19,640 here): give translators the first copy of each (box group, JP) and let merge fill the rest.
+- references/graphics.md: a decompressor written from the game may refuse overlapping LZ copies (here the source is read 0x800 back instead): test the compressor against it with runs, not only with pictures.
+- references/graphics.md: rebuild an image archive inside the space it had (a better packer than the original's makes room) and swap it by content; text insertion moves scenes, so offsets are stale.
+- assets/batches.py: an honorific that is part of a term (お師匠さま, 御主人さま) needs its own glossary row, and a drawn-out name ("Yozeeen") must count as the name.
+- scripts/review_agent.py: the output file exists, empty, while the review runs; read it only once it holds "### Assessment".
+- assets/batches.py: `fix` copies a line to every identical Japanese; correcting a slip of the original in one scene also changed the scene where the line was right. Put both ids in the file.
+- references/pipeline.md (Width gate): a group guessed from text length put a 16-character description among the names, so the translator squeezed it into nonsense. Look at the lengths next to the cut.
+- references/emulator-qa.md: a warp to a scene id that does not exist gives a black screen and exit 0; tours should reject unknown ids.

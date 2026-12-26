@@ -72,7 +72,8 @@ def ibm_codes():
     return out
 
 
-IBM = ibm_codes()
+HEART = "鶚"  # its glyph in this game's font is a heart; English writes ♥
+IBM = ibm_codes() | {"♥": HEART.encode("cp932")}
 
 
 def to_bytes(text):
