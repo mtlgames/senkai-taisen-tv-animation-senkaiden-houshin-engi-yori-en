@@ -233,7 +233,7 @@
   "box": "say",
   "speaker": "瓊霄",
   "jp": "姉さま、私は反対よ！　金鰲島は裏切ったけど、[nl]戦いに出れば、いつかはお兄さまとぶつかること[nl]だってあり得るわ！　そんなの耐えられない！",
-  "en": "Sister, I'm against it! We may have betrayed Kingo[nl]Island, but if we join the fight, we could end up facing[nl]our own brother someday! I couldn't bear that!"
+  "en": "Sister, I'm against it! We may have betrayed Kingo[nl]Island, but what if we go into battle and find[nl]ourselves facing Brother someday?[01][04]I couldn't bear that!"
  },
  {
   "id": "AV05_02.01.11af",
@@ -648,7 +648,7 @@
   "box": "say",
   "speaker": "雲霄",
   "jp": "その時は、お兄さまを崑崙に引き込めばいいこと[nl]ですわっ！！　ほーほほほほほほ……[01][04]クイーンも、マドンナも既に修行場でスタンバイ[nl]してますわっ！　いつでも、修行にいらしてっ！[nl]じゃあ、がんばってね、[0a 0100050000]ちゃん！[nl]！",
-  "en": "If it comes to that, I shall simply win Brother over to[nl]Kongrong's side!! Ohohohohoho...[01][04]Queen and Madonna are already standing by at the[nl]training grounds! Come and train whenever you like![nl]Well then, do your best, [0a 0100050000]-chan!!"
+  "en": "If it comes to that, I shall simply win Brother over to[nl]Kongrong's side!! Ohohohohoho...[01][04]Queen and Madonna are already standing by at the[nl]training ground! Come and train whenever you like![nl]Well then, do your best, [0a 0100050000]-chan!!"
  },
  {
   "id": "AV05_02.03.02e2",

@@ -1178,7 +1178,7 @@
   "id": "AV03_03.06.0094",
   "box": "plaque",
   "jp": "廃寺の中",
-  "en": "In temple"
+  "en": "Go Inside"
  },
  {
   "id": "AV03_03.06.009e",
@@ -1906,7 +1906,7 @@
   "box": "say",
   "speaker": "太乙真人",
   "jp": "接近戦か……言われれば、そうだな。わかった。[nl]接近戦向きの宝貝・火尖鎗（かせんそう）を与え[nl]よう。ただし、それには条件がある。[01][04]模擬戦闘試験を行う。宝貝の数が増えれば、身体[nl]への負担も増す。火尖鎗を見事使いこなし、キミ[nl]が無事だとわかったら、ＧＯサインを出そう。[01][04]どうだ、模擬戦闘試験を受けるか？",
-  "en": "Close combat... Now that you mention it, you're right.[nl]Very well. I'll give you a close combat paope, the[nl]Kasenso. But there's a condition.[01][04]You'll take a mock battle test. More paope means[nl]more strain on your body.[01][04]If you master the Kasenso and come out unharmed,[nl]I'll give you the go-ahead.[01][04]Well? Will you take the mock battle test?"
+  "en": "Close combat... Now that you mention it, you're right.[nl]Very well. I'll give you a close combat paope, the[nl]Kasenso. But there's a condition.[01][04]You'll take a mock battle test. More paope means[nl]more strain on your body.[01][04]If you master the Kasenso and your body holds up, I'll[nl]give you the go-ahead.[01][04]Well? Will you take the mock battle test?"
  },
  {
   "id": "AV03_03.0a.0ee4",

@@ -1669,7 +1669,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "土行孫！！[nl]……キミってヤツは……速達で疲れていたのに、[nl]こんなに無理をするなんて……[01][04]紹介する……竜吉公主だろうが、妲己だろうが、[nl]責任を持ってキミに紹介するよ……もし無理なら[nl]僕が変化して思う存分に……",
-  "en": "Dokoson!! ...You really are something... Already worn[nl]out from that delivery, and still you pushed yourself[nl]this far...[01][04]I'll introduce you... Ryukitsu Koshu, Dakki, whoever[nl]you want... I'll see to it personally...[01][04]And if I can't, I'll turn into her myself, and you can..."
+  "en": "Dokoson!! ...You really are something... Already worn[nl]out from that delivery, and still you pushed yourself[nl]this far...[01][04]I'll introduce you... Ryukitsu Koshu, Dakki, whoever[nl]you want... I'll see to it personally...[01][04]And if I can't, I'll turn into her myself, and you can[nl]have all the fun you..."
  },
  {
   "id": "AV02_03.05.08bd",
@@ -1952,7 +1952,7 @@
   "box": "say",
   "speaker": "韋護",
   "jp": "わーった。[nl]ここは俺に任せな。[01][04]それから、他の気配も動き出してる。[nl]くれぐれも気をつけてな！",
-  "en": "Gotcha. Leave this place to me, man.[01][04]Oh, and there's other auras startin' to move, too. You[nl]watch yourself out there!"
+  "en": "Gotcha. Leave this place to me, man.[01][04]Oh, and those other vibes I picked up? They're on the[nl]move, too. You watch yourself out there!"
  },
  {
   "id": "AV02_03.05.1423",
@@ -2196,7 +2196,7 @@
   "box": "say",
   "speaker": "韋護",
   "jp": "わーった。[nl]ここは俺に任せな。[01][04]それから、他の気配も動き出してる。[nl]くれぐれも気をつけてな！",
-  "en": "Gotcha. Leave this place to me, man.[01][04]Oh, and there's other auras startin' to move, too. You[nl]watch yourself out there!"
+  "en": "Gotcha. Leave this place to me, man.[01][04]Oh, and those other vibes I picked up? They're on the[nl]move, too. You watch yourself out there!"
  },
  {
   "id": "AV02_03.05.1e8e",
@@ -2699,7 +2699,7 @@
   "box": "say",
   "speaker": "謎の声",
   "jp": "『白よりも黒の玉が小さい……[nl]　そんな私は誰だ？　私は、だ～れだ？』",
-  "en": "'My black ball is smaller than my white... Who am I?[nl]Tell me, whooo am I?'"
+  "en": "'The black ball is smaller than the white one... Who am[nl]I? Tell me, whooo am I?'"
  },
  {
   "id": "AV02_03.07.032c",

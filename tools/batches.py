@@ -36,6 +36,7 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 
+import flow
 import groups
 import textfmt
 import wrap
@@ -195,19 +196,61 @@ def width_problems(entry, en):
 
 
 def story(synopsis):
-    """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
-    under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
+    """[(chapter, [entries in story order], {scenes the route notes place})]: each `## heading` of the synopsis with a
+    `scripts: GLOB ..` line (globs under script/) and an `order: FILE NN NN .. FILE ..` line: the scenes (chunks) in the
+    order the route notes tell them. Scenes not named follow in file order."""
     out, heading = [], None
+    entries = {path: es for path, _, es in docs()}  # docs() keys its speaker table by object: use the same objects
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             heading = line[3:].strip()  # "Who is who" has no scripts line: no empty chapter to review
         elif heading and line.lower().startswith("scripts:"):
-            out.append((heading, []))
+            out.append((heading, [], {}))
             for g in line.split(":", 1)[1].split():
                 for path in sorted(SCRIPT.glob(g)):
-                    doc = json.loads(path.read_text(encoding="utf-8"))
-                    out[-1][1].extend(doc[ENTRIES] if isinstance(doc, dict) else doc)
+                    out[-1][1].extend(entries[path])
+        elif heading and line.lower().startswith("order:"):
+            file, rank = "", out[-1][2]
+            for word in line.split(":", 1)[1].split():
+                if "_" in word:
+                    file = word
+                else:
+                    rank.setdefault(f"{file}.{word}", len(rank))
+            if lost := rank.keys() - {scene(e) for e in out[-1][1]}:
+                sys.exit(f"{synopsis}: {heading}: no such scene {sorted(lost)}")
+            out[-1][1].sort(key=lambda e: rank.get(scene(e), len(rank)))
     return out
+
+
+# strings of one message in the order the game shows them, where the file has them in another
+TOGETHER = (("MINIYZ.000340", "MINIYZ.000318"), ("MINIYZ.000388", "MINIYZ.000364"))
+
+
+def shown(entries):
+    """The entries with each message of TOGETHER in one piece, at the place of its first string in the file."""
+    out, by_id = [], {e["id"]: e for e in entries}
+    message = {i: m for m in TOGETHER for i in m}
+    for e in entries:
+        if e["id"] not in message:
+            out.append(e)
+        elif by_id.get(e["id"]) is e:
+            out += [by_id.pop(i) for i in message[e["id"]] if i in by_id]
+    return out
+
+
+def scene(entry):
+    """The place (script chunk) an entry belongs to."""
+    return entry["id"].rsplit(".", 1)[0]
+
+
+def branch(path, english):
+    """flow.py's path as a line for the reviewer: `after choosing "Talk" (AV01_00.0d.00ba) > if 12c:0:14 @0005`."""
+    def step(label):
+        what, _, at = label.partition("@")
+        if what.startswith("pick "):
+            return f'after choosing "{TOKEN.sub("", english.get(what[5:], ""))}" ({what[5:]}) @{at}'
+        return f"{what} @{at}"
+    return " > ".join(step(label) for label in path.split(" > ")) if path else "every visit"
 
 
 SYMBOLS = "♥★○×△□"  # drawn with the Japanese font's 12 px glyphs
@@ -351,6 +394,10 @@ def problems(entry, en, terms):
                     if re.search(rf"(?<!\w){re.escape(a)}(?!\w)", en, re.I)]
             continue
         out += [f"glossary Avoid: {a}" for a in avoid if (hit or not any(jps)) and re.search(rf"\b{re.escape(a)}\b", en)]
+    if groups.group(entry) == "name":  # a whole plate is the term and nothing more: "Spirit Beast-sama" is no 霊獣さま
+        ruled = [ens for jps, ens, _ in terms if jp_plain.strip(BLANK) in jps]
+        if ruled and not any(plain.strip(BLANK).lower() == e.lower() for ens in ruled for e in ens):
+            out.append(f"name plate: {jp_plain} is {ruled[0][0]}, nothing added")
     # only right after a glossary name: お疲れさん, みなさん, 許さん are no honorifics (52 false hits on guardian);
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
     names = [j for jps, _, _ in terms for j in jps]
@@ -583,16 +630,42 @@ def pairs(names, out, lang2=None):
 
 
 def chapters(synopsis, out):
-    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
+    """One file per chapter for the story pass, in story order (story() maps them; docs/story-reviewer-brief.md explains
+    the format): `>> id | speaker = name plate in English | JP` / EN, `### scene`, `-- path` where a branch starts or
+    ends, `=> id` after a choice. Speaker and path: script/flow.tsv; a line not in it gets `?` and the plate before it."""
     out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
-    for n, (name, entries) in enumerate(story(synopsis), 1):
+    placed, written, known = set(), set(), flow.load()
+    for n, (name, entries, rank) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {_SPEAKER.get(id(e), '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries
-                if groups.group(e) not in (None, "name")]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
+        english = {e["id"]: e.get("en", "") for e in entries}
+        plates = {}  # (scene, JP plate) -> its English, more than one when copies differ
+        for e in entries:
+            if groups.group(e) == "name":
+                plates.setdefault((scene(e), TOKEN.sub("", e["jp"])), {})[TOKEN.sub("", e.get("en", ""))] = 1
+        rows, count, here, way = [], 0, None, None
+        for e in shown(entries):
+            if groups.group(e) in (None, "name"):
+                continue
+            if scene(e) != here:
+                here, way = scene(e), ""
+                rows.append(f"### {here}" + (" (not placed by the route notes)" if rank and here not in rank else "") + "\n")
+            speaker, branches, after = known.get(e["id"], ("?" + _SPEAKER[id(e)] if _SPEAKER.get(id(e)) else "", "", ""))
+            if branches != way:
+                way = branches
+                rows.append(f"-- {branch(way, english)}\n")
+            if any(e["id"] == message[0] for message in TOGETHER):
+                rows.append("-- shown together\n")
+            who = "/".join(f"{s} = {'/'.join(plates.get((here, s.lstrip('?')), {'': 1}))}" for s in speaker.split("/") if s)
+            rows.append(f">> {entry_key(e)} | {who} | {e['jp']}\n   {e.get('en', '')}\n" + (f"   => {after}\n" if after else ""))
+            count += 1
+        path.write_text("".join(rows) + f"## END - {count} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
+        written.add(path.name)
+    if "\nmovies: " in synopsis.read_text(encoding="utf-8"):  # the cue sheet is reviewed like a chapter
+        import movies  # it imports this module
+        path = out / f"{len(written) + 1:02d}_movies.txt"
+        path.write_text(movies.chapter(), encoding="utf-8", newline="\n")
         written.add(path.name)
     lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)

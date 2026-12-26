@@ -1858,7 +1858,7 @@
   "box": "say",
   "speaker": "カイ",
   "jp": "オレはカイって言うんだ。[nl]実は、昨日の晩、奈菜の家の扉に『アタリ』の[nl]お札が貼られちゃったんだ……[01][04]だから、奈菜を守ってやろうと思って、ずっと[nl]見張ってたんだ……もし、霊獣さまが来たら、[nl]オレが戦って、追い返そうと思って……[01][04]みんなは、呪われてるとか言ってるけど、奈菜は[nl]何にも悪くない！　オレは、昔から奈菜のコトを[nl]知ってるから、わかるんだ！",
-  "en": "My name's Kai. See, last night a 'Winner' slip got stuck[nl]on the door of Nana's house...[01][04]So I've been keeping watch the whole time to protect[nl]her... If the spirit beast came, I was gonna fight him[nl]and drive him off...[01][04]Everybody says she's cursed and stuff, but Nana[nl]didn't do anything wrong! I've known her forever, so I[nl]can tell!"
+  "en": "My name's Kai. See, last night a 'Winner' slip got stuck[nl]on the door of Nana's house...[01][04]So I've been keeping watch the whole time to protect[nl]her... If the spirit beast came, I was gonna fight him[nl]and drive him off...[01][04]Everybody says the house is cursed and stuff, but[nl]Nana didn't do anything wrong! I've known her[nl]forever, so I know!"
  },
  {
   "id": "AV02_00.05.08f0",
@@ -3305,7 +3305,7 @@
   "box": "say",
   "speaker": "奈菜",
   "jp": "ちがうもん！　お父さんは、お金なんて少しも[nl]欲しがってないもん。ただ、村のみんなが幸せ[nl]になりますようにって……それだけだもん！[01][04]それなのに、みんな、お父さんが霊獣さまと[nl]悪い約束をして、そのせいで、村の若い娘が[nl]いけにえになるんだってイジメて……[01][04]みんなが責めるから、お父さんは病気になって[nl]……寝込んじゃったんだから！[01][04]だから、ナナは毎日ここでお祈りしてるの。[nl]お父様の病気が治りますようにって……でも、[nl]でも……今日の夜でそれも終わりなの……",
-  "en": "No! Dad never wanted any money at all. All he asked[nl]was, 'Please let the village be happy...' That's all![01][04]But they're all so mean to him. They say he made a[nl]bad deal with the spirit beast, and that's why the[nl]village girls get sacrificed...[01][04]They all blamed him so much that he got sick... and[nl]now he can't get out of bed![01][04]So Nana prays here every day. Please make Dad[nl]better... But, but... tonight that'll be over, too..."
+  "en": "No! Dad never wanted any money at all. All he asked[nl]was, 'Please let the village be happy...' That's all![01][04]But they're all so mean to him. They say he made an[nl]evil bargain with the spirit beast, and that's why the[nl]village girls get sacrificed...[01][04]They all blamed him so much that he got sick... and[nl]now he can't get out of bed![01][04]So Nana prays here every day. Please make Dad[nl]better... But, but... tonight that'll be over, too..."
  },
  {
   "id": "AV02_00.09.0969",
@@ -3369,7 +3369,7 @@
   "id": "AV02_00.09.0d8a",
   "box": "name",
   "jp": "[04]霊獣さま",
-  "en": "[04]Spirit Beast-sama"
+  "en": "[04]Spirit Beast"
  },
  {
   "id": "AV02_00.09.0d9d",
@@ -3433,7 +3433,7 @@
   "id": "AV02_00.09.10e0",
   "box": "name",
   "jp": "[04]霊獣さま",
-  "en": "[04]Spirit Beast-sama"
+  "en": "[04]Spirit Beast"
  },
  {
   "id": "AV02_00.09.10f3",
@@ -3550,7 +3550,7 @@
   "id": "AV02_00.09.1755",
   "box": "name",
   "jp": "[04]霊獣さま",
-  "en": "[04]Spirit Beast-sama"
+  "en": "[04]Spirit Beast"
  },
  {
   "id": "AV02_00.09.1768",
@@ -3689,7 +3689,7 @@
   "id": "AV02_00.09.1eb1",
   "box": "name",
   "jp": "[04]霊獣さま",
-  "en": "[04]Spirit Beast-sama"
+  "en": "[04]Spirit Beast"
  },
  {
   "id": "AV02_00.09.1ec4",
@@ -3715,14 +3715,14 @@
   "id": "AV02_00.09.20f9",
   "box": "name",
   "jp": "[04]霊獣さま",
-  "en": "[04]Spirit Beast-sama"
+  "en": "[04]Spirit Beast"
  },
  {
   "id": "AV02_00.09.210c",
   "box": "say",
   "speaker": "霊獣さま",
   "jp": "……なんと欲のない男だ……[nl]よかろう、おまえの望み、私の命の続く限り[nl]かなえつづけると約束しよう……[01][04]おまえの武運を祈る……[nl]さらばだ、天才道士・楊喘よ……",
-  "en": "...What an unselfish man... Very well. I promise to keep[nl]granting that wish for as long as I live...[01][04]I pray for your fortune in battle... Farewell, Yozen,[nl]genius doshi..."
+  "en": "...What an unselfish man... Very well. I promise to[nl]honor your wish for as long as I live...[01][04]May fortune be with you in battle... Farewell, Yozen,[nl]genius doshi..."
  },
  {
   "id": "AV02_00.09.21e7",
@@ -3938,7 +3938,7 @@
   "id": "AV02_00.09.2d26",
   "box": "name",
   "jp": "[04]霊獣さま",
-  "en": "[04]Spirit Beast-sama"
+  "en": "[04]Spirit Beast"
  },
  {
   "id": "AV02_00.09.2d39",
@@ -3964,14 +3964,14 @@
   "id": "AV02_00.09.2f6e",
   "box": "name",
   "jp": "[04]霊獣さま",
-  "en": "[04]Spirit Beast-sama"
+  "en": "[04]Spirit Beast"
  },
  {
   "id": "AV02_00.09.2f81",
   "box": "say",
   "speaker": "霊獣さま",
   "jp": "……なんと欲のない男だ……[nl]よかろう、おまえの望み、私の命の続く限り[nl]かなえつづけると約束しよう……[01][04]おまえの武運を祈る……[nl]さらばだ、天才道士・楊喘よ……",
-  "en": "...What an unselfish man... Very well. I promise to keep[nl]granting that wish for as long as I live...[01][04]I pray for your fortune in battle... Farewell, Yozen,[nl]genius doshi..."
+  "en": "...What an unselfish man... Very well. I promise to[nl]honor your wish for as long as I live...[01][04]May fortune be with you in battle... Farewell, Yozen,[nl]genius doshi..."
  },
  {
   "id": "AV02_00.09.305c",
@@ -5971,7 +5971,7 @@
   "id": "AV02_00.0d.0963",
   "box": "name",
   "jp": "[04]イモ屋",
-  "en": "[04]Yam Seller"
+  "en": "[04]Potato Seller"
  },
  {
   "id": "AV02_00.0d.0974",
@@ -5997,7 +5997,7 @@
   "id": "AV02_00.0d.0a7f",
   "box": "name",
   "jp": "[04]イモ屋",
-  "en": "[04]Yam Seller"
+  "en": "[04]Potato Seller"
  },
  {
   "id": "AV02_00.0d.0a90",
@@ -6036,7 +6036,7 @@
   "id": "AV02_00.0d.0bab",
   "box": "name",
   "jp": "[04]イモ屋",
-  "en": "[04]Yam Seller"
+  "en": "[04]Potato Seller"
  },
  {
   "id": "AV02_00.0d.0bbc",
@@ -6062,7 +6062,7 @@
   "id": "AV02_00.0d.0cfb",
   "box": "name",
   "jp": "[04]イモ屋",
-  "en": "[04]Yam Seller"
+  "en": "[04]Potato Seller"
  },
  {
   "id": "AV02_00.0d.0d0c",
@@ -6088,7 +6088,7 @@
   "id": "AV02_00.0d.0dbb",
   "box": "name",
   "jp": "[04]イモ屋",
-  "en": "[04]Yam Seller"
+  "en": "[04]Potato Seller"
  },
  {
   "id": "AV02_00.0d.0dcc",
@@ -6114,7 +6114,7 @@
   "id": "AV02_00.0d.0e89",
   "box": "name",
   "jp": "[04]イモ屋",
-  "en": "[04]Yam Seller"
+  "en": "[04]Potato Seller"
  },
  {
   "id": "AV02_00.0d.0e9a",
@@ -6154,7 +6154,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "キスのわけなかろう。[nl]よく見ろ、自分の顔を。",
-  "en": "As if that was a kiss. Take a good look at your[nl]own face."
+  "en": "A kiss? I think not. Take a good look at your own face."
  },
  {
   "id": "AV02_00.0d.0fcc",
@@ -6199,7 +6199,7 @@
   "id": "AV02_00.0d.118c",
   "box": "name",
   "jp": "[04]イモ屋",
-  "en": "[04]Yam Seller"
+  "en": "[04]Potato Seller"
  },
  {
   "id": "AV02_00.0d.119d",
@@ -6225,7 +6225,7 @@
   "id": "AV02_00.0d.12da",
   "box": "name",
   "jp": "[04]イモ屋",
-  "en": "[04]Yam Seller"
+  "en": "[04]Potato Seller"
  },
  {
   "id": "AV02_00.0d.12eb",
@@ -6251,7 +6251,7 @@
   "id": "AV02_00.0d.1384",
   "box": "name",
   "jp": "[04]イモ屋",
-  "en": "[04]Yam Seller"
+  "en": "[04]Potato Seller"
  },
  {
   "id": "AV02_00.0d.1395",
@@ -6277,7 +6277,7 @@
   "id": "AV02_00.0d.142e",
   "box": "name",
   "jp": "[04]イモ屋",
-  "en": "[04]Yam Seller"
+  "en": "[04]Potato Seller"
  },
  {
   "id": "AV02_00.0d.143f",
@@ -6574,7 +6574,7 @@
   "box": "say",
   "speaker": "元始天尊",
   "jp": "それが、あるのじゃ……だがのう、まだ太公望は[nl]力のすべてを見せておらぬ。その能力を使うべき[nl]相手、状況になかったからじゃ……",
-  "en": "Ah, but there is... Only, you see, Taikobo has yet to[nl]show his full power. He has never met the foe or the[nl]situation that called for it..."
+  "en": "Ah, but there is... Only, you see, Taikobo has yet to[nl]show his full power. So far, no foe or situation has[nl]called for it..."
  },
  {
   "id": "AV02_00.63.09e8",

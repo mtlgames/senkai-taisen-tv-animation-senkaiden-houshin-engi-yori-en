@@ -1,0 +1,102 @@
+- [ ] AV01_00.12.0b34	Ambiguous who the enemy is	Hmm. You may be my enemy, but I need information right now...
+- [ ] AV01_00.0f.0878	Shunryo sounds too formal in his anger	Hey, you! Dakki! Chinto!! I'm Shunryo! Shunkai was my dad!![01][04]You killed him!! Now I'm gonna make you pay!!
+- [ ] AV01_00.11.0171	Unnecessary age assumption before graveyard reveal	Taikobo... I hereby declare him my rival. A fine doshi with real backbone, don't you think? It would be a shame to kill a man of such talent...
+- [ ] AV01_00.0e.1209	Earlier conversation mentioned his employer but not his rank	You're not making any sense! I told you about Taijo Rokun-sama! I was his top spirit beast breeder! Got a problem? Go ask him, punk!
+- [ ] AV01_01.01.0227	Strengthen the closing "friends" callback	I want to meet a doshi named Nataku. I hear he's a formidable fighter. A bit of a rascal, it seems... Still, it couldn't hurt to have him on our side.[01][04]To defeat Dakki, we need friends as strong as he is... Dakki is strong... Terribly strong...
+- [ ] AV01_01.04.0217	Shopkeeper recognizes him rather than asking his occupation	Oh, it's you, doshi-san! Is something wrong?
+- [ ] AV01_01.09.1bb6	Make the finder's reward punch line explicit	I'm afraid I can't do that. The human world has a handy little rule, you see.[01][04]Whoever finds lost property has the right to a tenth of it.[01][04]In other words, a tenth of your life is mine now.[01][04]You're not even allowed to die without my consent. And I, of course, will never give it.[01][04]You are going to fight at my side.[01][04]Besides, Supu's life is at stake, too. I have never been more serious.
+- [ ] AV01_02.05.0173	Awkward description of the pair	Hey, you two there... You're doshi, aren't you? You don't quite fit the description I got... Did you get hold of that express letter?
+- [ ] AV01_02.03.058f	Stilted phrasing weakens Bukichi's panic	Teacher... We still haven't found it, even after all that searching... What if it really did get thrown out with the trash?[01][04]Then they'll execute Supushan in my place... Oh, we're almost out of time! What do we do, sir?
+- [ ] AV01_02.0d.0ee0	Repeated "off" blunts Mareisei's exit	What an idiot... Well, I'm out of here. I'll leave you to finish them off.
+- [ ] AV01_03.02.046f	Awkward recognition of the author	S-so you're the one... A manga like that, an author like this. Well, I suppose it does add up...
+- [ ] AV01_03.03.11f5	Clumsy buildup to the cliffhanger joke	Wh-what is... this manga!? All that buildup, and then it ends on 'Here we go!' I'll be lying awake wondering what comes next![01][04]I won't accept this, I won't!! Come out here, you blasted authooor!!
+- [ ] AV01_03.07.04e2	Kokuko drops his second characteristic address	Chokomei's aesthetics? What do you want to know that for?[01][04]...I get it, friend. You mean to take him on, don't you? ...Then no. Sorry, friend, but I can't tell you a thing.
+- [ ] AV01_03.08.11ac	Chokomei's admiration sounds like disapproval	Taikobo-kun, I never dreamed you would put up such a fight... Magnifique... This is why I can never give up fighting.[01][04]It seems I have no choice but to get serious at last.
+- [ ] AV01_03.08.1966	Same ambiguity on the rematch	Taikobo-kun, I never dreamed you would put up such a fight... Magnifique... This is why I can never give up fighting.[01][04]It seems I have no choice but to get serious at last.
+- [ ] EXE.000cac	Satoru loses his second defiant shout	Satoru SS[n]I'll stop you right here![n]You're not getting past me!!
+- [ ] EXE.00558c	Awkward sales pitch for Kotenken	The answer was 1, Yozen's Kotenken, a bona fide[n]paope.[\m]It packs a punch and shrinks for easy carrying![n]A living paope for every home!
+- [ ] AV02_00.06.0235	Inconsistent capitalization of direct address	Eeek, what a handsome doshi-sama!! I just wanna tell you anything and everything![01][04]But, like, if I say the wrong thing, my daddy'll yell at me, so I can't tell you anythiiing... Sorry![01][04]But I'll tell you just one thing. The girls in this village never, ever go out at night. I mean, it's scary...[01][04]That's all I can saaay. Sorry, Doshi-sama...
+- [ ] AV02_00.08.0930	Weakens contrast behind villagers' suspicions	And see, ever since the spirit beast showed up, there's been all kinds of trouble and accidents, but that rich family's the only one that's better off.[01][04]So everybody in the village says the spirit beast must be living in that house... or that it's cursed.[01][04]Folks who crossed the master of that house had their daughters picked, so you'd better not go near it, either.
+- [ ] AV02_00.05.0d1c	Double ellipsis interrupts Kai's realization	But... Yozen-san, you're a guy... Oh! You don't mean...!?
+- [ ] AV02_00.09.1ff6	Awkward wording of Yozen's initial refusal	You are... the real spirit beast... I only did what anyone should do. I could hardly ask for anything in return... Wait...[01][04]Just one, then. Please cure Nana-chan's father. And please go on protecting this village.
+- [ ] AV02_00.09.2e6b	Same awkward refusal on rematch branch	You are... the real spirit beast... I only did what anyone should do. I could hardly ask for anything in return... Wait...[01][04]Just one, then. Please cure Nana-chan's father. And please go on protecting this village.
+- [ ] AV02_00.0a.1955	Clumsy phrasing blunts the counteraccusation	Come now... Are you saying I'm lying? Perhaps you're making all that fuss to hide the fact that you got the hot one, Taikobo-san?
+- [ ] AV02_01.03.0814	Awkward praise from Gyokutei	My name is Gyokutei Shinjin. The doshi Yozen is my most beloved disciple and my finest. I will forgive no one who lays a hand on him.
+- [ ] AV02_01.07.104f	Makeup wording weakens the thick-eyebrow joke	N-No... It's just that your makeup is a little, well, heavy...
+- [ ] AV02_01.04.0602	Redundant dots around timed pauses	...[02 01000f00]Well, I think[02 01000f00]... no[02 01000f00]...[02 01000f00]never mind. That's Dokoson-san[02 01000f00]...[02 01000f00]isn't it!?
+- [ ] AV02_01.08.015b	Yozen sounds pleading instead of ready	Let's begin, Teacher!! I am ready whenever you are!!
+- [ ] AV02_01.08.0c0d	Yozen sounds pleading instead of ready	Let's begin, Teacher!! I am ready whenever you are!!
+- [ ] AV02_01.08.1730	Yozen sounds pleading instead of ready	Let's begin, Teacher!! I am ready whenever you are!!
+- [ ] AV02_02.09.05ac	The plain "I" makes the first clue meaningless	Dakki-sama has a very regal way of saying "I." She stretches out the ends of words like "sooo" and "darliiing" to make herself sound cute.[01][04]And never forget the ♥ at the very end. That's the key.
+- [ ] AV02_02.0e.20ca	Stiff phrasing breaks the Dakki impression	Ahahahahaha... Hohohohohoho... I did iiit♥ It really paid off to do my homework before I transfooormed♥
+- [ ] AV02_03.01.026b	Redundant time expressions	Bunchu-sama has been very good to us for as long as I can remember.
+- [ ] AV02_03.07.06c6	Checking for mistakes sounds like proofreading	A-A dad joke... W-Wait, please!! Give me one more try! I'll be more careful as I go!
+- [ ] AV02_03.06.06df	Awkward threat weakens Oma's menace	Tend to him if you wish. But I never promised to stand idly by while you do... Allow me to demonstrate...[01][04]Go, Kaitenju!!
+- [ ] AV02_03.05.1203	Yozen sounds too casual at apparent suicide	What... Did he just blow himself up!?
+- [ ] AV02_03.05.1c6e	Same understated reaction on rematch	What... Did he just blow himself up!?
+- [ ] AV02_04.0e.0757	Tenka means weakened by injury	See? Even I can knock you back this easy! No way you'll beat Bunchu in that shape!! If you still say you're goin' after him...
+- [ ] AV03_00.00.00be	One extra repetition of "monster"	This... This monster is our child...? A monster like this... A monster...!!
+- [ ] AV03_00.03.0521	Weakens the recurring goodbye setup	...I have business in the human world. I only stopped by to say goodbye, Mother.
+- [ ] AV03_00.05.0072	Taiitsu's self-praise sounds stiff	So glad you came, Nataku. Do stay and train a while. Well? Don't I take good care of my pupil?
+- [ ] AV03_00.09.00c8	Awkward midword interruption	...So nobody's really he...
+- [ ] AV03_01.01.01d4	Nataku sounds too explanatory	You're slow as a turtle. If anything happens to Mother, I'll...
+- [ ] AV03_01.09.02c6	Nataku sounds deliberately witty	Better ventilation. Let's go.
+- [ ] AV03_01.09.228d	Mokutaku sounds overly formal	Besides, she's not just your mother, Nataku!! She's our mother, too!! Say no all you like, we're coming, too!
+- [ ] AV03_01.0a.0e39	Nataku's challenge is wordy	Still don't believe we're the same? ...Will this do?
+- [ ] AV03_02.02.095e	Nataku's retort loses its sting	...Can't repair or upgrade me? Then you're useless. Be glad you can. Now, how did the battle go?
+- [ ] AV03_01.0b.007c	Missing honorific on doshi	Come to think of it, I hear there's a scholarly-looking doshi-sama staying at Choho-sama's mansion.
+- [ ] AV04_00.07.0632	"Big one" suggests physical size alone	Yeah. He's strong, and he's got a big heart... Tensho, chin up. Wipe those tears. Take that sadness and that anger and turn it into the strength to beat Dakki.[01][04]Someday you'll see your mom again in the next world. Give it all you've got, so you can tell her we beat Dakki. You hear me!?
+- [ ] AV04_01.06.02cf	Match the cave's location behind the waterfall	Umm... We got separated on the way. He said something about Mother being trapped behind a waterfall and how he had to save her...
+- [ ] AV04_01.09.04ca	Stiff wording weakens Kashi's appeal	I am the wife of the Buseio of Yin... I have no wish to be the wife of a man who fights for another land. I beg you, open your eyes...
+- [ ] AV04_02.03.0adb	Restore Bukichi's "super-powerful helper" callback	Th-that's...!! So he's the super-powerful helper Bukichi ran off to get!!
+- [ ] AV04_02.0c.032d	Ambiguous wording about joining forces	Bwahahaha... Now that's what I like to hear. If we join forces with guys like that doshi who just helped us, we can even beat Dakki!![01][04]Let's get to Shisui Pass, where Taikobo-dono's waitin', as fast as we can. No more time for rest!!
+- [ ] AV04_03.0d.0343	Redundant introduction after "My ramen is..."	'Yellow River Hellfire Ramen'!! 100 times hotter (than our previous product)!!
+- [ ] AV04_03.0e.0186	Redundant "It's" after "My ramen is..."	'Pudding-chan Ramen, Milk Style'!!
+- [ ] AV04_03.0e.056a	Redundant "It's" after "My ramen is..."	'Phantom Mega-Hot Seiki Ramen'!!
+- [ ] AV04_03.0e.093e	Redundant "It's" after "My ramen is..."	'Super-Sweet Ramen, Choka Style'!!
+- [ ] AV04_03.0e.0c46	Redundant "It's" after "My ramen is..."	'Ultra-Ordinary Soy Sauce Ramen'!!
+- [ ] AV04_03.0e.0f50	Redundant "It's" after "My ramen is..."	'Yellow River Hellfire Ramen'!!
+- [ ] AV04_03.0e.1264	Redundant "It's" after "My ramen is..."	'Choco-Chashu Noodles'!!
+- [ ] AV04_03.0f.0166	Redundant "It's" after "My ramen is..."	'Zha Cai Chashu Noodles'!!
+- [ ] AV04_03.0f.0482	Redundant "It's" after "My ramen is..."	'Choco-Kimchi Ramen'!!
+- [ ] AV04_03.0f.0784	Redundant "It's" after "My ramen is..."	'Zha Cai Strawberry Ramen'!!
+- [ ] AV04_03.0f.0a98	Redundant "It's" after "My ramen is..."	'Very Berry Egg Ramen'!!
+- [ ] AV04_03.0f.0dcf	Redundant "It's" after "My ramen is..."	'Egg Kimchi Ramen'!!
+- [ ] AV04_06.03.0877	Restore shared family bond in Hiko's reassurance	Tenka... But you did save one of our own. That little squirt you helped is Tensho, your new little brother.
+- [ ] AV05_00.14.0a58	Bunchu's request sounds unnatural	Hmm... You are my enemy, yet I like your spirit. ...What is your name?
+- [ ] AV05_00.14.1032	Bunchu's request sounds unnatural	Hmm... You are my enemy, yet I like your spirit. ...What is your name?
+- [ ] AV05_01.01.0574	Keep the later escape mission's punch line	Old man Genshi Tenson sent me to spy on Kingo Island. But I blew it tailin' Bunchu, got flattened in one hit, and my spy mission... the end.
+- [ ] AV05_02.06.0798	Echo Hotengyo's earlier remark about blood	This is no joke. Surely you have had your own suspicions? Why do you think Bunchu-sama spared you? Why was it so easy to slip into Kingo Island?[01][04]Because yokai blood runs in your veins!
+- [ ] AV05_02.06.115d	Restore the repeated cry and question	I'm... I'm not a monster!! I'm... What AM I!? Aaaaaaaaaah...!!
+- [ ] AV06_01.07.099d	Repetitive "think"	Come to think of it, I may have seen Shinkohyo out past the island with the crow soldiers...
+- [ ] AV06_01.11.1a25	Plural culprit for Sontenkun alone	So he got Buseio, too... You are a fearsome one, Sontenkun!! I shall settle this!! I will save you, Piggy Nataku, Piggy Buseio!!
+- [ ] AV06_01.11.1c3b	Plural culprit for Sontenkun alone	So he got Buseio, too... You are a fearsome one, Sontenkun!! I shall settle this!! I will save you, Piggy Nataku, Piggy Buseio!!
+- [ ] AV06_01.11.387f	Plural culprit for Sontenkun alone	So he got Buseio, too... You are a fearsome one, Sontenkun!! I shall settle this!! I will save you, Piggy Nataku, Piggy Buseio!!
+- [ ] AV06_01.11.3a95	Plural culprit for Sontenkun alone	So he got Buseio, too... You are a fearsome one, Sontenkun!! I shall settle this!! I will save you, Piggy Nataku, Piggy Buseio!!
+- [ ] AV06_01.13.06d1	Nataku's question runs long	Tch...!! Beat you, then fight him? Die!!
+- [ ] AV06_01.16.0714	Nataku's observation loses precision	This old man smells strong... But he lacks the will to use that strength...
+- [ ] AV06_01.16.0ad2	Emphasize Yozen's acceptance of both identities	There is one thing I want you to know... I will always be a doshi of Kongrong. ...But... I am a yokai, too...
+- [ ] AV06_02.1a.0aba	Strengthen the callback to Otenkun's dying invitation	You belong in my world!! So come on over here, Yozeeen!!
+- [ ] AV06_02.1a.107c	Both outbursts of frustration softened	So it's true... I got... yokai blood... in me!? That's why... Bunchu and Dakki... let me go...[01][04]Ngh! So what Koyuken said... was true all along.[01][04]I'm... I'm...!![01][04]I ain't human... and I ain't a yokai... Ngh! Then who are my friends!? Who's on my side!? Kongrong or Kingo Island... WHICH ONE!?
+- [ ] AV06_02.1a.153b	Make the fragment of Yozen's name recognizable	Ngggh... Aaaah... ...zen... Uwaaaaaaaah!!
+- [ ] AV06_02.1c.09b6	Restore Yozen's offer to recommend a shop	I can recommend a place that makes excellent taiyaki. Now, let us hurry on. I am worried about Ryukitsu Koshu, Taikobo Susu and the others.
+- [ ] AV06_02.1c.0aa5	Stiff comparison for Tenka's drawl	The other yokai... don't even come close to this guy!! We're in real trouble, yeah...
+- [ ] AV07_00.00.003e	Awkward attribution of Kingo Island's attack	[06 050001000400]Taikobo and his friends had beaten back Kingo Island's all-out attack and would soon arrive in Seiki. But at that very moment, something was terribly wrong there.
+- [ ] AV07_00.09.0d46	Bunchu refers to an unspoken accusation	That is where you delude yourself... Your ideas are too shallow, too childish... I cannot entrust the human world... the human world to you...
+- [ ] AV07_00.04.0767	Stilted declaration of free choice	Everyone, hear me out. The only enemies left are Dakki and her sisters. But this will be a fiercer battle than any before it. I will force no one![01][04]Decide for yourselves whether you'll storm Hoyu Castle.
+- [ ] AV07_00.04.0995	Nataku sounds dutiful instead of eager	Dakki is strong. I can take her alone.
+- [ ] AV07_00.5f.07a2	Redundant restart weakens Bunchu's final revelation	But that, too, is over now. And at last I understand.[03 0100f000][04]What I really wanted to protect was never Yin itself, Hiko... It was the Yin of old. The Yin with you in it.
+- [ ] AV07_00.5d.072f	Nataku's tentative decision sounds too definite	Maybe I will stop by...
+- [ ] AMAP.0e.1d4a	Numbered areas inside one castle	Castle: Area 1
+- [ ] AMAP.0e.1d86	Numbered areas inside one castle	Castle: Area 2
+- [ ] AMAP.0e.1dc2	Numbered areas inside one castle	Castle: Area 3
+- [ ] AMAP.0e.1dfe	Numbered areas inside one castle	Castle: Area 4
+- [ ] AMAP.0e.1e3a	Numbered areas inside one castle	Castle: Area 5
+- [ ] B01-21	Awkward transition into the war	Thus began a mighty war
+- [ ] B01-22	Unnatural "swept into the opening"	that would engulf the Sennin World and the human world alike.
+- [x] (kept, docs/story-rulings.md) B15-05	"Wrong" sounds too detached for Taikobo's outburst	No!! When I fight, I'm always thinking about how to survive!!
+- [x] (kept, docs/story-rulings.md) B15-06	Sharpen the survival callback before Fugen's reply	Yes... How to make sure everyone survives...
+- [ ] T06-01	Awkward phrasing for Shinkohyo's polished voice	How many millennia has it been since I had such a delightful premonition?
+- [ ] T19-02	Loses the sudden brawl gag	A brawl outside the ring already-ri★!
+- [ ] V30-03	Taiitsu sounds unusually stiff	This kid's as mouthy as ever.
+- [ ] V49-01	Awkward placement of "through and through"	You hate fighting with all your heart, don't you?

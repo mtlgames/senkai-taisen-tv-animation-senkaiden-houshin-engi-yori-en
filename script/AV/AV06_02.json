@@ -156,7 +156,7 @@
   "box": "say",
   "speaker": "鄧筅玉",
   "jp": "何もないわ……いえ、ダンジョンが永久に続くと[nl]言った方が正しいかしら。このダンジョンに出口[nl]はないの。[01][04][0a 0100050000]クン、あなたが潜入・脱出した直後、[nl]防衛システムとして２つのダンジョンが金鰲島内[nl]に作られたの。[01][04]１つは正解ルートをたどれば内部に行けるもの。[nl]もう１つは、ダミーの永久ダンジョン。正しい[nl]入口の見分け方は金鰲の仙道しかしらないわ。[01][04]あたしたちがいるのは……永久ダンジョンよ。",
-  "en": "Nothing... No, it'd be more accurate to say the[nl]dungeon goes on forever. This dungeon has no exit.[01][04][0a 0100050000]-kun, right after you snuck in and broke[nl]out, two dungeons were built inside Kingo Island as a[nl]defense system.[01][04]One leads inside, if you follow the right route. The[nl]other's a dummy, the Eternal Dungeon. Only the sendo[nl]of Kingo know how to tell the real entrance.[01][04]And the one we're in is... the Eternal Dungeon."
+  "en": "Nothing... No, it'd be more accurate to say the[nl]dungeon goes on forever. This dungeon has no exit.[01][04][0a 0100050000]-kun, right after you snuck in and broke[nl]out, two dungeons were built inside Kingo Island as a[nl]defense system.[01][04]One leads inside, if you follow the right route. The[nl]other's a dummy, the Eternal Dungeon. Only the sendo[nl]of Kingo know how to tell the two entrances apart.[01][04]And the one we're in is... the Eternal Dungeon."
  },
  {
   "id": "AV06_02.02.0407",
@@ -1673,7 +1673,7 @@
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "わかった。説明しよう。[01][04]これは、おまえの宝貝・哮天犬で[nl]ターゲットを狙い撃ちする修行だ。[01][04]９つ並んだパネルが回転し、間違った絵柄が[nl]現れる。方向キーで狙いをつけ、○ボタンで[nl]撃ち抜くのだ。[01][04]制限時間内に５０枚撃つことができれば成功だ。[nl]ただし、正しい絵のパネルを撃つとミスとなり、[nl]体力（仙桃）を失う。",
-  "en": "Very well. I shall explain.[01][04]In this training, you pick off targets with your paope,[nl]Kotenken.[01][04]Nine panels in a grid will spin around, and wrong[nl]pictures will appear. Aim with the directional buttons[nl]and shoot them with the ○ button.[01][04]Hit 50 panels within the time limit and you succeed. But[nl]shooting a panel with the right picture is a miss, and[nl]costs you strength (Sento)."
+  "en": "Very well. I shall explain.[01][04]In this training, you pick off targets with your paope,[nl]Kotenken.[01][04]Nine panels in a grid will spin around, and wrong[nl]pictures will appear. Aim with the directional buttons[nl]and shoot them with the ○ button.[01][04]Hit 50 panels within the time limit and you succeed. But[nl]shooting a panel with the right picture is a miss and[nl]costs you health (a Sento)."
  },
  {
   "id": "AV06_02.11.0992",
@@ -3740,7 +3740,7 @@
   "box": "say",
   "speaker": "張天君",
   "jp": "見た目で敵を甘く見ると、痛い目にあうぞ。[nl]楊喘、『あなた』ならわかるはず。[nl]それに、そちらの赤毛の小僧もな。",
-  "en": "Judge an enemy by his looks, and you will pay for it.[nl]Yozen, 'you' of all people should understand. As[nl]should that redheaded boy over there."
+  "en": "Underestimate a foe on looks alone and you will pay[nl]for it. Yozen, 'you' of all people should know that. So[nl]should that redheaded boy."
  },
  {
   "id": "AV06_02.17.042b",
@@ -3760,7 +3760,7 @@
   "box": "say",
   "speaker": "張天君",
   "jp": "降参しろ、楊喘。あなたたちに勝ち目はない。[nl]あなたほど傑出した道士は、他に類を見ない。[nl]殺すのはしのびない。それに……[01][04]あなたは人間よりも、我々に近い気がする。[nl]その性格、その完全さ……人間とは思えない。[01][04]変化能力にしてもそうだ。あれは、妖怪が人形を[nl]とる時の感じと酷似している。[01][04]それを進化させたものが変化ではないのかね？[nl]……そして、美しいあなたの真の姿は……[nl]我々と同様なのではないのかね？",
-  "en": "Surrender, Yozen. You have no chance of winning. A[nl]doshi as outstanding as you has no equal. It would[nl]pain me to kill you. Besides...[01][04]I feel that you are closer to us than to humans. That[nl]nature, that perfection... You hardly seem human.[01][04]The same goes for your transformation. It feels[nl]remarkably like a yokai taking human form.[01][04]Is it not simply a refinement of that art? ...And your[nl]true form, beautiful one... is it not the same as ours?"
+  "en": "Surrender, Yozen. You have no chance of winning. No[nl]other doshi can match you. It would pain me to kill[nl]you. Besides...[01][04]I feel that you are closer to us than to humans. That[nl]nature, that perfection... You hardly seem human.[01][04]The same goes for your transformation. It feels[nl]remarkably like a yokai taking human form.[01][04]Is it not simply a refinement of that art? ...And your[nl]true form, beautiful one... is it not the same as ours?"
  },
  {
   "id": "AV06_02.17.0660",
@@ -4844,7 +4844,7 @@
   "box": "say",
   "speaker": "王天君",
   "jp": "ククク……いいぞ、いいぞ、烈破よ。[nl]その疑い……心まで妖怪に染まって来たみてぇ[nl]だな！！　ハハハハハハハ……[01][04]オラ、楊喘……[nl]キサマの正体を見せて、落ち着かせてやれよ！[nl]どうした？　変身しろよ、このクソがぁ！！",
-  "en": "Kukuku... That's it, that's it, Reppa. Listen to that[nl]suspicion... Even your heart's turning yokai!![nl]Hahahahahaha...[01][04]Hey, Yozen... why don't you show him your true form[nl]and calm him down? What's wrong? Transform[nl]already, you piece of crap!!"
+  "en": "Kukuku... That's it, that's it, Reppa. Getting suspicious,[nl]huh? Even your heart's turning yokai!![nl]Hahahahahaha...[01][04]Hey, Yozen... why don't you show him your true form[nl]and calm him down? What's wrong? Transform[nl]already, you piece of crap!!"
  },
  {
   "id": "AV06_02.1a.1470",
@@ -5302,7 +5302,7 @@
   "box": "say",
   "speaker": "王天君",
   "jp": "ケッ……殺してぇ！！",
-  "en": "Tch... I wanna kill!!"
+  "en": "Tch... I still wanna kill you!!"
  },
  {
   "id": "AV06_02.1c.0318",

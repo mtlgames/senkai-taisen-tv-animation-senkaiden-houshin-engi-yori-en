@@ -1464,7 +1464,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "逆に、燃えさせてしまってるではないか！[nl]ああっ、アルギナミンαビタミーナって……[nl]薬の名前が違ってるぅ！？",
-  "en": "It's only fired him up even more! Aah, Arginamin Alpha[nl]Vitamina...? That's the wrong medicineee!?"
+  "en": "It's only fired him up even more! Aah, it says Arginamin[nl]Alpha Vitamina... That's the wrong naaame!?"
  },
  {
   "id": "AV01_01.04.0d8c",
@@ -2139,7 +2139,7 @@
   "id": "AV01_01.05.1c37",
   "box": "choice",
   "jp": "『崑崙十二仙写真集』",
-  "en": "'Twelve Sennin of Kongrong: The Photo Book'"
+  "en": "'Twelve Elite Sennin: The Photo Book'"
  },
  {
   "id": "AV01_01.05.1c4d",
@@ -2164,7 +2164,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "『崑崙十二仙写真集』……いつの間に[nl]こんな本が出版されておったのだ？[nl]……ん？　なんだ、これ。[01][04]全部の写真に落書きがしてあるではないか。[nl]まさか、雲中子の奴、[nl]十二仙を狙っておるのでは！？[01][04]やることがセコイのう……",
-  "en": "'Twelve Sennin of Kongrong: The Photo Book'... When[nl]did they publish a thing like this? ...Hm? What's this?[01][04]There's graffiti on every single photo. Don't tell me[nl]Unchushi is after a seat among the Twelve Sennin!?[01][04]What a petty way to go about it..."
+  "en": "'Twelve Elite Sennin: The Photo Book'... When did they[nl]publish a thing like this? ...Hm? What's this?[01][04]There's graffiti on every single photo. Don't tell me[nl]Unchushi is after a seat among the Twelve Sennin!?[01][04]What a petty way to go about it..."
  },
  {
   "id": "AV01_01.05.1d93",
@@ -2565,7 +2565,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "いや、おかげでスープーを治す手がかりが[nl]見つかった。[01][04]『稲妻ヶ岳』に生えるという『稲妻草』を[nl]煎じて飲めば治るらしいのだ。",
-  "en": "No, thanks to you, I've found a way to cure Supu.[01][04]It seems he must drink a brew of Lightning Grass,[nl]which grows on Lightning Peak."
+  "en": "Actually, thanks to you, I've found a lead on a cure[nl]for Supu.[01][04]It seems he must drink a brew of Lightning Grass,[nl]which grows on Lightning Peak."
  },
  {
   "id": "AV01_01.05.3072",
@@ -5060,7 +5060,7 @@
   "box": "say",
   "speaker": "四不象",
   "jp": "さ～っすが、御主人！！　お見事ッス！！[nl]クリアッス～！！　最高ッス～！！",
-  "en": "Now THAT's my Master!! That was awesome!! All[nl]cleared!! You're the best ever!!"
+  "en": "Now THAT's my Master!! That was awesome!! You[nl]cleared it!! You're the best ever!!"
  },
  {
   "id": "AV01_01.0d.12c6",
@@ -5648,7 +5648,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "スープーよ、スープーよ。[nl]気がついたか？",
-  "en": "Supu, oh, Supu. Are you awake?"
+  "en": "Supu! Supu, can you hear me? Are you awake?"
  },
  {
   "id": "AV01_01.5a.06e6",
@@ -5908,7 +5908,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "山ほどな。",
-  "en": "Mountains of it."
+  "en": "More than you can imagine."
  },
  {
   "id": "AV01_01.5a.0fcc",

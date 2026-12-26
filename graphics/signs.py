@@ -153,7 +153,14 @@ def medicine(tim):
     board = [(108, 0), (213, 0), (211, 21), (111, 21)]
     rgb, cleaned = face(tim, board, 14)
     cover = word(tim, "Medicine", [(122, 1), (200, 1), (199, 19), (123, 19)], BRUSH, bold=0.9)
-    lay(tim, rgb, cleaned, (cover, (28, 24, 28)))
+    # the big jar's label: 佛(手), Buddha's hand citron; the lid of the next jar hides the second character
+    label = [(284.2, 172.5), (302.5, 175), (302.5, 194), (297, 194), (284.2, 191)]
+    region = inside(tim, label)
+    light = lum(rgb)
+    letters = gfx.grow(region & (light < np.percentile(light[region], 70) - 12), 1) & region
+    rgb = plane(rgb, region, letters)
+    citron = word(tim, "Citron", [(284.6, 176), (302, 178.4), (302, 188.4), (284.6, 186)], bold=0.7)
+    lay(tim, rgb, cleaned | letters, (cover, (28, 24, 28)), (citron, (70, 66, 66)))
 
 
 # --- the market stalls

@@ -1034,7 +1034,7 @@
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "わかった。説明しよう。[01][04]これは、おまえの宝貝・哮天犬で[nl]ターゲットを狙い撃ちする修行だ。[01][04]９つ並んだパネルが回転し、間違った絵柄が[nl]現れる。方向キーで狙いをつけ、○ボタンで[nl]撃ち抜くのだ。[01][04]制限時間内に５０枚撃つことができれば成功だ。[nl]ただし、正しい絵のパネルを撃つとミスとなり、[nl]体力（仙桃）を失う。",
-  "en": "Very well. I shall explain.[01][04]In this training, you pick off targets with your paope,[nl]Kotenken.[01][04]Nine panels in a grid will spin around, and wrong[nl]pictures will appear. Aim with the directional buttons[nl]and shoot them with the ○ button.[01][04]Hit 50 panels within the time limit and you succeed. But[nl]shooting a panel with the right picture is a miss, and[nl]costs you strength (Sento)."
+  "en": "Very well. I shall explain.[01][04]In this training, you pick off targets with your paope,[nl]Kotenken.[01][04]Nine panels in a grid will spin around, and wrong[nl]pictures will appear. Aim with the directional buttons[nl]and shoot them with the ○ button.[01][04]Hit 50 panels within the time limit and you succeed. But[nl]shooting a panel with the right picture is a miss and[nl]costs you health (a Sento)."
  },
  {
   "id": "AV02_04.08.0978",
@@ -3636,7 +3636,7 @@
   "box": "say",
   "speaker": "妲己",
   "jp": "おかえりなさ～い鶚　聞仲ちゃん、どうして[nl]武成王にとどめを刺さなかったのん鶚[nl]四聖には自分で抹殺司令を出したのにぃん鶚[01][04]あなたも、殷を裏切るつもりなのかしらん鶚[nl]そんなコトになったら、紂王さまが泣いちゃうわ[nl]よ～ん鶚",
-  "en": "Welcome hooome♥ Bunchu-chan, why ever didn't you[nl]finish Buseio off, hmm♥ And after you gave the Shisei[nl]the order to wipe him out yourself♥[01][04]Could it be that you're planning to betray Yin, too♥[nl]Why, King Chu-sama would just cryyy♥"
+  "en": "Welcome hooome♥ Bunchu-chan, why ever didn't you[nl]finish Buseio off, hmm♥ You were the one who[nl]ordered the Shisei to kill him♥[01][04]Could it be that you're planning to betray Yin, too♥[nl]Why, King Chu-sama would just cryyy♥"
  },
  {
   "id": "AV02_04.0c.02c0",

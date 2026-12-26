@@ -327,7 +327,7 @@ def height_timer(tim):
 @redraw(90)
 def panel_labels(tim):
     label(tim, (32, 84, 64, 94), "TIME", 6)
-    label(tim, (109, 84, 157, 92), "MATCHES")
+    label(tim, (109, 84, 157, 92), "HITS", 6)  # the wrong panels hit so far; hitting a matching one costs strength
 
 
 @redraw(66)

@@ -14,13 +14,13 @@ id	kind	text	file	offset	size	copies	en
 00065	ui	参 弐 壱 / 開始!	MINISP/TIM/SYS01.BIN	0x0:1+0x0	256x256	3	3 2 1 / Start!
 00066	ui	時刻	MINISP/TIM/SYS01.BIN	0x0:2+0x0	48x48	3	Time
 00069	ui	到着 / 再挑戦? はい いいえ / 制覇! 完璧! / 生命力のMAX / 仙力のMAX	MINISP/TIM/SYS03.BIN	0x0:0+0x0	256x256	1	Goal! / Try again? Yes No / Cleared! / Perfect! / Max HP / Max SP (Level Up! and the numbers stay)
-00090	ui	時間 / 正解枚数 (panel game; nearly black in its first palette)	MINIYZ/TIM/SYSTEM/MGP_YZ.TIM	0x0	256x256	1	Time / Matches
+00090	ui	時間 / 正解枚数 (panel game; nearly black in its first palette)	MINIYZ/TIM/SYSTEM/MGP_YZ.TIM	0x0	256x256	1	Time / Hits
 00126	sign-in-background	gate plaque	SCP/1/AV01_00.BIN	0xad000:0+0x0	320x240	6	Choka (gate plaque)
 00153	sign-in-background	gate plaque	SCP/1/AV01_00.BIN	0x1e8000:0+0x0	320x240	3	Palace (gate plaque)
-00168	sign-in-background	shop signs	SCP/1/AV01_00.BIN	0x2f4000:0+0x0	320x240	1	Grain / Pottery / Welcome Hall / Sale (stall signs)
+00168	sign-in-background	shop signs; far white banner at 198,66: strokes, no character	SCP/1/AV01_00.BIN	0x2f4000:0+0x0	320x240	1	Grain / Pottery / Welcome Hall / Sale (stall signs); the banner kept: decoration
 00169	sign-in-background	井村 (banner)	SCP/1/AV01_00.BIN	0x2f4000:2+0x0	320x240	2	Donmuraya (banner)
 00197	sfx	風	SCP/1/AV01_01.BIN	0x2000:10+0x0	320x240	4	Whoosh
-00208	sign-in-background	medicine-shop plaque	SCP/1/AV01_01.BIN	0x16f000:0+0x0	320x240	9	Medicine (shop plaque)
+00208	sign-in-background	medicine-shop plaque; big jar 佛手; small jars and the left sign: brush strokes, no character	SCP/1/AV01_01.BIN	0x16f000:0+0x0	320x240	9	Medicine (shop plaque) / Citron (big jar); the strokes kept: decoration
 00254	other	(collar patch, about 5 characters)	SCP/1/AV01_02.BIN	0x3a2000:8+0x0	320x240	3	kept: costume emblem, drawn art
 00257	sign-in-background	日入酉 / 鶏鳴丑 / ...如	SCP/1/AV01_03.BIN	0x2800:3+0x0	336x256	53	kept: decorative seal script running over a distorted sphere
 00261	poster	目指せ優勝!ハートフルサッカー新連載!! / YO!オレが太公望に代わる新主人公・夢小路サトルっ。よろしくっ!! / 国立アンニュイ学園 / 第1回 ライバルがいっぱい!の巻 / 原作 C・公明 漫画 新藤崎竜	SCP/1/AV01_03.BIN	0x2800:10+0x0	320x240	2	Go for the win! / A heartful soccer / story starts now!! | YO! I'm Satoru Yumekoji, the new hero taking over from Taikobo. Good to meet ya!! | National Ennui Academy | No. 1: Rivals, Rivals Everywhere! | Story: C. Komei   Art: Ryu Shinfujisaki
@@ -32,7 +32,7 @@ id	kind	text	file	offset	size	copies	en
 00291	ui	成人証明書 / あなたはたった今から大人になりました。以上。 / リトン パイ	SCP/1/AV01_03.BIN	0x2b2800:10+0x0	320x240	2	Certificate of Adulthood / As of this very moment, you are an adult. The end. / Written by
 00292	ui	成人証明書 / あなたはたった今から大人になりました。以上。 / リトン パイ / スープーパパ	SCP/1/AV01_03.BIN	0x2b2800:11+0x0	320x240	3	Certificate of Adulthood / As of this very moment, you are an adult. The end. / Written by / Supu Papa
 00316	other	當 (lower part cut off)	SCP/2/AV02_00.BIN	0x1cb000:6+0x0	320x240	4	kept: costume emblem, drawn art
-00334	sign-in-background	山華堂	SCP/2/AV02_01.BIN	0x3f800:0+0x0	336x256	2	Sankado (shop sign)
+00334	sign-in-background	山華堂; plaques on the gate and the hill temple: a few pixels, no character	SCP/2/AV02_01.BIN	0x3f800:0+0x0	336x256	2	Sankado (shop sign); the far plaques kept: decoration
 00343	sign-in-background	祝開通! 雛還洞 (banner and stall signs)	SCP/2/AV02_01.BIN	0xed800:8+0x0	336x256	3	Now open! Suiren Cave (banner) / Doko Mochi (stall) / Sankado's own Doko Mochi (stand) / Suiren 8km (post)
 00348	poster	第1回 妲己影武者コンテスト	SCP/2/AV02_02.BIN	0x39800:3+0x0	324x240	3	1st Empress Dakki Body Double Contest / Why don't YOU become Dakki-sama's double? / I'll be waiting♥ / Win it all: GO to Choka!! / Date: Yin Calendar, O/O / Special stage at Rindo Pass
 00349	sign-in-background	井村 (banner)	SCP/2/AV02_02.BIN	0xc0000:2+0x0	320x240	2	Donmuraya (banner)

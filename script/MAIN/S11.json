@@ -45,7 +45,7 @@
   "id": "S11.0978",
   "box": "table",
   "jp": "メモリーカードにセーブします。",
-  "en": "Saving to a MEMORY CARD."
+  "en": "Save to a MEMORY CARD."
  },
  {
   "id": "S11.0998",
@@ -57,7 +57,7 @@
   "id": "S11.09b0",
   "box": "table",
   "jp": "メモリーカードにセーブします。",
-  "en": "Saving to a MEMORY CARD."
+  "en": "Save to a MEMORY CARD."
  },
  {
   "id": "S11.09d0",
@@ -225,7 +225,7 @@
   "id": "S11.0cec",
   "box": "table",
   "jp": "メモリーカードからロードします。",
-  "en": "Loading from a MEMORY CARD."
+  "en": "Load from a MEMORY CARD."
  },
  {
   "id": "S11.0d0e",
@@ -237,7 +237,7 @@
   "id": "S11.0d26",
   "box": "table",
   "jp": "メモリーカードからロードします。",
-  "en": "Loading from a MEMORY CARD."
+  "en": "Load from a MEMORY CARD."
  },
  {
   "id": "S11.0d48",

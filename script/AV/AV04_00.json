@@ -464,7 +464,7 @@
   "box": "say",
   "speaker": "黄天祥",
   "jp": "そうはさせないぞ！！[nl]ボクだって……ボクだって、お父さんと一緒に[nl]戦うんだ！！[01][04]お父さん、今のうちに、修行場へ行って、[nl]傷の手当てをして来て！　ボク、がんばるから！",
-  "en": "No, you won't!! I can fight... I can fight, too, right next[nl]to Dad!![01][04]Dad, go to the training ground while you can and fix up[nl]your wounds! I'll do my best here!"
+  "en": "No, you won't!! I'm gonna fight... I'm gonna fight right[nl]next to Dad, too!![01][04]Dad, go to the training ground while you can and get[nl]patched up! I'll give it all I've got!!"
  },
  {
   "id": "AV04_00.01.06fd",
@@ -1075,7 +1075,7 @@
   "box": "say",
   "speaker": "妖怪仙人",
   "jp": "妲己さまの命により、キサマと家族の命、[nl]このオレがもらう！！",
-  "en": "By order of Dakki-sama, I'll be taking your life and[nl]your family's!!"
+  "en": "By order of Dakki-sama, I'll kill you and your whole[nl]family!!"
  },
  {
   "id": "AV04_00.05.024a",
@@ -1640,7 +1640,7 @@
   "box": "say",
   "speaker": "黄天祥",
   "jp": "そうはさせないぞ！！[nl]ボクだって……ボクだって、お父さんと一緒に[nl]戦うんだ！！[01][04]お父さん、今のうちに、修行場へ行って、[nl]傷の手当てをして来て！　ボク、がんばるから！",
-  "en": "No, you won't!! I can fight... I can fight, too, right next[nl]to Dad!![01][04]Dad, go to the training ground while you can and fix up[nl]your wounds! I'll do my best here!"
+  "en": "No, you won't!! I'm gonna fight... I'm gonna fight right[nl]next to Dad, too!![01][04]Dad, go to the training ground while you can and get[nl]patched up! I'll give it all I've got!!"
  },
  {
   "id": "AV04_00.08.03dc",
@@ -2633,7 +2633,7 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "……飛虎が、殷を裏切った！？　それは何かの[nl]間違いです！　黄家は代々殷王家に仕えた名家。[nl]余程のことがない限り裏切る男では……",
-  "en": "...Hiko has betrayed Yin!? There must be some mistake![nl]The Ko are a great family that has served the royal[nl]house of Yin for generations.[01][04]He is not a man to turn traitor without grave cause..."
+  "en": "...Hiko has betrayed Yin!? There must be some mistake![nl]The noble Ko family has served the royal house of Yin[nl]for generations.[01][04]He is not a man to turn traitor without grave cause..."
  },
  {
   "id": "AV04_00.0b.01a4",
@@ -2892,7 +2892,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "気になる情報ってのは……",
-  "en": "What kinda worryin' news...?"
+  "en": "What's worryin' you...?"
  },
  {
   "id": "AV04_00.16.017b",

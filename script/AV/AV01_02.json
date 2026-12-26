@@ -2404,7 +2404,7 @@
   "box": "say",
   "speaker": "四不象",
   "jp": "ご、御主人～！？　御主人が死ぬんだったら[nl]ボクも一緒に死刑になるっス～！！[nl]お願いしまス、張鳳さま～！！",
-  "en": "M-Master!? If you're gonna die, Master, then give me[nl]the death penalty, too!! Please, Choho-sama!!"
+  "en": "M-Master!? If you're gonna die, Master, I wanna die[nl]with you!! Please, Choho-sama!!"
  },
  {
   "id": "AV01_02.0a.0714",
@@ -3099,7 +3099,7 @@
   "box": "say",
   "speaker": "四不象",
   "jp": "さ～っすが、御主人！！　お見事ッス！！[nl]クリアッス～！！　最高ッス～！！",
-  "en": "Now THAT's my Master!! That was awesome!! All[nl]cleared!! You're the best ever!!"
+  "en": "Now THAT's my Master!! That was awesome!! You[nl]cleared it!! You're the best ever!!"
  },
  {
   "id": "AV01_02.0c.13fc",
@@ -3151,7 +3151,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "わしとしたことが、ぬかったわ……！！[nl]こんなハズではなかったのにぃ……",
-  "en": "Of all the blunders, and by me, no less...!! It wasn't[nl]supposed to go like thiiis..."
+  "en": "How could I, of all people, slip up like that...!! It wasn't[nl]supposed to go like thiiis..."
  },
  {
   "id": "AV01_02.0c.1632",
@@ -3805,7 +3805,7 @@
   "box": "say",
   "speaker": "魔礼青",
   "jp": "バカなヤツめ……では、俺は行かせてもらう。[nl]そいつらの始末は任せたぞ。",
-  "en": "What an idiot... Well, I'm off. I'll leave you to clean up[nl]this lot."
+  "en": "What an idiot... Well, I'm off. I'll leave you to finish[nl]them off."
  },
  {
   "id": "AV01_02.0d.0f46",

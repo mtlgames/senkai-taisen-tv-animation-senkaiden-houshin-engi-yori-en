@@ -275,7 +275,7 @@
   "id": "AV09_00.02.0351",
   "box": "plaque",
   "jp": "聞く",
-  "en": "Ask"
+  "en": "Listen"
  },
  {
   "id": "AV09_00.02.0357",
@@ -846,7 +846,7 @@
   "id": "AV09_00.05.032c",
   "box": "plaque",
   "jp": "聞く",
-  "en": "Ask"
+  "en": "Listen"
  },
  {
   "id": "AV09_00.05.0332",
@@ -870,13 +870,13 @@
   "id": "AV09_00.05.0354",
   "box": "plaque",
   "jp": "聞くのサブ１",
-  "en": "Ask sub 1"
+  "en": "Listen sub 1"
  },
  {
   "id": "AV09_00.05.0362",
   "box": "plaque",
   "jp": "聞くのサブ２",
-  "en": "Ask sub 2"
+  "en": "Listen sub 2"
  },
  {
   "id": "AV09_00.05.037b",
@@ -1100,7 +1100,7 @@
   "id": "AV09_00.06.0492",
   "box": "plaque",
   "jp": "聞く",
-  "en": "Ask"
+  "en": "Listen"
  },
  {
   "id": "AV09_00.06.0498",

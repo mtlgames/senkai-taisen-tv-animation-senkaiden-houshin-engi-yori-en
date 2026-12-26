@@ -1823,7 +1823,7 @@
   "box": "say",
   "speaker": "靴屋",
   "jp": "ウワサでは、年齢の割に若者コトバをお使いに[nl]なられると聞きましたが……[nl]はて、どうでしたかな。[01][04]たしか……『グッとナウいじゃん！』とか、[nl]『胸キュンしちゃう』とか言ってたような……[nl]私のような年寄りにはついて行けません……",
-  "en": "Rumor has it that she uses young people's slang,[nl]considering her age... Now, how did it go again?[01][04]I believe it was... \"That's totally groovy!\" or \"Be still[nl]my heart!\" or some such thing... It's all beyond an old[nl]man like me..."
+  "en": "I hear she talks like quite the youngster for a woman[nl]her age... Now, how did it go again?[01][04]I believe it was... \"That's totally groovy!\" or \"Be still[nl]my heart!\" or some such thing... It's all beyond an old[nl]man like me..."
  },
  {
   "id": "AV02_02.07.0682",
@@ -5034,7 +5034,7 @@
   "box": "say",
   "speaker": "張鳳",
   "jp": "すばらしい！　ルックス、話し方、しぐさ、[nl]どれ１つとっても、本物と区別がつかない！！[nl]３番こそ……３番こそ！　私の妻にしたい！！",
-  "en": "Magnificent! Her looks, her speech, her gestures, there[nl]is not one thing to tell her from the real one!! No. 3 is[nl]the one... No. 3! The one I want for my wife!!"
+  "en": "Magnificent! Her looks, her speech, her gestures... I[nl]can't tell her from the real thing!! No. 3 is the one...[nl]No. 3 is the one I want for my wife!!"
  },
  {
   "id": "AV02_02.0e.1e78",
@@ -5245,7 +5245,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "セン玉……あせったってダメだよ。[nl]敵の刺客もどんどん強くなってるし、妲己なんて[nl]どれだけ強いかすら想像がつかない……[01][04]もう、一人で戦っている場合ではないのかも知れ[nl]ない……一刻も早く西岐へ向かって太公望と合流[nl]しなくては……[01][04]セン玉、キミはここに残ってスパイ活動を続けて[nl]くれないか？　そして、僕たちの仲間が来たら、[nl]手助けしてあげて欲しいんだ。",
-  "en": "Sengyoku... It won't do to rush. The assassins they[nl]send keep getting stronger, and I can't even imagine[nl]how strong Dakki must be...[01][04]Perhaps this is no longer the time to be fighting[nl]alone... I must get to Seiki and join Taikobo as soon as[nl]I can...[01][04]Sengyoku, would you stay here and go on with your[nl]spying? And when our friends come, I want you to[nl]lend them a hand."
+  "en": "Sengyoku... Getting impatient won't help. The[nl]assassins they send keep getting stronger, and I can't[nl]even imagine how strong Dakki must be...[01][04]Perhaps I can no longer afford to fight alone... I must[nl]get to Seiki and join Taikobo as soon as I can...[01][04]Sengyoku, would you stay here and go on with your[nl]spying? And when our friends come, I want you to[nl]lend them a hand."
  },
  {
   "id": "AV02_02.0e.291b",
@@ -5391,7 +5391,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "セン玉……あせったってダメだよ。[nl]敵の刺客もどんどん強くなってるし、妲己なんて[nl]どれだけ強いかすら想像がつかない……[01][04]もう、一人で戦っている場合ではないのかも知れ[nl]ない……一刻も早く西岐へ向かって太公望と合流[nl]しなくては……[01][04]セン玉、キミはここに残ってスパイ活動を続けて[nl]くれないか？　そして、僕たちの仲間が来たら、[nl]手助けしてあげて欲しいんだ。",
-  "en": "Sengyoku... It won't do to rush. The assassins they[nl]send keep getting stronger, and I can't even imagine[nl]how strong Dakki must be...[01][04]Perhaps this is no longer the time to be fighting[nl]alone... I must get to Seiki and join Taikobo as soon as[nl]I can...[01][04]Sengyoku, would you stay here and go on with your[nl]spying? And when our friends come, I want you to[nl]lend them a hand."
+  "en": "Sengyoku... Getting impatient won't help. The[nl]assassins they send keep getting stronger, and I can't[nl]even imagine how strong Dakki must be...[01][04]Perhaps I can no longer afford to fight alone... I must[nl]get to Seiki and join Taikobo as soon as I can...[01][04]Sengyoku, would you stay here and go on with your[nl]spying? And when our friends come, I want you to[nl]lend them a hand."
  },
  {
   "id": "AV02_02.0e.308a",

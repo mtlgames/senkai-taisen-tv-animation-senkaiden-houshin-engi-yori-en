@@ -451,7 +451,7 @@
   "box": "say",
   "speaker": "趙公明",
   "jp": "フフフ、さすがは太公望クン。[nl]よくぞ立体映像だと見破ったね。[nl]これぞ、僕が千年かけて作った映像宝貝さ！",
-  "en": "Heh heh heh, bravo, Taikobo-kun. You saw at once[nl]that it is a hologram. Behold, the image paope that[nl]took me a thousand years to create!"
+  "en": "Heh heh heh, bravo, Taikobo-kun. You saw it for what[nl]it was! Behold, the hologram paope I spent a thousand[nl]years creating!"
  },
  {
   "id": "AV01_03.02.034b",
@@ -807,7 +807,7 @@
   "box": "say",
   "speaker": "四不象",
   "jp": "ピーチク、ピチピチ……崇黒虎さんのお兄さん、[nl]北伯候・崇候虎（すうこうこ）さんは妲己の酒池[nl]肉林にハマって、ずっと朝歌にいるそうっス。[01][04]でもって、それは人質みたいなもんだと。遊んで[nl]ばかりいて、仕事もしない兄だけど、崇黒虎さん[nl]にとっては、大事なお兄さんなんっス。[01][04]だから、御主人の手助けはできないって。[nl]……神鷹クンはそう言ってるっスよ、御主人。[nl]そういう事情なら、仕方ないっスよね～",
-  "en": "Tweet, cheep... Kokuko Su-san's big brother, Koko[nl]Su-san, the Lord of the North, got hooked on Dakki's[nl]wild parties and never leaves Choka.[01][04]So he's as good as a hostage. His brother may spend[nl]all day goofing off and never do any work, but Kokuko[nl]Su-san still loves him dearly.[01][04]So he can't help you, Master... That's what Shinyo-kun[nl]says. Well, if that's how it is, guess you can't blame[nl]him, huh?"
+  "en": "Tweet, cheep... Kokuko Su-san's big brother, Koko[nl]Su-san, the Lord of the North, got hooked on Dakki's[nl]wild parties and never leaves Choka.[01][04]So he's as good as a hostage. Koko Su-san may spend[nl]all day goofing off and never do any work, but Kokuko[nl]Su-san still loves him dearly.[01][04]So he can't help you, Master... That's what Shinyo-kun[nl]says. Well, if that's how it is, guess you can't blame[nl]him, huh?"
  },
  {
   "id": "AV01_03.02.14a9",
@@ -1960,7 +1960,7 @@
   "box": "say",
   "speaker": "四不象",
   "jp": "さ～っすが、御主人！！　お見事ッス！！[nl]クリアッス～！！　最高ッス～！！",
-  "en": "Now THAT's my Master!! That was awesome!! All[nl]cleared!! You're the best ever!!"
+  "en": "Now THAT's my Master!! That was awesome!! You[nl]cleared it!! You're the best ever!!"
  },
  {
   "id": "AV01_03.05.127e",

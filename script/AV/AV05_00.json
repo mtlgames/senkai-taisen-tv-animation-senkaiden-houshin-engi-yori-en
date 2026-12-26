@@ -1334,7 +1334,7 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "……飛虎が、殷を裏切った！？　それは何かの[nl]間違いです！　黄家は代々殷王家に仕えた名家。[nl]余程のことがない限り裏切る男では……",
-  "en": "...Hiko has betrayed Yin!? There must be some mistake![nl]The Ko are a great family that has served the royal[nl]house of Yin for generations.[01][04]He is not a man to turn traitor without grave cause..."
+  "en": "...Hiko has betrayed Yin!? There must be some mistake![nl]The noble Ko family has served the royal house of Yin[nl]for generations.[01][04]He is not a man to turn traitor without grave cause..."
  },
  {
   "id": "AV05_00.09.0161",
@@ -2929,7 +2929,7 @@
   "box": "say",
   "speaker": "妖怪",
   "jp": "ああ……またウソ失敗か……！！[nl]オレ、スパイの才能ないのかなぁ……もう！！[nl]まあいいや、ここは強行突破だ！！",
-  "en": "Man... Nobody bought my story this time either...!![nl]Maybe I ain't cut out for spy work... Argh!! Whatever.[nl]I'll just bust through!!"
+  "en": "Man... Another lie that didn't fly...!! Maybe I ain't cut[nl]out for spy work... Argh!! Whatever. I'll just bust[nl]through!!"
  },
  {
   "id": "AV05_00.0c.0307",
@@ -3187,7 +3187,7 @@
   "id": "AV05_00.0e.0179",
   "box": "say",
   "jp": "おっ……あれは禁城にいた黒麒麟……ってコトは[nl]聞仲の言ってた『彼ら』はここに……よっしゃ！[nl]スパイ大作戦開始だぜ！！　ステルス！！",
-  "en": "Ooh... That's Kokukirin from the Forbidden Palace... So[nl]this is where I'll find 'them', like Bunchu said... All right![nl]Time for Mission Impossible!! Stealth!!"
+  "en": "Ooh... That's Kokukirin from the Forbidden Palace... So[nl]the guys Bunchu called 'them' must be here... All right![nl]Time for Mission Impossible!! Stealth!!"
  },
  {
   "id": "AV05_00.0e.024f",

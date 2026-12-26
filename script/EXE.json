@@ -315,7 +315,7 @@
   "id": "EXE.001208",
   "box": "program",
   "jp": "聞仲に与えられるダメージを、全て身代わりとなって受ける。受けるダメージは２分の１。",
-  "en": "Takes all damage meant for[n]Bunchu in his place, at half."
+  "en": "Takes all hits for Bunchu[n]at half damage."
  },
  {
   "id": "EXE.00125c",
@@ -1491,7 +1491,7 @@
   "id": "EXE.003968",
   "box": "program",
   "jp": "叫名棍・禁　　体属性ゲージ　＋３敵単体に体属性ダメージを与え、体をマヒさせる",
-  "en": "Kyumei Ban: Body gauge +3[n]Body damage to one enemy,[n]paralyzes"
+  "en": "Kyumei Ban: Body gauge +3[n]Body damage to one enemy,[n]stuns them"
  },
  {
   "id": "EXE.0039b8",
@@ -1959,7 +1959,7 @@
   "id": "EXE.0042f0",
   "box": "program",
   "jp": "攻撃力・防御力が１．５倍になる",
-  "en": "Attack, defense[n]up 1.5 times"
+  "en": "Attack, Defense[n]×1.5"
  },
  {
   "id": "EXE.004310",
@@ -2241,7 +2241,7 @@
   "id": "EXE.004b50",
   "box": "program",
   "jp": "%sは、マヒしている。",
-  "en": "%s is paralyzed."
+  "en": "%s is stunned."
  },
  {
   "id": "EXE.004b68",
@@ -2691,7 +2691,7 @@
   "id": "EXE.005848",
   "box": "program",
   "jp": "Ｑ．次のうち、趙公明が好きではない花は？",
-  "en": "Q. Which of these is not a flower Chokomei likes?"
+  "en": "Q. Which of these flowers does Chokomei NOT like?"
  },
  {
   "id": "EXE.0058d4",
@@ -3897,7 +3897,7 @@
   "id": "EXE.085402",
   "box": "record",
   "jp": "半妖趙公明",
-  "en": "Chokomei"
+  "en": "Half-Yokai"
  },
  {
   "id": "EXE.085442",

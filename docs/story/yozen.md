@@ -160,7 +160,7 @@ Story order of the files: 00 -> 01 -> 06 (the tunnel) -> 01.05 -> 02 -> 03 -> 04
 - 06.04 - ドリームボール３号, ちょっと待ったぁ - baseball manga; TV dating show - "Dream Ball No. 3", "Hold it right there!!"
 - 06.05 - ボルシェ - Porsche misspelled - "Borsche"; １５６, ４６４９ - number puns - "they'll fall for me 1-2-3", "I'm counting on U!"
 ### Terms
-- 奈菜 (she says ナナ) -> Nana; カイ -> Kai; 長老 -> Elder; 村長 -> village head. 霊獣さま -> Spirit Beast-sama.
+- 奈菜 (she says ナナ) -> Nana; カイ -> Kai; 長老 -> Elder; 村長 -> village head. 霊獣さま -> Spirit Beast (no honorific, on the plate, too).
 - 祈りの泉 -> Spring of Prayer; 『アタリ』のお札 -> the "Winner" slip (アタリ is also the lottery word: a grim joke); 記録屋 -> save shop / record keeper.
 - 穿雲荒野 -> Senun Wilds; 十二仙 -> Twelve Sennin; 黄巾力士 -> Kokin Rikishi; 太上老君 -> Taijo Rokun; 碧雲 / 赤雲 -> Hekiun / Sekiun.
 - 師匠 -> Master (Supushan's ご主人 is also "Master": the controller should pick; no rule yet). 天才道士 -> genius doshi; 崑崙最強 -> Kongrong's strongest.

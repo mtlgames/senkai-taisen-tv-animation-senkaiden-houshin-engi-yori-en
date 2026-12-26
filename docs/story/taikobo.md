@@ -142,7 +142,7 @@ Missing from the glossary:
 - 夢小路サトル -> Satoru Yumekoji (glossary has only Satoru). ユミコ -> Yumiko. 新藤崎竜 -> Ryu Shinfujisaki. Ｃ．公明 -> C. Komei.
 - 戦いの美学 -> the aesthetics of battle. 稲妻草 -> Lightning Grass. ドクケシンＫ -> Detoxin K. トヤマの薬売り -> the Medicine Seller of Toyama. カンポウ -> Kanpo.
 - アンマン -> bean bun (item and minigame target; same word in both). 饅頭 -> bun. ロシアン饅頭 -> Russian Roulette Bun. 幸せ饅頭 -> Happiness Bun. 妖怪探知饅頭 -> Yokai Detector Bun. 丼村屋 -> Donmuraya.
-- Items: 月餅 -> Mooncake, 巨大月餅 -> Giant Mooncake, 巨大仙桃 -> Giant Sento, 仙桃エキス -> Sento Extract, 仙桃・豊満 -> Ripe Sento, 仙丹 -> Sentan, 銀仙丹 / 金仙丹 -> Silver / Gold Sentan, 銘菓・満月 -> Full Moon Cake, 復活の玉 -> Revival Orb.
+- Items: 月餅 -> Mooncake, 巨大月餅 -> Giant Mooncake, 巨大仙桃 -> Giant Sento, 仙桃エキス -> Sento Extract, 仙桃・豊満 -> Homan Sento, 仙丹 -> Sentan, 銀仙丹 / 金仙丹 -> Silver / Gold Sentan, 銘菓・満月 -> Full Moon Cake, 復活の玉 -> Revival Orb.
 - 記録屋 -> Record Shop (saving); ひみつ -> Secret. 落し物センター -> Lost and Found. 速達 -> express letter. 成人証明書 -> Certificate of Adulthood.
 - 北伯候 -> Marquis of the North (Koko Su). 太上老君 -> Taijo Rokun (also AV02_03, 05_00, 07_00). 総兵 -> commander. 皇后 -> Empress. スープーパパ -> Supu Papa.
 - 半妖態 -> half-yokai form; shouted as a transformation: "Half-yokai form!!"

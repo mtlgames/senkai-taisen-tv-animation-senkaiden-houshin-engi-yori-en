@@ -16,3 +16,7 @@
 - assets/batches.py: `fix` copies a line to every identical Japanese; correcting a slip of the original in one scene also changed the scene where the line was right. Put both ids in the file.
 - references/pipeline.md (Width gate): a group guessed from text length put a 16-character description among the names, so the translator squeezed it into nonsense. Look at the lengths next to the cut.
 - references/emulator-qa.md: a warp to a scene id that does not exist gives a black screen and exit 0; tours should reject unknown ids.
+- references/translation.md (Story pass): an empty speaker column in the chapters hides the main thing the reviewer should judge. Assert in a test that known lines carry their speaker, and take speakers and branches from the bytecode, not from the file order.
+- references/translation.md (Story pass): a verdict must be bound to the text it is about. Write the chapter's SHA-1 into each report and let the phase check compare it; verdict files alone can be written by any script.
+- references/translation.md (Voiced FMV): faster-whisper can't read WAV files with some PyAV versions (`metadata_errors`): pass it a numpy array. Run a second recogniser (anime-whisper) and a pass with the names as `initial_prompt`; a reviewer who knows the script still solved a gag both missed (南南東).
+- scripts/review_agent.py: codex reviews a 250 KB story chapter in 1 to 3 minutes, six at a time without trouble: re-reviewing after every fix is cheap.

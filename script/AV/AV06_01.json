@@ -1212,7 +1212,7 @@
   "box": "say",
   "speaker": "雲霄",
   "jp": "まぁ、やっとお見えになったのね、太公望さま。[nl]金鰲島時代の妖怪仲間から、十天君が総攻撃を[nl]するって聞いて、こっちで待ってましたの。[01][04]特訓の場所を確保しましたわ。いつでもご自由に[nl]お使いになって！　妹のクィーンとマドンナは、[nl]別の島で待機してますわ。",
-  "en": "My, at last you've come, Taikobo-sama! A yokai friend[nl]from my Kingo days said the Juttenkun were planning[nl]an all-out attack, so I waited here for you.[01][04]I've secured a place for special training. Do use it[nl]whenever you like! My sisters Queen and Madonna are[nl]standing by on another island."
+  "en": "My, at last you've come, Taikobo-sama![01][04]A yokai friend from my days on Kingo Island said the[nl]Juttenkun were planning an all-out attack, so I waited[nl]here for you.[01][04]I've secured a place for special training. Do use it[nl]whenever you like! My sisters Queen and Madonna are[nl]standing by on another island."
  },
  {
   "id": "AV06_01.09.0204",
@@ -1264,7 +1264,7 @@
   "box": "say",
   "speaker": "雲霄",
   "jp": "前世からのさだめですわ。もう、知ってるクセに[nl]ダーリンったら。それよりも、",
-  "en": "It has been our destiny since a past life. Oh, but you[nl]knew that already, you naughty darling! Now then,"
+  "en": "It has been our destiny since a past life. Oh, but you[nl]knew that already, you naughty darling! Now then..."
  },
  {
   "id": "AV06_01.09.03fd",
@@ -1277,7 +1277,7 @@
   "box": "say",
   "speaker": "雲霄",
   "jp": "どなたが、どの修行場をお使いになります？",
-  "en": "who will be using which training ground?"
+  "en": "Who will be using which training ground?"
  },
  {
   "id": "AV06_01.09.04d2",
@@ -4179,7 +4179,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "ハズレだったら、全部ブチ壊すつもりだった。[nl]とどめだ……消えろ。",
-  "en": "If I had guessed wrong... I would have smashed them[nl]all. You are finished... Disappear."
+  "en": "If I guessed wrong... I would have smashed them all.[nl]You are finished... Disappear."
  },
  {
   "id": "AV06_01.11.3264",
@@ -6220,7 +6220,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "通天教主……父上……[nl]父上の気持ち、痛いほどわかります。[nl]しかし……僕は一緒には行けません。[01][04]父上と離れて暮らしていた間に、僕には[nl]こんなにも頼もしい仲間ができたのです。[nl]彼らのおかげで、今の僕があるのです。[01][04]だから、今ここで、彼らと手を切って[nl]父上について行くことはできません。[nl]ただ……",
-  "en": "Tsuten Kyoshu... Father... I know all too well how you[nl]feel. But... I cannot go with you.[01][04]While we were apart, I found friends I can count on[nl]with my life. They made me who I am today.[01][04]I cannot turn my back on them now, Father, even to[nl]go with you. Only..."
+  "en": "Tsuten Kyoshu... Father... I know all too well how you[nl]feel. But... I cannot go with you.[01][04]While we were apart, I found friends I can trust with[nl]my life. They made me who I am today.[01][04]I cannot turn my back on them now, Father, even to[nl]go with you. Only..."
  },
  {
   "id": "AV06_01.16.0a8c",
@@ -8928,7 +8928,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ。[nl]これからも、頼むぞ、楊喘。",
-  "en": "Indeed. I shall go on counting on you, Yozen."
+  "en": "Indeed. I am counting on you as always, Yozen."
  },
  {
   "id": "AV06_01.1b.038c",
@@ -8941,7 +8941,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "では、みんな。いよいよ西岐に向かう！！[nl]妲己との決戦は近い。生きるために[nl]全力で戦おう！！　そして、勝つ！！",
-  "en": "Now then, everyone. At long last, we head for Seiki!![nl]The final battle with Dakki is near. Let us fight with all[nl]we have, to live!! And we will win!!"
+  "en": "Now then, everyone. At long last, we head for Seiki!![nl]The final battle with Dakki is near. Let us fight with all[nl]our might to stay alive!! And we will win!!"
  },
  {
   "id": "AV06_01.1b.0425",

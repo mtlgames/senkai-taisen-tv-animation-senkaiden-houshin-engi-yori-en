@@ -292,7 +292,7 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "太公望よ、人間には優先順位というものがある。[nl]私にとっては殷が、その一番なのだ！[01][04]これまでも、そしてこれからも、金鰲と崑崙は[nl]何一つ殷のためにならぬとわかった。[nl]だから滅ぼす！　それだけだ。",
-  "en": "Taikobo, every man has his priorities. For me, Yin[nl]comes first![01][04]I have learned that neither Kingo nor Kongrong has[nl]ever done Yin any good, nor ever will. Therefore I will[nl]destroy them! That is all."
+  "en": "Taikobo, every man has his priorities. For me, Yin[nl]comes first![01][04]Neither Kingo Island nor Kongrong has ever done Yin[nl]any good, nor ever will. So I will destroy them! That[nl]is all."
  },
  {
   "id": "AV07_00.01.0881",
@@ -305,7 +305,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "聞仲、あなたが今ごろになって出てきた[nl]理由は……[01][04]崑崙と金鰲を戦わせ、双方の消滅を謀った……[nl]そういうことですね！！",
-  "en": "Bunchu, the reason you have waited until now to[nl]appear...[01][04]You set Kongrong and Kingo against each other,[nl]hoping to wipe them both out... Is that not so!?"
+  "en": "Bunchu, the reason you have waited until now to[nl]appear...[01][04]You set Kongrong and Kingo Island against each other,[nl]hoping to wipe them both out... Is that not so!?"
  },
  {
   "id": "AV07_00.01.0920",
@@ -318,14 +318,14 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "正解だ。通天教主さまが情に負け、手を退いた[nl]のは計算外だったがな……だが、まあいい。[nl]消滅はしなかったが、金鰲は２度と現れまい！",
-  "en": "Correct. I did not foresee that Tsuten Kyoshu-sama[nl]would give in to sentiment and withdraw... No matter.[nl]Kingo survived, but it will never appear again!"
+  "en": "Correct. I did not foresee that Tsuten Kyoshu-sama[nl]would give in to sentiment and withdraw... No matter.[01][04]Kingo Island survived, but it will never appear again!"
  },
  {
   "id": "AV07_00.01.09dc",
   "box": "say",
   "speaker": "聞仲",
   "jp": "やい、聞仲！！　通天教主っていやあ、テメェの[nl]師匠じゃねえかよ！！　それを殺そうと考えてた[nl]だと！？　貴様には心がないのかよ！！",
-  "en": "Hey, Bunchu!! Ain't Tsuten Kyoshu your own Teacher!?[nl]And you were plannin' to kill him!? Don't you have a[nl]heart!?"
+  "en": "Hey, Bunchu!! Ain't Tsuten Kyoshu your own teacher!?[nl]And you were plannin' to kill him!? Don't you have a[nl]heart!?"
  },
  {
   "id": "AV07_00.01.0a76",
@@ -351,7 +351,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "おぬしのしていることは、『殷のため』ではなく[nl]『自身のため』であろう！！　王を育て、自分の[nl]思想をすり込み支配して来たおぬしのためだ！[01][04]おぬしは確かに純粋だ、聞仲よ！　だが、結果は[nl]妲己と同じく裏から殷を操る忌むべき存在だ！！[nl]己の思想で人間界を統治する真の支配者……",
-  "en": "What you do is not 'for Yin' but 'for yourself'!! You[nl]raised its kings, drilled your own ideas into them, and[nl]ruled through them, all for your own sake![01][04]You are pure, Bunchu, that much is true! But in the end[nl]you are no different from Dakki: a blight that controls[nl]Yin from the shadows!![01][04]The true ruler, who governs the human world by his[nl]own ideas..."
+  "en": "What you do is not 'for Yin' but 'for yourself'!! You[nl]raised its kings, drilled your own ideas into them, and[nl]ruled through them, all for your own sake![01][04]Your intentions are pure, Bunchu, that much is true![nl]But in the end you are no different from Dakki, a blight[nl]that controls Yin from the shadows!![01][04]The true ruler, who governs the human world by his[nl]own ideas..."
  },
  {
   "id": "AV07_00.01.0c18",
@@ -524,7 +524,7 @@
   "box": "say",
   "speaker": "申公豹",
   "jp": "お久しぶりです、太公望。正直おどろきました。[nl]あなたが、あの十天君や聞仲を倒し、ここまで[nl]来るとは思ってませんでしたから。[01][04]あなたをライバルに選んだ私の目に狂いは[nl]ありませんでした。私をワクワクさせるような[nl]成長ぶりには素直にアタマが下がります。[01][04]できることなら、もう少し成長を待って最強と[nl]なったあなたを倒したかったのですが、それは[nl]無理のようです。時間が来てしまったのです。",
-  "en": "It has been a while, Taikobo. I am honestly surprised. I[nl]did not expect you to defeat the Juttenkun and[nl]Bunchu and come this far.[01][04]My eye did not deceive me when I chose you as my[nl]rival. You have grown in a way that thrills me, and for[nl]that I sincerely take my hat off to you.[01][04]I would have liked to wait a little longer and defeat[nl]you at your very strongest, but it seems that is not to[nl]be. We are out of time."
+  "en": "It has been a while, Taikobo. I am honestly surprised. I[nl]did not expect you to defeat the Juttenkun and[nl]Bunchu and come this far.[01][04]I chose my rival well. Your remarkable growth has[nl]been a delight to watch. I sincerely take my hat off[nl]to you.[01][04]I would have liked to give you a little longer to grow,[nl]then defeat you once you were the strongest of all.[nl]Alas, we are out of time."
  },
  {
   "id": "AV07_00.02.0200",
@@ -576,7 +576,7 @@
   "box": "say",
   "speaker": "申公豹",
   "jp": "さすがですね、太公望。[nl]おおむねはあなたの想像通り……[nl]ですが、あなたたちには妲己は倒せません。[01][04]戦えば、全員が殺されます。[nl]それこそ、最悪の事態……あなたたちには、[nl]ここで死なない程度に眠っていただきます。[01][04]安心してください。[nl]妲己は私が葬りますよ……",
-  "en": "Very perceptive, Taikobo. It is largely as you imagine...[nl]However, you people cannot defeat Dakki.[01][04]If you fight her, every one of you will be killed. That[nl]would be the worst outcome of all... So I shall have[nl]you sleep here, just short of dying.[01][04]Please, rest easy. I will put Dakki in her grave..."
+  "en": "Very perceptive, Taikobo. It is largely as you imagine...[nl]However, you cannot defeat Dakki.[01][04]If you fight her, every one of you will be killed. That[nl]would be the worst outcome of all... So I shall put you[nl]all to sleep here, taking care to leave you alive.[01][04]Please, rest easy. I will put Dakki in her grave..."
  },
  {
   "id": "AV07_00.02.0571",
@@ -609,7 +609,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "申公豹よ……おぬしの話はおそらく正しい。[01][04]だがのう、わしはこれまで、一度たりとも他人に[nl]自分の運命を預けたことはない。そして、それは[nl]これからも変わることはない！！[01][04]未来は自分の手で切り開くものだよ、申公豹。[nl]わしは自分を信じている。共に戦う仲間を信じて[nl]いる。信じれば必ず願いはかなうのだ！！",
-  "en": "Shinkohyo... What you say is most likely true.[01][04]But you see, I have never once left my fate in[nl]another's hands. And that will not change from here[nl]on, either!![01][04]The future is ours to carve out, Shinkohyo. I believe in[nl]myself, and in the friends who fight beside me.[nl]Believe, and our wish will come true!!"
+  "en": "Shinkohyo... What you say is most likely true.[01][04]But you see, I have never once left my fate in[nl]another's hands. And I never will!![01][04]We shape the future with our own hands, Shinkohyo. I[nl]believe in myself. I believe in the friends who fight[nl]beside me. Believe, and our wish will come true!!"
  },
  {
   "id": "AV07_00.02.07e9",
@@ -682,7 +682,7 @@
   "box": "say",
   "speaker": "四不象",
   "jp": "「申公豹」に変化できるようになった！",
-  "en": "You can now transform into Shinkohyo!"
+  "en": "Yozen can now transform into Shinkohyo!"
  },
  {
   "id": "AV07_00.02.0bc8",
@@ -1139,7 +1139,7 @@
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "無事だったか、太公望。よくここまで来たな。[nl]我々十二仙で手分けをして、豊邑の各所を制して[nl]おいた。妲己の支配下にあるのは城だけだ。",
-  "en": "You're safe, Taikobo. You did well to make it this far.[nl]We Twelve Sennin split up and secured every part of[nl]Hoyu. All Dakki still controls is the castle."
+  "en": "You're safe, Taikobo. You did well to make it this far.[nl]We Twelve Sennin split up and secured the city of[nl]Hoyu. Only the castle remains in Dakki's hands."
  },
  {
   "id": "AV07_00.04.02b3",
@@ -1289,7 +1289,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "妲己は強い。[nl]オレひとりで戦ってもいい。",
-  "en": "Dakki is strong. I can take her alone."
+  "en": "Dakki is strong. I will fight her alone if needed."
  },
  {
   "id": "AV07_00.04.09d7",
@@ -1435,7 +1435,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "何年、おぬしと付き合っておるのだ？[nl]おぬしの考えることなど、何でもお見通しだ。[nl]妲己と心中しようと思っておったのだろう？",
-  "en": "How many years have I known you? I know exactly[nl]what's going through your head. You and Dakki were[nl]going to die together, weren't you?"
+  "en": "How many years have I known you? I know exactly[nl]what's going through your head. You were planning to[nl]die together with Dakki, weren't you?"
  },
  {
   "id": "AV07_00.05.03a2",
@@ -1526,7 +1526,7 @@
   "box": "say",
   "speaker": "普賢真人",
   "jp": "ふふっ……そうだよね。四不象だって大事な[nl]仲間だもんね。ゴールデントリオだね。",
-  "en": "Heh heh... That's right. You're one of us too, aren't[nl]you, Supushan? The Golden Trio it is."
+  "en": "Heh heh... That's right. You're a dear friend of ours[nl]too, aren't you, Supushan? The Golden Trio it is."
  },
  {
   "id": "AV07_00.05.07af",
@@ -1773,7 +1773,7 @@
   "box": "say",
   "speaker": "普賢真人",
   "jp": "妲己、手を組むなら僕の方がお買得だよ。崑崙の[nl]仙人だって、あなたのものにできる。でも、この[nl]落ちこぼれ道士なんて何のメリットもない。",
-  "en": "Dakki, if you want a partner, I'm the better bargain. I[nl]could even make the sennin of Kongrong yours. This[nl]washout of a doshi has nothing to offer you."
+  "en": "Dakki, I'm the better bargain. Team up with me and[nl]you get a sennin of Kongrong. What does a washout of[nl]a doshi like him have to offer you?"
  },
  {
   "id": "AV07_00.05.1618",
@@ -2284,7 +2284,7 @@
   "box": "say",
   "speaker": "黄天化",
   "jp": "師叔！　俺達がここは食い止めるさ。[nl]態勢を立て直してくるさ！！",
-  "en": "Susu! We'll hold 'em off here, yeah? You go pull[nl]yourselves together and come back!!"
+  "en": "Susu! We'll hold the line here, yeah? You go pull[nl]yourselves together and come back!!"
  },
  {
   "id": "AV07_00.07.026b",
@@ -2450,7 +2450,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "みんな、手を出さないでくれ。[nl]最後は……こいつだけは、わしが倒す！！[nl]封神計画にピリオドを打つ時が来たのだ！！[01][04]勝負だ、妲己！！",
-  "en": "Everyone, stay out of this. This time... I shall defeat[nl]her myself!! The time has come to end the Hoshin[nl]Project!![01][04]Face me, Dakki!!"
+  "en": "Everyone, stay out of this. This last fight... I must be[nl]the one to defeat her!! The time has come to end the[nl]Hoshin Project!![01][04]Face me, Dakki!!"
  },
  {
   "id": "AV07_00.07.0892",
@@ -2522,7 +2522,7 @@
   "box": "say",
   "speaker": "四不象",
   "jp": "やったやった！！[nl]さすが、オレの兄弟子だぜ！！[nl]すげーよ、すげー戦いだったぜ！！",
-  "en": "We did it, we did it!! That's my senior for ya!! Awesome![nl]That was one awesome fight!!"
+  "en": "You did it, you did it!! That's my senior for ya!![nl]Awesome! That was one awesome fight!!"
  },
  {
   "id": "AV07_00.07.0bdb",
@@ -2773,7 +2773,7 @@
   "box": "say",
   "speaker": "妲己",
   "jp": "アイデアは良かったわねん。でも、ちょっと[nl]パワー不足だったみたい鶚　たかが仙人一人の[nl]自爆程度じゃ……わらわは倒せないわん鶚[01][04]安い命ね……犬死にねん鶚[nl]まあ、わらわに傷をつけたことは認めて[nl]あげるわん鶚　あははははははは……",
-  "en": "It was a nice idea. Just a teeny bit short on power♥[nl]One measly sennin blowing himself up... could never[nl]beat me♥[01][04]What a cheap life... He died for nothing♥ Well, he did[nl]manage to scratch me, I'll give him that♥[nl]Ahahahahaha..."
+  "en": "It was a nice idea. Just a teeny bit short on power♥[nl]One measly sennin blowing himself up... could never[nl]beat me♥[01][04]What a worthless life... He died for nothing♥ Well, he[nl]did manage to scratch me, I'll give him that♥[nl]Ahahahahaha..."
  },
  {
   "id": "AV07_00.08.05ee",
@@ -2786,7 +2786,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "……言ってみろ？　もう一回言ってみろ妲己！！[nl]誰の命が安いだと？　誰が犬死にだと！？[nl]許さん……おぬしだけは絶対に許さん！！",
-  "en": "...Go on. Say that again, Dakki!! Whose life was cheap?[nl]Who died for nothing!? I won't forgive you... I'll never[nl]forgive you for this!!"
+  "en": "...Go on. Say that again, Dakki!! Whose life was[nl]worthless? Who died for nothing!? I won't forgive[nl]you... I'll never forgive you for this!!"
  },
  {
   "id": "AV07_00.08.0695",
@@ -2907,7 +2907,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "ちぃっ……！！[nl]さすが聞仲だな……道しるべを見失っても[nl]力は……まったく衰えてねぇ……ううっ……",
-  "en": "Damn...!! That's Bunchu for ya... He's lost his[nl]guidepost, but his strength... ain't faded one bit...[nl]Ugh..."
+  "en": "Damn...!! That's Bunchu for ya... He's lost his way, but[nl]his strength... ain't faded one bit... Ugh..."
  },
  {
   "id": "AV07_00.09.00f2",
@@ -2959,7 +2959,7 @@
   "box": "say",
   "speaker": "黄天化",
   "jp": "おやじ、死ぬなよ！！[nl]みんな、キズを治してすぐに戻ってくるさ！！",
-  "en": "Don't you die on us, Pops!! Everybody, we get patched[nl]up and come right back!!"
+  "en": "Don't you die on us, Pops!! We'll all get patched up[nl]and come right back!!"
  },
  {
   "id": "AV07_00.09.0416",
@@ -3207,7 +3207,7 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "そこが夢想だというのだ……そのような浅く幼い[nl]思想を持った……おまえに人間界は……人間界は[nl]……渡せぬ……",
-  "en": "That is what I call a pipe dream... With those shallow,[nl]childish ideas of yours... How could I entrust the[nl]human world to you...? I cannot..."
+  "en": "That is precisely the delusion I speak of... With such[nl]shallow, childish ideas... I cannot entrust the human[nl]world... the human world to you..."
  },
  {
   "id": "AV07_00.09.0dd0",
@@ -10193,7 +10193,7 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "殷のために働き続ける私がいる限り、殷はなく[nl]ならない。ずっとそう信じ続けることで、自分を[nl]奮い立たせていただけなのであろう……",
-  "en": "As long as I serve Yin, Yin will endure. Perhaps I clung[nl]to that belief simply to keep myself going..."
+  "en": "As long as I serve Yin, Yin will not perish. Perhaps I[nl]clung to that belief simply to keep myself going..."
  },
  {
   "id": "AV07_00.5f.0793",
@@ -10206,7 +10206,7 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "しかし、それももう終ったことだ。[nl]そして、私は気づいた。[03 0100f000][04]私が守りたかったのは、殷ではなく、飛虎……[nl]おまえのいるかつての殷だったのだ。",
-  "en": "But that, too, is over now. And at last I[nl]understand.[03 0100f000][04]What I really wanted to protect was...[nl]Hiko, it was the Yin of old. The Yin with you in it."
+  "en": "But that, too, is over now. And at last I[nl]understand.[03 0100f000][04]What I really wanted to protect was... It[nl]was not Yin, Hiko... It was the Yin of old. The Yin[nl]with you in it."
  },
  {
   "id": "AV07_00.5f.0854",
@@ -10556,7 +10556,7 @@
   "box": "say",
   "speaker": "申公豹",
   "jp": "わがライバル・太公望は、この激闘を戦い抜き、[nl]私の期待に応えたではありませんか。[nl]私の目に狂いはなかったでしょう……",
-  "en": "My rival Taikobo has fought his way through this fierce[nl]war and lived up to my expectations. I was right about[nl]him, was I not...?"
+  "en": "My rival Taikobo has fought his way through this fierce[nl]war and lived up to my expectations. I chose my rival[nl]well, did I not...?"
  },
  {
   "id": "AV07_00.62.0185",
@@ -10569,7 +10569,7 @@
   "box": "say",
   "speaker": "黒点虎",
   "jp": "そうだね、思ったよりがんばったもんね。",
-  "en": "Yeah, you were. He did better than I thought."
+  "en": "Yeah, you did. He did better than I thought."
  },
  {
   "id": "AV07_00.62.01d8",
@@ -10738,7 +10738,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "そう言えば、封神の始まりも、[nl]この場所でおぬしと会ってからだったのう……",
-  "en": "Come to think of it, the Hoshin Project began right[nl]here, too, after I met you in this very spot..."
+  "en": "Come to think of it, my part in the Hoshin Project began[nl]after I met you here, in this very spot..."
  },
  {
   "id": "AV07_00.62.0815",
@@ -10894,7 +10894,7 @@
   "box": "say",
   "speaker": "普賢真人",
   "jp": "何かを成す時には、誰かの犠牲が必要なんだよ。[nl]残念ながら、今回は僕がそれだった……[nl]でも、これは僕が選んだ道なんだ……",
-  "en": "Sometimes someone has to make a sacrifice to see[nl]things through. Sadly, this time it was me... But this is[nl]the path I chose..."
+  "en": "To accomplish anything, someone has to make a[nl]sacrifice. This time, I'm afraid it was me... But this is the[nl]path I chose..."
  },
  {
   "id": "AV07_00.62.0de4",

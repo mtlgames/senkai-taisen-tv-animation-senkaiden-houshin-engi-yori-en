@@ -226,7 +226,9 @@ A cell may list several English forms separated by ` / `: the first is the norma
 | 御主人 / 御主人さま | Master | | how Supushan and Hotengyo address their riders; the さま is in the word | |
 | お師匠さま / お師匠 / 師匠 / 師匠さま | Teacher / teacher | | Bukichi to Taikobo, disciples to their masters; the さま is in the word | |
 | 紂王さまに代わって | In the name of King Chu | | Dakki's "I'll punish you♥" | |
-| 霊獣さん / 霊獣さま | spirit beast | | no honorific in English | |
+| 霊獣さん / 霊獣さま | spirit beast | | no honorific in English, on the name plate, too | Spirit Beast-sama, spirit beast-sama, Spirit Beast-san, spirit beast-san |
+| イモ屋 / イモ屋さん | potato seller | | the woman with the potato print (イモ判) | Yam Seller, yam seller |
+| マヒ | stun / stunned | | the battle status, as in the art "STUNNED!!" | paralyze, paralyzes, paralyzed |
 | 兄弟子 / 兄弟子さん | senior | | the older disciple of the same master; 弟弟子 = junior; 村長 = village head, 長老 = elder | |
 | 霊穴 | Spirit Vent | | | |
 | 穿雲荒野 | Senun Wilds | | | |
@@ -246,6 +248,8 @@ A cell may list several English forms separated by ` / `: the first is the norma
 | 生命力 | HP / vitality / life force | | HP in system text | |
 | 仙力 | SP / sennin power | | SP in system text | |
 | 仙桃 | Sento / peach | | a peach that gives strength | |
+| 仙桃・豊満 | Homan Sento | | item name, as on the inventory list | Ripe Sento |
+| 幻の豊満 | Rare Homan | | item name | |
 | 十絶陣 | Juzetsujin | | the ten spaces of the Juttenkun | |
 | 封神 | hoshin / Hoshin / sealed / seal | | "to be sealed" as a verb | |
 

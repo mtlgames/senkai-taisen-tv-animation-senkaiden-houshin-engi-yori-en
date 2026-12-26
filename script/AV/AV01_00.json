@@ -1742,7 +1742,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "（春了……あの少年は一体……？[nl]　とにかく、情報を集めるしかないようだのう。[nl]　まずは、城に入るのが先か……）[01][04]（繁華街へでも行って、聞いてみるとしよう）",
-  "en": "(Shunryo... Who is that boy...? In any case, it seems I[nl]must gather information. Or is getting into the palace[nl]the first step...?)[01][04](I'll try the market and ask around.)"
+  "en": "(Shunryo... Who is that boy...? In any case, I must[nl]gather information. First things first, I need a way into[nl]the palace...)[01][04](I'll try the market and ask around.)"
  },
  {
   "id": "AV01_00.07.06c6",
@@ -2454,7 +2454,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "おぬしにはかなわんのう……",
-  "en": "I'm no match for you, my friend..."
+  "en": "I can never say no to you, can I, my friend...?"
  },
  {
   "id": "AV01_00.08.0cf3",
@@ -2600,7 +2600,7 @@
   "box": "say",
   "speaker": "四不象",
   "jp": "さ～っすが、御主人！！　お見事ッス！！[nl]クリアッス～！！　最高ッス～！！",
-  "en": "Now THAT's my Master!! That was awesome!! All[nl]cleared!! You're the best ever!!"
+  "en": "Now THAT's my Master!! That was awesome!! You[nl]cleared it!! You're the best ever!!"
  },
  {
   "id": "AV01_00.08.144f",
@@ -4606,7 +4606,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "ふう……戦いはしんどいのう。[nl]しかし、あんな風に封神されるとは……[01][04]とにかく、村の人に被害が出る前に[nl]陳桐を倒すことができて良かった……",
-  "en": "Phew... Fighting is hard work. Still, so that is what it[nl]looks like when one is sealed...[01][04]At any rate, I'm glad we defeated Chinto before any[nl]of the villagers got hurt..."
+  "en": "Phew... Fighting is hard work. So that is what it looks[nl]like when someone is sealed...[01][04]At any rate, I'm glad we defeated Chinto before any[nl]of the villagers got hurt..."
  },
  {
   "id": "AV01_00.0e.191d",
@@ -4777,7 +4777,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "ふう……戦いはしんどいのう。[nl]しかし、あんな風に封神されるとは……[01][04]とにかく、村の人に被害が出る前に[nl]陳桐を倒すことができて良かった……",
-  "en": "Phew... Fighting is hard work. Still, so that is what it[nl]looks like when one is sealed...[01][04]At any rate, I'm glad we defeated Chinto before any[nl]of the villagers got hurt..."
+  "en": "Phew... Fighting is hard work. So that is what it looks[nl]like when someone is sealed...[01][04]At any rate, I'm glad we defeated Chinto before any[nl]of the villagers got hurt..."
  },
  {
   "id": "AV01_00.0e.21e7",
@@ -5106,7 +5106,7 @@
   "box": "say",
   "speaker": "春了",
   "jp": "やい、妲己！　陳桐！！[nl]おいらは、おまえたちに殺された春海の息子、[nl]春了だ！！[01][04]よくも父ちゃんを殺したな！！[nl]おいらが仇をとってやる！！",
-  "en": "Hey, you! Dakki! Chinto!! I'm Shunryo! You killed my[nl]dad, Shunkai!![01][04]How dare you kill my dad!! I'm gonna make you pay[nl]for it!!"
+  "en": "Hey, you! Dakki! Chinto!! I'm Shunryo, son of Shunkai,[nl]the man you killed!![01][04]How dare you kill my dad!! I'm gonna make you pay[nl]for it!!"
  },
  {
   "id": "AV01_00.0f.0922",
@@ -5703,7 +5703,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "おぬしを待っておった。[nl]どうだ、武成王よ、わしと手を組まぬか？[nl]寝てる間に考えた……[01][04]賢君と名高い姫昌（きしょう）の治める西岐[nl]（せいき）と手を組む。殷を討たせ、その跡に[nl]新たに平和な国を興す。[01][04]だが、あの妲己が相手だ。おぬしの言った通り、[nl]わし１人の力ではどうにもなるまい。強い意思と[nl]力を持った仲間が必要なのだ。",
-  "en": "I was waiting for you. What do you say, Buseio? Will[nl]you join forces with me? I thought it over while I lay in[nl]bed...[01][04]We ally with Seiki, the land of Sho Ki, renowned as a[nl]wise lord. We have him strike down Yin, and in its place[nl]we found a new and peaceful country.[01][04]But our foe is Dakki. As you said, I can do nothing[nl]about her alone. I need companions with strong wills[nl]and strong arms."
+  "en": "I was waiting for you. What do you say, Buseio? Will[nl]you join forces with me? I thought it over while I lay in[nl]bed...[01][04]We shall ally with Seiki, whose lord, Sho Ki, is famed[nl]for his wisdom. Once he brings down Yin, we shall[nl]found a new, peaceful nation in its place.[01][04]But our foe is Dakki. As you said, I can do nothing[nl]about her alone. I need companions with strong wills[nl]and strong arms."
  },
  {
   "id": "AV01_00.11.0d8e",

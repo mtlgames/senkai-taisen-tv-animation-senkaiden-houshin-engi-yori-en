@@ -3,8 +3,12 @@
     batches.py lint          every entry is translated, codes and glossary terms are right
     groups.py check          every string fits its box
     gfx.py check             every row of docs/re/graphics.tsv is redrawn or marked kept, and fits its archive
-    story chapters           work/qa/story/chapters is what the script says now (the verdicts are about this text)
-    qa_gate.py check         every chapter has a current story verdict, ok or fixed
+    movies.py                every movie is in docs/re/movies.tsv, every spoken line and caption timed and translated
+    flow.py check            speakers and branches in script/flow.tsv are those of the scripts
+    story chapters           work/qa/story/chapters is what the script and the cue sheet say now
+    review.py verdicts       every chapter has a review report about exactly this text (SHA-1 in its first line), without
+                             Critical or Important findings and with the assessment ok
+    qa_gate.py check         the verdict files made from those reports are complete and current
 """
 import subprocess
 import sys
@@ -37,7 +41,10 @@ def main():
         "text lint": lambda: run("tools/batches.py", "lint"),
         "width gate": lambda: run("tools/groups.py", "check"),
         "graphics": lambda: run("tools/gfx.py", "check"),
+        "movies": lambda: run("tools/movies.py"),
+        "speakers and branches": lambda: run("tools/flow.py", "check"),
         "story text": chapters,
+        "story reviews": lambda: run("tools/review.py", "verdicts", "--check"),
         "story verdicts": lambda: run("tools/skill.py", "qa_gate.py", "check", str(STORY / "manifest.tsv"),
                                       str(STORY / "verdicts")),
     }
