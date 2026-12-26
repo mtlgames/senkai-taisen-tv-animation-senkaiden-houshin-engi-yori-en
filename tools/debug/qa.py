@@ -154,7 +154,7 @@ def shown():
             return need[0] in single
         return all(part in single or (b"\n" + part) in lines or (part + b"\n") in lines for part in need)
 
-    seen = {key for key in texts if found(parts(key[1]))}
+    seen = {key for key in texts if found(parts(key[1].replace("(C) ", insert.COPYRIGHT)))}
     return seen, texts
 
 
@@ -175,13 +175,15 @@ def left(a):
 
 def view(a):
     """Show what no scene showed in the game's own text windows, BLOCK strings a boot."""
-    seen, texts = shown()
-    todo = [ids[0] for (g, en), ids in texts.items() if g in VIEWED and (g, en) not in seen]
-    tour.base_state(Path(a.rom).stem, a.rom)  # before the runs share it
     base = PLAY / f"{a.name}_view"
-    if base.is_dir():
+    if base.is_dir():  # first: pages of the last round would count as shown below
         for old in list(base.glob("*/run000/*.png")) + list(base.glob("*/run000/log.txt")):
             old.unlink()
+    seen, texts = shown()
+    todo = [ids[0] for (g, en), ids in texts.items() if g in VIEWED and (g, en) not in seen]
+    entries = insert.load()
+    todo.sort(key=lambda i: groups.group(entries[i]) == "photo")  # last: these labels stay on the screen
+    tour.base_state(Path(a.rom).stem, a.rom)  # before the runs share it
     blocks = {f"b{n:03d}": todo[n * BLOCK:(n + 1) * BLOCK] for n in range(-(-len(todo) // BLOCK))}
 
     def run(job):
@@ -367,7 +369,7 @@ def pack(folder, name, images, cols, rows):
 
 # routes of menus.tsv that page through one list: only this part of the frame, and only the shots that show a text
 MENU_CROPS = {"prep_all": ((0, 0, 320, 240), 2), "battle_names": ((0, 90, 320, 240), 1),
-              "battle_items": ((0, 80, 160, 180), 1), "save_places": ((0, 60, 320, 160), 1)}
+              "battle_items": ((0, 80, 160, 180), 1), "save_places": ((0, 40, 320, 230), 1)}
 MENU_LAST = {"card": 12, "list": 19}  # routes that end in one picture: the shot that has it
 ATTACKS = {"attack10": range(16, 50), "attack11": range(16, 50), "attack15": range(24, 36),
            "attack24": range(14, 40), "enemy_wind": range(24, 72)}  # the special attacks with words in the picture (graphics/battle.py), and when
@@ -439,11 +441,13 @@ def sheets(a):
                                    for p in sorted((PLAY / "en_movies").glob("*/*-*.png"))], 2, 3)
     crops, frames, seen, looks = defaultdict(list), defaultdict(list), set(), []
     played = ("en", "en_name", "en_view")  # en_name: the hero has the widest name
+    labels = {"view_" + e["id"].replace(".", "_") for e in insert.load().values()
+              if groups.group(e) == "photo"}  # file numbers of the picture browser ("AV053_01"), outside the text box
     for run in sorted((r for r in all_runs() if r.relative_to(PLAY).parts[0] in played), key=order):
         viewer = run.parent.parent.name.endswith("_view")
         scene = "view" if viewer else re.sub(r"_s\d+$", "", run.name)
         if viewer:
-            shots = [(p.stem, p.stem) for p in sorted(run.glob("view_*.png"))]
+            shots = [(p.stem, p.stem) for p in sorted(run.glob("view_*.png")) if p.stem not in labels]
         else:
             shots = [(shot, b" ".join(plain(raw) for _, raw in drawn)) for shot, drawn in pages(run) if shot]
         for shot, key in shots:

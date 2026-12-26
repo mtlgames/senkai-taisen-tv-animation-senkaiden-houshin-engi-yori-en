@@ -196,12 +196,12 @@ def even(entry, en):
         return width(line) <= room and not (box.size and len(textfmt.encode(line)) > box.size)
 
     out = []
-    for page in en.split(PAGE):
+    for page in re.split(r"(\[04\]|\[\\m\])", en):  # both start a new page, \m in the program's strings
         body = page
         while body.endswith(nl):
             body = body[:-len(nl)]
         out.append(nl.join(pull_down(body.split(nl), fits)) + page[len(body):])
-    return PAGE.join(out)
+    return "".join(out)
 
 
 def aim(before, word, jp, start):
@@ -219,9 +219,12 @@ def layout(entry, en):
     name = group(entry)
     if name in ("yesno", "door_yesno") and len(en.split()) == 2:
         first, second = en.split()
-        return aim(aim("", first, "はい", 0), second, "いいえ", second_answer(entry))
+        off = 0 if entry["id"] == "EXE.005b74" else 2.5  # the yellow highlight: its middle lies right of the Japanese's
+        return aim(aim("", first, "はい", off), second, "いいえ", second_answer(entry) + off)
     if name == "entry_side" or entry["id"] in ("S11.0954", "S11.0970"):  # "OK" in its cursor, "Save" in its frame
-        return aim("", en, entry["jp"], 0)
+        return aim("", en, entry["jp"], 4 if en == "OK" else 0)  # 4: the lower buttons start earlier (nameentry.asm)
+    if name == "entry_box" and "%s" in en:  # the English is shorter than the Japanese: to the middle for 5 or 6 letters
+        return "\u3000" + en
     if name == "caption":
         widest = max((width(line) for page in pages(en) for line in page), default=0)
         column = max(0, round((23 - widest / font.CELL) / 2))

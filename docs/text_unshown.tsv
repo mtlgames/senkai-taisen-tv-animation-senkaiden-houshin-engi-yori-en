@@ -15,6 +15,9 @@ AV09_00.05.0338	developers' test scene, no way in for a player
 AV09_00.05.0346	developers' test scene, no way in for a player
 AV09_00.05.0354	developers' test scene, no way in for a player
 AV09_00.05.0362	developers' test scene, no way in for a player
+AV09_00.07.023b	title menu; read in the shots of the cold-boot run (en_menus/boot), which writes no text log
+AV09_00.07.0257	title menu; read in the shots of the cold-boot run (en_menus/boot), which writes no text log
+EXE.00590c	goes to the BIOS printf (8002E858 calls A0:3F), a developers' message that is never drawn
 EXE.00092c	stone-throwing game (screen 19) that nothing starts
 EXE.0009a4	stone-throwing game (screen 19) that nothing starts
 EXE.004b44	last turn of a battle with a turn limit; same banner as "%s turns left", which was seen and is longer

@@ -40,15 +40,15 @@ class Groups(unittest.TestCase):
         self.assertEqual(groups.width(hero + "ab"), groups.INSERTED[hero] + groups.width("ab"))
         door = dict(entry("program", "はい　　いいえ"), id="EXE.005974")
         self.assertEqual(groups.problems(door, "Yes No"), [])
-        self.assertIn(groups.font.width(groups.layout(door, "Yes No")[:-2]), range(58, 62))  # mid いいえ: 48 + 18 px
+        self.assertIn(groups.font.width(groups.layout(door, "Yes No")[:-2]), range(60, 65))  # mid いいえ: 48 + 18 px, and 2.5
         yesno = entry("yesno", "はい　いいえ")
         self.assertEqual(groups.problems(yesno, "Yes No"), [])
         self.assertTrue(groups.problems(yesno, "Certainly No"))
         self.assertTrue(groups.problems(yesno, "Yes"))
         stored = groups.layout(yesno, "Yes No")
         self.assertLessEqual(len(textfmt.encode(stored)), 12)
-        self.assertIn(groups.font.width(stored[:-2]), range(46, 50))
-        self.assertEqual(groups.layout({"id": "EXE.0bf76c", "box": "program", "jp": "決定"}, "OK"), "  OK")
+        self.assertIn(groups.font.width(stored[:-2]), range(48, 53))
+        self.assertEqual(groups.layout({"id": "EXE.0bf76c", "box": "program", "jp": "決定"}, "OK"), "   OK")
         self.assertTrue(groups.problems(entry("place"), "x" * 22))
 
     def test_no_word_alone_on_a_last_line(self):

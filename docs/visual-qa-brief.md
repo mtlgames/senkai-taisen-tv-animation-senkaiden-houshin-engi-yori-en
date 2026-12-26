@@ -77,6 +77,16 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
     the sign "Castle: Area 2" does not exist in the game;
   - battle menus slide in from the left edge; "Peak gust: 120 m/s _" has a blinking cursor; the frame's rows are thinned out
     by the 3D engine; the word on the blue ball is split as "Goko-seki" to fit a round face, YUME-KOJI fills two bubbles;
+  - lists and equipment menus shown as a crop (`menus/battle_items`, `text/av24`, `text/av30`): a row cut by the edge of the
+    tile is cut by the crop, not by the game; `\m`, `%d`, `%s` and a split word on a `text/view_*` page are codes that only
+    the battle or quiz window understands (seen filled in on `menus/*`);
+  - a name stands at the left of its plate, and the hero's plate has a fixed width for the longest name; the title menu and
+    the hidden "Movie Test" page are aligned to the left edge the original gives them;
+  - "Yo Zen" is Yozen's alias in the contest, "look-alike contest" a looser word than the "body double contest" there;
+    quiz examples may hold all answers in one line, "Hakutsuru" alone is how his friends call Hakutsuru Doji;
+  - white text over a flash of light, and small vertical signs on the painted world map, are as readable as the original's;
+  - animated plaques open and close (a word squeezed to a few rows of pixels is one frame of that);
+  - the shop picture's jars, Sengyoku's manga page ("TODAY!") and a robot's plate over the letters "Coma" are as drawn;
   - faded seal script on walls, spheres and floating stones, emblems and lettering on clothes, scribbles on far shop signs,
     banners and jars that form no readable character: kept as art.
 

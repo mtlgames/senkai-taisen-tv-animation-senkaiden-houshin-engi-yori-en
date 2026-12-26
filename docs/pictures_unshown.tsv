@@ -22,5 +22,6 @@ id	reason
 02383	on a moving model, too distorted for the search: read in the shots of route attack24, sheet menus/attack24
 02384	on a moving model, too distorted for the search: read in the shots of route attack24, sheet menus/attack24
 00197	flies past behind Taikobo in a few frames, too covered for the search: read in the shots of run en_pictures/00197_av11_001
+01084	TIM/S01.BIN is loaded by the developers' test menu (main_01) only, which nothing in the game leads to; looked at in the render
 02595	on a model over a moving picture, too faint for the search: read in the shots of route enemy_wind
 02596	on a model over a moving picture, too faint for the search: read in the shots of route enemy_wind

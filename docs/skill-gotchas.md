@@ -32,3 +32,9 @@
 - references/pipeline.md (Checks): an allowed range for writes that is wider than the patch hid a leftover test patch; list the exact bytes of each site.
 - references/emulator-qa.md (PS1): a warp straight into a map needs the map number in the variable and in the load instruction; with one of them the hero stands on the wrong map without an error.
 - references/emulator-qa.md: to see one attack of 200, write its number into the hero's record in the program's data before the battle loads it: one route per number, 220 runs in 7 minutes.
+- references/graphics.md (Edit and re-import): the same picture in several files (same pixels, one id in the survey) can have another VRAM place, CLUT place and transparency bits in each. Write only the pixels back, never the whole TIM: the copied header sent an icon texture over another one, in one minigame of four.
+- references/graphics.md (Survey): one look at 1,236 pictures missed a readable shop sign; a second pass by another model over the unlisted ones only (66 sheets, 22 calls, 15 minutes) found it. Do that at the end of phase 1.
+- references/pipeline.md (Insert): a last line with one word was the most common finding of the visual reviewers (550 pages). Pull one word down while inserting, so the reviewed line breaks in the script need no new review.
+- references/pipeline.md (Marker): a game that copies a default name with a fixed number of loads (13 bytes here) cuts a longer English one without an end mark. Look for block copies of short strings, not only for pointers.
+- references/emulator-qa.md (Visual QA): pages drawn by a string viewer keep the last name plate; tell the reviewer in the brief, or a third of the findings are about it.
+- scripts/vqa.py: codex, asked to look at images only, left a picture (`in_memory.png`) in the repo root: check `git status` after a round.
