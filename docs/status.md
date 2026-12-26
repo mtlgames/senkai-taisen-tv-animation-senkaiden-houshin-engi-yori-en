@@ -2,8 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release next (phases 0-8 done; 8 on 2026-12-27). `build/senkai_en.cue` is the whole game in English, looked at
-  in the emulator from cold boot to staff roll.
+- **Phase:** 9. Release done (all phases 0-9 passed, 2026-12-27). `release/Senkai_Taisen_Houshin_Engi_EN_v1.0.zip`
+  (xdelta patch + player README, gitignored) is built and verified, **not published**. `build/senkai_en.cue` is the whole
+  game in English.
+- **Release:** `python -X utf8 tools/release.py --version 1.0 --force` (needs a current QA round of the build). Player
+  README: `docs/release/README.md`. Screenshots: `docs/screenshots/`. Playtest findings and their rulings: `docs/bugs.md`;
+  the playtesters did not reach the end of any chapter by playing (the warps and QA runs cover every scene).
 - **Phase 8 proof:** `python -X utf8 tools/phase8.py`: smoke, every string on screen or excused (`docs/text_unshown.tsv`), no
   Japanese drawn, every redrawn picture on screen or excused (`docs/pictures_unshown.tsv`), centred boxes, a reviewer's "ok" on
   every sheet. It reads what the runs left in `work/qa`; how to make a full round (about 50 minutes) and the sheets:
@@ -21,14 +25,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   earlier than `script/`.
 - **Reviews:** `tools/review.py batch|story|verdicts|fixes` (codex, several at a time); pictures: `vqa.py` with
   `docs/visual-qa-brief.md` (this game's non-bugs are listed there).
-- **For phase 9:** `tools/release.py` is not written; the README lists the five English passwords (D20); agent playtest of every
-  chapter on the release candidate.
 - **Limits to remember:** hero names in battle 11 bytes (60 px); typed names 6 letters; place names 21 bytes (116 px);
   `S07` (CG browser) may not grow; a script body stays below 0x7000 bytes; the popup over a fighter 48 px.
 - **Debug tool:** `docs/re/debug.md`. Rerun `tools/debug/regen.py --fresh` after engine, font or graphics changes, with
   `--rom build/senkai_en.cue` for the English build. Scene ids: first column of `tools/debug/scenes.tsv`; an unknown id
   gives a black screen, not an error.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing blocking. Decided without an answer, open to change: D10 to D29 in `docs/decisions.md`
-  (movie subtitles, what stays as art, names, icon pictograms, readings of staff names, terms, passwords). Someone who
+- **Waiting on the user:** nothing blocking. Decided without an answer, open to change: D10 to D32 in `docs/decisions.md`
+  (movie subtitles, what stays as art, names, icon pictograms, readings of staff names, terms, passwords, taller text
+  sprites, version 1.0, "Jail Isle"). Publishing the zip is the owner's step. Someone who
   understands spoken Japanese could listen to the movies against `docs/re/movies.tsv`; the lines with a note first.
