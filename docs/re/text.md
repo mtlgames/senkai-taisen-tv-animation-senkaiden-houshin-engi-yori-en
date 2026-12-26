@@ -13,55 +13,78 @@ The text mode byte reader (main loop `0x80040834`, draw `0x80040498`):
 - ASCII `0x20..0x7E` is converted to a full-width Shift-JIS code through the table at `0x800C3BC0` (u16 per char),
   then drawn like any other glyph. So ASCII already draws, one 12 px cell each. **Verified by reading the code
   only**; a marker build must confirm it (phase 5).
+- The game writes IBM-extension characters as `FAxx` (汜 = `FAF6`); Python's cp932 would pick the NEC copy
+  (`tools/textfmt.py` maps them back).
 
 ## Script files - verified
 
-`SCP/1..9/AV*.BIN`: sector 0 holds pairs of u32 (start sector, end sector), one pair per script chunk (404 chunks,
-all beginning `40 00`); the gap after a chunk's end up to the next chunk holds that scene's `PRSTIM` image archive.
-A chunk's script length is the big-endian u16 at chunk offset 2 (max `0x516A`; 14 bytes to about 1 KB of sector
-slack, median 1 KB). The chunk is loaded at `0x800E96C8`.
+`SCP/1..9/AV*.BIN`: sector 0 holds pairs of u32 (start sector, end sector), one pair per script chunk (404 chunks);
+the gap after a chunk's end up to the next chunk holds that scene's `PRSTIM` image archive. A chunk is a 4-byte
+header (`40 00`, then the big-endian u16 **body** length, header not counted) and the body. The chunk is loaded at
+`0x800E96C8`; **every offset in an operand is from the body** (`0x800E96CC`), where execution starts.
 
-`SCP/MAIN/S*.BIN` (no chunk table, script at offset 0): scenario test menu (`SED`, `S01`), data browser (`S07`),
-quiz (`S08`), talk commands (`S09`), chapter titles (`S11`), name-entry character grid (`S12`), staff roll (`S14`).
-`AMAP.BIN`: world-map text. These start with the same `40 00` form (**guess** for `AMAP.BIN`, not traced).
+`SCP/MAIN/S*.BIN` (no chunk table, chunk at offset 0): scenario test menu (`SED`, `S01`), data browser (`S07`),
+quiz (`S08`), talk commands (`S09`), save messages (`S11`), name-entry character sets (`S12`), staff roll (`S14`).
+`AMAP.BIN` (header `01 00 00 00`) is not script: no Shift-JIS text in it.
 
-## VM and pointers
+## VM and pointers - verified
 
-Opcode table `0x800C4E30` (0xB9 entries, zeros are unused). VM state: `+0x300` call stack pointer, `+0x304` pc,
-`+0x568`/`+0x56A` text-mode flags; `0xC34(gp)` = chunk base. **Verified**: the opcode fetch at `0x800409C4`.
+Opcode table `0x800C4E30`. Verified by `vm.disasm`: all 404 chunks decode to instructions, characters and one number
+table, with no byte left over and no overlap (`tests/test_extract.py`).
 
-Argument reader `0x80035EEC(vm, n)`: a u16 type mask, then per argument (2 bits each): 0 = u8, 1 = u16,
-2 = 4 bytes, 3 = u16 variable index (table `0x80102E70`). Results land at `vm+0x316`, 2 bytes each.
-
-Jumps and calls are **u16 offsets from the chunk base** (opcode `0x28` = call: pc = base + arg 0; **verified** in the
-handler). Handlers that load the base or write pc, so may take offsets (to be decoded one by one in phase 4):
-`0A 0E 0F 1E 22 23 24 25 26 27 28 2A 43 68 69 6A 75 79 7C B0 B5 B6 B8`. Changing a string's length therefore
-means relocating every such operand in its chunk.
+- **Arguments** (reader `0x80035EEC`): a u16 type mask, then 2 bits per argument: 0 = u8, 1 = u16, 2 = 4 bytes,
+  3 = u16 variable number (table `0x80102E70`). The count per opcode is `vm.ARGS`.
+- **Variable length:** choices `2D 2E 2F 30 31` (argument 0 = entry count; an entry is a flag byte, then
+  `u16 text, u16 target` when `flag & 0xC0 == 0`, 10 or 12 bytes otherwise), `97` (same, nothing when flagged),
+  `2C` (count x 3 bytes), `22`/`23` (switch: `u16 value, u16 target` until target `FFFF`), `24` (random jump:
+  `u8 weight, u16 target` until the weights reach 100).
+- **Jump targets:** `28` call, `2A` goto, `75` random goto, `1C` if (else target, end target; `25 26 27 79` test a
+  condition and jump to the stored one), `22 23 24` and choice entries.
+- **Text pointers:** `0E`/`0F` argument 1, and choice entries. When it points right after the instruction the text
+  is read in place and `1B 00` falls through; otherwise it is a call.
+- Changing a string's length means relocating these operands, or leaving the text where it is and pointing the
+  operand at a copy (phase 5/7 decides). Other opcodes reach data by offset too: `7C` reads the number table that
+  388 chunks carry (`vm.TABLE`); `43 B0 B8` take a table of string offsets (none of the three occurs in the scripts);
+  `6A` subcommands and the `SCP/MAIN` u16 tables point at data strings (to be traced when `S11`/`S14` are
+  relocated).
 
 ## Control codes (`1B xx` inside text)
 
-| Code | Handler | Meaning |
-|---|---|---|
-| `1B 00` | `0x800505F0` | end of text / return (**verified**: pops the call stack) |
-| `1B 02 args` | `0x800508FC` | wait state 2 with a count (**guess**: timed pause) |
-| `1B 03 args` | `0x80050940` | wait state 13 (**guess**) |
-| `1B 04` | `0x80050984` | speaker-name text follows: cursor column reset, colour by speaker (**guess**) |
-| `1B 06 args` | `0x8005071C` | set cursor column (0..22) and row (0..14) (**verified** in code) |
-| `1B 07 args` | `0x800507B0` | set text colour (**guess**) |
-| `1B 0D` | `0x800506AC` | by far the most common after text (**guess**: new line or wait for button) |
+| Code | Handler | Meaning | In script files |
+|---|---|---|---|
+| `1B 00` | `0x800505F0` | end of text / return (**verified**: pops the call stack) | ends every entry |
+| `1B 01` | `0x800508A0` | wait for the button, next page (**guess**) | `[01]` |
+| `1B 02 args` | `0x800508FC` | wait state 2 with a count (**guess**: timed pause) | `[02 ..]` |
+| `1B 03 args` | `0x80050940` | wait state 13 (**guess**) | `[03 ..]` |
+| `1B 04` | `0x80050984` | column reset, colour by speaker: opens name strings and new pages (**guess**) | `[04]` |
+| `1B 06 args` | `0x8005071C` | set cursor column (0..22) and row (0..14) (**verified** in code) | `[06 ..]` |
+| `1B 07 args` | `0x800507B0` | set text colour (**guess**) | `[07 ..]` |
+| `1B 0A args` | `0x80050B4C` | insert a string built at run time (**guess**: names) | `[0a ..]` |
+| `1B 0D` | `0x800506AC` | new line (**guess**) | `[nl]` |
 
-A dialogue line looks like `0F <mask> 01 00 <u16 id> <text> 1B 00`; the speaker block is
+A dialogue line looks like `0F <mask> 01 00 <u16> <text> 1B 00`; the name box is
 `0F <mask> 04 00 <u16> 1B 04 <name> 1B 00`.
 
-## Text outside the script chunks
+## Text outside the script chunks - extracted, drawing path not traced
 
-| Where | Strings (kana runs) | What |
+| Where | What | Script file |
 |---|---|---|
-| `SLPS_027.36` `0x846..0xBF98C` | 473 | system, battle and save messages (battle shouts, card errors) |
-| `SCP/MAIN/*.BIN` | 599 | see above |
-| `MINIHK/MINIKT/MINISP/MINIYZ` overlays | 35 | minigame messages |
+| `SLPS_027.36` `0x800..0x8A00` | names and descriptions of skills, battle, quiz and save messages | `script/EXE.json` |
+| `SLPS_027.36` `0x84200..0x86240` | character records (stride `0x40`, name first) | `script/EXE.json` |
+| `SLPS_027.36` `0xBF2C0..0xBFA00` | short item and command names | `script/EXE.json` |
+| `SCP/MAIN` `S11 S14` | NUL strings among u16 tables: save menu, staff roll | `script/MAIN/` |
+| `SCP/MAIN/S12` | name-entry character sets (`namegrid`: replaced by engine work, not translated) | `script/MAIN/S12.json` |
+| `MINI*/MINI*.BIN` | minigame strings; almost all developer logs, `MINIYZ` has the panel-game rules | `script/OVL/` |
 
-Totals: about 317,000 Shift-JIS characters in script chunks, 11,300 distinct runs.
+Log strings (only handed to `printf`, or written like a log) carry box `debug` and are not translated. The save slot
+title is built from the format strings at `0x684C..0x6924`. u16 tables of character codes at `0xB43C0` and `0xB6F00`
+are not strings.
+
+## Script files (`tools/textfmt.py`)
+
+`python -X utf8 tools/textfmt.py dump` writes `script/` (19,524 entries; keeps existing English). Ids are
+`<file>.<chunk>.<offset in the body>` for chunks, `<file>.<offset>` elsewhere. `box`: `say` (dialogue, window 1),
+`name` (window 4), `choice`, `win0e_0` / `win0f_N` / `text` (other windows), `program`, `table`, `namegrid`, `debug`.
 
 ## Box sizes
 
@@ -71,4 +94,5 @@ Text canvas is 276 px wide (`0x800E0B40`, stride 138 bytes, 4bpp): 23 cells of 1
 ## Free space (candidates only, trap-test before use)
 
 - `SLPS_027.36` file `0xB7205..0xB8270`: 4,203 zero bytes (RAM `0x800C6A05..0x800C7A70`).
-- The EXE is 0xC0000 bytes; growing it, and chunk growth past sector slack, are phase-5/7 questions.
+- The EXE is 0xC0000 bytes; growing it, and chunk growth past sector slack, are phase-5/7 questions. The `0A` handler
+  builds strings at body + `0x7000`, so a chunk may not grow past 28 KB (largest today: about 21 KB).

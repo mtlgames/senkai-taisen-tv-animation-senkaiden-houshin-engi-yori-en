@@ -1,0 +1,68 @@
+[
+ {
+  "id": "MINIHK.010e3c",
+  "box": "debug",
+  "jp": "縮小終了[n][n]",
+  "en": ""
+ },
+ {
+  "id": "MINIHK.010e48",
+  "box": "program",
+  "jp": "ここに来た",
+  "en": ""
+ },
+ {
+  "id": "MINIHK.01159c",
+  "box": "debug",
+  "jp": "あたりぃ[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIHK.01163c",
+  "box": "debug",
+  "jp": "オーバーレイなひこやちゅうねん[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIHK.011688",
+  "box": "debug",
+  "jp": "的から外れて初期化[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIHK.01169c",
+  "box": "debug",
+  "jp": "ターゲットに命中[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIHK.0116b0",
+  "box": "debug",
+  "jp": "ステージ終了[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIHK.0116c0",
+  "box": "debug",
+  "jp": "シーンを進行[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIHK.0116d0",
+  "box": "program",
+  "jp": "ゲームを進める",
+  "en": ""
+ },
+ {
+  "id": "MINIHK.0116e8",
+  "box": "debug",
+  "jp": "ここで終わりのはず[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIHK.0116fc",
+  "box": "program",
+  "jp": "終わり",
+  "en": ""
+ }
+]

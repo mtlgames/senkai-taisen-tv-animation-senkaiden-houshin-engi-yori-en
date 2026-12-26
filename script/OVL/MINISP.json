@@ -1,0 +1,20 @@
+[
+ {
+  "id": "MINISP.00016c",
+  "box": "debug",
+  "jp": "送ります[n]",
+  "en": ""
+ },
+ {
+  "id": "MINISP.0001d0",
+  "box": "debug",
+  "jp": "SYSTEM送ります[n]",
+  "en": ""
+ },
+ {
+  "id": "MINISP.0001ec",
+  "box": "debug",
+  "jp": "SYSTEM送りました[n]",
+  "en": ""
+ }
+]

@@ -1,2 +1,3 @@
 - references/emulator-qa.md: `scene_states.py` takes no input route, so a warp that needs a New Game first has to queue its presses in warp.lua with `L.press(buttons, frames)`; `L.route_done()` says when more can be queued.
+- references/pipeline.md §Extract: for text inline in bytecode, walk from the entry, then sweep every unreached region the same way and demand 0 bytes left and 0 overlapping instructions. It caught a wrong chunk length (the header's u16 did not count the header) and proves the opcode lengths.
 - references/pipeline.md §Identity: a harness can run checks with no valid stdin handle, where `subprocess.run(capture_output=True)` dies with `WinError 6` on Windows; pass `stdin=subprocess.DEVNULL` in every captured call.

@@ -1,0 +1,134 @@
+[
+ {
+  "id": "MINIYZ.0002d4",
+  "box": "program",
+  "jp": "成功",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.0002f8",
+  "box": "program",
+  "jp": "失敗",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.000318",
+  "box": "program",
+  "jp": "[\\1]順番に全部撃つ[\\0]と１０枚ゲットだ！",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.000340",
+  "box": "program",
+  "jp": "　１０秒以内に、間違ったパネルを",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.000364",
+  "box": "program",
+  "jp": "パネル[\\0]を撃つと１０枚ゲットだ！　",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.000388",
+  "box": "program",
+  "jp": "　１０秒以内に、[\\1]すべての間違い　　",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.0003e4",
+  "box": "debug",
+  "jp": "OTの設定＝%d[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.000c48",
+  "box": "debug",
+  "jp": "次のパターンに行くよ[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.000c60",
+  "box": "debug",
+  "jp": "次のパターンに行くよ double %d = %d[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.0019d4",
+  "box": "program",
+  "jp": "おわりでごんす",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.0019e4",
+  "box": "debug",
+  "jp": "トータル枚数 = %d[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.0019f8",
+  "box": "debug",
+  "jp": "取得枚数 = %d[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.001a08",
+  "box": "debug",
+  "jp": "失敗枚数 = %d[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.001a18",
+  "box": "debug",
+  "jp": "命中確率 = %d[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.001a28",
+  "box": "debug",
+  "jp": "ボーナス = %d[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.001a38",
+  "box": "debug",
+  "jp": "ボーナスパターン = %d[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.001a50",
+  "box": "debug",
+  "jp": "総合得点 = %d[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.001a60",
+  "box": "debug",
+  "jp": "おわりらしい[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.002348",
+  "box": "debug",
+  "jp": "gameパターン = %d",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.00235c",
+  "box": "program",
+  "jp": "タイムオーバーで終わり",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.00238c",
+  "box": "debug",
+  "jp": "ようぜんやっちゅうねん[n]",
+  "en": ""
+ },
+ {
+  "id": "MINIYZ.0023a4",
+  "box": "debug",
+  "jp": "終了ですわ[n]",
+  "en": ""
+ }
+]

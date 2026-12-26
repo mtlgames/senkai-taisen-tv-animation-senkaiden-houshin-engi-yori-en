@@ -25,7 +25,7 @@ class Recon(unittest.TestCase):
         for name, (index, _off, data, room) in found:
             with self.subTest(file=name, chunk=index):
                 self.assertEqual(data[:2], b"\x40\x00")
-                self.assertEqual(len(data), int.from_bytes(data[2:4], "big"))
+                self.assertEqual(len(data), 4 + int.from_bytes(data[2:4], "big"))  # length is the body's
                 self.assertLessEqual(len(data), room)
 
     def test_every_archive_decompresses_to_images(self):
