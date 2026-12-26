@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import gfx  # noqa: E402
+import hmd  # noqa: E402
 import prs  # noqa: E402
 
 
@@ -34,8 +35,12 @@ class Redraws(unittest.TestCase):
 
     def test_untouched_image_is_byte_identical(self):
         for row in gfx.survey():
-            rel, base, _item, off = gfx.places()[int(row["id"])][0]
-            tim = gfx.load(int(row["id"]))
+            ident = int(row["id"])
+            tim = gfx.load(ident)
+            if ident >= hmd.FIRST:  # a texture inside a battle model, wrapped as a TIM
+                self.assertEqual(hmd.tim_bytes(ident - hmd.FIRST), tim.bytes())
+                continue
+            rel, base, _item, off = gfx.places()[ident][0]
             if base is None:
                 self.assertEqual((gfx.TREE / rel).read_bytes()[off:off + tim.length], tim.bytes())
 

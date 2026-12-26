@@ -21,6 +21,12 @@
 4-bit ones a second time by pixel index (phase 5): timscan draws the first palette only, and 00090 is nearly black in it.
 Readings come from small art and some are partial: re-read the zoomed PNG before redrawing.
 
+**The special attacks** were missed by that survey and found on screen in phase 8: the 3D models in `HMD/HMD0.BIN` and
+`HMD1.BIN` carry their own textures (Sony HMD "image primitives", uncompressed, format in `tools/hmd.py`), 1,180
+different ones, all looked at (`tools/hmd.py` draws the sheets). Their ids are 2000 + the number `tools/hmd.py` gives.
+15 with words are redrawn (`graphics/battle.py`): 斬, 動くな！, 五光石, 最大瞬間風速; seals, talismans and the 泡 on the
+fish's sash stay (D11). No other file holds pictures: the rest of the disc is sound, movies and code.
+
 The main groups:
 - `TIM/S04.BIN`: chapter title cards (第一章 … 最終章) and names; `TIM/S13.BIN` the chapter list.
 - `TIM/S05.BIN`: enemy name plates.

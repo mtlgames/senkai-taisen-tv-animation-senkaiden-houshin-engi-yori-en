@@ -133,3 +133,23 @@ id	kind	text	file	offset	size	copies	en
 01228	title	第一章 封神の始まり / 第二章 崑崙の天才道士 / 第三章 宝貝人間 / 第四章 殷の武成王 / 第五章 二番目の弟子	TIM/S13.BIN	0x0:0+0x0	240x120	1	1 The Hoshin Project Begins / 2 The Genius Doshi of Kongrong / 3 The Paope Human / 4 The Buseio of Yin / 5 The Second Disciple
 01230	sign-in-background	崑崙	TIM/S14.BIN	0x0:2+0x0	320x192	1	Kongrong (carved in the rock)
 01234	sign-in-background	封	TIM/S14.BIN	0x0:6+0x0	336x192	1	kept: one-character seal carved in the rock (the seal of the Hoshin Project)
+02098	sfx	斬 (cut through by a line)	HMD/HMD0.BIN	0x16aeac	128x128	1	Slash!
+02099	sfx	斬	HMD/HMD0.BIN	0x16ceac	128x128	1	Slash!
+02100	sfx	斬 (upper half)	HMD/HMD0.BIN	0x16eeac	128x128	1	Slash!
+02101	sfx	斬 (lower half)	HMD/HMD0.BIN	0x170eac	128x128	1	Slash!
+02102	sfx	斬 (upper half, fading)	HMD/HMD0.BIN	0x172eac	128x128	1	Slash!
+02103	sfx	斬 (lower half, fading)	HMD/HMD0.BIN	0x174eac	128x128	1	Slash!
+02174	other	五光石 (on the big ball)	HMD/HMD0.BIN	0x2a7b84	128x128	4	Gokoseki
+02256	other	talisman script (and 02258 to 02282, 02424)	HMD/HMD0.BIN	0x4d9924	32x64	1	kept: seal script on talismans, decoration (D11)
+02380	sfx	動くな！	HMD/HMD0.BIN	0x694f14	128x64	4	Don't move!
+02381	sfx	動くな！	HMD/HMD0.BIN	0x695f14	128x64	4	Don't move!
+02382	sfx	動くな！	HMD/HMD0.BIN	0x696f14	128x64	4	Don't move!
+02383	sfx	動くな！	HMD/HMD0.BIN	0x697f14	128x64	4	Don't move!
+02384	sfx	動くな！	HMD/HMD0.BIN	0x698f14	128x64	4	Don't move!
+02595	other	最大瞬間風速 120 m/s	HMD/HMD0.BIN	0xec3fdc	196x16	1	Peak gust: 120 m/s
+02596	other	最大瞬間風速 120 m/s	HMD/HMD0.BIN	0xec45fc	196x16	1	Peak gust: 120 m/s
+02661	other	泡 (on the fish's sash)	HMD/HMD0.BIN	0xfe9e00	80x84	3	kept: one-character emblem, 15 px (D11)
+02701	other	五光石 (on the ball in flight)	HMD/HMD0.BIN	0x104a8e0	32x32	2	Gokoseki
+02898	other	番天 (seal)	HMD/HMD1.BIN	0x3b77cc	64x64	4	kept: the imprint of the seal Bantenin (D11)
+02899	other	番天 (seal)	HMD/HMD1.BIN	0x3b7fcc	64x64	4	kept: the imprint of the seal Bantenin (D11)
+02121	other	seal script and 急急如律令 around a yin-yang (and 02116 to 02129)	HMD/HMD1.BIN	0x9dbf3c	256x64	1	kept: seal script, decoration (D11)

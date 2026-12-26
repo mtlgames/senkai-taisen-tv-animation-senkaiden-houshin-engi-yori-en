@@ -12,6 +12,7 @@ work/<text>) and a copy of the layout points at them; files that grow eat the fi
 mkpsxiso writes one image; it is cut at the data track's length, because the release patch applies to the player's
 Track 1 file only."""
 import argparse
+import re
 import shutil
 import subprocess
 import sys
@@ -133,10 +134,11 @@ def layout_for(changed, files):
     return path, grown
 
 
-def build(kind):
+def build(kind, name=None):
     import insert
     import marker
-    files = WORK / kind
+    name = name or kind
+    files = WORK / name
     if files.is_dir():
         shutil.rmtree(files)  # only this script writes there
     exe = renderer(WORK / "gen")
@@ -152,7 +154,7 @@ def build(kind):
     print(f"{len(texts)} strings, {len(changed)} files changed, {grown} sectors grown, string pool {used} bytes")
     for ident, need, room in report.long:
         print(f"TOO LONG {ident}: {need} bytes, room for {room}")
-    print(pack(layout, ROOT / "build", f"senkai_{kind}"))
+    print(pack(layout, ROOT / "build", f"senkai_{name}"))
     return 1 if report.long and kind == "en" else 0
 
 
@@ -160,13 +162,16 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--pristine", action="store_true")
     ap.add_argument("--text", choices=("en", "jp", "marker", "stress", "wide"), default="en")
+    ap.add_argument("--name", help="build/senkai_NAME.cue instead, while something still runs on the other build")
     a = ap.parse_args()
+    if a.name and not re.fullmatch(r"dev\w*", a.name):  # its folder under work/ is emptied first
+        ap.error("--name must start with dev")
     check_rom.check()
     unpack()
     if a.pristine:
         print(pack(LAYOUT, WORK / "identity", "identity"))
         return 0
-    return build(a.text)
+    return build(a.text, a.name)
 
 
 if __name__ == "__main__":

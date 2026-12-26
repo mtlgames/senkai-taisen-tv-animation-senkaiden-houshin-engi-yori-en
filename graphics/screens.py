@@ -75,7 +75,8 @@ def subtitle(rgb, string, x0, x1, y, size, colour, glow):
 
 
 def credits(rgb, year, bandai):
-    """The white Japanese credit line becomes two lines; (c)BANDAI 2000 under it, from row `bandai`, stays."""
+    """The white Japanese credit line becomes one narrow line in the same place: the game blinks "PUSH START button"
+    right above it. (c)BANDAI 2000 under it, from row `bandai`, stays."""
     top = bandai - 21
     letters = np.zeros((240, 320), bool)
     letters[top:bandai, 6:314] = rgb[top:bandai, 6:314].min(2) >= 165
@@ -83,17 +84,15 @@ def credits(rgb, year, bandai):
     mask[bandai:] = False
     rgb = gfx.inpaint(rgb, mask, 60).astype(float)
     ink, edge = (242, 244, 240), (20, 24, 24)
-    first = gfx.text("Tsutomu Ano, Ryu Fujisaki/Shueisha,", NARROW, 12, spacing=0.4)
-    second = gfx.text("TV Tokyo, Hoshin Project" + year, NARROW, 12, spacing=0.4)
+    line = gfx.text("Tsutomu Ano, Ryu Fujisaki/Shueisha, TV Tokyo, Hoshin Project" + year, NARROW, 11, spacing=0.35)
     sign = Image.new("L", (80, 80))  # the copyright sign, drawn 8x
     d = ImageDraw.Draw(sign)
     d.ellipse([3, 3, 76, 76], outline=255, width=9)
     d.arc([21, 21, 59, 59], 40, 320, fill=255, width=9)
     sign = np.asarray(sign.resize((10, 10), Image.BOX))
-    x = 160 - (13 + first.shape[1]) // 2
-    rgb = over(rgb, sign, x, bandai - 24, ink, edge)
-    rgb = over(rgb, first, x + 13, bandai - 24, ink, edge)
-    return over(rgb, second, 160 - second.shape[1] // 2, bandai - 12, ink, edge)
+    x = 160 - (12 + line.shape[1]) // 2
+    rgb = over(rgb, sign, x, bandai - 13, ink, edge)
+    return over(rgb, line, x + 12, bandai - 13, ink, edge)
 
 
 @redraw(1084, 50)

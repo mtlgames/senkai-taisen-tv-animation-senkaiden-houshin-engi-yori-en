@@ -49,10 +49,11 @@ def load(script=textfmt.SCRIPT):
 
 
 def name_cells(text):
-    """The argument of opcode 95 (name box width, 2..8 characters): a box of n has 14 + 12n clean pixels."""
+    """The argument of opcode 95 (name box width, 2..8 characters): a box of n has 14 + 12n clean pixels, and the name
+    starts 11 px from the left edge: keep 4 px free on the right, too."""
     if font.width(text) == font.CELL * len(textfmt.TOKEN.sub("", text)):  # Japanese: as the game does it
         return len(textfmt.TOKEN.sub("", text))
-    return min(8, max(2, -((14 - font.width(text)) // 12)))
+    return min(8, max(2, -((14 - 4 - font.width(text)) // 12)))
 
 
 def chunk_body(b, ident, texts, main=False):
@@ -202,6 +203,7 @@ NAME_PAGES = (
     ("abcde fghij klmno", "pqrst uvwxy z", "", "01234 56789", "!?.-"),
     ("ABCDE FGHIJ KLMNO", "PQRST UVWXY Z", "", "01234 56789", "!?.-"),
 )
+DIGIT_PAGES = ((0xE82, 0xED4), (0x1EA, 0x22A))  # the first kanji group: of the name screen, of the password screen
 # names the hero may not take: the original's list, as far as 6 letters allow (NUL pair after each, two after all)
 NAMES_TAKEN = ("Taiko", "KoHiko", "Hiko", "Dokoso", "Doko", "Tenko", "Shinko", "Dakki", "Daji")
 NAMES_AT = 0x25AC
@@ -215,7 +217,9 @@ def name_entry(b):
         page = b"".join(fullwidth(row, 17) for row in rows + ("",) * (7 - len(rows)))
         b[start:start + len(page)] = page
     b[0xCEE:0xCF6] = fullwidth("0000")  # the group's label
-    b[0xE82:0xED4] = fullwidth("0123456789!?.-", (0xED4 - 0xE82) // 2)
+    for start, end in DIGIT_PAGES:
+        assert b[start:start + 6] == "亜唖娃".encode("cp932"), "kanji list moved"
+        b[start:end] = fullwidth("0123456789!?.-", (end - start) // 2)
     assert b[NAMES_AT:NAMES_AT + 6] == "太公望".encode("cp932"), "name list moved"
     room = b.index(b"\0\0\0\0", NAMES_AT) + 4 - NAMES_AT
     names = b"".join(fullwidth(n) + b"\0\0" for n in NAMES_TAKEN) + b"\0\0"
@@ -331,8 +335,10 @@ def references(exe):
 PASSWORDS = {f"EXE.{at:06x}" for at in (0x5B84, 0x5B94, 0x5BA0, 0x5BAC, 0x5BB8)}
 
 
-def program(exe, texts, report):
-    """The program with its strings replaced (before or after the renderer patch: the ranges do not overlap)."""
+def program(exe, texts, report, places=None):
+    """The program with its strings replaced (before or after the renderer patch: the ranges do not overlap).
+    places: a dict that gets {id: address} of every string put in."""
+    places = {} if places is None else places
     new = bytearray(exe)
     refs = references(exe)
     base = textfmt.EXE_BASE
@@ -344,6 +350,7 @@ def program(exe, texts, report):
             continue
         # a password is compared with what the entry screen builds: two bytes a letter
         raw = fullwidth(en) if entry["id"] in PASSWORDS and en.isascii() else textfmt.encode(en)
+        places[entry["id"]] = base + start
         if entry["box"] == "record":
             room = textfmt.RECORD_NAME - 1
             if len(raw) > room:
@@ -363,6 +370,7 @@ def program(exe, texts, report):
             report.add(entry["id"], len(raw), room - 1)
             continue
         new[pool - base:pool - base + len(raw) + 1] = raw + b"\0"
+        places[entry["id"]] = pool
         for kind, at, *second in found:
             if kind == "word":
                 struct.pack_into("<I", new, at, pool)

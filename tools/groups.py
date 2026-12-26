@@ -28,7 +28,7 @@ BOX = {
     "say": Box(264, 3, last=248),
     "name": Box(110),
     "choice": Box(264),
-    "plaque": Box(62),
+    "plaque": Box(60),           # 63 free (asm/signs.asm), centred in 60
     "caption": Box(264, 3),
     "narration": Box(264, 12),
     "window2": Box(264, 3, last=248),
@@ -53,7 +53,7 @@ BOX = {
     "equip_list": Box(72),
     "equip_help": Box(252),
     "quiz": Box(264, 3, last=248),
-    "no_items": Box(190),        # the panel leaves a 12 px gap behind the first 36 px, in the original, too
+    "no_items": Box(84),         # one column of the list (asm/signs.asm)
     "entry_title": Box(250),
     "entry_box": Box(118),       # with the entered name in front: 190 in all
     "entry_side": Box(28),

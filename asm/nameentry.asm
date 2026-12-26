@@ -81,8 +81,6 @@ default_name:
     button_x 0x8004d484
     button_x 0x8004d4a4
 
-.org 0x80032168
-    sh      zero, 0xcfa(gp)   ; TEMPTEST
 ; 6 characters for the name (the password already has 6)
 .org 0x8003218c
     addiu   v1, zero, 6

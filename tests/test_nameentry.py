@@ -43,6 +43,19 @@ class Entry(unittest.TestCase):
         self.assertEqual(sorted(words), sorted(insert.fullwidth(w) for w in
                                                ("Staff", "Amity", "Lotus", "Crest", "Meteor")))
 
+    def test_the_screen_keeps_its_mode(self):
+        """0x80032168 stores what the caller asked for (0 name, else password). A test patch there once forced names."""
+        at = 0x80032168 - textfmt.EXE_BASE
+        self.assertEqual(EXE.read_bytes()[at:at + 4], (textfmt.TREE / textfmt.EXE).read_bytes()[at:at + 4])
+
+    def test_the_third_page_has_no_kanji(self):
+        """In both modes (S12 keeps a table of pages for each): the password's page still listed kanji in phase 7."""
+        body = S12.read_bytes()[4:]
+        for table in (126, 308):
+            _, _, start, label, end = struct.unpack_from("<5H", body, table)
+            for page in (body[start:end], body[label:label + 8]):
+                self.assertRegex(page.decode("cp932"), "^[\uff01-\uff5e\u3000]+$")
+
     def test_reserved_names(self):
         body = S12.read_bytes()[4:]
         taken = body[insert.NAMES_AT:body.index(b"\0\0\0\0", insert.NAMES_AT)].split(b"\0\0")

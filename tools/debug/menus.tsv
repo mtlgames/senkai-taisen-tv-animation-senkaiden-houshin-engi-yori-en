@@ -1,0 +1,36 @@
+# name	scene	keys (tools/debug/warp.lua, MENU); "(..)x9" repeats	extra variables, " | " between; sav=FILE is the card; SWAP=group,group shows every text of those groups in turn	what it shows. Run by tools/debug/qa.py menus; a name ending in 1-7 is one route per number ($N, $H)
+boot	boot	300 -;300 -;300 -;300 -;300 -;600 -;300 start;200 -;400 -;200 down;60 up;60 circle;240 circle;240 circle;240 -	BOOT=1	logos, title screen, title menu, New Game
+prep	av12_015	900 circle;150 circle;150 cross;150 cross;150 down;60 circle;200 cross;200 down;60 circle;200 cross;200 down;60 circle;200 -	WATCH=1	battle preparation: equipment, enemies, skills
+prep_equip	av12_015	900 circle;150 circle;150 down;60 circle;150 down;60 circle;150 down;60 circle;150 cross;150 cross;150 -	WATCH=1	changing equipment
+prep_all	av12_015	900 circle;150 circle;150 down;40 down;(24 down;24 up)x100	SWAP=skill_name,skill_desc,class	every skill in the equipment screen
+battle_attack	main_03	700 circle;150 circle;150 -;200 -;200 -;200 -;200 -;200 circle;200 circle;200 circle;200 -;200 -	WATCH=1	attack, damage, messages
+battle_cmd2	main_03	400 -;20 down;30 circle;60 -;60 circle;60 -;60 circle;120 -;200 -	WATCH=1	second command
+battle_cmd3	main_03	400 -;20 down;20 down;30 circle;60 -;60 circle;60 -;60 circle;120 -;200 -	WATCH=1	third command
+battle_cmd4	main_03	400 -;20 down;20 down;20 down;30 circle;60 -;60 circle;60 -;60 circle;120 -;200 -	WATCH=1	fourth command
+battle_cmd5	main_03	400 -;20 down;20 down;20 down;20 down;30 circle;60 -;60 circle;60 -;60 circle;120 -;200 -	WATCH=1	fifth command
+battle_skills	main_03	700 up;40 circle;200 right;100 right;100 circle;100 down;60 circle;150 -;60 -	WATCH=1	skill view
+battle_names	main_03	700 up;40 circle;200 -;(36 right)x90	SWAP=skill_name,class	skill names and kinds of fighter in the skill view
+battle_items	main_03	700 down;40 down;40 down;40 down;40 circle;200 down;(36 down)x66	SWAP=item_name,item_desc	every item in the battle list
+battle2	main_06	700 circle;150 circle;150 circle;150 down;60 circle;150 circle;200 -;200 -;200 circle;200 -	WATCH=1	the other battle script
+fight	av12_015	900 down;60 down;60 circle;400 circle;60 -;60 circle;(60 circle)x120	SWAP=battle_quote,battle_banner,reward	a whole battle: banners, quotes, reward
+card1-7	main_04	10 -;(30 -)x12	POKE='1 80102F38 $H000000;5 80102F38 $H000000;20 80102F38 $H000000'	chapter title cards
+list1-42	main_05	10 -;(60 -)x20	POKE='1 80102F38 $H000000;5 80102F38 $H000000;20 80102F38 $H000000'	the Hoshin List, one name each
+world	main_05	700 right;60 circle;150 circle;150 circle;150 left;60 circle;150 -;200 -	WATCH=1	world map
+browser	main_07	600 circle;200 circle;200 circle;200 cross;200 down;60 circle;200 circle;200 cross;200 right;60 circle;200 -	WATCH=1	CG browser
+browser_all	main_07	600 circle;200 circle;200 circle;200 cross;200 down;60 down;60 circle;200 -;200 cross;200 -	POKE='1 80102F3C 05000000;5 80102F3C 05000000;20 80102F3C 05000000'	the gallery's full menu: battles, backgrounds
+map_menu	av21_001	600 triangle;60 -;60 down;60 circle;150 -;60 cross;150 triangle;60 down;60 down;60 circle;100 square;60 select;60 start;60 l1;60 r1;60 -	INJECT='762100 0e0100 01000000 762100 070100 00000000 762100 000100 00000000 762100 2c0100 00000000 762100 010100 a0000000 762100 020100 b0010000 762100 030100 00000000 68 0500 0100 0000 17 0100 ff7f'	the menu on a map: equipment, items
+panel1-4	av21_001	560 -;(30 -)x12;(60 circle)x4	INJECT='762100280000 01000000 762100330000 $H000000 6d03002800 170100ff7f'	rules of the panel game, by opponent
+attack0-219	main_03	300 -;200 down;30 circle;60 circle;60 circle;(10 -)x90	POKE='1 80093A67 $H$H$H;60 80093A67 $H$H$H;200 80093A67 $H$H$H'	every special attack (the number is the skill's), for the words in some pictures
+fight_turns	av12_015	900 down;60 down;60 circle;400 circle;60 -;60 circle;(60 circle)x70	SWAP=skill_name,record | POKE='1300 800CF350 01000000;1300 800CF46C 09000000;1600 800CF350 01000000;1600 800CF46C 09000000;2000 800CF350 01000000;2000 800CF46C 09000000;3500 800CF350 01000000;3500 800CF46C 03000000'	a battle with a turn limit: its banners
+name	main_12	500 r2;30 r2;30 r2;60 start;60 circle;60 -;60 circle;100 -;100 start;60 circle;60 -;60 circle;(200 -)x4	POKE='1 80102F38 00000000;5 80102F38 00000000;20 80102F38 00000000;560 800F1710 82638281828b828b82890000;950 800F1710 8276827682768276827682760000'	the hero's name: a name that is taken, then another
+quiz	main_08	300 -;200 -;200 -;200 -;150 circle;150 circle;200 -;200 circle;200 -	WATCH=1	quiz
+quiz_all	main_08	300 -;(100 circle)x210	WATCH=1	the quiz to its end
+save	main_11	700 circle;200 circle;200 circle;200 circle;200 circle;200 -;200 circle;200 -	WATCH=1	save without a card file
+load	main_11	700 circle;200 circle;200 down;100 circle;200 circle;200 circle;200 -;200 -;60 -	sav=work/saves/case_max.mcd	save list with a save
+save_places	main_11	700 circle;200 circle;(100 down;100 up)x10	SWAP=save_place,save_list | sav=work/saves/case_max.mcd	names of places in the save list
+password	main_12	500 circle;60 r1;60 circle;60 l1;60 r2;60 circle;60 start;60 circle;200 -;200 circle;200 -	WATCH=1	password, wrong word
+chapters	main_13	700 down;60 down;60 circle;150 circle;150 circle;150 -;200 -;200 -	WATCH=1	chapter select
+credits	main_14	500 -;(100 -)x150	WATCH=1	the staff roll and what follows it
+reset	main_04	60 -;(60 -)x6	INJECT='6a 0000 21 00 00 00 00 17 0100 ff7f'	the picture before the return to the title
+mini0-3	av21_001	560 -;(80 -)x3;(60 circle;80 -)x8;(100 -)x6	INJECT='762100280000 $H000000 762100330000 01000000 6d03002800 170100ff7f'	the minigames: shooting, panels, shooting, Kakoten
+testmenu	main_18	600 -;200 circle;200 down;60 circle;200 -;200 -	WATCH=1	scenario test menu

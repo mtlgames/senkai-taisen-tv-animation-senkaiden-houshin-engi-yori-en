@@ -14,6 +14,7 @@ the host scene's script (tools/debug/warp.lua), so build trees show their own te
 --fast starts from tour.py's saved walk of the same build instead of a cold boot.
 """
 import argparse
+import functools
 import json
 import re
 import struct
@@ -57,13 +58,18 @@ def text_ops(data):
     return found
 
 
+@functools.lru_cache(None)
+def entries(stem):
+    return {e["id"]: e for path in textfmt.SCRIPT.rglob(f"{stem}.json")
+            for e in json.loads(path.read_text(encoding="utf-8"))}
+
+
 def entry(ident):
     """The entry of script/ with this id."""
-    for path in textfmt.SCRIPT.rglob(f"{ident.split('.')[0]}.json"):
-        for e in json.loads(path.read_text(encoding="utf-8")):
-            if e["id"] == ident:
-                return e
-    raise SystemExit(f"no entry {ident} in script/")
+    found = entries(ident.split(".")[0]).get(ident)
+    if not found:
+        raise SystemExit(f"no entry {ident} in script/")
+    return found
 
 
 def window(ident):
@@ -96,11 +102,28 @@ def text(ident, tree):
     return data[offset:end] + b"\x1b\x00"
 
 
+@functools.lru_cache(None)
+def plates():
+    """{Japanese name: English name} of the name plates."""
+    out = {}
+    for path in textfmt.SCRIPT.rglob("*.json"):
+        for e in json.loads(path.read_text(encoding="utf-8")):
+            if e["box"] == "name" and e["en"]:
+                out[textfmt.TOKEN.sub("", e["jp"])] = textfmt.TOKEN.sub("", e["en"])
+    return out
+
+
 def speaker(ident):
-    """The Lua field for the name box of an "@Name=text" id."""
-    if ident[0] != "@":
+    """The Lua field for the name box: of an "@Name=text" id, or of a line of script/ whose speaker is known."""
+    if ident[0] == "@":
+        name = ident[1:].partition("=")[0]
+    elif TYPED.match(ident) or ":" in ident:
         return ""
-    name = ident[1:].partition("=")[0]
+    else:
+        e = entry(ident)
+        name = plates().get(e.get("speaker")) if e["box"] == "say" else None
+    if not name:
+        return ""
     return f', "{(PAGE[2:] + textfmt.encode(name)).hex()}1b00", {insert.name_cells(name)}'
 
 
@@ -138,6 +161,7 @@ def view(idents, rom=ROM, tree=ROOT / "work" / "tree", host="av10_003", out=None
         rc = subprocess.run(
             [sys.executable, "-X", "utf8", str(ROOT / "tools" / "skill.py"), "emu.py", rom, "--out", str(run),
              "--script", str(data), "--script", "tools/debug/warp.lua", "--var", f"SCENE='{host}'", "--debugger",
+             "--script", "tools/debug/auto.lua", "--var", "WATCH=1",  # logs what is drawn, tells when a page is typed
              "--var", "VIEW_WAIT=240",  # a three-line box takes longer than 90 frames to type out
              *start, "--frames", str(frames + 900 * len(batch))],
             cwd=ROOT).returncode

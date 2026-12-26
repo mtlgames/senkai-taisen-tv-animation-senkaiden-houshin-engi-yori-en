@@ -58,7 +58,9 @@ end
 
 -- MENU = "600 down;60 circle;90 -" drives the scene: wait that many frames (the first count starts at the warp), save
 -- the shot keyNN, press the button. Stops at the end.
-if target and MENU then
+-- BOOT=1 with WALK=0: no warp, the steps count from power-on (title screen, New Game).
+if BOOT then target, warped = nil, true end
+if (target or BOOT) and MENU then
   local steps, n, due = {}, 1, nil
   for wait, button in MENU:gmatch("(%d+) ([%w%-]+)") do steps[#steps + 1] = { tonumber(wait), button } end
   L.on_frame(function(f)
@@ -66,6 +68,7 @@ if target and MENU then
     due = due or f + steps[1][1]
     if f < due then return end
     L.shot(string.format("key%02d", n))
+    next_strings(n)
     if steps[n][2] ~= "-" then L.press(steps[n][2], 6) end
     n = n + 1
     if steps[n] then due = f + steps[n][1] else L.stop() end
@@ -93,11 +96,102 @@ if target and POKE then
   end)
 end
 
+-- POINTERS = { {at = {address, ...}, to = {address, ...}}, ... } (qa.py menus): one kind of program string each (skill
+-- names, ...). At every step of MENU all pointer words `at` go to the next string of `to`: every text in its own box.
+function next_strings(step)
+  for _, kind in ipairs(POINTERS or {}) do
+    local to = kind.to[(step - 1) % #kind.to + 1]
+    for _, at in ipairs(kind.at) do
+      local m, o = mem(), at % 0x200000
+      for i = 0, 3 do m[o + i] = math.floor(to / 256 ^ i) % 256 end
+    end
+  end
+end
+
+-- SWAP = { {address, ...}, ... }: the same for strings the program code points at: whenever the game draws one of a
+-- list, it draws the list's next one instead.
+if SWAP then
+  local kinds, now = {}, {}
+  for n, list in ipairs(SWAP) do
+    now[n] = 0
+    for _, a in ipairs(list) do kinds[a] = n end
+  end
+  local chosen = {}  -- what stands for an address, until the next key: menus draw the same string twice or more
+  local keyed = 0
+  local function swap()
+    local r = PCSX.getRegisters().GPR.n
+    local a = r.a0 % 2^32
+    local n = kinds[a]
+    if not n then return end
+    if L.frame - keyed > (SWAP_HOLD or 30) then chosen, keyed = {}, L.frame end
+    if not chosen[a] then
+      now[n] = now[n] % #SWAP[n] + 1
+      chosen[a] = SWAP[n][now[n]]
+      chosen[chosen[a]] = chosen[a]
+    end
+    r.a0 = chosen[a]
+  end
+  L.on_exec(0x80035B48, swap)  -- draw_string_at
+  L.on_exec(0x80046AA8, swap)  -- text at a cell
+end
+
+-- MAP_POINTS = { {name, x, y, type}, ... } (qa.py maps): on a walkable map, put the hero on each point (variables 0x101 and
+-- 0x102), shoot the place sign, then the question at the door.
+if target and MAP_POINTS then
+  local VARS, n, due, step = 0x80102E70, 0, nil, 0
+  local function put(var, value)
+    local at = (VARS + 4 * var) % 0x200000
+    mem()[at], mem()[at + 1] = value % 256, math.floor(value / 256) % 256
+  end
+  L.on_frame(function(f)
+    if not warped then return end
+    due = due or f + (MAP_WAIT or 1300)
+    -- every place becomes a plain door (kind 1): story places walk in by themselves, closed ones show no sign
+    local places = mem()[0xCF5EC]
+    for i = 0, places <= 40 and places - 1 or -1 do
+      mem()[0xCFDD0 + 62 * i], mem()[0xCFDD1 + 62 * i] = 1, 0
+    end
+    if f < due then return end
+    local p = MAP_POINTS[n]
+    if step == 0 then  -- to the next point
+      n, step = n + 1, 1
+      p = MAP_POINTS[n]
+      if not p then return L.stop() end
+      put(0x101, p[2]); put(0x102, p[3])
+      due = f + 110
+    elseif step == 1 then
+      L.shot(p[1])
+      L.press("circle", 6)
+      step, due = 2, f + 90
+    else
+      L.shot(p[1] .. "_ask")
+      L.press("cross", 6)
+      step, due = 0, f + 80
+    end
+  end)
+end
+
+-- MOVIE_CUES = { {name, movie frame}, ... } (qa.py movies): a shot when the movie INJECT started gets to each frame.
+if target and MOVIE_CUES then
+  local n, shot_at = 1, nil
+  L.on_exec(0x80065CE4, function()  -- v0 = the number of the frame just read
+    local cue = MOVIE_CUES[n]
+    if cue and not shot_at and PCSX.getRegisters().GPR.n.v0 % 2^32 >= cue[2] then shot_at = L.frame + 12 end
+  end)
+  L.on_frame(function(f)
+    if not shot_at or f < shot_at then return end
+    if not MOVIE_CUES[n] then return L.stop() end
+    L.shot(MOVIE_CUES[n][1])
+    n, shot_at = n + 1, nil
+    if not MOVIE_CUES[n] then shot_at = f + 10 end
+  end)
+end
+
 -- String viewer (tools/debug/view.py): VIEW = { {id, hex bytes of the string up to and with 1B 00}, ... }. At the host
 -- scene's next text op, the strings are written over the script as inline text ops, so the game shows each in its
 -- own box; mash circle to page through them.
 local FETCH = 0x800409C4  -- opcode fetch (v0 = pc)
-local ops, shot_at, shot_name, page = nil, nil, nil, 1
+local ops, shot_at, shot_name, page, page_from = nil, nil, nil, 1, 0
 local last, reached = nil, false
 
 local function inject(pc)
@@ -133,7 +227,7 @@ if VIEW and target then
       L.stop()
       return
     end
-    shot_at, shot_name, page = L.frame + (VIEW_WAIT or 90), VIEW[i][1], 1
+    shot_at, shot_name, page, page_from = L.frame + (VIEW_WAIT or 90), VIEW[i][1], 1, L.frame
     L.log(string.format("VIEW %s frame %d", shot_name, L.frame))
   end)
 end
@@ -159,10 +253,16 @@ L.on_frame(function(f)
   if VIEW and reached and not ops and f % 100 == 0 and L.route_done() then
     L.press("circle", 6)  -- the host waits at its talk/move menu until a choice is made
   end
-  if shot_at and f >= shot_at then
+  -- with auto.lua (WATCH=1) a page is done when the typing stopped, not after a fixed wait
+  local typed = DRAWN_AT and DRAWN_AT > page_from and f - DRAWN_AT >= 26
+  if WATCH and shot_at and page > 1 and not typed and f - page_from == 30 and DRAWN_AT <= page_from then
+    L.press("circle", 6)  -- the last press came too early
+    page_from = f
+  end
+  if shot_at and (f >= shot_at or typed) then
     L.shot("view_" .. shot_name .. (page > 1 and "_p" .. page or ""))
     L.press("circle", 6)  -- next page or next string
-    shot_at, page = f + (VIEW_WAIT or 90), page + 1
+    shot_at, page, page_from = f + (VIEW_WAIT or 90), page + 1, f
   end
   mem()[FLAG % 0x200000] = reached and 1 or 0
   if SCENE_FLAG then

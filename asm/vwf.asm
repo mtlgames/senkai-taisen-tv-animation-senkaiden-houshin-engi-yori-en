@@ -713,5 +713,6 @@ draw_string_at:
 .include "asm/subs.asm"
 
     name_entry_patches
+    sign_patches
 
 .close

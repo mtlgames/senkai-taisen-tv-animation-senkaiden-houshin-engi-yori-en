@@ -232,7 +232,7 @@ A cell may list several English forms separated by ` / `: the first is the norma
 | 兄弟子 / 兄弟子さん | senior | | the older disciple of the same master; 弟弟子 = junior; 村長 = village head, 長老 = elder | |
 | 霊穴 | Spirit Vent | | | |
 | 穿雲荒野 | Senun Wilds | | | |
-| 修行場 | training ground / trainin' ground | | | |
+| 修行場 | training ground / trainin' ground / training site | | "Training Site" only on the isle labels of the maps (64 px) | |
 | 修行ステージ | training stage | | | |
 | 行商人 | peddler | | A, B, C in Kyo Village | |
 | 落し物センター | Lost and Found | | | |

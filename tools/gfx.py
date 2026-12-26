@@ -21,6 +21,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
+import hmd
 import prs
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -314,6 +315,8 @@ def places():
 
 
 def load(ident):
+    if ident >= hmd.FIRST:
+        return Tim(hmd.tim_bytes(ident - hmd.FIRST))
     rel, base, item, off = places()[ident][0]
     buf = (TREE / rel).read_bytes()
     if base is None:
@@ -396,7 +399,10 @@ def swaps():
     out = {}
     for rel, new in patch().items():
         old = (TREE / rel).read_bytes()
-        pairs, spots = {}, sorted({(b, 0) if b is not None else (None, o) for i in REDRAWS
+        if rel in hmd.FILES:  # nothing moves in there
+            out[rel] = [(old, new)]
+            continue
+        pairs, spots = {}, sorted({(b, 0) if b is not None else (None, o) for i in REDRAWS if i < hmd.FIRST
                                    for r, b, _k, o in places()[i] if r == rel}, key=str)
         for base, off in spots:
             if base is None:
@@ -434,7 +440,11 @@ def patch():
     edits = defaultdict(dict)  # (file, archive) -> item -> {offset: bytes}
     out = {}
     with ProcessPoolExecutor(6) as pool:
+        battle = {}
         for ident, data in pool.map(draw_job, sorted(REDRAWS), chunksize=4):
+            if ident >= hmd.FIRST:
+                battle[ident - hmd.FIRST] = data
+                continue
             for rel, base, item, off in places()[ident]:
                 edits[rel, base].setdefault(item, {})[off] = data
         for (rel, base), items in edits.items():
@@ -451,7 +461,7 @@ def patch():
                 out[rel][base:base + len(block)] = block
     if failed:
         raise ValueError("\n".join(failed))
-    return {rel: bytes(buf) for rel, buf in out.items()}
+    return {**{rel: bytes(buf) for rel, buf in out.items()}, **hmd.patch(battle)}
 
 
 def draw_job(ident):
@@ -537,7 +547,11 @@ def check():
             print(f"{row['id']} {row['text'][:40]}: {problem}")
     try:
         files = patch()
-        for ident in sorted(REDRAWS):  # by the files, so a redraw that never lands shows, too
+        for number, rel, _, _, (at, w, h, _, _) in hmd.survey():
+            if number + hmd.FIRST in REDRAWS and (TREE / rel).read_bytes()[at:at + 2 * w * h] == files[rel][at:at + 2 * w * h]:
+                bad += 1
+                print(f"{number + hmd.FIRST:05d} changes nothing in {rel} {at:#x}")
+        for ident in sorted(i for i in REDRAWS if i < hmd.FIRST):  # by the files, so one that never lands shows, too
             for rel, base, _item, off in places()[ident]:
                 a, b = (max(base or off, 0), None if base is None else base + struct.unpack_from(
                     "<I", files[rel], base + 12)[0])
