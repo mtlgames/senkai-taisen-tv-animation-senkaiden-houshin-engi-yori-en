@@ -1,0 +1,1 @@
+- references/emulator-qa.md: `scene_states.py` takes no input route, so a warp that needs a New Game first has to queue its presses in warp.lua with `L.press(buttons, frames)`; `L.route_done()` says when more can be queued.

@@ -7,7 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; new clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/senkai_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Skill script from any shell: `python -X utf8 tools/skill.py <script>.py <args>`
-- Warp:     phase 2 (`tools/debug/`; not written yet). Never ask the user to play to a scene.
+- Warp:     `python -X utf8 tools/debug/regen.py` (every scene + saves + viewer; states in `work/states/`). One scene: `emu.py <cue> --script tools/debug/warp.lua --var "SCENE='av10_003'" --debugger --frames 11600`. Any string in the game's box: `python -X utf8 tools/debug/view.py av10_003 all`. Saves: `tools/debug/save.py`. Never ask the user to play to a scene.
 - Release:  `python -X utf8 tools/release.py` (patch + verify; never publish without the user; not written yet, phase 9)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

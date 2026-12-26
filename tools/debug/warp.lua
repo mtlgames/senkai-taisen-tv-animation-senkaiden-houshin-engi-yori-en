@@ -1,0 +1,106 @@
+-- Debug warp: swap one script load for the scene to reach. Needs emu.py --debugger (exec hook).
+--   --var "SCENE='av10_003'"   AV chunk 3 of kind 10 (SCP/1/AV01_00.BIN); kind = BU*10 + NO
+--   --var "SCENE='main_14'"    SCP/MAIN/S14.BIN (kind 0, id 14)
+-- Loads go through 0x80041D24(a0 = kind | id<<16); the current one is at 0x800CF67C. See docs/re/debug.md.
+--   AT=n            swap the n-th script load after boot (default 1)
+-- scene_states.py passes SCENE_FLAG/SCENE_VAL; 0x800C6A05 (free EXE space) turns 1 once the target script is current.
+local LOAD, CUR, FLAG = 0x80041D24, 0x800CF67C, 0x800C6A05
+
+local function mem() return PCSX.getMemPtr() end
+local function u32(a)
+  local m, o = mem(), a % 0x200000
+  return m[o] + m[o + 1] * 256 + m[o + 2] * 65536 + m[o + 3] * 16777216
+end
+
+local target
+if SCENE and SCENE ~= "" then
+  local kind, id = SCENE:match("^av(%d%d)_(%d%d%d)$")
+  if not kind then kind, id = 0, SCENE:match("^main_(%d%d)$") end
+  if not id then error("warp.lua: no scene " .. SCENE) end
+  target = tonumber(kind) + tonumber(id) * 65536
+end
+
+-- The game's own New Game init ends by loading chapter 1's first chunk (kind 10, id 0): swap that one load, so the
+-- target starts with a fresh game state (the presses below walk there).
+local AT_SCID, warped = 10, false
+L.on_exec(LOAD, function()
+  local a = PCSX.getRegisters().GPR.n.a0 % 2^32
+  if LOG_LOADS then
+    L.log(string.format("LOAD frame %d kind %d id %d", L.frame, a % 65536, math.floor(a / 65536)))
+  end
+  if target and not warped and a == AT_SCID then
+    warped = true
+    PCSX.getRegisters().GPR.n.a0 = target
+    L.log("WARP " .. SCENE .. " frame " .. L.frame)
+  end
+end)
+
+-- Cold boot > title (Start) > New Game (circle) > chapter select > chapter 1: the buttons, so scene_states.py needs
+-- no route. The warp fires about frame 9840; after it the script idles. WALK=0 to drive with --route instead.
+if target and WALK ~= 0 then
+  L.press("-", 2400)
+  L.press("start", 6)
+  L.press("-", 600)
+  for _ = 1, 29 do
+    L.press("circle", 6)
+    L.press("-", 234)
+  end
+end
+
+-- String viewer (tools/debug/view.py): VIEW = { {id, hex bytes of the string up to and with 1B 00}, ... }. At the host
+-- scene's next text op, the strings are written over the script as inline text ops, so the game shows each in its
+-- own box; mash circle to page through them.
+local FETCH, BASE = 0x800409C4, 0x800CF684  -- opcode fetch (v0 = pc); u32 chunk base (0xC34(gp))
+local ops, shot_at, shot_name, page = nil, nil, nil, 1
+local last, reached = nil, false
+
+local function inject(pc)
+  local m, base, at = mem(), u32(BASE), pc
+  ops = {}
+  local function put(b) m[at % 0x200000] = b; at = at + 1 end
+  for i = 1, #VIEW + 1 do  -- the last op is only an end mark: reaching it means every page was read
+    ops[at] = i
+    local text = at + 7 - base  -- arg 1 = the text's offset from the chunk base: it follows, so no call
+    for _, b in ipairs({ 0x0F, 0x05, 0x00, 0x01, 0x00, text % 256, math.floor(text / 256) }) do put(b) end
+    for h in (VIEW[i] and VIEW[i][2] or "1b00"):gmatch("%x%x") do put(tonumber(h, 16)) end
+  end
+end
+
+if VIEW and target then
+  L.on_exec(FETCH, function()
+    if not reached then return end
+    local pc = PCSX.getRegisters().GPR.n.v0 % 2^32
+    if not ops then
+      if u32(CUR) == target and mem()[pc % 0x200000] == 0x0F then inject(pc) else return end
+    end
+    local i = ops[pc]
+    if not i then return end
+    if not VIEW[i] then
+      L.log("VIEW done")
+      L.stop()
+      return
+    end
+    shot_at, shot_name, page = L.frame + (VIEW_WAIT or 90), VIEW[i][1], 1
+    L.log(string.format("VIEW %s frame %d", shot_name, L.frame))
+  end)
+end
+
+L.on_frame(function(f)
+  reached = reached or (warped and u32(CUR) == target)  -- latched: a short chunk may move on by itself
+  if VIEW and reached and not ops and f % 100 == 0 and L.route_done() then
+    L.press("circle", 6)  -- the host waits at its talk/move menu until a choice is made
+  end
+  if shot_at and f >= shot_at then
+    L.shot("view_" .. shot_name .. (page > 1 and "_p" .. page or ""))
+    L.press("circle", 6)  -- next page or next string
+    shot_at, page = f + (VIEW_WAIT or 90), page + 1
+  end
+  mem()[FLAG % 0x200000] = reached and 1 or 0
+  if SCENE_FLAG then
+    local ok = mem()[SCENE_FLAG % 0x200000] == SCENE_VAL
+    if ok ~= last then
+      L.log((ok and "SCENE_OK " or "SCENE_FAIL ") .. (SCENE or "-") .. " frame " .. f)
+      last = ok
+    end
+  end
+end)
