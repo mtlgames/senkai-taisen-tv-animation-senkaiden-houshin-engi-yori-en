@@ -1,2 +1,3 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+93c3ec68ca454ae7e0ac4b98dbcccca5574ff7b9  rom/Senkai Taisen - TV Animation Senkaiden Houshin Engi yori (Japan) (Track 1).bin
+59be72c7820949cef8f202850b32a06c4f501dfc  rom/Senkai Taisen - TV Animation Senkaiden Houshin Engi yori (Japan) (Track 2).bin

@@ -1,0 +1,4 @@
+# Cold boot, Start skips to the title menu.
+2400 -
+6 start
+600 -
