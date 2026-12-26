@@ -12,6 +12,7 @@ import build  # noqa: E402
 @unittest.skipUnless(build.TRACK2.is_file(), "no dump in rom/")
 class Identity(unittest.TestCase):
     def test_repack_is_identical(self):
+        build.check_rom.check()  # the "original" is the dump named in rom.sha1, not whatever sits in rom/
         build.unpack()
         out = ROOT / "work" / "identity"
         build.pack(build.LAYOUT, out, "identity")
