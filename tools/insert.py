@@ -345,7 +345,8 @@ def overlay(path, texts, report):
     if name == "MINIYZ":
         at = YZ_RENDERER - OVERLAY_BASE
         assert b[at:at + 4] == bytes.fromhex("d8ffbd27"), "MINIYZ renderer moved"
-        b[at:at + 8] = struct.pack("<II", 2 << 26 | (YZ_TEXT & 0x0FFFFFFF) >> 2, 0)  # j; nop    return bytes(b)
+        b[at:at + 8] = struct.pack("<II", 2 << 26 | (YZ_TEXT & 0x0FFFFFFF) >> 2, 0)  # j; nop
+    return bytes(b)
 
 
 def write_all(out, texts, exe):
