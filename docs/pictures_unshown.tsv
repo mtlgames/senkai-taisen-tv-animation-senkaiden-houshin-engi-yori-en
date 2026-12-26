@@ -1,1 +1,26 @@
 id	reason
+00014	a pillar of minigame 3: none came up in the runs (routes mini03, start03); looked at in the render
+00050	MINISP/TIM/SPEV1.BIN is named by no program on the disc: leftovers of a trial version
+00051	MINISP/TIM/SPEV1.BIN is named by no program on the disc: leftovers of a trial version
+00057	MINISP/TIM/SPEV1.BIN is named by no program on the disc: leftovers of a trial version
+00063	MINISP/TIM/SPEV1.BIN is named by no program on the disc: leftovers of a trial version
+00065	minigame 0 begins without the countdown (route start00, every 12 frames); the same art as 00016, seen in minigame 2
+01133	no number of the Hoshin List shows this name (routes list01 to list42); the same art as the 39 names seen
+01141	no number of the Hoshin List shows this name (routes list01 to list42); the same art as the 39 names seen
+01142	no number of the Hoshin List shows this name (routes list01 to list42); the same art as the 39 names seen
+01214	the quiz (S08) draws no banner at its end, checked every 8 frames (route quiz_all)
+02098	on a moving model, too distorted for the search: read in the shots of route attack15, sheet menus/attack15
+02099	on a moving model, too distorted for the search: read in the shots of route attack15, sheet menus/attack15
+02100	on a moving model, too distorted for the search: read in the shots of route attack15, sheet menus/attack15
+02101	on a moving model, too distorted for the search: read in the shots of route attack15, sheet menus/attack15
+02102	on a moving model, too distorted for the search: read in the shots of route attack15, sheet menus/attack15
+02103	on a moving model, too distorted for the search: read in the shots of route attack15, sheet menus/attack15
+02174	on a moving model, too distorted for the search: read in the shots of routes attack10 and attack11
+02380	on a moving model, too distorted for the search: read in the shots of route attack24, sheet menus/attack24
+02381	on a moving model, too distorted for the search: read in the shots of route attack24, sheet menus/attack24
+02382	on a moving model, too distorted for the search: read in the shots of route attack24, sheet menus/attack24
+02383	on a moving model, too distorted for the search: read in the shots of route attack24, sheet menus/attack24
+02384	on a moving model, too distorted for the search: read in the shots of route attack24, sheet menus/attack24
+00197	flies past behind Taikobo in a few frames, too covered for the search: read in the shots of run en_pictures/00197_av11_001
+02595	on a model over a moving picture, too faint for the search: read in the shots of route enemy_wind
+02596	on a model over a moving picture, too faint for the search: read in the shots of route enemy_wind

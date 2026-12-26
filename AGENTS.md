@@ -8,6 +8,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Boxes:    `python -X utf8 tools/groups.py check` (width gate; group, pixels, lines per string in `tools/groups.py`, shots in `docs/boxes.tsv`). Batches: `python -X utf8 tools/batches.py` (split, check, merge, lint, fit; `fix FILE` changes single lines).
 - Redraws:  `python -X utf8 tools/gfx.py check|render [ID]` (code in `graphics/`). Reviews by codex: `tools/review.py batch|story|verdicts|fixes`. Speakers and branches of the script: `tools/flow.py [check]`; movie cue sheet: `tools/movies.py`. Translation proof: `tools/phase6.py`.
 - Tour:     `python -X utf8 tools/debug/tour.py av10_003 --rom marker=build/senkai_marker.cue` (`--keys`, `--inject`, `--poke`: `docs/re/debug.md`)
+- QA runs:  `python -X utf8 tools/debug/qa.py play|view|maps|movies|menus|left|japanese|sheets` (`docs/re/debug.md`, "QA runs"), `tools/debug/pictures.py`; proof: `tools/phase8.py`.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; new clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/senkai_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Skill script from any shell: `python -X utf8 tools/skill.py <script>.py <args>`

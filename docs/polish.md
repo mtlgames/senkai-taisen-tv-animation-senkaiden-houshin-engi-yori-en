@@ -242,3 +242,5 @@
 - [x] B01-22	Complete the opening narration	the Sennin World and the human world.
 - [x] B06-03	Awkward phrasing dulls Chokomei's theatrical farewell	What a fitting opponent for my grand finale!
 - [x] T19-03	战略 move sounds like physical movement	So you've made your move at last,
+- [x] AV01_03.01.0cca	Tea's location left implicit	On Kingo Island, Chokomei remodeled Bunchu's nap room without asking. This is the very tea he and Dakki had there one afternoon.[01][04]Bunchu was furious, but Chokomei, pacifist that he is, managed to calm him down, and it all ended well. It's the perfect tea for settling a quarrel.
+- [x] AV01_03.02.0ca1	Awkward question about standards	Easy for you to say, but how am I supposed to study? Who sets the standards for 'the aesthetics of battle'? Who decides what the answers are?

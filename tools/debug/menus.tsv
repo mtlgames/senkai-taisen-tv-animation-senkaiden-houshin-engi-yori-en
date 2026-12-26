@@ -21,16 +21,20 @@ browser_all	main_07	600 circle;200 circle;200 circle;200 cross;200 down;60 down;
 map_menu	av21_001	600 triangle;60 -;60 down;60 circle;150 -;60 cross;150 triangle;60 down;60 down;60 circle;100 square;60 select;60 start;60 l1;60 r1;60 -	INJECT='762100 0e0100 01000000 762100 070100 00000000 762100 000100 00000000 762100 2c0100 00000000 762100 010100 a0000000 762100 020100 b0010000 762100 030100 00000000 68 0500 0100 0000 17 0100 ff7f'	the menu on a map: equipment, items
 panel1-4	av21_001	560 -;(30 -)x12;(60 circle)x4	INJECT='762100280000 01000000 762100330000 $H000000 6d03002800 170100ff7f'	rules of the panel game, by opponent
 attack0-219	main_03	300 -;200 down;30 circle;60 circle;60 circle;(10 -)x90	POKE='1 80093A67 $H$H$H;60 80093A67 $H$H$H;200 80093A67 $H$H$H'	every special attack (the number is the skill's), for the words in some pictures
+enemy_wind	main_03	300 -;200 down;30 circle;60 circle;60 circle;1200 -;60 down;60 down;30 circle;60 circle;60 circle;(10 -)x90	POKE='1 80093A67 373737;60 80093A67 373737;200 80093A67 373737'	Totenkun's attack 55 from the other side, too (this test battle gives me both sides): "Peak gust" is only in that model
 fight_turns	av12_015	900 down;60 down;60 circle;400 circle;60 -;60 circle;(60 circle)x70	SWAP=skill_name,record | POKE='1300 800CF350 01000000;1300 800CF46C 09000000;1600 800CF350 01000000;1600 800CF46C 09000000;2000 800CF350 01000000;2000 800CF46C 09000000;3500 800CF350 01000000;3500 800CF46C 03000000'	a battle with a turn limit: its banners
 name	main_12	500 r2;30 r2;30 r2;60 start;60 circle;60 -;60 circle;100 -;100 start;60 circle;60 -;60 circle;(200 -)x4	POKE='1 80102F38 00000000;5 80102F38 00000000;20 80102F38 00000000;560 800F1710 82638281828b828b82890000;950 800F1710 8276827682768276827682760000'	the hero's name: a name that is taken, then another
 quiz	main_08	300 -;200 -;200 -;200 -;150 circle;150 circle;200 -;200 circle;200 -	WATCH=1	quiz
-quiz_all	main_08	300 -;(100 circle)x210	WATCH=1	the quiz to its end
+quiz_all	main_08	300 -;(100 circle)x107;(8 -)x45;(100 circle)x6	WATCH=1	the quiz to its end
 save	main_11	700 circle;200 circle;200 circle;200 circle;200 circle;200 -;200 circle;200 -	WATCH=1	save without a card file
 load	main_11	700 circle;200 circle;200 down;100 circle;200 circle;200 circle;200 -;200 -;60 -	sav=work/saves/case_max.mcd	save list with a save
 save_places	main_11	700 circle;200 circle;(100 down;100 up)x10	SWAP=save_place,save_list | sav=work/saves/case_max.mcd	names of places in the save list
 password	main_12	500 circle;60 r1;60 circle;60 l1;60 r2;60 circle;60 start;60 circle;200 -;200 circle;200 -	WATCH=1	password, wrong word
 chapters	main_13	700 down;60 down;60 circle;150 circle;150 circle;150 -;200 -;200 -	WATCH=1	chapter select
 credits	main_14	500 -;(100 -)x150	WATCH=1	the staff roll and what follows it
-reset	main_04	60 -;(60 -)x6	INJECT='6a 0000 21 00 00 00 00 17 0100 ff7f'	the picture before the return to the title
-mini0-3	av21_001	560 -;(80 -)x3;(60 circle;80 -)x8;(100 -)x6	INJECT='762100280000 $H000000 762100330000 01000000 6d03002800 170100ff7f'	the minigames: shooting, panels, shooting, Kakoten
+reset	av20_010	560 -;(60 -)x8	INJECT='6a a902 2100 00000000 00000000 00000000 00000000 17 0100 ff7f'	the picture before the return to the title
+movie	av21_001	560 -;(60 -)x8	INJECT='44 0000 14'	T/01, a small movie without subtitles: the credit line under the picture
+start0-3	av21_001	300 -;(12 -)x70	INJECT='762100280000 $H000000 762100330000 01000000 6d03002800 170100ff7f'	how the minigames begin: 3 2 1 Start!
+goal00	av21_001	560 -;(80 -)x10;(20 -)x90;(60 circle;30 -)x12	INJECT='762100280000 00000000 762100330000 01000000 6d03002800 170100ff7f' | POKE='1700 80144994 0100;1701 80147116 0000;1702 801470D8 14000000;1900 80144994 0100;2100 80144994 0100'	game 0, won: state 0x14 of the player object is the goal, 80144994 the win
+mini0-3	av21_001	560 -;(80 -)x3;(60 circle;80 -)x8;(100 -)x6;(150 -)x10;(40 -)x40;(150 -)x8;(60 circle;60 -)x6	INJECT='762100280000 $H000000 762100330000 01000000 6d03002800 170100ff7f'	the minigames: shooting, panels, shooting, Kakoten
 testmenu	main_18	600 -;200 circle;200 down;60 circle;200 -;200 -	WATCH=1	scenario test menu

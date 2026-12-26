@@ -28,6 +28,7 @@ BOX = {
     "say": Box(264, 3, last=248),
     "name": Box(110),
     "choice": Box(264),
+    "title_menu": Box(174),      # with its 99 px of leading spaces; the frame (asm/signs.asm) ends 177 px in
     "plaque": Box(60),           # 63 free (asm/signs.asm), centred in 60
     "caption": Box(264, 3),
     "narration": Box(264, 12),
@@ -91,6 +92,8 @@ def group(entry):
     box, ident = entry["box"], entry["id"]
     if box in PLAIN:
         return None
+    if ident in ("AV09_00.07.023b", "AV09_00.07.0257"):
+        return "title_menu"
     if box in WINDOWS:
         return WINDOWS[box]
     if box == "win0f_0":

@@ -22,6 +22,10 @@ except your one verdict file: no edits to the repo, no git, no subagents.
   at sheet scale. To measure one: `python -X utf8 $SKILL/scripts/inkbox.py SHOT.png x,y,w,h`.
 
 ## Judge
+The first part of an id says what the sheet shows: `text` = crops of the dialogue box with the name plate, one picture a
+page; `scenes` = whole frames; `maps` = place signs and the questions at doors; `menus` = one route through menus or a
+battle; `movies` = subtitles; `pictures` = redrawn graphics (whole screens, or the part of the screen around a word).
+
 An `issue` is any of:
 - Japanese still visible;
 - text overflowing a box, clipped by a frame, or running off screen;

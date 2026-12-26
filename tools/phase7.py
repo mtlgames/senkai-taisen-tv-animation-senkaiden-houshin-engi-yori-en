@@ -4,7 +4,8 @@
     check.py                 tests (on that build) and the text lint: control codes, glossary
     phase6.py                every line translated and inside its box, graphics, movies, story reviews
     writes                   the build changes the program only where listed here, the panel game only in its text and
-                             its renderer's first two instructions, and no file outside the text and graphics folders;
+                             its renderer's first two instructions, the battle models only in their redrawn pictures,
+                             and no file outside the text and graphics folders;
                              the audio track is the original's
     polish                   docs/polish.md has no open line
 """
@@ -13,9 +14,13 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+import numpy as np
+
+ROOT =Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import build  # noqa: E402
+import gfx  # noqa: E402
+import hmd  # noqa: E402
 import insert  # noqa: E402
 import textfmt  # noqa: E402
 
@@ -56,6 +61,8 @@ ASM = (
     (0x80065CDC, 0x80065CE4, "movie subtitles"),
     *((0x80086C1C + n * 0xA0 + at, 0x80086C1C + n * 0xA0 + at + 2, "plaque width")
       for n in range(12) for at in (0x08, 0x2C, 0x4C)),
+    *((row + at, row + at + size, "title menu width") for row in (0x8008CAA4, 0x8008CB04, 0x8008CB64)
+      for at, size in ((0x0C, 2), (0x22, 1))),
     (0x80087464, 0x80087468, "name box width"),
     (0x8009FE60, 0x800A1810, "stat label places"),
     (0x800AE4D0, 0x800AE678, "name box columns"),
@@ -90,8 +97,19 @@ def writes():
              if not any(i in r for r in text)]
     if stray:
         out.append(f"{name}: writes outside its text and renderer: {[hex(i) for i in stray[:8]]}")
+    gfx.modules()  # fills REDRAWS
+    for rel in hmd.FILES:
+        if (en / rel).is_file():
+            old = np.frombuffer((tree / rel).read_bytes(), np.uint8)
+            new = np.frombuffer((en / rel).read_bytes(), np.uint8)
+            allowed = np.zeros(len(old), bool)
+            for number, file, _, _, (at, w, h, _, _) in hmd.survey():
+                if file == rel and number + hmd.FIRST in gfx.REDRAWS:
+                    allowed[at:at + 2 * w * h] = True
+            if len(old) != len(new) or ((old != new) & ~allowed).any():
+                out.append(f"{rel}: writes outside its redrawn pictures")
     other = [rel for rel in sorted(p.relative_to(en).as_posix() for p in en.rglob("*") if p.is_file())
-             if rel not in (textfmt.EXE, name) and not rel.startswith(FOLDERS)]
+             if rel not in (textfmt.EXE, name, *hmd.FILES) and not rel.startswith(FOLDERS)]
     if other:
         out.append(f"changed files outside the text and graphics folders: {other}")
     if (ROOT / "build/senkai_en (Track 2).bin").read_bytes() != build.TRACK2.read_bytes():

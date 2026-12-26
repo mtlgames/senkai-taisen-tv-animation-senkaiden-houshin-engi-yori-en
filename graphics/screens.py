@@ -193,8 +193,9 @@ def attract_subtitle(tim):
         while source >= top:
             source, x = source - period, x + shift
         rgb[y] = np.roll(old[source], x, 0)
-    cover = gfx.text("~" + SUBTITLE + "~", NARROW, 16, spacing=0.4)
-    x, y = 160 - cover.shape[1] // 2, 220 - cover.shape[0] // 2
+    cover = gfx.text("~" + SUBTITLE + "~", NARROW, 14, spacing=0.4)
+    ink = np.flatnonzero(cover.max(1) > 0)
+    x, y = 160 - cover.shape[1] // 2, 218 - ink[0]  # the movie's picture covers everything down to row 215
     rgb = over(rgb, cover, x, y, (246, 248, 255), (40, 88, 216), 2)
     changed = np.abs(rgb - old).sum(2) > 0.5
     tim.px[changed] = rgb[changed].round().clip(0, 255).astype(np.uint8)

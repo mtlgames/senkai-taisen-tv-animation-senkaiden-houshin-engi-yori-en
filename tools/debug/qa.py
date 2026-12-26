@@ -45,6 +45,7 @@ BLOCK = 60  # strings a viewer boot shows, about 40 s
 # ones a route shows only in part (menus.tsv has the screen, not every state of it) are proofread in the dialogue box.
 VIEWED = ("say", "caption", "narration", "photo", "quiz", "battle_quote", "window2", "map_help", "pause", "choice",
           "save", "reward", "record", "skill_name", "skill_desc", "save_place", "item_name")
+UNSHOWN = ROOT / "docs/text_unshown.tsv"  # id, reason: strings no run can bring on the screen
 BOX_AREA = (0, 138, 320, 240)  # dialogue box with the name plate
 FRAME_AT = (160, 168)  # on the upper edge of the dialogue box
 CODES = re.compile(rb"\x1b[\x00-\x1f]|[\x00-\x1f]")
@@ -162,12 +163,14 @@ def left(a):
     total, missing = Counter(g for g, _ in texts), Counter(g for g, en in texts if (g, en) not in seen)
     for g, n in total.most_common():
         print(f"{g:15s}{n - missing[g]:6d} of {n:5d} shown")
-    print(f"{sum(missing.values())} of {len(texts)} distinct strings not shown")
+    waived = {line.split("\t")[0] for line in UNSHOWN.read_text(encoding="utf-8").splitlines()[1:]}
+    open_ = [key for key, ids in texts.items() if key not in seen and not waived & set(ids)]
+    print(f"{sum(missing.values())} of {len(texts)} distinct strings not shown, {len(open_)} of them not in "
+          f"{UNSHOWN.relative_to(ROOT).as_posix()}")
     if a.list:
-        for key, ids in texts.items():
-            if key not in seen:
-                print(key[0], ids[0], len(ids), json.dumps(key[1], ensure_ascii=False), sep="\t")
-    return 1 if missing else 0
+        for key in open_:
+            print(key[0], texts[key][0], len(texts[key]), json.dumps(key[1], ensure_ascii=False), sep="\t")
+    return 1 if open_ else 0
 
 
 def view(a):
@@ -365,9 +368,9 @@ def pack(folder, name, images, cols, rows):
 # routes of menus.tsv that page through one list: only this part of the frame, and only the shots that show a text
 MENU_CROPS = {"prep_all": ((0, 0, 320, 240), 2), "battle_names": ((0, 90, 320, 240), 1),
               "battle_items": ((0, 80, 160, 180), 1), "save_places": ((0, 60, 320, 160), 1)}
-MENU_LAST = {"card": 12, "list": 18}  # routes that end in one picture: the shot that has it
+MENU_LAST = {"card": 12, "list": 19}  # routes that end in one picture: the shot that has it
 ATTACKS = {"attack10": range(16, 50), "attack11": range(16, 50), "attack15": range(24, 36),
-           "attack24": range(14, 40)}  # the special attacks with words in the picture (graphics/battle.py), and when
+           "attack24": range(14, 40), "enemy_wind": range(24, 72)}  # the special attacks with words in the picture (graphics/battle.py), and when
 
 
 def menu_sheets(name, out):
@@ -435,7 +438,8 @@ def sheets(a):
     pack(out / "movies", "movie", [Image.open(p).convert("RGB").resize((640, 480), Image.NEAREST)
                                    for p in sorted((PLAY / "en_movies").glob("*/*-*.png"))], 2, 3)
     crops, frames, seen, looks = defaultdict(list), defaultdict(list), set(), []
-    for run in sorted((r for r in all_runs() if r.relative_to(PLAY).parts[0] in ("en", "en_view")), key=order):
+    played = ("en", "en_name", "en_view")  # en_name: the hero has the widest name
+    for run in sorted((r for r in all_runs() if r.relative_to(PLAY).parts[0] in played), key=order):
         viewer = run.parent.parent.name.endswith("_view")
         scene = "view" if viewer else re.sub(r"_s\d+$", "", run.name)
         if viewer:
@@ -476,7 +480,7 @@ def japanese(a):
     for run in all_runs():
         for shot, drawn in pages(run):
             for address, raw in drawn:
-                text = raw.decode("cp932", "replace")
+                text = raw.decode("cp932", "replace").replace("鶚", "")  # the heart sits on this character
                 if textfmt.JAPANESE.search(text):
                     found[text].append(f"{run.parent.name}/{run.name}/{shot}@{address:08x}")
     for text, where in sorted(found.items(), key=lambda kv: -len(kv[1])):

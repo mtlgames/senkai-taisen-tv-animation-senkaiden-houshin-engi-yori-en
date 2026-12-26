@@ -27,6 +27,7 @@ import vm  # noqa: E402
 OUT = ROOT / "work/qa/sheets/pictures"
 POINTS, CLOSE, ENOUGH = 200, 16, 0.45  # pixels compared; difference (0-255) of a match; share: a box may hide some
 QUICK = (197,)  # flies past in a few frames
+TIGHT = (15, 16, 64, 65, 69)  # sheets of the minigames: words that the game places apart stand close together
 WORD = 0.7  # correlation that counts as found, for the words of small pictures
 WAIVED = ROOT / "docs/pictures_unshown.tsv"  # id, reason: looked at in the render only
 
@@ -80,8 +81,11 @@ def look(ident, screens):
 def words(ident):
     """The parts of a small picture that were redrawn, one a word or a line of words: [(x, y, w, h)]."""
     tim = gfx.draw(ident)
+    if ident == 643:  # the names of the world map: signs of 16 x 40 without gaps
+        return [(x, y, 16, 40) for y in (0, 40) for x in range(0, 112 if y == 0 else 80, 16)]
     changed = (tim.px != tim.orig).reshape(*tim.px.shape[:2], -1).any(2).astype(np.uint8)
-    _, _, boxes, _ = cv2.connectedComponentsWithStats(cv2.dilate(changed, np.ones((5, 13), np.uint8)))
+    reach = (1, 7) if ident in TIGHT else (5, 13)
+    _, _, boxes, _ = cv2.connectedComponentsWithStats(cv2.dilate(changed, np.ones(reach, np.uint8)))
     return [(int(x), int(y), int(w), int(h)) for x, y, w, h, area in boxes[1:] if w >= 16 and h >= 9 and area > 150]
 
 
@@ -91,8 +95,12 @@ def find(ident, box, screens):
     tim, best = gfx.draw(ident), (0.0, -1, 0, 0)
     x, y, w, h = box
     tried = set()
-    for pal in range(1 if tim.pals is None else len(tim.pals)):
+    pals = range(1 if tim.pals is None else len(tim.pals))
+    subtracted = ident in range(1107, 1147)  # the Hoshin List draws white names as black ink on its paper
+    for pal in pals:
         new, old = (grey(tim.rgb(pal, px))[y:y + h, x:x + w] for px in (tim.px, tim.orig))
+        if subtracted:
+            new, old = 255 - new, 255 - old
         if new.std() < 12 or new.tobytes() in tried or len(tried) == 3:
             continue
         tried.add(new.tobytes())
@@ -188,10 +196,11 @@ def main():
     with ThreadPoolExecutor(8) as pool:
         found = dict(zip((r[0] for r in big), pool.map(lambda r: look(int(r[0]), screens), big)))
     OUT.mkdir(parents=True, exist_ok=True)
+    waived = {line.split("\t")[0] for line in WAIVED.read_text(encoding="utf-8").splitlines()[1:]}
     missing = 0
     for r in big:
         score, n, dx, dy = found[r[0]]
-        ok = score >= ENOUGH
+        ok = score >= ENOUGH or r[0] in waived
         missing += not ok
         if a.list or not ok:
             print("seen " if ok else "MISSING", r[0], f"{score:4.2f}", names[n].relative_to(qa.PLAY).as_posix() if n >= 0
@@ -200,7 +209,6 @@ def main():
                            for r in big if found[r[0]][0] >= ENOUGH], 2, 3)
     print(f"{len(big) - missing} of {len(big)} large pictures seen in {len(names)} shots")
     unseen = small_pictures(a, small, names, screens)
-    waived = {line.split("\t")[0]: line.split("\t")[1] for line in WAIVED.read_text(encoding="utf-8").splitlines()[1:]}
     unseen = [r for r in unseen if r[0] not in waived]
     for r in unseen:
         print("NO WORD SEEN", r[0], r[3], r[7][:60], sep="  ")

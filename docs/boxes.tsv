@@ -3,6 +3,7 @@
 say	px	264	work/qa/shots/boxes/say.png	3 lines of 264; the third ends before the button cursor, 248. Inserted names and rewards (0A) count
 name	px	110	work/qa/shots/boxes/say.png	name plate, grows with the text
 choice	px	264	work/qa/shots/boxes/choice.png	answers as lines inside the dialogue box
+title_menu	px	174	work/qa/shots/boxes/title_menu.png	the two lines of the title menu, moved to the middle by spaces
 plaque	px	60	work/qa/shots/boxes/choice_plaque.png	answers and place lists on small plaques; also the map menu (map_menu.png)
 caption	px	264	work/qa/shots/boxes/caption.png	short text from column 4 on; the inserter centres it again by width
 narration	px	264	work/qa/shots/boxes/narration.png	from column 1; up to 12 rows

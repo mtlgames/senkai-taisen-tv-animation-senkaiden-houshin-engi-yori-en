@@ -100,6 +100,9 @@ group kept, 6 letters for name and password, default "Sosho", the accepted name 
 (`asm/nameentry.asm`). The five passwords (pointers at `0x800AD564`) are "Staff", "Amity", "Lotus", "Crest" and
 "Meteor", full width in the program (`insert.PASSWORDS`): a player who knows the Japanese ones needs the README.
 
+The two characters `\m` in battle and quiz strings (`[\m]`) wait for a button, then the text goes on (handlers
+`0x80019898`, `0x8002E4E0`).
+
 Log strings (only handed to `printf`, or written like a log) carry box `debug` and are not translated
 (`textfmt.LOGS` names the ones the rules miss). u16 tables of character codes at `0xB43C0` and `0xB6F00` are not
 strings.

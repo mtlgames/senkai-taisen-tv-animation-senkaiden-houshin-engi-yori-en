@@ -55,3 +55,40 @@ Block offset 4 holds the slot title in Shift-JIS (chapter, play time, hero name)
 menu reads it back by position; what that menu shows is translated (`text.md`, "Save titles").
 Which variable is the chapter, a level or an item is not mapped yet; map it by diffing two game-written saves when
 the stress saves need it (phase 8).
+
+## QA runs (phase 8)
+
+`tools/debug/qa.py` plays the build by itself, `tools/debug/auto.lua` presses the buttons, takes a shot of every finished page
+and logs what is drawn (`DRAW address bytes`, from `draw_char` `0x80034FC4` and `draw_string_at` `0x80035B48`), so "was this
+line on the screen" is answered from the log, not from pictures. Order of a full round, about an hour with 9 emulators:
+
+    qa.py play --seeds 1,2      every scene twice (another seed takes other answers)
+    qa.py play av50_020 av50_008 av50_011 av51_005 av51_002 av52_001 av52_004 av62_019 av62_026 av70_044 --name en_name
+          --var "POKE='1 80103000 57575757575700;1 80103078 57575757575700;200 80103000 57575757575700;200 80103078 57575757575700'"
+    qa.py maps, movies, menus   place signs and doors; subtitles; the routes of menus.tsv
+    pictures.py --show          jumps to every redrawn scene picture
+    qa.py view                  what is still missing, in the game's own text box
+    qa.py left --list, qa.py japanese, pictures.py, qa.py sheets
+
+`menus.tsv` columns: name (`card1-7` = one route per number, `$N`/`$H` = the number, `$H` as two hex digits), scene, keys
+(`<frames to wait> <button or ->`, `(..)x9` repeats), extras joined by ` | `, note. Extras: `POKE='<frame> <address> <bytes>;..'`
+(every entry needs its own frame and address), `INJECT='<script bytes>'` written over the next text op, `SWAP=group,group`
+shows every string of these groups in turn (through the pointer tables, because descriptions are copied before they are
+drawn), `sav=FILE`.
+
+Script facts found on the way:
+- `44` plays a movie, `92` shows a character or picture, `8C` a background, `6C 0000 n` loads screen n, `6D 0300 2800` starts
+  the minigame in variable `0x28` against opponent `0x33`, `6A [n, ..]` runs a built-in program: 15 = name on the Hoshin List,
+  18 = chapter card (both read variable 50, `0x80102F38`), 26 = name or password screen, 33 = the picture before the title.
+- `main_12` asks for the hero's name when variable 50 is 0, else for a password. The accepted name lies at `0x80103000` and
+  `0x80103078`.
+- Variable 51 (`0x80102F3C`) not 0 or 1: the CG browser opens its full menu.
+- Entering a map needs its number in variable `0x100` and in the `68` instruction. Maps 21, 23, 25, 26 are isles to jump
+  between, 98 is the world map.
+- Screen 19 (a stone-throwing game, `EXE.00087c` to `0009a4`) and `main_01` (developers' test menu, reached only from the
+  test menu `main_18`) cannot be reached by a player; they are not drawn, or stay Japanese.
+- Fighter records: 64 bytes; behind the name at `0x80093A42` (Taikobo) HP, SP, then the skill slots at `0x80093A67`. The skill
+  table has 32 bytes a skill, name pointer first, skill 10 at `0x80095B84`; attacks 0 to 219. An attack loads three
+  models from `HMD0`/`HMD1` (`MODEL` lines of the log), other ones for the other side.
+- Sprite layouts are data: lists at `0x800ADFF4`, each piece 32 bytes (kind, repeat, u, v, w, h, dx, dy, attributes, palette).
+  The menu plaques were widened there (`asm/signs.asm`).

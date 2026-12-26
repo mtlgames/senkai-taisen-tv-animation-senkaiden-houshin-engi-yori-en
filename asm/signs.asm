@@ -134,7 +134,18 @@ isle_place:
     plaque_patch 10
     plaque_patch 11
 .endmacro
+; The small window of the title menu (Begin Hoshin, Resume Hoshin): three rows of a left end, three 16 px tiles and a
+; right end, 80 px wide in all. Now four tiles, and the left end stands 6 px further out: 96 px, 86 free.
+.macro title_frame, piece
+    .org piece + 0x0c
+    .halfword -46
+    .org piece + 0x22
+    .byte 4
+.endmacro
 .macro sign_patches
+    title_frame 0x8008caa4
+    title_frame 0x8008cb04
+    title_frame 0x8008cb64
     plaque_patches
     sign_site 0x8002ed1c, s3
     sign_frame 0x8002ed4c, s3

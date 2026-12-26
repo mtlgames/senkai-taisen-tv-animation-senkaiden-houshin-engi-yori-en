@@ -1,0 +1,32 @@
+id	reason
+AV01_00.02.0178	plaque behind a story flag; inside the 60 px gate, longer names of the same menu were seen
+AV01_00.07.0beb	plaque behind a story flag; inside the 60 px gate, longer names of the same menu were seen
+AV01_02.03.01a8	plaque behind a story flag; inside the 60 px gate, longer names of the same menu were seen
+AV01_03.02.17f9	plaque behind a story flag; inside the 60 px gate, longer names of the same menu were seen
+AV01_03.07.0406	plaque behind a story flag; inside the 60 px gate, longer names of the same menu were seen
+AV05_02.01.1491	plaque behind a story flag; inside the 60 px gate, longer names of the same menu were seen
+AV02_00.08.023e	speaker name behind a story flag; the box takes its width from the name, longer ones were seen
+AV06_01.11.0a12	speaker name behind a story flag; the box takes its width from the name, Capybara 1 and 2 were seen
+AV05_00.0b.057e	seen in the string viewer with the hero's name filled in; the log splits the line at the name
+AV05_00.14.180e	seen in the string viewer with the hero's name filled in; the log splits the line at the name
+AV09_00.02.0351	developers' test scene, no way in for a player
+AV09_00.02.0357	developers' test scene, no way in for a player
+AV09_00.05.0338	developers' test scene, no way in for a player
+AV09_00.05.0346	developers' test scene, no way in for a player
+AV09_00.05.0354	developers' test scene, no way in for a player
+AV09_00.05.0362	developers' test scene, no way in for a player
+EXE.00092c	stone-throwing game (screen 19) that nothing starts
+EXE.0009a4	stone-throwing game (screen 19) that nothing starts
+EXE.004b44	last turn of a battle with a turn limit; same banner as "%s turns left", which was seen and is longer
+EXE.0bf2c0	class of a fighter not met in the runs; same field and shorter than the classes seen
+EXE.0bf2d0	class of a fighter not met in the runs; same field and shorter than the classes seen
+EXE.0bf2e0	class of a fighter not met in the runs; same field and shorter than the classes seen
+EXE.0bf668	seen in the preparation screens; the log joins HP and SP to one word
+EXE.0bf670	seen in the preparation screens; the log joins HP and SP to one word
+AMAP.02.1f34	room entered with a story flag only; the sign takes its width from the text, longer ones were seen
+AMAP.08.1cde	room entered with a story flag only; the sign takes its width from the text, longer ones were seen
+AMAP.0e.1d86	room entered with a story flag only; the sign takes its width from the text, longer ones were seen
+MINIYZ.000318	rule of the panel game after a won round; drawn and measured by tests/test_miniyz.py
+MINIYZ.000340	rule of the panel game after a won round; drawn and measured by tests/test_miniyz.py
+MINIYZ.000364	rule of the panel game after a won round; drawn and measured by tests/test_miniyz.py
+MINIYZ.000388	rule of the panel game after a won round; drawn and measured by tests/test_miniyz.py
