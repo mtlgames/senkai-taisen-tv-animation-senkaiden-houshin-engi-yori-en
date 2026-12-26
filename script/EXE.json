@@ -2247,7 +2247,7 @@
   "id": "EXE.004b68",
   "box": "program",
   "jp": "仙力回復",
-  "en": "Restore SP"
+  "en": "Regain SP"
  },
  {
   "id": "EXE.004b74",
@@ -2853,7 +2853,7 @@
   "id": "EXE.005dfc",
   "box": "program",
   "jp": "烈破蒼尚寵児",
-  "en": "Reppa Sosho Choji"
+  "en": "Sosho"
  },
  {
   "id": "EXE.006130",

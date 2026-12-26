@@ -394,7 +394,7 @@ def menu_sheets(name, out):
     double = [(shot, image.resize((image.width * 2, image.height * 2), Image.NEAREST)) for shot, image in kept]
     if kind in MENU_LAST:
         return kind, [image for _, image in double]
-    rows = max(1, 1440 // (double[0][1].height + 4))
+    rows = max(1, 1456 // (double[0][1].height + 4))
     pack(out / "menus", name, [image for _, image in double], 2, rows)
     if twin.is_dir() and box == (0, 0, 320, 240):
         pairs = [Image.open(twin / shot).convert("RGB").resize((640, 480), Image.NEAREST) for shot, _ in double
@@ -426,7 +426,7 @@ def sheets(a):
     signs, asked, questions = [], [], set()
     for path in sorted((PLAY / "en_maps").glob("*/*.png")):
         image = Image.open(path).convert("RGB")
-        if path.stem.endswith("_ask"):
+        if path.stem.endswith(("_ask", "_no")):
             image = image.crop((0, 60, 320, 180))
             if image.tobytes() not in questions:
                 questions.add(image.tobytes())
@@ -480,7 +480,7 @@ def japanese(a):
     for run in all_runs():
         for shot, drawn in pages(run):
             for address, raw in drawn:
-                text = raw.decode("cp932", "replace").replace("鶚", "")  # the heart sits on this character
+                text = raw.decode("cp932", "replace").replace("鶚", "").replace("黜", "")  # heart and copyright sign
                 if textfmt.JAPANESE.search(text):
                     found[text].append(f"{run.parent.name}/{run.name}/{shot}@{address:08x}")
     for text, where in sorted(found.items(), key=lambda kv: -len(kv[1])):

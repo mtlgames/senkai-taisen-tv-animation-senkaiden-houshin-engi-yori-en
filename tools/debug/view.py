@@ -24,6 +24,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "tools"))
+import groups  # noqa: E402
 import insert  # noqa: E402
 import scripts  # noqa: E402
 import textfmt  # noqa: E402
@@ -88,7 +89,7 @@ def text(ident, tree):
         return textfmt.encode(ident.partition("=")[2]) + PAGE + b"\x1b\x00"
     if ":" not in ident:
         e = entry(ident)
-        return textfmt.encode(e["en"] or e["jp"]) + PAGE + b"\x1b\x00"
+        return textfmt.encode(groups.layout(e, e["en"]) or e["jp"]) + PAGE + b"\x1b\x00"
     name, offset = ident.rsplit(":", 1)
     offset = int(offset, 16)
     if SCENE.match(name):

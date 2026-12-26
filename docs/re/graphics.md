@@ -17,9 +17,16 @@
 ## Survey: every image with Japanese - `graphics.tsv`
 
 134 distinct images (`id` is timscan's; `copies` counts identical placements: patch them all). Kinds:
-`ui` 69, `title` 20, `sign-in-background` 15, `sfx` 5, `poster` 4, `other` 21. All 1,236 images were looked at, the
+`ui` 69, `title` 20, `sign-in-background` 15, `sfx` 5, `poster` 4, `other` 21 (the file has 23 more rows since, see below). All 1,236 images were looked at, the
 4-bit ones a second time by pixel index (phase 5): timscan draws the first palette only, and 00090 is nearly black in it.
 Readings come from small art and some are partial: re-read the zoomed PNG before redrawing.
+
+**A second look in phase 8** (codex, all 594 full pictures that were not listed) added 00205, the street outside the
+medicine shop, redrawn; and 00124 (a 封 seal) and 00347/00355 (an emblem on a robe), kept. 00139 (jar and shop signs) and
+00238 (banner, gate plaque) hold only strokes, like the ones of D15 below.
+
+A picture that lies in several files may load at another place of video memory, with other transparency bits, in each:
+the build writes pixels only (`gfx.put`). Copying the whole TIM broke the icons of the flying minigame.
 
 **The special attacks** were missed by that survey and found on screen in phase 8: the 3D models in `HMD/HMD0.BIN` and
 `HMD1.BIN` carry their own textures (Sony HMD "image primitives", uncompressed, format in `tools/hmd.py`), 1,180

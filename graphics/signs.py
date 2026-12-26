@@ -163,6 +163,21 @@ def medicine(tim):
     lay(tim, rgb, cleaned | letters, (cover, (28, 24, 28)), (citron, (70, 66, 66)))
 
 
+@redraw(205)
+def street(tim):
+    """The street outside it: 薬 on the hanging sign, 餅 on the food seller's plaque."""
+    board = [(587.5, 56), (600.5, 56), (600.5, 98), (587.5, 98)]
+    rgb, cleaned = face(tim, board, 10)
+    cover = word(tim, "Medicine", down([(588.5, 58), (599.5, 58), (599.5, 96), (588.5, 96)]), bold=0.7)
+    plaque = [(338.5, 67.5), (366, 60.5), (367.5, 72.5), (340, 78.5)]
+    region = inside(tim, plaque)
+    light = lum(rgb)
+    letters = gfx.grow(region & (light < np.percentile(light[region], 70) - 14), 1) & region
+    rgb = plane(rgb, region, letters)
+    food = word(tim, "Food", [(341, 68), (364, 62.2), (365.2, 71.8), (342.2, 77)], bold=0.7)
+    lay(tim, rgb, cleaned | letters, (cover, (10, 14, 18)), (food, (46, 8, 14)))
+
+
 # --- the market stalls
 
 @redraw(168)

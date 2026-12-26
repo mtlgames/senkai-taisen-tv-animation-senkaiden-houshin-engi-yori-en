@@ -9,6 +9,7 @@ import textwrap
 from pathlib import Path
 
 import font
+import groups
 import movies
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,7 +37,7 @@ def encode(line):
 
 
 def cue(row):
-    lines = textwrap.wrap(row["en"], movies.LINE)
+    lines = groups.pull_down(textwrap.wrap(row["en"], movies.LINE), lambda line, n: len(line) <= movies.LINE)
     assert 1 <= len(lines) <= movies.LINES, f"{row['id']}: {len(lines)} lines"
     out = struct.pack("<HHBB", int(float(row["from"]) * FPS) + 1, int(float(row["to"]) * FPS) + 1,
                       row["kind"] != "card", len(lines)) + b"".join(map(encode, lines))
@@ -45,7 +46,12 @@ def cue(row):
 
 def blob(exe):
     by_movie = {}
-    for row in movies.cues():
+    rows = movies.cues()
+    for row in rows:
+        if row["kind"] == "card" and any(
+                v["kind"] == "speech" and (v["file"], v["en"]) == (row["file"], row["en"])
+                and float(v["from"]) < float(row["to"]) and float(row["from"]) < float(v["to"]) for v in rows):
+            continue  # STR/B/15: a card and the voice say the same words at the same time
         if row["kind"] in ("speech", "song", "card"):
             by_movie.setdefault(row["file"], []).append(cue(row))
     movie_names = names(exe)

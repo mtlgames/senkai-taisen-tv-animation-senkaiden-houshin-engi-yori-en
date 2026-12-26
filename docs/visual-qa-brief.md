@@ -62,7 +62,23 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
     seals, the 泡 on a fish's sash (`docs/re/graphics.tsv`, rows marked "kept");
   - "Item 25", "WS Paope 3", "Test ..." and the like are the original's unused entries; some lists are shown with every
     entry in turn, so the same name may stand in all rows, and a description may not belong to the name beside it;
-  - in battles all three fighters may be Taikobo, with skills that are not theirs.
+  - in battles all three fighters may be Taikobo, with skills that are not theirs;
+  - `text/view_*` pages are drawn one by one by a viewer, outside the story: the name plate is often the one of an earlier
+    line or empty, menu buttons ("Talk", "Move") may stand over it, and a lone page may be blank. Judge only the text in
+    the box there;
+  - a hero may be called "WWWWWW" (the widest name a player can type), "Sosho" or "Hero" on the plate; a picture shown by
+    a test may have an empty name plate over part of it, and its words may be cropped at the tile's edge;
+  - `text/av20_*`: a black block with white specks behind the plate on a white backdrop, the same on the original disc;
+  - a sentence may run over two pages or two subtitles where the original breaks it, too (mostly at a comma), and dots
+    that come one group after the other ("Bunchu... ... ...") are timed pauses;
+  - an empty quiz box is caught between the question and its answers;
+  - the Hoshin List scroll lies on its side, as in the original; "No items" stands at the upper left of its list;
+  - the purple cursor on a map stands on the sign it has chosen; "Training Isle" is the isle, "Training Site" a place on it;
+    the sign "Castle: Area 2" does not exist in the game;
+  - battle menus slide in from the left edge; "Peak gust: 120 m/s _" has a blinking cursor; the frame's rows are thinned out
+    by the 3D engine; the word on the blue ball is split as "Goko-seki" to fit a round face, YUME-KOJI fills two bubbles;
+  - faded seal script on walls, spheres and floating stones, emblems and lettering on clothes, scribbles on far shop signs,
+    banners and jars that form no readable character: kept as art.
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:

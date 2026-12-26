@@ -37,6 +37,7 @@ BOX = {
     "pause": Box(264, 4),
     "map_help": Box(264, 3, last=248),
     "yesno": Box(78, size=12),
+    "door_yesno": Box(84),       # at the doors of the maps; the highlight of "No" lies 46 to 86 px in
     "place": Box(116, size=21),
     "map_prompt": Box(74),       # after the place name: 190 in all
     "record": Box(60, size=11),
@@ -48,7 +49,7 @@ BOX = {
     "item_desc": Box(96, 2, 16),
     "battle_command": Box(62),
     "battle_banner": Box(192, size=32),
-    "battle_label": Box(60),
+    "battle_label": Box(48),     # the popup's sprite: the frame is wider
     "stat": Box(24),
     "equip_head": Box(60),
     "equip_list": Box(72),
@@ -71,7 +72,7 @@ EXE = (
     (0x03FB4, 0x0454C, "item"), (0x045D4, 0x045EC, "battle_command"), (0x04B34, 0x04B50, "battle_banner"),
     (0x04B68, 0x04B68, "battle_label"), (0x05004, 0x05078, "equip_help"), (0x050DC, 0x050E8, "equip_head"),
     (0x050F4, 0x05104, "equip_list"), (0x05114, 0x05120, "equip_head"), (0x0519C, 0x0590C, "quiz"),
-    (0x05944, 0x05944, "save_place"), (0x05960, 0x05960, "map_prompt"), (0x05974, 0x05974, "yesno"),
+    (0x05944, 0x05944, "save_place"), (0x05960, 0x05960, "map_prompt"), (0x05974, 0x05974, "door_yesno"),
     (0x05AF8, 0x05AF8, "no_items"), (0x05B0C, 0x05B24, "entry_title"), (0x05B44, 0x05B5C, "entry_box"),
     (0x05B74, 0x05B74, "yesno"), (0x05B84, 0x05C0C, "reward"), (0x05DFC, 0x05DFC, "reward"),
     (0x06250, 0x06380, "save_place"), (0x06908, 0x06924, "save_list"), (0xBF2C0, 0xBF2E0, "class"),
@@ -84,7 +85,6 @@ INSERTED = {"[0a 0100050000]": 60, "[0a 0100000000]": 110}  # the widest hero na
 PRINTF = {"%s": 60, "%d": 18}
 SAVE_ROW = (12, 12, 84, 60, 42)  # save list row EXE.006908: file, chapter, place, hero, play time
 PAGE = "[04]"  # clears the box
-YESNO_SECOND = 36  # where the second answer starts: the highlight covers one half
 
 
 def group(entry):
@@ -119,6 +119,11 @@ def group(entry):
     return name
 
 
+def second_answer(entry):
+    """Where the second of two answers starts, in pixels: the highlight has a fixed place on each half."""
+    return font.CELL * entry["jp"].index("いいえ")
+
+
 def width(line):
     """Pixels of one line of English or marker text, codes included."""
     px = sum(INSERTED.get(t, 0) for t in textfmt.TOKEN.findall(line))
@@ -142,10 +147,10 @@ def problems(entry, en):
     box, out = BOX[name], []
     if name in ("map_prompt", "entry_box"):
         en = en.replace("%s", "")
-    if name == "yesno" and en:
+    if name in ("yesno", "door_yesno") and en:
         first, *rest = en.split()
-        if len(rest) != 1 or font.width(first + " ") > YESNO_SECOND:
-            return [f"needs two short words, one per half of {YESNO_SECOND} px"]
+        if len(rest) != 1 or font.width(first + " ") > second_answer(entry):
+            return [f"needs two short words, the first within {second_answer(entry)} px"]
         en = layout(entry, en)
     for page in pages(en):
         if len(page) > box.lines:
@@ -163,15 +168,60 @@ def problems(entry, en):
     return out
 
 
+def pull_down(lines, fits):
+    """The lines with no word alone on the last one: it gets the last word of the line above. A break that was made on
+    purpose (the word had room above) stays. fits(line, n) says whether a line fits as line n."""
+    *head, above, last = [""] * (2 - len(lines)) + [textfmt.TOKEN.sub(lambda m: m[0].replace(" ", "\0"), x) for x in lines]
+    rest, _, word = above.rpartition(" ")
+    n = len(lines) - 1
+    if len(last.split()) != 1 or not textfmt.TOKEN.sub("", last).strip() or not textfmt.TOKEN.sub("", rest).strip():
+        return lines
+    if fits(f"{above} {last}".replace("\0", " "), n - 1):
+        return [x.replace("\0", " ") for x in (*head, f"{above} {last}")] if above[-1].isalpha() and last[0].islower() else lines
+    if "[" in word.replace("[0a", "") or not fits(f"{word} {last}".replace("\0", " "), n):
+        return lines
+    return [x.replace("\0", " ") for x in (*head, rest, f"{word} {last}")]
+
+
+def even(entry, en):
+    """Wrapped text without a word alone on the last line of a page. Done here and not in script/: the breaks there are
+    the reviewed ones, and the same words stand on each page."""
+    name = group(entry)
+    if name not in ("say", "narration", "window2", "quiz", "item_desc"):
+        return en
+    box, nl = BOX[name], "[n]" if entry["box"] == "program" else "[nl]"
+
+    def fits(line, n):
+        room = box.last if box.last and n == box.lines - 1 else box.px
+        return width(line) <= room and not (box.size and len(textfmt.encode(line)) > box.size)
+
+    out = []
+    for page in en.split(PAGE):
+        body = page
+        while body.endswith(nl):
+            body = body[:-len(nl)]
+        out.append(nl.join(pull_down(body.split(nl), fits)) + page[len(body):])
+    return PAGE.join(out)
+
+
+def aim(before, word, jp, start):
+    """before + spaces + word, the word in the middle of the place where the Japanese one stood (`start` pixels in)."""
+    at = max(0, start + (font.CELL * len(jp) - font.width(word)) / 2)
+    gap = at - font.width(before)
+    wide = max(0, int(gap // font.CELL))  # full-width spaces: two bytes for 12 pixels, where bytes are counted
+    return before + "\u3000" * wide + " " * max(0, round((gap - wide * font.CELL) / font.width(" "))) + word
+
+
 def layout(entry, en):
     """The text as the inserter stores it: captions centred by their width, the second of two answers moved into its
-    half, description lines padded to the bytes at which the game cuts them."""
+    half, no word alone on a last line, description lines padded to the bytes at which the game cuts them."""
+    en = even(entry, en)
     name = group(entry)
-    if name == "yesno" and len(en.split()) == 2:
+    if name in ("yesno", "door_yesno") and len(en.split()) == 2:
         first, second = en.split()
-        while font.width(first) < YESNO_SECOND:
-            first += " "
-        return first + second
+        return aim(aim("", first, "はい", 0), second, "いいえ", second_answer(entry))
+    if name == "entry_side" or entry["id"] in ("S11.0954", "S11.0970"):  # "OK" in its cursor, "Save" in its frame
+        return aim("", en, entry["jp"], 0)
     if name == "caption":
         widest = max((width(line) for page in pages(en) for line in page), default=0)
         column = max(0, round((23 - widest / font.CELL) / 2))

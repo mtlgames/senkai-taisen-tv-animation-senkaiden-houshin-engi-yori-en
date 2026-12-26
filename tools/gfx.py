@@ -434,6 +434,16 @@ def apply(out, changed):
     return sorted(changed)
 
 
+def put(buf, off, data):
+    """The pixels of the TIM `data` over those of the TIM at buf[off]. That one keeps its header and palette: copies of a
+    picture in several files have their own places in video memory, and some their own transparency bits."""
+    start = 8 + (struct.unpack_from("<I", data, 8)[0] if data[4] & 8 else 0) + 12
+    own = off + 8 + (struct.unpack_from("<I", buf, off + 8)[0] if buf[off + 4] & 8 else 0) + 12
+    if own - off != start or buf[own - 4:own] != data[start - 4:start]:
+        raise ValueError(f"the picture at {off:#x} has another size than its copy")
+    buf[own:off + len(data)] = data[start:]
+
+
 def patch():
     """{relative path: bytes} of every file with a redrawn image."""
     modules()
@@ -451,7 +461,7 @@ def patch():
             buf = out.setdefault(rel, bytearray((TREE / rel).read_bytes()))
             if base is None:
                 for off, data in items[0].items():
-                    buf[off:off + len(data)] = data
+                    put(buf, off, data)
         jobs = [(rel, base, items) for (rel, base), items in edits.items() if base is not None]
         failed = []
         for rel, base, block, error in pool.map(archive_job,jobs):
@@ -478,7 +488,7 @@ def archive_job(job):
         p = base + struct.unpack_from("<I", buf, base + 16 + 4 * k)[0]
         raw = bytearray(prs.decompress(buf[p + 12:p + 12 + struct.unpack_from("<I", buf, p + 8)[0]]))
         for off, data in edits.items():
-            raw[off:off + len(data)] = data
+            put(raw, off, data)
         new[k] = bytes(raw)
     try:
         return rel, base, rebuild(buf, base, new), None

@@ -94,7 +94,7 @@ A cell may list several English forms separated by ` / `: the first is the norma
 | 瓊霄 | Keisho | | female, second | |
 | 碧霄 | Hekisho | | female, youngest | |
 | 魔家四将 | Maka Yonsho / Maka Four | | four brothers | |
-| 烈破蒼尚寵児 | Reppa Sosho Choji | | male; hero of route 5, only in this game; a rowdy | |
+| 烈破蒼尚寵児 | Reppa Sosho Choji / Sosho | | male; hero of route 5, only in this game; a rowdy; "Sosho" alone only as the default name (12 letters of room) | |
 | 蒼尚 | Sosho | | the same man, short | |
 | 泡天魚 | Hotengyo | | his spirit beast, a fish; speaks Kansai dialect | |
 | 魔礼青 | Mareisei | | male | |

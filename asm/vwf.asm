@@ -452,6 +452,28 @@ center_offset:
     jr      ra
     nop
 
+; "9 turns left", "Final turn", "... is stunned": the game makes the banner 6 pixels a byte wide, in tiles of 8, and
+; writes from its left edge. a0 = string: v0 = the bytes of a banner as wide as the drawn text.
+banner_length:
+    addiu   sp, sp, -0x18
+    sw      ra, 0x10(sp)
+    li      a1, 32
+    jal     center_offset
+    move    a2, zero
+    sll     v0, v0, 1
+    li      t0, 32 * 12 + 7
+    subu    t0, t0, v0              ; the width + 7
+    srl     t0, t0, 3
+    sll     t0, t0, 3
+    addiu   t0, t0, 5
+    li      t1, 43691               ; / 6 is * 43691 >> 18
+    multu   t0, t1
+    lw      ra, 0x10(sp)
+    mflo    v0
+    addiu   sp, sp, 0x18
+    jr      ra
+    srl     v0, v0, 18
+
 ; The script text loop's call: a0 = character, s0 = script context. English has about twice the letters of the
 ; Japanese, so a tick types two of them when both are ASCII.
 type_char:
@@ -640,6 +662,9 @@ draw_string_at:
     jal     center_offset
     move    a2, s1
     .fill 0x80046b8c - ., 0
+
+.org 0x80028290                     ; was strlen
+    jal     banner_length
 
 ; Script text: two letters a tick, and the centred-line collector takes single bytes.
 .org 0x80040900

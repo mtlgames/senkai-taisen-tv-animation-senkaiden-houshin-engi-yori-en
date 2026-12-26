@@ -33,6 +33,25 @@ class Redraws(unittest.TestCase):
     def test_every_surveyed_image_is_redrawn_or_kept(self):
         self.assertEqual(gfx.check(), 0)
 
+    def test_a_copy_keeps_its_own_place_in_video_memory(self):
+        gfx.modules()
+        moved = 0
+        for ident in (11, 14, 16, 64, 65):  # one picture, several files, each loading it somewhere else
+            new, spots = gfx.draw(ident).bytes(), gfx.places()[ident]
+            for rel, base, item, off in spots:
+                buf = (gfx.TREE / rel).read_bytes()
+                if base is not None:
+                    p = base + struct.unpack_from("<I", buf, base + 16 + 4 * item)[0]
+                    buf = prs.decompress(buf[p + 12:p + 12 + struct.unpack_from("<I", buf, p + 8)[0]])
+                out = bytearray(buf)
+                gfx.put(out, off, new)
+                a, b, want = gfx.Tim(buf[off:]), gfx.Tim(bytes(out[off:])), gfx.Tim(new)
+                self.assertEqual((a.head, a.clut, a.pix_head), (b.head, b.clut, b.pix_head))
+                self.assertTrue((b.px == want.px).all())
+                self.assertEqual((buf[:off], len(buf)), (bytes(out[:off]), len(out)))
+                moved += b.pix_head != want.pix_head
+        self.assertGreater(moved, 0)
+
     def test_untouched_image_is_byte_identical(self):
         for row in gfx.survey():
             ident = int(row["id"])

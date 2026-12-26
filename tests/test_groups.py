@@ -38,14 +38,29 @@ class Groups(unittest.TestCase):
         self.assertEqual(len(groups.problems(say, "One[nl]Two[nl]Three[nl]Four")), 1)
         hero = "[0a 0100050000]"
         self.assertEqual(groups.width(hero + "ab"), groups.INSERTED[hero] + groups.width("ab"))
-        yesno = entry("yesno")
+        door = dict(entry("program", "はい　　いいえ"), id="EXE.005974")
+        self.assertEqual(groups.problems(door, "Yes No"), [])
+        self.assertIn(groups.font.width(groups.layout(door, "Yes No")[:-2]), range(58, 62))  # mid いいえ: 48 + 18 px
+        yesno = entry("yesno", "はい　いいえ")
         self.assertEqual(groups.problems(yesno, "Yes No"), [])
         self.assertTrue(groups.problems(yesno, "Certainly No"))
         self.assertTrue(groups.problems(yesno, "Yes"))
         stored = groups.layout(yesno, "Yes No")
-        self.assertLessEqual(len(stored), 12)
-        self.assertIn(groups.font.width(stored[:-2]), range(36, 39))
+        self.assertLessEqual(len(textfmt.encode(stored)), 12)
+        self.assertIn(groups.font.width(stored[:-2]), range(46, 50))
+        self.assertEqual(groups.layout({"id": "EXE.0bf76c", "box": "program", "jp": "決定"}, "OK"), "  OK")
         self.assertTrue(groups.problems(entry("place"), "x" * 22))
+
+    def test_no_word_alone_on_a_last_line(self):
+        say = {"id": "AV01_00.00.0010", "box": "say", "jp": "あ"}
+        cases = {
+            "Fugen, is it? My, I've landed an unexpectedly big[nl]one...": "Fugen, is it? My, I've landed an unexpectedly[nl]big one...",
+            "What?[nl]Dakki!!": "What?[nl]Dakki!!",  # a break on purpose
+            "One.[01][04]Two.": "One.[01][04]Two.",
+            "Dakki!!": "Dakki!!",
+        }
+        for en, want in cases.items():
+            self.assertEqual(groups.layout(say, en), want)
 
     def test_layout(self):
         caption = entry("win0f_0", "[06 050009000500]霊穴付近の小川")

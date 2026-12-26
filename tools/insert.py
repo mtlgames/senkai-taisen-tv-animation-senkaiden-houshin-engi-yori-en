@@ -160,6 +160,14 @@ ROLL = 0x13A  # S14: the stream the staff roll reads; two u16 at 0x136 point int
 ROLL_CARD = (0xDC, 0xDE, 0x126)  # the card before it: the u16 that points at its text, the text, the code behind
 
 
+COPYRIGHT = "黜"  # the font has the copyright sign in this place
+
+
+def narrow(text):
+    """Full-width Latin letters, digits and spaces as plain ones."""
+    return "".join(" " if c == "\u3000" else chr(ord(c) - 0xFEE0) if "！" <= c <= "～" else c for c in text)
+
+
 def staff_roll(b, spans, texts, report):
     """S14: the lines are read one behind the other (0x800340C0): a NUL string up to the next even offset from its
     start, `0D 00` a blank line, `0E n` the next section, an empty string the end. So the whole stream is written
@@ -169,7 +177,7 @@ def staff_roll(b, spans, texts, report):
     at, text, behind = ROLL_CARD
     if texts.get(ids.get(text)):
         out[at:at + 2] = len(out).to_bytes(2, "little")
-        out += textfmt.encode(texts[ids[text]]) + END
+        out += textfmt.encode(texts[ids[text]]).replace(b"(C) ", COPYRIGHT.encode("cp932")) + END
         out[text:text + 5] = b"\x2a\x01\x00" + behind.to_bytes(2, "little")  # what 1B 00 returns to: go on there
     out += bytes(len(out) % 2)
     new, moved, p = bytearray(), {}, ROLL
@@ -185,6 +193,8 @@ def staff_roll(b, spans, texts, report):
         raw = b[p:end].rstrip(b"\0")
         if texts.get(ids.get(p)):
             raw = textfmt.encode(texts[ids[p]])
+        elif texts and not textfmt.JAPANESE.search(raw.decode("cp932").replace(COPYRIGHT, "")):
+            raw = narrow(raw.decode("cp932")).encode("cp932")  # names in full-width Latin letters, not in script/
         new += raw + bytes(2 + len(raw) % 2)
         p = end + 2
     for at in (0x136, 0x138):

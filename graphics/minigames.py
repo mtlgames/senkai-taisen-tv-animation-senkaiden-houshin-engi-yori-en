@@ -239,7 +239,7 @@ def small(tim, string, width, cx, cy):
 def results(tim, ident):
     banner(tim, 0, 64, "GOAL!")
     tim.fill((128, 64, 204, 81), 0)
-    small(tim, "Try again?", 70, 165, 73)
+    small(tim, "Try again?", 66, 162, 73)  # the original's ink is centred there, too
     tim.fill((180, 81, 256, 98), 0)
     small(tim, "Yes", 27, 196, 89)
     small(tim, "No", 34, 237, 89)

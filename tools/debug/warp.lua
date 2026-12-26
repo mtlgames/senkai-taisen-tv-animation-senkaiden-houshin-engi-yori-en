@@ -163,8 +163,12 @@ if target and MAP_POINTS then
       L.shot(p[1])
       L.press("circle", 6)
       step, due = 2, f + 90
-    else
+    elseif step == 2 and n == 1 then  -- once a map: the second answer under the highlight
       L.shot(p[1] .. "_ask")
+      L.press("right", 6)
+      step, due = 3, f + 40
+    else
+      L.shot(p[1] .. (step == 3 and "_no" or "_ask"))
       L.press("cross", 6)
       step, due = 0, f + 80
     end

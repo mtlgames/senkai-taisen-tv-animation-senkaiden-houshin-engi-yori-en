@@ -11,6 +11,7 @@ window2	px	264	work/qa/shots/boxes/window2.png	dialogue without a frame, 3 lines
 photo	px	264	work/qa/shots/boxes/photo_caption.png	captions of the CG browser and its list (photo_menu.png)
 pause	px	264	work/qa/shots/boxes/pause.png	pause and movie test lines
 map_help	px	264	work/qa/shots/boxes/map_help.png	3 lines, the third 248
+door_yesno	px	84	work/qa/shots/boxes/door_yesno.png	question at a map door: the highlight of the second answer lies 46 to 86 px in
 yesno	px	78	work/qa/shots/boxes/yesno.png	two halves of about 40 px: the second answer starts at 36; map field of 12 bytes
 place	px	116	work/qa/shots/boxes/place.png	sign on the maps: at most 21 bytes (frame of 4 segments)
 map_prompt	px	74	work/qa/shots/boxes/map_prompt.png	place name and question on one centred line of 190
@@ -23,7 +24,7 @@ item_name	px	82	work/qa/shots/boxes/battle_items_wide.png	list in battle
 item_desc	px	96	work/qa/shots/boxes/battle_items.png	cut every 16 bytes, 2 lines: the inserter pads the lines
 battle_command	px	62	work/qa/shots/boxes/battle_menu.png	battle menu
 battle_banner	px	192	work/qa/shots/boxes/battle_banner.png	frame follows the byte length
-battle_label	px	60	work/qa/shots/boxes/battle_label.png	above a fighter
+battle_label	px	48	work/qa/shots/boxes/battle_label.png	above a fighter
 stat	px	24	work/qa/shots/boxes/equipment.png	before the number
 equip_head	px	60	work/qa/shots/boxes/equipment2.png	headers and empty slots
 equip_list	px	72	work/qa/shots/boxes/equipment2.png	header of the third column

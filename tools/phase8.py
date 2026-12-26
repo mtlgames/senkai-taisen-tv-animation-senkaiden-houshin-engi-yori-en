@@ -17,15 +17,21 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PY = [sys.executable, "-X", "utf8"]
 SKILL = PY + ["tools/skill.py"]
-MENUS = "work/qa/play/en_menus/"
-CENTRED = ()  # (shot under work/qa/play/en_menus, box)
+RUNS = "work/qa/play/"
+WHITE = ("--ink", "255,255,255")
+CENTRED = (  # (shot, insides of the boxes, how to tell the ink): the middle of the text within 2 px of the box's middle
+    ("en_menus/card01/key12.png", "10,44,300,32", "10,100,300,36"),                                 # chapter card
+    ("en_menus/map_menu/key02.png", "22,21,70,15", "22,45,70,15", "22,69,70,15", *WHITE),           # plaques
+    ("en_maps/map_01/02.png", "118,22,84,20", *WHITE),                                              # place sign
+    ("en_maps/map_01/02_ask.png", "70,28,180,20", *WHITE),                                          # question at a door
+)
 STEPS = {
     "smoke": SKILL + ["emu.py", "build/senkai_en.cue", "--out", "work/qa/smoke", "--route", "tools/routes/boot.txt",
                       "--smoke"],
     "left": PY + ["tools/debug/qa.py", "left"],
     "japanese": PY + ["tools/debug/qa.py", "japanese"],
     "pictures": PY + ["tools/debug/pictures.py"],
-    **{f"centred {shot}": SKILL + ["inkbox.py", MENUS + shot, *box] for shot, *box in CENTRED},
+    **{f"centred {shot}": SKILL + ["inkbox.py", RUNS + shot, *box, "--tol", "4"] for shot, *box in CENTRED},
     "verdicts": SKILL + ["qa_gate.py", "check", "work/qa/manifest.tsv", "work/qa/verdicts"],
 }
 

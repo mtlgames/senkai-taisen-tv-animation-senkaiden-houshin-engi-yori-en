@@ -28,6 +28,7 @@ LOAD = textfmt.EXE_BASE  # address of file offset 0
 # what asm/*.asm may write in the program: addresses, end excluded
 ASM = (
     (0x800198CC, 0x800198DC, "battle message counters"),
+    (0x80028290, 0x80028294, "width of the turns banner"),
     (0x8002DDD4, 0x8002DDE4, "battle message counters"),
     (0x8002E514, 0x8002E524, "battle message counters"),
     (0x8002ED1C, 0x8002ED30, "sign width"),

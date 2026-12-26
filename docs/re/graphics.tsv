@@ -15,11 +15,13 @@ id	kind	text	file	offset	size	copies	en
 00066	ui	時刻	MINISP/TIM/SYS01.BIN	0x0:2+0x0	48x48	3	Time
 00069	ui	到着 / 再挑戦? はい いいえ / 制覇! 完璧! / 生命力のMAX / 仙力のMAX	MINISP/TIM/SYS03.BIN	0x0:0+0x0	256x256	1	Goal! / Try again? Yes No / Cleared! / Perfect! / Max HP / Max SP (Level Up! and the numbers stay)
 00090	ui	時間 / 正解枚数 (panel game; nearly black in its first palette)	MINIYZ/TIM/SYSTEM/MGP_YZ.TIM	0x0	256x256	1	Time / Hits
+00124	sign-in-background	封	SCP/1/AV01_00.BIN	0x3000:29+0x0	336x256	1	kept: one-character seal carved in the rock (the seal of the Hoshin Project)
 00126	sign-in-background	gate plaque	SCP/1/AV01_00.BIN	0xad000:0+0x0	320x240	6	Choka (gate plaque)
 00153	sign-in-background	gate plaque	SCP/1/AV01_00.BIN	0x1e8000:0+0x0	320x240	3	Palace (gate plaque)
 00168	sign-in-background	shop signs; far white banner at 198,66: strokes, no character	SCP/1/AV01_00.BIN	0x2f4000:0+0x0	320x240	1	Grain / Pottery / Welcome Hall / Sale (stall signs); the banner kept: decoration
 00169	sign-in-background	井村 (banner)	SCP/1/AV01_00.BIN	0x2f4000:2+0x0	320x240	2	Donmuraya (banner)
 00197	sfx	風	SCP/1/AV01_01.BIN	0x2000:10+0x0	320x240	4	Whoosh
+00205	sign-in-background	薬 (hanging sign) / 餅 or 飯 (red plaque); red banner, jar labels and the far white sign: brush strokes, no character	SCP/1/AV01_01.BIN	0xfc000:0+0x0	640x240	8	Medicine (hanging sign) / Food (red plaque); the strokes kept: decoration
 00208	sign-in-background	medicine-shop plaque; big jar 佛手; small jars and the left sign: brush strokes, no character	SCP/1/AV01_01.BIN	0x16f000:0+0x0	320x240	9	Medicine (shop plaque) / Citron (big jar); the strokes kept: decoration
 00254	other	(collar patch, about 5 characters)	SCP/1/AV01_02.BIN	0x3a2000:8+0x0	320x240	3	kept: costume emblem, drawn art
 00257	sign-in-background	日入酉 / 鶏鳴丑 / ...如	SCP/1/AV01_03.BIN	0x2800:3+0x0	336x256	53	kept: decorative seal script running over a distorted sphere
@@ -34,6 +36,7 @@ id	kind	text	file	offset	size	copies	en
 00316	other	當 (lower part cut off)	SCP/2/AV02_00.BIN	0x1cb000:6+0x0	320x240	4	kept: costume emblem, drawn art
 00334	sign-in-background	山華堂; plaques on the gate and the hill temple: a few pixels, no character	SCP/2/AV02_01.BIN	0x3f800:0+0x0	336x256	2	Sankado (shop sign); the far plaques kept: decoration
 00343	sign-in-background	祝開通! 雛還洞 (banner and stall signs)	SCP/2/AV02_01.BIN	0xed800:8+0x0	336x256	3	Now open! Suiren Cave (banner) / Doko Mochi (stall) / Sankado's own Doko Mochi (stand) / Suiren 8km (post)
+00347	other	當 (?)	SCP/2/AV02_02.BIN	0x1800:3+0x0	320x240	3	kept: the emblem on a woman's bodice, part of the costume (as on 00355)
 00348	poster	第1回 妲己影武者コンテスト	SCP/2/AV02_02.BIN	0x39800:3+0x0	324x240	3	1st Empress Dakki Body Double Contest / Why don't YOU become Dakki-sama's double? / I'll be waiting♥ / Win it all: GO to Choka!! / Date: Yin Calendar, O/O / Special stage at Rindo Pass
 00349	sign-in-background	井村 (banner)	SCP/2/AV02_02.BIN	0xc0000:2+0x0	320x240	2	Donmuraya (banner)
 00431	sfx	ウズウズ	SCP/3/AV03_00.BIN	0x3ac800:5+0x0	320x240	4	Itch itch
