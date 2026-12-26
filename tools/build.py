@@ -91,6 +91,7 @@ def renderer(out):
     """The program with the proportional renderer (asm/vwf.asm); returns its bytes. Builds of several kinds may run
     side by side, but the paths in vwf.asm are fixed: one at a time through this step."""
     import font
+    import subs
     out.mkdir(parents=True, exist_ok=True)
     lock = out / "lock"
     for _ in range(600):
@@ -103,6 +104,7 @@ def renderer(out):
         sys.exit(f"{lock} stays: no other build running? Delete it.")
     try:
         font.write(out)
+        subs.write(out, (TREE / "SLPS_027.36").read_bytes())
         run([tool("armips", "armips"), "asm/vwf.asm", "-erroronwarning", "-root", ROOT])
         return (out / "SLPS_027.36").read_bytes()
     finally:

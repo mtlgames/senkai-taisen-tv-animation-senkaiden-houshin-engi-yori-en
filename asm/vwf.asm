@@ -710,4 +710,6 @@ draw_string_at:
     stat_labels 0x800a0a00
     stat_labels 0x800a15a0
 
+.include "asm/subs.asm"
+
 .close
