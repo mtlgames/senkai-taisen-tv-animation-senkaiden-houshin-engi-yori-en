@@ -1,7 +1,7 @@
 # Senkai Taisen: TV Animation Senkaiden Houshin Engi yori English translation
 
 Unofficial English fan translation of **Senkai Taisen: TV Animation Senkaiden Houshin Engi yori** (PlayStation, Bandai,
-2000): the source text and tools that build the patch. **Work in progress: no patch yet.**
+2000): the source text and tools that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
 no game data you can play; you need your own dump of the Japanese game.
@@ -13,13 +13,21 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue and story | Translated |
+| Menus, items, skills, maps, battles, quizzes, system messages | Translated |
+| Title screen and graphics with text | Translated; the framed logo 仙界大戦, emblems and talisman script stay as art |
+| Name and password entry | Latin letters, up to 6 |
+| Movies: voices, songs, written cards | English subtitles; the voices stay Japanese |
+| Staff roll | Translated |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Passwords (the Japanese ones are replaced): 羊飼いの杖 `Staff`, 友好の証し `Amity`, 蓮の花ビラ `Lotus`, 黄家の紋章
+`Crest`, 流星のかけら `Meteor`.
+
+The patch applies to Track 1 of the dump below; the instructions come with it (`docs/release/README.md`). Tested in
+the PCSX-Redux emulator, not on a console. Start from a cold boot: savestates made on the Japanese disc keep its text.
+
+Known limits: the movie subtitles were taken down with speech recognition and readings of some staff names are not
+documented, so both may hold mistakes; see [Issues](../../issues).
 
 ## What's here
 
@@ -51,6 +59,9 @@ python -X utf8 tools/build.py                          # -> build/senkai_en.cue 
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
+The release zip (patch + README) is made by `python -X utf8 tools/release.py --version X.Y` after a QA round
+(`docs/re/debug.md`); it needs xdelta3 in `tools/xdelta3/` and the PCSX-Redux setup of `AGENTS.md`.
+
 ## Support
 
 If you enjoy this translation, you can support my work on Ko-fi:
@@ -60,7 +71,7 @@ If you enjoy this translation, you can support my work on Ko-fi:
 ## Licence
 
 Tools and English translation: MIT. The original Japanese text in `script/` belongs to its rights holders and is included
-only so the translation can be checked against it. The game is (c) Tsutomu Anno, Ryu Fujisaki / Shueisha, TV Tokyo,
+only so the translation can be checked against it. The game is (c) Tsutomu Ano, Ryu Fujisaki / Shueisha, TV Tokyo,
 Hoshin Project 1999, (c) Bandai 2000; this project is not affiliated with them. Do not share patched ROMs.
 
 The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.

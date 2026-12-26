@@ -38,3 +38,5 @@
 - references/pipeline.md (Marker): a game that copies a default name with a fixed number of loads (13 bytes here) cuts a longer English one without an end mark. Look for block copies of short strings, not only for pointers.
 - references/emulator-qa.md (Visual QA): pages drawn by a string viewer keep the last name plate; tell the reviewer in the brief, or a third of the findings are about it.
 - scripts/vqa.py: codex, asked to look at images only, left a picture (`in_memory.png`) in the repo root: check `git status` after a round.
+- references/emulator-qa.md (Visual QA): descenders cut by a sprite one row too short passed two rounds of sheet reviewers; playtesters saw it. Stress words with g, j, y in every box, or check the sprites' heights against the font's rows.
+- assets/release.py: a CD with several tracks has one .cue, not one per .bin: the QA manifests name `build/x.cue` while BUILT is the data track, so tour() needs the cue in its list of accepted names.

@@ -125,7 +125,7 @@ id	kind	text	file	offset	size	copies	en
 01144	ui	董天君	TIM/S05.BIN	0x0:40+0x0	32x110	1	Totenkun
 01145	ui	黒麒麟	TIM/S05.BIN	0x0:41+0x0	32x110	1	Kokukirin
 01146	ui	呂岳	TIM/S05.BIN	0x0:42+0x0	32x110	1	Ryogaku
-01147	ui	戦闘準備 / 装備変更 / 敵の技量 / 戦闘開始	TIM/S06.BIN	0x0:0+0x0	256x256	1	Battle Preparation / Change Equipment / Enemy Skills / Start Battle
+01147	ui	戦闘準備 / 装備変更 / 敵の技量 / 戦闘開始	TIM/S06.BIN	0x0:0+0x0	256x256	1	Battle Preparation / Change Equipment / Enemy Stats / Start Battle
 01148	ui	地 水 火 風 体 / 宝 術 霊 / 防 具 能 武 技 / 一 二 三 / 命 仙 / 攻	TIM/S06.BIN	0x0:1+0x0	256x256	1	地水火風体 = pictograms mountain, drop, flame, swirl, body / the round icons = pictograms by meaning: 宝 gem, 術 star, 霊 paw, 防 shield, 具 ring, 能 up arrow, 武 sword, 技 fist / 一二三 = 1 2 3 / 命 仙 = HP SP / 攻 防 = Atk Def
 01214	ui	終了	TIM/S08.BIN	0x0:11+0x0	128x48	1	The End
 01216	other	(collar patch, about 5 characters)	TIM/S09.BIN	0x0:1+0x0	320x240	1	kept: costume emblem, drawn art

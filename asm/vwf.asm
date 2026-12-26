@@ -740,4 +740,6 @@ draw_string_at:
     name_entry_patches
     sign_patches
 
+.include "work/gen/textheight.asm"       ; 13 rows for the text sprites (tools/textheight.py)
+
 .close

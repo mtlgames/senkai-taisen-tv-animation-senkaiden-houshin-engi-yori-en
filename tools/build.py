@@ -94,6 +94,7 @@ def renderer(out):
     import font
     import savelist
     import subs
+    import textheight
     out.mkdir(parents=True, exist_ok=True)
     lock = out / "lock"
     for _ in range(600):
@@ -106,7 +107,7 @@ def renderer(out):
         sys.exit(f"{lock} stays: no other build running? Delete it.")
     try:
         font.write(out)
-        for module in (subs, savelist):
+        for module in (subs, savelist, textheight):
             module.write(out, (TREE / "SLPS_027.36").read_bytes())
         run([tool("armips", "armips"), "asm/vwf.asm", "-erroronwarning", "-root", ROOT])
         return (out / "SLPS_027.36").read_bytes()

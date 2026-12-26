@@ -245,3 +245,18 @@
 - [x] AV01_03.01.0cca	Tea's location left implicit	On Kingo Island, Chokomei remodeled Bunchu's nap room without asking. This is the very tea he and Dakki had there one afternoon.[01][04]Bunchu was furious, but Chokomei, pacifist that he is, managed to calm him down, and it all ended well. It's the perfect tea for settling a quarrel.
 - [x] AV01_03.02.0ca1	Awkward question about standards	Easy for you to say, but how am I supposed to study? Who sets the standards for 'the aesthetics of battle'? Who decides what the answers are?
 - [x] AV01_03.04.0454	Clumsy caramel advertising gag	Yeah. Rice crackers. Those caramels that get you around the world on a single piece. Chocolate buns. That's all Madonna ever eats.[01][04]With mouth ulcers, too. That's just gonna make 'em worse...
+- [x] AV01_00.00.1961	Awkward phrasing obscures Shinkohyo's self-interest	But of course! Like Dakki, I find the present state of affairs quite profitable.
+- [x] AV01_00.12.0603	Redundant offer sounds uncharacteristically hesitant	I know about him. Would you care to hear what I know?
+- [x] AV01_00.08.19bd	Unnatural exclamation weakens Taikobo's wounded pride	How could I have slipped up like that...!! Me, of all people! It wasn't supposed to go like thiiis...
+- [x] AV01_03.07.0406	Glossary reserves The Project for plaques	Hoshin Project
+- [x] AMAP.1a.22fe	Missing possessive used for other characters' islands	Otenkun's Isle
+- [x] AV01_00.11.0c2e	Softens the joke about planning in his sleep	I was waiting for you. What do you say, Buseio? Will you join forces with me? I thought it over in my sleep...[01][04]We shall ally with Seiki, whose lord, Sho Ki, is famed for his wisdom. Once he brings down Yin, we shall found a new, peaceful nation in its place.[01][04]But our foe is Dakki. As you said, I can do nothing about her alone. I need companions with strong wills and strong arms.
+- [x] AV04_00.01.0cb5	Awkward phrasing weakens the love setup	Kee-heeheehee... Such love between father and son. How touching. Be sure to get along in the next world, too.
+- [x] AV04_00.08.08f4	Awkward phrasing weakens the love setup	Kee-heeheehee... Such love between father and son. How touching. Be sure to get along in the next world, too.
+- [x] AV04_01.09.0563	King Chu's plea sounds unnatural	Come back to me, Buseio. I will do anything to make amends...
+- [x] AV04_02.04.043c	Awkward opening fragment	...You're young, Tenka Ko, but you handle a sword well. I never thought you'd be this good... I underestimated you.
+- [x] AV04_02.03.0819	Tenka's second demand loses its anger	Aah, what're ya doing!? That wasn't the deal!! Stop it! Damn it, make it stop!!
+- [x] AV04_03.06.0673	Awkward reply to indecision	Oh, still can't decide? All right. Give me a shout when you've made up your mind.
+- [x] AV04_03.03.0f06	Loses the verbal setup for Hiko's retort	Damn... How could I, of all people... It seems I expected far too easy a victory, Buseio!! We'll finish this another time!!
+- [x] AV04_03.03.0f93	Restore the echo of Yoshin's underestimation	Oh, sure, go right ahead... Did ya think I'd say that!? I ain't lettin' you off that easy!! Tenka, Tensho, after him!!
+- [x] AMAP.1a.22fe	Inconsistent possessive on named islands	Otenkun's Isle

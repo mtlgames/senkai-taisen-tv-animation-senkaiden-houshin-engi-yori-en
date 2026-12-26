@@ -23,6 +23,7 @@ import gfx  # noqa: E402
 import hmd  # noqa: E402
 import insert  # noqa: E402
 import textfmt  # noqa: E402
+import textheight  # noqa: E402
 
 LOAD = textfmt.EXE_BASE  # address of file offset 0
 # what asm/*.asm may write in the program: addresses, end excluded
@@ -66,6 +67,8 @@ ASM = (
       for at, size in ((0x0C, 2), (0x22, 1))),
     (0x80087464, 0x80087468, "name box width"),
     (0x8009FE60, 0x800A1810, "stat label places"),
+    *((piece + textheight.HEIGHT, piece + textheight.HEIGHT + 2, "height of a text sprite")
+      for piece in textheight.pieces((textfmt.TREE / textfmt.EXE).read_bytes())),
     (0x800AE4D0, 0x800AE678, "name box columns"),
     (0x800BA000, insert.POOL[0], "new code, fonts and cues over unused kanji glyphs"),
 )

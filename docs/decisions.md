@@ -35,3 +35,6 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D27 | 2026-12-27 | Default name and popup too long for a fixed field | patch the code, shorter words | 烈破蒼尚寵児 as the default name has 12 bytes: "Sosho", the name the name screen offers. 仙力回復 over a fighter has 48 px: "Regain SP". |
 | D28 | 2026-12-27 | Street picture 00205, missed by the survey | redraw, keep | 薬 "Medicine" and 餅/飯 (hard to read) "Food" are redrawn; the banner, the jars and the far sign hold only strokes and stay (D15). |
 | D29 | 2026-12-27 | Movie `STR/B/15`: a card and the voice say the same line at once | both, one | One: the voice line below; the card is skipped (`tools/subs.py`). |
+| D30 | 2026-12-27 | g, j, y cut off in menus, labels and place signs (found by the playtest) | redraw the letters, more sprite rows | One row more for the 142 text sprites (`tools/textheight.py`); the font stays. |
+| D32 | 2026-12-27 | 牢獄島 labels overlapped ("Prison Isle 4" ran into "Prison Isle 2") | overlap, shorter word | "Jail Isle 1" to "10": as wide as the Japanese, map labels only (follows D21). |
+| D31 | 2026-12-27 | Release version and the zip's README | - | 1.0, `release/Senkai_Taisen_Houshin_Engi_EN_v1.0.zip`; its README is `docs/release/README.md`. Not published (D9). |

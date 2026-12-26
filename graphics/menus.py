@@ -177,7 +177,7 @@ def shouts(tim):
 def signs(tim):
     ramp = [15, 14, 13, 12, 11, 10]
     for (x0, y0, x1, y1), string in (((27, 6, 85, 18), "Battle Preparation"), ((7, 30, 73, 42), "Change Equipment"),
-                                     ((118, 22, 186, 34), "Enemy Skills"), ((118, 46, 186, 58), "Start Battle")):
+                                     ((118, 22, 186, 34), "Enemy Stats"), ((118, 46, 186, 58), "Start Battle")):
         tim.fill((6 if x0 == 7 else x0, y0, 74 if x1 == 73 else x1, y1), 15)  # the narrower sign keeps a margin
         w, h = x1 - x0, y1 - y0
         for size in range(14, 8, -1):
