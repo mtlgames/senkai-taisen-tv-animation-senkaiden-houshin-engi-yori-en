@@ -5,6 +5,7 @@ B01-c3	STR/B/01	card	7.0	8.9		人間と仙人	Humans and sennin	vertical, until 
 B01-c4	STR/B/01	card	9.0	10.9		妖怪 / 乱	Yokai / Chaos	big
 B01-c5	STR/B/01	card	11.0	16.0		紀元前11世紀	The 11th century BC.	vertical
 B01-c6	STR/B/01	card	62.0	68.0		崑崙山	Mt. Kongrong	carved in the flying rock; as a red seal until 83 s
+B01-n1	STR/B/01	none	0	1.4				no voice: music and effects
 B01-01	STR/B/01	speech	1.4	3.36	Narrator	これは太古の中国――	This is a tale of ancient China,	the opening of AV09_00.01, read aloud
 B01-02	STR/B/01	speech	3.36	9.82	Narrator	人間と仙人、そして妖怪たちが入り乱れて暮らしていた頃の物語である。	of an age when humans, sennin and yokai all lived side by side.	
 B01-03	STR/B/01	speech	10.66	12.6	Narrator	紀元前11世紀、	The 11th century BC.	
@@ -12,6 +13,7 @@ B01-04	STR/B/01	speech	12.6	15.48	Narrator	中国最古の王朝、殷。	Yin, t
 B01-05	STR/B/01	speech	15.48	19.68	Narrator	500年に渡って隆盛を誇ったこの王朝は、	It had flourished for 500 years,	the voice says 500, the text of AV09_00.01 has 600
 B01-06	STR/B/01	speech	19.68	22.56	Narrator	若き名君・紂王を迎え、	and now, under wise young King Chu,	
 B01-07	STR/B/01	speech	22.56	26.1	Narrator	そのさらなる発展を疑う者はなかった。	no one doubted that it would grow greater still.	
+B01-n2	STR/B/01	none	26.1	27.56				no voice: music and effects
 B01-08	STR/B/01	speech	27.56	31.84	Narrator	だが、絶世の美女・蘇妲己を妻に迎えて以来、	But from the day he wed Dakki So, a woman of matchless beauty,	
 B01-09	STR/B/01	speech	31.84	34.2	Narrator	紂王は変わり果てた。	King Chu was a changed man.	
 B01-10	STR/B/01	speech	34.64	40.4	Narrator	瞬く間に紂王を虜にし堕落させた、妲己の美貌と魅力の裏側には、	In a flash, Dakki's beauty and charm had ensnared and corrupted King Chu.	
@@ -23,10 +25,12 @@ B01-15	STR/B/01	speech	54.76	57.62	Narrator	仲間の妖怪仙人たちを呼び
 B01-16	STR/B/01	speech	57.62	60.9	Narrator	人々を思いのままに支配した。	and lorded it over the people as she pleased.	
 B01-17	STR/B/01	speech	61.24	63.96	Narrator	だが、三大仙人の一人、	But one of the Three Great Sennin,	
 B01-18	STR/B/01	speech	63.96	67.42	Narrator	崑崙山の仙道を治める元始天尊は、	Genshi Tenson, who ruled the sendo of the Kongrong Mountains,	
-B01-19	STR/B/01	speech	67.42	70.26	Narrator	破滅に向かう人間界を救うべく、	sought to save the human world from ruin,	
+B01-19	STR/B/01	speech	67.98	70.26	Narrator	破滅に向かう人間界を救うべく、	sought to save the human world from ruin,	
 B01-20	STR/B/01	speech	70.26	74.4	Narrator	ある計画を発動させようとしていた。	and was about to put a certain plan into motion.	
-B01-21	STR/B/01	speech	74.88	77.94	Narrator	それは仙人界と人間界を巻き込んだ、	And so the Sennin World and the human world	
-B01-22	STR/B/01	speech	77.94	82.0	Narrator	大いなる戦いの幕開けであった。	were swept into the opening of a mighty war.	
+B01-21	STR/B/01	speech	74.88	77.94	Narrator	それは仙人界と人間界を巻き込んだ、	Thus the Sennin World and the human world	
+B01-22	STR/B/01	speech	77.94	82.0	Narrator	大いなる戦いの幕開けであった。	were both engulfed in a mighty war.	
+B01-n3	STR/B/01	none	82	91				no voice: music and effects
+B02-n1	STR/B/02	none	0	6.56				no voice: music and effects
 B02-01	STR/B/02	speech	6.56	9.7	Supushan	御主人、これからどうするつもりっスか？	So what do we do now, Master?	
 B02-02	STR/B/02	speech	9.96	13.58	Taikobo	殷の都、朝歌へ向かう。妲己を倒すのだ。	We head for Choka, the capital of Yin. We shall bring down Dakki.	
 B02-03	STR/B/02	speech	13.58	18.6	Supushan	ええっ！？　いきなりボスと戦うんスか！？　そんな無茶な…	Whaaat!? Straight to the boss fight!? That's crazy...	
@@ -35,15 +39,24 @@ B02-05	STR/B/02	speech	22.1	27.2	Taikobo	それに、大きな敵と戦う場合
 B02-06	STR/B/02	speech	27.62	29.26	Taikobo	これは兵法の基本だ。	Strategy, lesson one.	
 B02-07	STR/B/02	speech	29.26	31.6	Taikobo	さあ、参ろう、朝歌へ！	Now then, onward to Choka!	
 B02-08	STR/B/02	speech	31.82	33.4	Supushan	ラジャーっス！	Yessir!	
-B03-01	STR/B/03	song	11.2	14.66	Dakki	ダーリン　らりらん　らんらん　らららら	Darling, la-li-lan, lan-lan, la-la-la-la	first word unclear: ダーリン or たりらん
+B02-n2	STR/B/02	none	33.4	47.99				no voice: music and effects
+B03-n1	STR/B/03	none	0	11.74				no voice: music and effects
+B03-01	STR/B/03	song	11.74	14.66	Dakki	ダーリン　らりらん　らんらん　らららら	Darling, la-li-lan, lan-lan, la-la-la-la	first word unclear: ダーリン or たりらん
 B03-02	STR/B/03	song	14.66	18.7	Dakki	酒池肉林が大好きよ	Pools of wine and forests of meat, I love them so	
 B03-03	STR/B/03	song	19.0	22.24	Dakki	らんらららん　らんらん　らららら	Lan-la-la-lan, lan-lan, la-la-la-la	
 B03-04	STR/B/03	song	22.24	25.4	Dakki	紂王さまも大好きよ	And I love King Chu-sama, too	
 B03-05	STR/B/03	song	25.56	32.4	Dakki	好きやん　いやん　うふん　あっはん	Love you, ooh, no, mm-hmm, ah-haaan	
 B03-06	STR/B/03	song	32.86	40.4	Dakki	ららららー　らららー　ららららー	La-la-la-laaa, la-la-laaa, la-la-la-laaa	
 B03-07	STR/B/03	song	40.6	45.6	Dakki	殷のすべてが欲しいのよ	All of Yin is what I want, and I want it all	
+B03-n2	STR/B/03	none	45.6	50.6				end of the song, music
+B03-08	STR/B/03	speech	50.6	54.0	Dakki	わらわが、妲己よー！	I am Dakkiii♥	shouted over the last chord
+B03-n3	STR/B/03	none	54	58.24				no voice: music and effects
+B04-n1	STR/B/04	none	0	7				no voice: music and effects
 B04-01	STR/B/04	speech	7.0	10.4	Bunchu	ここから先へは一歩たりとも行かせはせん。	Not one step farther shall you go.	
+B04-n2	STR/B/04	none	10.4	12.4				roar
 B04-02	STR/B/04	speech	12.4	16.0	Bunchu	殷の太師・聞仲、見参！	Taishi Bunchu of Yin stands before you!	
+B04-n3	STR/B/04	none	16	18.07				roar
+B05-n1	STR/B/05	none	0	7.98				no voice: music and effects
 B05-01	STR/B/05	song	7.98	14.0	Chokomei	ララララララ…　汗臭い	La-la-la-la-la-la... To sweaty brawls	
 B05-02	STR/B/05	song	14.0	17.2	Chokomei	戦いには　ノンノンノンノン	I say non, non, non, non	
 B05-03	STR/B/05	song	17.4	23.9	Chokomei	夢見るシャンソン・ドールは眠らない	The dreaming chanson doll never sleeps	
@@ -52,7 +65,9 @@ B05-05	STR/B/05	song	27.32	31.6	Chokomei	華麗に生まれた気高きナイト
 B05-06	STR/B/05	song	32.04	34.6	Chokomei	戦いに理由はいらないのさ	Battle needs no reason why	
 B05-07	STR/B/05	song	34.8	38.0	Chokomei	アン・ドゥ・トロワ　アン・ドゥ・トロワ	Un, deux, trois! Un, deux, trois!	
 B05-08	STR/B/05	speech	38.0	41.2	Chokomei	さあ、戦おうじゃないか！	Come, let us do battle!	his line in AV01_03
-B06-01	STR/B/06	speech	0.92	2.7	Chokomei	太公望くん	Taikobo-kun...	
+B05-n2	STR/B/05	none	41.2	45				no voice: music and effects
+B06-n1	STR/B/06	none	0	1.28				no voice: music and effects
+B06-01	STR/B/06	speech	1.28	2.7	Chokomei	太公望くん	Taikobo-kun...	
 B06-02	STR/B/06	speech	2.94	5.8	Chokomei	トレビアーンな戦いをありがとう。	Thank you for a tres bieeen battle.	
 B06-03	STR/B/06	speech	6.16	11.0	Chokomei	君は、僕の最期を飾るのにふさわしい相手だったよ。	You were a worthy opponent to grace my final hour.	
 B06-04	STR/B/06	speech	11.28	13.1	Chokomei	さようなら。	Farewell.	
@@ -60,82 +75,117 @@ B06-05	STR/B/06	speech	13.4	15.9	Chokomei	天からのお迎えが来たよう�
 B06-06	STR/B/06	speech	16.22	20.4	Chokomei	僕は封神台に行かなければならない。	I must be off to the Hoshindai.	
 B06-07	STR/B/06	speech	21.14	24.0	Chokomei	さようなら。	Farewell...	
 B06-08	STR/B/06	speech	24.98	30.0	Chokomei	さようならー。	Fare... weeeeell...	
+B06-n2	STR/B/06	none	30	33.01				no voice: music and effects
 B07	STR/B/07	silent						roars only
-B08-01	STR/B/08	speech	0.92	4.4	Nataku	化け物、宝貝人間か。	A monster. A paope human, huh.	the voice of AV03_00.00.0451
+B08-n1	STR/B/08	none	0	1.32				no voice: music and effects
+B08-01	STR/B/08	speech	1.32	4.4	Nataku	化け物、宝貝人間か。	A monster. A paope human, huh.	the voice of AV03_00.00.0451
+B08-n2	STR/B/08	none	4.4	16.66				roars
 B09-c1	STR/B/09	card	10.0	13.0	Sei Li	これが・・・このバケモノが私の子供なんて・・・	This... this monster... is my child...?	no voice
 B09-c2	STR/B/09	card	14.0	20.0	Sei Li	殷氏に知られる前に始末してやる！	I'll get rid of it before Inshi finds out!	no voice; AV03_00.00.011e
-B10-01	STR/B/10	speech	1.82	4.6	Narrator	十分な準備を整えた周軍は、	Its preparations complete, the Zhou army,	
+B10-n1	STR/B/10	none	0	2.25				no voice: music and effects
+B10-01	STR/B/10	speech	2.26	4.6	Narrator	十分な準備を整えた周軍は、	Its preparations complete, the Zhou army,	
 B10-02	STR/B/10	speech	4.6	7.8	Narrator	姫昌のもと、軍師・太公望を擁し、	led by Sho Ki, with Taikobo as its strategist,	
 B10-03	STR/B/10	speech	7.8	12.0	Narrator	ついに殷に向けて進軍を開始した。	at last began its march on Yin.	
+B10-n2	STR/B/10	none	12	16.36				no voice: music and effects
 B10-04	STR/B/10	speech	16.36	23.0	Dakki	おーっほっほっほっほっほ！　それでわらわに勝ったつもりかしら？	Oh ho ho ho ho! And you think that means you've beaten me, darlings?	laughs on until 34 s
+B10-n3	STR/B/10	none	23	52				Dakki laughs until 41 s
 B10-c1	STR/B/10	card	35.0	45.0		完	The End	fades in and out
 B11-c1	STR/B/11	card	2.0	13.5		崑崙山	Mt. Kongrong	carved in the rock; from 8 s the first character fills the picture
 B11-c2	STR/B/11	card	14.0	23.5		玉虚宮	Gyokukyo Palace	sign over the gate; no voice
 B12-c1	STR/B/12	card	5.0	8.0		金鰲島	Kingo Island	written on the island; no voice
 B12-c2	STR/B/12	card	10.5	15.5		金鰲島	Kingo Island	the same from above
 B12-c3	STR/B/12	card	18.0	24.5		金鰲島	Kingo Island	the same, close
-B13-01	STR/B/13	speech	11.76	14.8	Dakki	あなたたちの悪運もここまでよ。	Your devil's luck ends heeere!	AV07_00.05.0891
-B13-02	STR/B/13	speech	15.12	17.6	Dakki	妲己三姉妹の恐ろしさを、	We three Dakki sisters will teach you	
+B13-n1	STR/B/13	none	0	12.06				no voice: music and effects
+B13-01	STR/B/13	speech	12.06	14.8	Dakki	あなたたちの悪運もここまでよ。	Your devil's luck ends heeere!	AV07_00.05.0891
+B13-02	STR/B/13	speech	15.4	17.6	Dakki	妲己三姉妹の恐ろしさを、	We three Dakki sisters will teach you	
 B13-03	STR/B/13	speech	17.76	22.0	Dakki	じーっくりと教えてあげるわ。	the meaning of terror, niiice and slowly!	laughs on until 30 s
+B13-n2	STR/B/13	none	22	30.02				Dakki laughs until 30 s
+B14-n1	STR/B/14	none	0	4.26				no voice: music and effects
 B14-01	STR/B/14	speech	4.26	7.2	Otenkun	俺は仙人界最高のペテン師、	I'm the greatest con man in the whole Sennin World.	
 B14-02	STR/B/14	speech	7.42	10.2	Otenkun	王天君ってんだ。	The name's Otenkun.	
 B14-03	STR/B/14	speech	10.56	12.8	Otenkun	お見知りおき願うぜ、	Remember it,	
 B14-04	STR/B/14	speech	12.98	15.8	Otenkun	崑崙のクソ仙人ども！	you crappy Kongrong sennin!	
-B14-05	STR/B/14	speech	16.74	20.5	Otenkun	この先は俺たち金鰲島の十天君が、	From here on, we Juttenkun of Kingo Island	
-B14-06	STR/B/14	speech	20.72	24.6	Otenkun	てめぇらのお相手をしてやるぜ。	are gonna play with ya.	
+B14-n2	STR/B/14	none	15.8	17.05				no voice: music and effects
+B14-05	STR/B/14	speech	17.06	20.5	Otenkun	この先は俺たち金鰲島の十天君が、	From here on, we Juttenkun of Kingo Island	
+B14-06	STR/B/14	speech	21.1	24.6	Otenkun	てめぇらのお相手をしてやるぜ。	are gonna play with ya.	
+B14-n3	STR/B/14	none	24.6	28				no voice: music and effects
+B15-n1	STR/B/15	none	0	2.04				no voice: music and effects
 B15-01	STR/B/15	speech	2.04	3.4	Taikobo	普賢……	Fugen...	the words of AV07_00.08
 B15-02	STR/B/15	speech	3.64	6.0	Taikobo	おぬしはいつもそうだ。	You're always like this.	
 B15-03	STR/B/15	speech	6.2	9.4	Taikobo	率先して自分を犠牲にする。	You're the first to sacrifice yourself.	
 B15-04	STR/B/15	speech	9.74	11.8	Fugen	望ちゃんだってそうじゃない。	So are you, Bo-chan.	
-B15-05	STR/B/15	speech	12.02	17.2	Taikobo	違う！！　わしは常に生き残ることを考えて戦っておる！！	Wrong!! When I fight, I always think about surviving!!	
+B15-05	STR/B/15	speech	12.3	17.2	Taikobo	違う！！　わしは常に生き残ることを考えて戦っておる！！	Wrong!! When I fight, I always think about surviving!!	
 B15-06	STR/B/15	speech	17.48	21.5	Taikobo?	そう……みんなが生き残れるようにと……	Yes... So that everyone can survive...	the plate in AV07_00.08.01ac says Taikobo
 B15-07	STR/B/15	speech	21.84	25.6	Fugen	自分を除いたみんなが、でしょ？	Everyone except you, right?	
 B15-08	STR/B/15	speech	25.8	29.0	Fugen	さよなら、望ちゃん。	Goodbye, Bo-chan!	
+B15-n2	STR/B/15	none	29	35.5				Fugen's paope, the explosion
+B15-09	STR/B/15	speech	35.5	38.2	Taikobo	普賢！！　普賢ーッ！！	Fugen!! Fugeeen!!	after the explosion; the words of AV07_00.08.02e2
 B15-c1	STR/B/15	card	22.0	25.0	Fugen	自分を除いたみんなが、 / でしょ？	Everyone except you, right?	two cards (22-23.4 and 24.2-25) with a close-up between them; the voice cue B15-07 says the same, one of the two is enough
 B15-c2	STR/B/15	card	31.0	33.0		自爆	Self-destruct	on Fugen's paope Taikyoku Fuin
-T01	STR/T/01	silent						
-T01A	STR/T/01A	silent						
+T01	STR/T/01	silent						no voice: music and effects
+T01A	STR/T/01A	silent						no voice: music and effects
 T04	STR/T/04	silent						gulping only
-T06-01	STR/T/06	speech	1.38	6.4	Shinkohyo	こんな楽しげな予感は何千年ぶりでしょうか。	How many thousand years since I last felt such a delightful premonition?	
-T07	STR/T/07	silent						
-T08-01	STR/T/08	speech	0.0	2.9	King Chu	急ぎ、妲己の言う通りにせよ！	Do as Dakki says, and be quick about it!	first word unclear: 急ぎ or 急げ
-T08-02	STR/T/08	speech	2.9	5.62	Dakki	ああん、紂王さま、好き好きー！	Mmm, King Chu-sama, love you, love you♥	
-T08-03	STR/T/08	speech	5.62	9.0	Dakki	いいわね？	Now, is that clear?	
-T10-01	STR/T/10	speech	10.22	12.4	Nataku	痺れたぞ。	That stung.	
-T10-02	STR/T/10	speech	12.78	15.6	Nataku	お前、強い。	You are strong.	
+T06-n1	STR/T/06	none	0	1.38				Shinkohyo chuckles
+T06-01	STR/T/06	speech	1.38	6.4	Shinkohyo	こんな楽しげな予感は何千年ぶりでしょうか。	How many millennia has it been since I had such a delightful premonition?	
+T07	STR/T/07	silent						no voice: music and effects
+T08-01	STR/T/08	speech	0.26	2.9	King Chu	急ぎ、妲己の言う通りにせよ！	Do as Dakki says, and be quick about it!	first word unclear: 急ぎ or 急げ
+T08-02	STR/T/08	speech	2.9	6.4	Dakki	ああん、紂王さま、好き好きー！	Mmm, King Chu-sama, love you, love you♥	
+T08-n1	STR/T/08	none	6.4	7.7				no voice: music and effects
+T08-03	STR/T/08	speech	7.7	9.0	Dakki	いいわね？	Now, is that clear?	after a pause, as her eyes change
+T10-n1	STR/T/10	none	0	10.48				no voice: music and effects
+T10-01	STR/T/10	speech	10.48	12.4	Nataku	痺れたぞ。	That stung.	
+T10-02	STR/T/10	speech	13.18	15.6	Nataku	お前、強い。	You are strong.	
+T10-n2	STR/T/10	none	15.6	17.41				no voice: music and effects
 T12-01	STR/T/12	speech	0.0	4.4	Taikobo	元始天尊さま直伝、泥酔拳！	Straight from Genshi Tenson-sama: Drunk Fist!	then a belch
+T12-n1	STR/T/12	none	4.4	8				Taikobo's belch
 T12-02	STR/T/12	speech	8.0	10.9	Supushan	でも、ちょっとカッコ悪いっス。	But it's kinda uncool, Master.	
+T13-n1	STR/T/13	none	0	5.8				no voice: music and effects
 T13-01	STR/T/13	speech	5.8	8.6	Yozen	玉鼎真人門下、楊戩。	Yozen, disciple of Gyokutei Shinjin.	
-T14-01	STR/T/14	speech	8.26	9.48	Yozen	すいませーん。	Excuse meee!	
+T13-n2	STR/T/13	none	8.6	11				no voice: music and effects
+T14-n1	STR/T/14	none	0	8.48				no voice: music and effects
+T14-01	STR/T/14	speech	8.48	9.48	Yozen	すいませーん。	Excuse meee!	
 T14-02	STR/T/14	speech	9.48	12.9	Yozen	もう少しゆっくり飛んでもらえませんか？	Could you fly a little slower, please?	
 T16-01	STR/T/16	speech	0.48	2.2	Hiko	お前は……	You're...	
+T16-n1	STR/T/16	none	2.2	7.14				no voice: music and effects
 T16-02	STR/T/16	speech	7.14	10.6	Tenka	よう、オヤジ、元気だったかい？	Yo, Pops. Been keepin' well?	
-T19-01	STR/T/19	speech	0.0	1.64	Okijin	ちょっと、何なのよあれ！？	Just what IS that!?	
-T19-02	STR/T/19	speech	1.64	4.4	Kokibi	いきなりの場外乱闘だりっ！	They took it out of the ring-ri★!	last word unclear
+T16-n2	STR/T/16	none	10.6	11.74				no voice: music and effects
+T19-01	STR/T/19	speech	0.26	1.64	Okijin	ちょっと、何なのよあれ！？	Just what IS that!?	
+T19-02	STR/T/19	speech	1.64	4.4	Kokibi	いきなりの場外乱闘だりっ！	A brawl outside the ring already-ri★!	last word unclear
+T19-n1	STR/T/19	none	4.4	5.52				no voice: music and effects
 T19-03	STR/T/19	speech	5.52	7.5	Dakki	ついに動いたわね、	So you've moved at last,	
 T19-04	STR/T/19	speech	7.62	9.0	Dakki	崑崙山。	Kongrong Mountains.	
 T21-01	STR/T/21	speech	0.0	3.8	Taikobo	右下42度！　右下60度！　なんなんとー！	Down-right 42 degrees! Down-right 60! South-southeast!	last words unclear
 T21-02	STR/T/21	speech	3.98	5.8	Supushan	な、なんなんスか！？	S-south-south-WHAT!?	last word unclear
 T21-03	STR/T/21	speech	6.0	9.3	Taikobo	上、上、下、下、はーちょいなちょいなー！	Up, up, down, down, and a hey nonny nonny!	the Konami code
 T21-04	STR/T/21	speech	9.38	11.8	Supushan	なんなんスかそれー！	What IS thaaat!?	
+T21-n1	STR/T/21	none	11.8	17				screams
 T21-05	STR/T/21	speech	17.0	19.0	Taikobo?	よし、抜けた！	All right, we're through!	heard by one recogniser only, inside screams from 13 s
-T22-01	STR/T/22	speech	3.64	7.0	Nataku	お前、強いな。好きだ。	You are strong. I like you.	first word unclear: お前 or 俺
+T22-n1	STR/T/22	none	0	3.64				no voice: music and effects
+T22-01	STR/T/22	speech	3.64	7.0	Nataku	俺、強いヤツ、好きだ。	I like strong guys.	
+T23-n1	STR/T/23	none	0	2.44				no voice: music and effects
 T23-01	STR/T/23	speech	2.44	4.4	Shinkohyo	まずは一つ。	That makes one.	
-T23-02	STR/T/23	speech	4.74	8.4	Shinkohyo	お笑い一座も結構やりますね。	The comedy troupe is doing rather well.	
+T23-02	STR/T/23	speech	5.22	8.4	Shinkohyo	お笑い一座も結構やりますね。	The comedy troupe is doing rather well.	
 T24-01	STR/T/24	speech	0.4	2.0	Raishinshi	発雷！	Hatsurai!	the lightning wing of his paope; speech barely clear
-T25-01	STR/T/25	speech	0.0	3.0	Kokibi	妲己姉さま、そのゲームおもしろりっ？	Sister Dakki, is that game fun-ri★?	
+T24-n1	STR/T/24	none	2	4.93				thunder, a cry without words
+T25-01	STR/T/25	speech	0.28	3.0	Kokibi	妲己姉さま、そのゲームおもしろりっ？	Sister Dakki, is that game fun-ri★?	
 T25-02	STR/T/25	speech	3.94	6.0	Dakki	ぜーんぜん！	Not one biiit!	
 T27-01	STR/T/27	speech	0.0	1.24	Yozen	みんな、避けろ！	Everyone, dodge!	
+T27-n1	STR/T/27	none	1.24	2.78				cries without words
 T27-02	STR/T/27	speech	2.78	4.6	Tenka	避けろったって避けきれないさ！	Man, I can't dodge 'em all!	
 T27-03	STR/T/27	speech	4.84	7.0	Raishinshi	こいつもキレてる！	He's lost it, too!	
+T27-n2	STR/T/27	none	7	15.28				cries without words
 V30-01	STR/V/30	speech	0.6	1.8	Nataku	おい。	Hey.	
-V30-02	STR/V/30	speech	2.14	4.1	Nataku	俺を早く修理しろ。	Fix me. Now.	
-V30-03	STR/V/30	speech	4.36	8.0	Taiitsu	相変わらず減らず口を利くね、この子は。	Still as mouthy as ever, this child.	one word unclear
-V30-04	STR/V/30	speech	8.58	10.9	?	諸君、往診に来たぞ。	Gentlemen, I've come on a house call!	speaker not seen; 往診 or 応援 (come to help)
-V31-01	STR/V/31	speech	4.1	5.6	Tenka	遅くなったさ。	Sorry I'm late.	
+V30-02	STR/V/30	speech	2.44	4.1	Nataku	俺を早く修理しろ。	Fix me. Now.	
+V30-03	STR/V/30	speech	4.36	8.0	Taiitsu	相変わらず横柄な口を利くね、この子は。	This kid's as mouthy as ever.	
+V30-04	STR/V/30	speech	8.58	10.9	Taiitsu	諸君、往診に来たぞ。	Gentlemen, I've come on a house call!	
+V31-n1	STR/V/31	none	0	4.34				a cry without words, effects
+V31-01	STR/V/31	speech	4.34	5.6	Tenka	遅くなったさ。	Sorry I'm late.	
 V31-02	STR/V/31	speech	5.64	7.4	Hiko	天化！	Tenka!	
+V31-n2	STR/V/31	none	7.4	9.8				no voice: music and effects
+V32-n1	STR/V/32	none	0	2.96				no voice: music and effects
 V32-01	STR/V/32	speech	2.96	6.6	Supushan	こちらにおわすお方をどなたと心得るっスか！	Know ye in whose presence ye stand!?	the unmasking of TV's Mito Komon
 V32-02	STR/V/32	speech	6.82	9.8	Supushan	太公望師叔にあらせられるっスぞ！	This, sirs, is the great Taikobo Susu!	
+V32-n2	STR/V/32	none	9.8	11.34				Taikobo chuckles
 V32-03	STR/V/32	speech	11.34	14.3	Taikobo	最後まで出を待った甲斐があった。	It was worth saving my entrance for last.	
 V32-04	STR/V/32	speech	14.8	16.2	Taikobo	決まった！	Nailed it!	
 V34-01	STR/V/34	speech	0.0	1.46	Taikobo	我が最後の敵……	My final enemy...	
@@ -143,23 +193,31 @@ V34-02	STR/V/34	speech	1.5	3.8	Dakki	あなたは……	And you are...
 V34-03	STR/V/34	speech	4.3	6.88	Dakki	そう、あなたが噂の太公望ちゃんね。	Ah, so you're the famous Taikobo-chan.	
 V34-04	STR/V/34	speech	6.88	7.92	Dakki	素敵。	How lovely♥	
 V34-05	STR/V/34	speech	7.92	11.8	Dakki	お目にかかるの楽しみにしてたわ。	I've been sooo looking forward to meeting you.	
-V35	STR/V/35	silent						
-V37-01	STR/V/37	speech	0.0	3.5	Taikobo	あと一撃！　奇跡を見せてくれ！	One more blow! Show me a miracle!	
-V37-02	STR/V/37	speech	3.62	6.4	Taikobo	打神鞭……！	Dashinben...!	perhaps with the name of an attack
+V35	STR/V/35	silent						no voice: music and effects
+V37-01	STR/V/37	speech	0.6	3.5	Taikobo	あと一撃！　奇跡を見せてくれ！	One more blow! Show me a miracle!	
+V37-02	STR/V/37	speech	4.1	6.4	Taikobo	打神鞭……！	Dashinben...!	perhaps with the name of an attack
 V37-03	STR/V/37	speech	6.78	8.6	Taikobo	行けー！	Gooo!	
+V37-n1	STR/V/37	none	8.6	9.67				no voice: music and effects
 V39-01	STR/V/39	speech	0.0	1.6	Yin soldier	待てぃ！	Haaalt!	
 V39-02	STR/V/39	speech	2.14	4.4	Yin soldier	落ち着くんだ、みんな！	Steady, everyone!	
+V39-n1	STR/V/39	none	4.4	5.94				no voice: music and effects
 V39-03	STR/V/39	speech	5.94	7.5	Yin soldier	黄飛虎だ！	It's Hiko Ko!	
 V39-04	STR/V/39	speech	7.62	10.0	Yin soldier	裏切り者が出てきたぞ！	The traitor's shown himself!	
 V39-05	STR/V/39	speech	10.26	13.4	Yin soldier	山で死んだ仲間の仇を討て！	Avenge our comrades who died on the mountain!	
+V39-n2	STR/V/39	none	13.4	17.41				no voice: music and effects
 V43-01	STR/V/43	speech	0.0	4.2	Bunchu	お互い、同じところに行き着いたようだな。	It appears we have both arrived at the same place.	
 V46-01	STR/V/46	speech	0.5	3.6	Fugen	待って、望ちゃん。	Wait, Bo-chan.	
-V49-01	STR/V/49	speech	0.7	4.2	Taikobo	おぬしは徹底して争い事が嫌いだのう。	You really do hate fighting, through and through.	
+V46-n1	STR/V/46	none	3.6	7.07				no voice: music and effects
+V49-01	STR/V/49	speech	0.98	4.2	Taikobo	おぬしは徹底して争い事が嫌いだのう。	You hate fighting with all your heart, don't you?	
 V49-02	STR/V/49	speech	4.48	6.2	Fugen	望ちゃんだって。	So do you, Bo-chan.	
 V49-03	STR/V/49	speech	6.48	9.2	Fugen	だからこうして気が合ってる。	That's why we get along so well.	
+V49-n1	STR/V/49	none	9.2	10.94				no voice: music and effects
+V51-n1	STR/V/51	none	0	2.66				no voice: music and effects
 V51-01	STR/V/51	speech	2.66	5.2	Tenka	こんなエンディングもありか。	Guess this kind of ending works, too.	
 V52-01	STR/V/52	speech	0.0	3.4	Yozen	これも筋書きのうちなのか？	Is this, too, part of the plot?	
 V52-02	STR/V/52	speech	3.68	7.0	Shinkohyo	さあ、それはどうでしょう。	Well now, I wonder.	
+V52-n1	STR/V/52	none	7	9.47				effects
+V53-n1	STR/V/53	none	0	1.86				no voice: music and effects
 V53-01	STR/V/53	speech	1.86	5.8	Tenka	だけど、こんなエンディングも大好きさ。	But I love this kind of ending, too, y'know.	
 V55-01	STR/V/55	speech	0.0	5.5	Shinkohyo	こんな場面で逃げ出そうなんて、私の美学に反します。	To flee a scene like this would offend my sense of beauty.	
 V55-02	STR/V/55	speech	5.74	9.2	Kokutenko	申公豹、ちょっと怖い。	Shinkohyo, you're a little scary.	

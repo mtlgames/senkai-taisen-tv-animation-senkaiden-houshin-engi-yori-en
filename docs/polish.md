@@ -92,11 +92,15 @@
 - [ ] AMAP.0e.1dc2	Numbered areas inside one castle	Castle: Area 3
 - [ ] AMAP.0e.1dfe	Numbered areas inside one castle	Castle: Area 4
 - [ ] AMAP.0e.1e3a	Numbered areas inside one castle	Castle: Area 5
-- [ ] B01-21	Awkward transition into the war	Thus began a mighty war
-- [ ] B01-22	Unnatural "swept into the opening"	that would engulf the Sennin World and the human world alike.
+- [x] (superseded by the later review) B01-21	Awkward transition into the war	Thus began a mighty war
+- [x] (superseded by the later review) B01-22	Unnatural "swept into the opening"	that would engulf the Sennin World and the human world alike.
 - [x] (kept, docs/story-rulings.md) B15-05	"Wrong" sounds too detached for Taikobo's outburst	No!! When I fight, I'm always thinking about how to survive!!
 - [x] (kept, docs/story-rulings.md) B15-06	Sharpen the survival callback before Fugen's reply	Yes... How to make sure everyone survives...
-- [ ] T06-01	Awkward phrasing for Shinkohyo's polished voice	How many millennia has it been since I had such a delightful premonition?
-- [ ] T19-02	Loses the sudden brawl gag	A brawl outside the ring already-ri★!
-- [ ] V30-03	Taiitsu sounds unusually stiff	This kid's as mouthy as ever.
-- [ ] V49-01	Awkward placement of "through and through"	You hate fighting with all your heart, don't you?
+- [x] T06-01	Awkward phrasing for Shinkohyo's polished voice	How many millennia has it been since I had such a delightful premonition?
+- [x] T19-02	Loses the sudden brawl gag	A brawl outside the ring already-ri★!
+- [x] V30-03	Taiitsu sounds unusually stiff	This kid's as mouthy as ever.
+- [x] V49-01	Awkward placement of "through and through"	You hate fighting with all your heart, don't you?
+- [ ] B01-14	Awkward phrasing for covert manipulation	Dakki controlled King Chu from the shadows,
+- [ ] B01-21	Restore the opening-of-war narration (the check wants "human world" in B01-21, where the Japanese has it)	So began a mighty war
+- [ ] B01-22	Complete the restored opening narration	that would engulf the Sennin World and the human world.
+- [ ] B14-04	Insult lacks Otenkun's bite	you lousy Kongrong sennin!

@@ -91,13 +91,27 @@ class Movies(unittest.TestCase):
         self.assertEqual(movies.problems(movies.cues()), [])
 
     def test_rules(self):
-        cue = dict(zip(movies.HEAD, ("X-01", "STR/B/15", "speech", "1.0", "3.0", "Fugen", "妲己だ", "It's Dakki.", "")))
+        cue = dict(zip(movies.HEAD, ("X-01", "STR/B/15", "speech", "0.5", "2.5", "Fugen", "妲己だ", "It's Dakki.", "")))
         with mock.patch.object(movies, "TREE", ROOT / "no such folder"):
             self.assertEqual(movies.problems([cue]), [])
-            for change in ({"to": "1.8"}, {"from": "?"}, {"en": ""}, {"en": "It's Daji."}, {"speaker": ""},
+            for change in ({"to": "1.3"}, {"from": "?"}, {"en": ""}, {"en": "It's Daji."}, {"speaker": ""},
                            {"en": "It's Dakki, " * 9}, {"kind": "voice"}):
                 self.assertTrue(movies.problems([cue | change]), change)
             self.assertTrue(movies.problems([cue, cue | {"id": "X-02", "from": "2.0"}]))
+
+    def test_every_stretch_is_accounted_for(self):
+        """Taikobo's last cries (B/15) and the end of Dakki's song (B/03) were missing, and nothing noticed."""
+        rows = movies.cues()
+        if movies.TREE.exists():  # a clip's end is only known from its file
+            for ident in ("B15-09", "B03-08"):
+                left = [r for r in rows if r["id"] != ident]
+                self.assertTrue(any("nothing said about" in p for p in movies.problems(left)), ident)
+        left = [r for r in rows if r["id"] != "B15-07"]
+        self.assertIn(("STR/B/15", 21.5, 25.8), movies.unheard(left))
+        with mock.patch.object(movies, "TREE", ROOT / "no such folder"):
+            quiet = dict(zip(movies.HEAD, ("X-n1", "STR/B/15", "none", "0", "2", "", "", "", "")))
+            self.assertTrue(movies.problems([quiet]))
+            self.assertEqual(movies.problems([quiet | {"note": "roars"}]), [])
 
 
 if __name__ == "__main__":

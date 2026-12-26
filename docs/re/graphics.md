@@ -55,8 +55,17 @@ Decision D10: subtitles drawn at run time in the empty bands above (burned-in te
 The cue sheet is `movies.tsv` (`tools/movies.py` checks it: every movie listed, times, 1 s and 18 letters a second, 2 lines
 of 40, glossary): 38 of the 47 movies have a voice or a song, 16 texts are burned in. How the words were found: Whisper large-v3 without
 voice detection, a second pass with the names as a hint, and anime-whisper as the other opinion; speakers from the frames
-and the pronouns, wording from the script where a scene repeats it (B/01, B/15, B/13, B/08). No person has listened to it:
-what the recognisers disagreed on is marked in the notes.
+and the pronouns, wording from the script where a scene repeats it (B/01, B/15, B/13, B/08).
+
+Second pass (2026-12-26, `tools/listen.py`): both recognisers and a voice detector again, on each cue by itself and on every
+gap and clip ending in pieces of 4 s, then narrower windows and spectrograms where anything was heard. It found Taikobo's
+cries after the explosion (B15-09) and the end of Dakki's song (B03-08); laughs, belches, screams and chuckles have no
+subtitle. Every stretch of 1 s or more outside the voiced cues now has a `none` row that says what is heard there, and
+`tools/movies.py` fails without one. Whisper's starts lie up to 0.6 s before the voice: 22 were moved to 0.1 s before it,
+where the sound before the voice is quiet. The project has no human listener: what the recognisers disagreed on is marked in
+the notes; the harness's reviewer corrected T22-01, V30-03 and V30-04 from the recording.
+The Python environments: one with `faster-whisper` and its `nvidia-cublas/cudnn` wheels (`vad`, `lv3`), one with `torch` (CUDA)
+and `transformers` (`anime`).
 
 ## Voices in the game (XA)
 
