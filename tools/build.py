@@ -29,7 +29,9 @@ def tool(name):
 
 
 def run(args):
-    r = subprocess.run([str(a) for a in args], cwd=ROOT, capture_output=True, text=True, errors="replace")
+    # stdin=DEVNULL: an unattended caller may have no valid stdin handle, and capturing output would try to copy it
+    r = subprocess.run([str(a) for a in args], cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True,
+                       errors="replace")
     if r.returncode:
         sys.exit(f"{Path(args[0]).name} failed ({r.returncode}):\n{(r.stdout + r.stderr)[-2000:]}")
 
