@@ -155,6 +155,42 @@ def save_menu(b, spans, texts, report):
     return bytes(new)
 
 
+ROLL = 0x13A  # S14: the stream the staff roll reads; two u16 at 0x136 point into it
+ROLL_CARD = (0xDC, 0xDE, 0x126)  # the card before it: the u16 that points at its text, the text, the code behind
+
+
+def staff_roll(b, spans, texts, report):
+    """S14: the lines are read one behind the other (0x800340C0): a NUL string up to the next even offset from its
+    start, `0D 00` a blank line, `0E n` the next section, an empty string the end. So the whole stream is written
+    again, at the end of the body, and so is the card shown before it."""
+    out = bytearray(b)
+    ids = {start: entry["id"] for start, _, entry in spans}
+    at, text, behind = ROLL_CARD
+    if texts.get(ids.get(text)):
+        out[at:at + 2] = len(out).to_bytes(2, "little")
+        out += textfmt.encode(texts[ids[text]]) + END
+        out[text:text + 5] = b"\x2a\x01\x00" + behind.to_bytes(2, "little")  # what 1B 00 returns to: go on there
+    out += bytes(len(out) % 2)
+    new, moved, p = bytearray(), {}, ROLL
+    while b[p]:
+        moved[p] = len(out) + len(new)
+        if b[p] in (0x0D, 0x0E):
+            new += b[p:p + 2]
+            p += 2
+            continue
+        end = p
+        while b[end]:
+            end += 2
+        raw = b[p:end].rstrip(b"\0")
+        if texts.get(ids.get(p)):
+            raw = textfmt.encode(texts[ids[p]])
+        new += raw + bytes(2 + len(raw) % 2)
+        p = end + 2
+    for at in (0x136, 0x138):
+        out[at:at + 2] = moved[int.from_bytes(b[at:at + 2], "little")].to_bytes(2, "little")
+    return bytes(out + new + bytes(2))
+
+
 def main_file(path, texts, report):
     d = path.read_bytes()
     size = 4 + int.from_bytes(d[2:4], "big")
@@ -164,7 +200,7 @@ def main_file(path, texts, report):
         body = chunk_body(b, name, texts, main=True)
     else:
         spans = textfmt.script_entries(b, name, main=True)
-        body = (save_menu if name == "S11" else fixed)(b, spans, texts, report)
+        body = {"S11": save_menu, "S14": staff_roll}.get(name, fixed)(b, spans, texts, report)
     if len(body) > max(BODY_MAX, len(b)):
         report.add(name, len(body), BODY_MAX)
     return d[:2] + len(body).to_bytes(2, "big") + body + d[size:]

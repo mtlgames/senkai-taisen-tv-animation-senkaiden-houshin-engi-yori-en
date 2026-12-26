@@ -3431,7 +3431,7 @@
   "box": "say",
   "speaker": "南宮剋",
   "jp": "その名も！！　『黄河激辛ラーメン』だ！！[nl]従来の１００倍の辛さ（当社比）だぜ！！",
-  "en": "They call it... 'Yellow River Hellfire Ramen'!! 100 times[nl]hotter (than our previous product)!!"
+  "en": "'Yellow River Hellfire Ramen'!! 100 times hotter (than[nl]our previous product)!!"
  },
  {
   "id": "AV04_03.0d.03ad",
@@ -3617,7 +3617,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "『ぷりんちゃんラーメン・ミルク風』[nl]……だ！！",
-  "en": "It's... 'Pudding-chan Ramen, Milk Style'!!"
+  "en": "'Pudding-chan Ramen, Milk Style'!!"
  },
  {
   "id": "AV04_03.0e.01e7",
@@ -3728,7 +3728,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "『幻の大激辛・西岐ラーメン』[nl]……だ！！",
-  "en": "It's... 'Phantom Mega-Hot Seiki Ramen'!!"
+  "en": "'Phantom Mega-Hot Seiki Ramen'!!"
  },
  {
   "id": "AV04_03.0e.05c5",
@@ -3839,7 +3839,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "『激甘ラーメン・朝歌風』[nl]……だ！！",
-  "en": "It's... 'Super-Sweet Ramen, Choka Style'!!"
+  "en": "'Super-Sweet Ramen, Choka Style'!!"
  },
  {
   "id": "AV04_03.0e.0995",
@@ -3943,7 +3943,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "『超普通しょうゆラーメン』[nl]……だ！！",
-  "en": "It's... 'Ultra-Ordinary Soy Sauce Ramen'!!"
+  "en": "'Ultra-Ordinary Soy Sauce Ramen'!!"
  },
  {
   "id": "AV04_03.0e.0c9f",
@@ -4047,7 +4047,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "『黄河激辛ラーメン』[nl]……だ！！",
-  "en": "It's... 'Yellow River Hellfire Ramen'!!"
+  "en": "'Yellow River Hellfire Ramen'!!"
  },
  {
   "id": "AV04_03.0e.0fa3",
@@ -4151,7 +4151,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "『チョコチャーシューメン』[nl]……だ！！",
-  "en": "It's... 'Choco-Chashu Noodles'!!"
+  "en": "'Choco-Chashu Noodles'!!"
  },
  {
   "id": "AV04_03.0e.12bd",
@@ -4285,7 +4285,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "『ザーサイチャーシューメン』[nl]……だ！！",
-  "en": "It's... 'Zha Cai Chashu Noodles'!!"
+  "en": "'Zha Cai Chashu Noodles'!!"
  },
  {
   "id": "AV04_03.0f.01c1",
@@ -4389,7 +4389,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "『チョコキムチラーメン』[nl]……だ！！",
-  "en": "It's... 'Choco-Kimchi Ramen'!!"
+  "en": "'Choco-Kimchi Ramen'!!"
  },
  {
   "id": "AV04_03.0f.04d9",
@@ -4493,7 +4493,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "『ザーサイいちごラーメン』[nl]……だ！！",
-  "en": "It's... 'Zha Cai Strawberry Ramen'!!"
+  "en": "'Zha Cai Strawberry Ramen'!!"
  },
  {
   "id": "AV04_03.0f.07dd",
@@ -4597,7 +4597,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "『タマゴいちごラーメン』[nl]……だ！！",
-  "en": "It's... 'Very Berry Egg Ramen'!!"
+  "en": "'Very Berry Egg Ramen'!!"
  },
  {
   "id": "AV04_03.0f.0aef",
@@ -4701,7 +4701,7 @@
   "box": "say",
   "speaker": "黄飛虎",
   "jp": "『タマゴキムチラーメン』[nl]……だ！！",
-  "en": "It's... 'Egg Kimchi Ramen'!!"
+  "en": "'Egg Kimchi Ramen'!!"
  },
  {
   "id": "AV04_03.0f.0e26",

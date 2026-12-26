@@ -1018,7 +1018,7 @@
   "box": "say",
   "speaker": "清虚道徳真君",
   "jp": "そういえば、カラス兵のいた島の先で[nl]申公豹を見たような……",
-  "en": "Come to think of it, I think I saw Shinkohyo out past[nl]the island with the crow soldiers..."
+  "en": "Come to think of it, I may have seen Shinkohyo out[nl]past the island with the crow soldiers..."
  },
  {
   "id": "AV06_01.07.1284",
@@ -3382,7 +3382,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "武成王までもやられたか……[nl]おそるべし、孫天君！！　わしが決めてやる！！[nl]いま助けるからな、ブタ拿澤、ブタ武成王！！",
-  "en": "They got even Buseio... You are a fearsome one,[nl]Sontenkun!! Then I shall settle this!! I will save you,[nl]Piggy Nataku, Piggy Buseio!!"
+  "en": "So he got Buseio, too... You are a fearsome one,[nl]Sontenkun!! I shall settle this!! I will save you, Piggy[nl]Nataku, Piggy Buseio!!"
  },
  {
   "id": "AV06_01.11.1ab3",
@@ -3447,7 +3447,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "武成王までもやられたか……[nl]おそるべし、孫天君！！　わしが決めてやる！！[nl]いま助けるからな、ブタ拿澤、ブタ武成王！！",
-  "en": "They got even Buseio... You are a fearsome one,[nl]Sontenkun!! Then I shall settle this!! I will save you,[nl]Piggy Nataku, Piggy Buseio!!"
+  "en": "So he got Buseio, too... You are a fearsome one,[nl]Sontenkun!! I shall settle this!! I will save you, Piggy[nl]Nataku, Piggy Buseio!!"
  },
  {
   "id": "AV06_01.11.1cc9",
@@ -4402,7 +4402,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "武成王までもやられたか……[nl]おそるべし、孫天君！！　わしが決めてやる！！[nl]いま助けるからな、ブタ拿澤、ブタ武成王！！",
-  "en": "They got even Buseio... You are a fearsome one,[nl]Sontenkun!! Then I shall settle this!! I will save you,[nl]Piggy Nataku, Piggy Buseio!!"
+  "en": "So he got Buseio, too... You are a fearsome one,[nl]Sontenkun!! I shall settle this!! I will save you, Piggy[nl]Nataku, Piggy Buseio!!"
  },
  {
   "id": "AV06_01.11.390d",
@@ -4467,7 +4467,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "武成王までもやられたか……[nl]おそるべし、孫天君！！　わしが決めてやる！！[nl]いま助けるからな、ブタ拿澤、ブタ武成王！！",
-  "en": "They got even Buseio... You are a fearsome one,[nl]Sontenkun!! Then I shall settle this!! I will save you,[nl]Piggy Nataku, Piggy Buseio!!"
+  "en": "So he got Buseio, too... You are a fearsome one,[nl]Sontenkun!! I shall settle this!! I will save you, Piggy[nl]Nataku, Piggy Buseio!!"
  },
  {
   "id": "AV06_01.11.3b23",
@@ -5132,7 +5132,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "ちっ……！！[nl]キサマらを倒せば、あいつと戦えるのか！[nl]死ね！！",
-  "en": "Tch...!! If I beat you, I can fight him? Then die!!"
+  "en": "Tch...!! Beat you, then fight him? Die!!"
  },
  {
   "id": "AV06_01.13.0773",
@@ -6168,7 +6168,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "このオヤジは強いニオイがする……[nl]だが、その力を使えるだけの意志が見えない……",
-  "en": "This old man smells strong... But he lacks the will to[nl]fight..."
+  "en": "This old man smells strong... But he lacks the will to[nl]use that strength..."
  },
  {
   "id": "AV06_01.16.077c",
@@ -6246,7 +6246,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "これだけは、あなたに伝えたい……[nl]僕は、これからもずっと崑崙の道士です。[nl]…………でも……………………妖怪です……",
-  "en": "There is one thing I want you to know... I will always[nl]be a doshi of Kongrong. ...But... I am a yokai..."
+  "en": "There is one thing I want you to know... I will always[nl]be a doshi of Kongrong. ...But... I am a yokai, too..."
  },
  {
   "id": "AV06_01.16.0b5e",

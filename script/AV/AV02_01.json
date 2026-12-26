@@ -620,7 +620,7 @@
   "box": "say",
   "speaker": "玉鼎真人",
   "jp": "私の名は玉鼎真人。[nl]道士・楊喘は、私の愛する一番弟子だ。[nl]楊喘に手出しする者は私が許さない。",
-  "en": "My name is Gyokutei Shinjin. The doshi Yozen is my[nl]beloved top disciple. I will forgive no one who lays a[nl]hand on him."
+  "en": "My name is Gyokutei Shinjin. The doshi Yozen is my[nl]most beloved disciple and my finest. I will forgive no[nl]one who lays a hand on him."
  },
  {
   "id": "AV02_01.03.088a",
@@ -1074,7 +1074,7 @@
   "box": "say",
   "speaker": "おじさん",
   "jp": "…[02 01000f00]…たぶん[02 01000f00]…いや[02 01000f00]…[02 01000f00]…何でもありません。土行孫さん[02 01000f00]…[02 01000f00]…ですよね！？",
-  "en": "...[02 01000f00]...Maybe it's...[02 01000f00]...no...[02 01000f00]...[02 01000f00]...never mind. That's[nl]Dokoson-san[02 01000f00]...[02 01000f00]...isn't it!?"
+  "en": "...[02 01000f00]Well, I think[02 01000f00]... no[02 01000f00]...[02 01000f00]never mind. That's[nl]Dokoson-san[02 01000f00]...[02 01000f00]isn't it!?"
  },
  {
   "id": "AV02_01.04.0686",
@@ -2369,7 +2369,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "い、いや……[nl]ちょっとメイクが、キツイというか……",
-  "en": "N-No... It's just that your makeup is a little, well,[nl]strong..."
+  "en": "N-No... It's just that your makeup is a little, well,[nl]heavy..."
  },
  {
   "id": "AV02_01.07.10a1",
@@ -2572,7 +2572,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Let's begin, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_01.08.02cb",
@@ -2809,7 +2809,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Let's begin, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_01.08.0d7d",
@@ -3065,7 +3065,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "おねがいします、師匠！！[nl]いつでも開始できます！！",
-  "en": "Please, Teacher!! I am ready to begin at any time!!"
+  "en": "Let's begin, Teacher!! I am ready whenever you are!!"
  },
  {
   "id": "AV02_01.08.17b2",

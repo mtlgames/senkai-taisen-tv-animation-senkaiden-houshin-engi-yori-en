@@ -4474,7 +4474,7 @@
   "box": "say",
   "speaker": "行商人Ｂ",
   "jp": "わけわかんねーよ！　言っただろ！　オレは、[nl]太上老君さまの霊獣のトップブリーダーだ！[nl]文句あるなら、問い合わせてみろ、コラ！",
-  "en": "You're not making any sense! I told you! I was Taijo[nl]Rokun-sama's top spirit beast breeder! Got a problem?[nl]Go ask him, punk!"
+  "en": "You're not making any sense! I told you about Taijo[nl]Rokun-sama! I was his top spirit beast breeder! Got a[nl]problem? Go ask him, punk!"
  },
  {
   "id": "AV01_00.0e.12a5",
@@ -5106,7 +5106,7 @@
   "box": "say",
   "speaker": "春了",
   "jp": "やい、妲己！　陳桐！！[nl]おいらは、おまえたちに殺された春海の息子、[nl]春了だ！！[01][04]よくも父ちゃんを殺したな！！[nl]おいらが仇をとってやる！！",
-  "en": "Hey, you! Dakki! Chinto!! I'm Shunryo, son of Shunkai,[nl]the man you killed!![01][04]How dare you kill my dad!! I'm gonna make you pay[nl]for it!!"
+  "en": "Hey, you! Dakki! Chinto!! I'm Shunryo! Shunkai was[nl]my dad!![01][04]You killed him!! Now I'm gonna make you pay!!"
  },
  {
   "id": "AV01_00.0f.0922",
@@ -5521,7 +5521,7 @@
   "box": "say",
   "speaker": "申公豹",
   "jp": "太公望……私は彼をライバルに決定します。[nl]骨のあるいい道士じゃありませんか。[nl]殺すには惜しい逸材です……",
-  "en": "Taikobo... I hereby declare him my rival. A fine doshi[nl]with real backbone, don't you think? It would be a[nl]shame to kill such a gifted young man..."
+  "en": "Taikobo... I hereby declare him my rival. A fine doshi[nl]with real backbone, don't you think? It would be a[nl]shame to kill a man of such talent..."
  },
  {
   "id": "AV01_00.11.0216",
@@ -6069,7 +6069,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "うむ、敵とはいえ、今は情報が欲しい……",
-  "en": "Hmm, enemy or not, I need information right now..."
+  "en": "Hmm. You may be my enemy, but I need information[nl]right now..."
  },
  {
   "id": "AV01_00.12.0b80",

@@ -3232,7 +3232,7 @@
   "box": "say",
   "speaker": "高友乾",
   "jp": "ぼくらは昔から聞仲さまにとても[nl]かわいがってもらってます。",
-  "en": "Bunchu-sama has always been very good to us, ever[nl]since the old days."
+  "en": "Bunchu-sama has been very good to us for as long as[nl]I can remember."
  },
  {
   "id": "AV05_00.0e.04a6",
@@ -3492,7 +3492,7 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "ほう……敵ながら、その心意気は気に入った。[nl]……名を聞いておこう。",
-  "en": "Hmm... You are my enemy, yet I like your spirit. ...I will[nl]hear your name."
+  "en": "Hmm... You are my enemy, yet I like your spirit. ...What[nl]is your name?"
  },
  {
   "id": "AV05_00.14.0ac7",
@@ -3579,7 +3579,7 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "ほう……敵ながら、その心意気は気に入った。[nl]……名を聞いておこう。",
-  "en": "Hmm... You are my enemy, yet I like your spirit. ...I will[nl]hear your name."
+  "en": "Hmm... You are my enemy, yet I like your spirit. ...What[nl]is your name?"
  },
  {
   "id": "AV05_00.14.10a1",

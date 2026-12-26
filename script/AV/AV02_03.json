@@ -87,7 +87,7 @@
   "box": "say",
   "speaker": "高友乾",
   "jp": "ぼくらは昔から聞仲さまにとても[nl]かわいがってもらってます。",
-  "en": "Bunchu-sama has always been very good to us, ever[nl]since the old days."
+  "en": "Bunchu-sama has been very good to us for as long as[nl]I can remember."
  },
  {
   "id": "AV02_03.01.02c5",
@@ -1913,7 +1913,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "ム、自爆したか！？",
-  "en": "Hm, did he blow himself up!?"
+  "en": "What... Did he just blow himself up!?"
  },
  {
   "id": "AV02_03.05.1235",
@@ -2157,7 +2157,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "ム、自爆したか！？",
-  "en": "Hm, did he blow himself up!?"
+  "en": "What... Did he just blow himself up!?"
  },
  {
   "id": "AV02_03.05.1ca0",
@@ -2521,7 +2521,7 @@
   "box": "say",
   "speaker": "王魔",
   "jp": "勝手に手当てでも何でもするがいい。[nl]だが、その間、私がボーっと待っているという[nl]保証はどこにもないがな……このように……[01][04]行けッ、開天珠！！",
-  "en": "Treat him or do as you please. But there is no[nl]guarantee that I will stand idly by in the meantime...[nl]As you can see...[01][04]Go, Kaitenju!!"
+  "en": "Tend to him if you wish. But I never promised to stand[nl]idly by while you do... Allow me to demonstrate...[01][04]Go, Kaitenju!!"
  },
  {
   "id": "AV02_03.06.0876",
@@ -2782,7 +2782,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "オ、オヤジギャグだ……ま、待ってください！！[nl]もう一度、僕にください！[nl]イゴ、間違えないよう、気をつけますから！",
-  "en": "A-A dad joke... W-Wait, please!! Give me one more try![nl]I'll check for mistakes as I go!"
+  "en": "A-A dad joke... W-Wait, please!! Give me one more try![nl]I'll be more careful as I go!"
  },
  {
   "id": "AV02_03.07.0763",

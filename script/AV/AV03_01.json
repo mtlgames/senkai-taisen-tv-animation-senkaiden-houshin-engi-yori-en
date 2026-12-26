@@ -74,7 +74,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "キサマがカメみたいにノロマだからだ。[nl]母上に何かあったら、キサマを……",
-  "en": "It's because you're slow as a turtle. If anything[nl]happens to Mother, I'll..."
+  "en": "You're slow as a turtle. If anything happens to[nl]Mother, I'll..."
  },
  {
   "id": "AV03_01.01.023a",
@@ -1294,7 +1294,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "風通しがよくなった。[nl]行くぞ。",
-  "en": "Now there's a nice breeze. Let's go."
+  "en": "Better ventilation. Let's go."
  },
  {
   "id": "AV03_01.09.032d",
@@ -1980,7 +1980,7 @@
   "box": "say",
   "speaker": "木澤",
   "jp": "それに、母上は拿澤一人の母上じゃない[nl]んだぜ！！　みんなの母上なんだからさ！！[nl]ダメって言ったって、オレたちも行くもんね！",
-  "en": "Besides, she's not just your mother, Nataku!! She's[nl]mother to all of us!! Say no all you like, we're[nl]coming, too!"
+  "en": "Besides, she's not just your mother, Nataku!! She's our[nl]mother, too!! Say no all you like, we're coming, too!"
  },
  {
   "id": "AV03_01.09.2321",
@@ -2379,7 +2379,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "どうすれば同じだと認める？……これでいいか？",
-  "en": "What will make you believe we're the same? ...Will[nl]this do?"
+  "en": "Still don't believe we're the same? ...Will this do?"
  },
  {
   "id": "AV03_01.0a.0e7f",
@@ -3140,7 +3140,7 @@
   "box": "say",
   "speaker": "マスター",
   "jp": "そういえば、張鳳さまのお屋敷に[nl]学者風の道士さまがいらっしゃるそうだね。",
-  "en": "Come to think of it, I hear there's a scholarly-looking[nl]doshi staying at Choho-sama's mansion."
+  "en": "Come to think of it, I hear there's a scholarly-looking[nl]doshi-sama staying at Choho-sama's mansion."
  },
  {
   "id": "AV03_01.0b.095f",
@@ -3183,7 +3183,7 @@
   "box": "say",
   "speaker": "太乙真人",
   "jp": "よく来たね、拿澤。[nl]まあ、修行をしていきなさい。[nl]どうだ？　弟子思いの師匠だろう？",
-  "en": "So glad you came, Nataku. Do stay and train a while.[nl]Well? Aren't I a teacher who cares for his pupil?"
+  "en": "So glad you came, Nataku. Do stay and train a while.[nl]Well? Isn't your Teacher good to his pupil?"
  },
  {
   "id": "AV03_01.0c.00e4",

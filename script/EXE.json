@@ -183,7 +183,7 @@
   "id": "EXE.000cac",
   "box": "program",
   "jp": "サトルＳＳ　　　　　　　　　　　ここで止める！行かせるかぁ！！",
-  "en": "Satoru SS[n]I'll stop you right here!"
+  "en": "Satoru SS[n]I'll stop you right here![n]You're not getting past me!!"
  },
  {
   "id": "EXE.000cec",
@@ -2577,7 +2577,7 @@
   "id": "EXE.00558c",
   "box": "program",
   "jp": "正解は１．哮天犬でした。[n]楊喘の哮天犬は、れっきとした宝貝。[\\m]戦闘能力も高く、小型化もできて持ち運びにも[n]便利な、一家に１つは欲しい生物系宝貝ですね。",
-  "en": "The answer was 1, Yozen's Kotenken, a bona fide[n]paope. [\\m]Strong, shrinks to carry size: the living paope[n]every home should have!"
+  "en": "The answer was 1, Yozen's Kotenken, a bona fide[n]paope.[\\m]It packs a punch and shrinks for easy carrying![n]A living paope for every home!"
  },
  {
   "id": "EXE.005624",

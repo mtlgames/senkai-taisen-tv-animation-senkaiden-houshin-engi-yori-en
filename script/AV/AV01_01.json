@@ -74,7 +74,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "拿澤という道士に会いたいのだ。相当なツワモノ[nl]だと聞く。少々やんちゃボウズらしいがな……[nl]味方につけて損はないはずだ。[01][04]妲己を倒すにためには、そういう強い仲間が[nl]必要なのだ……妲己は強い……とてつもなく[nl]強い……",
-  "en": "I want to meet a doshi named Nataku. I hear he's a[nl]formidable fighter. A bit of a rascal, it seems... Still, it[nl]couldn't hurt to have him on our side.[01][04]To defeat Dakki, we need strong companions like[nl]that... Dakki is strong... Terribly strong..."
+  "en": "I want to meet a doshi named Nataku. I hear he's a[nl]formidable fighter. A bit of a rascal, it seems... Still, it[nl]couldn't hurt to have him on our side.[01][04]To defeat Dakki, we need friends as strong as he is...[nl]Dakki is strong... Terribly strong..."
  },
  {
   "id": "AV01_01.01.031d",
@@ -1194,7 +1194,7 @@
   "box": "say",
   "speaker": "雑貨屋",
   "jp": "あら、道士さんじゃないの？[nl]どうかしたの？",
-  "en": "Oh, aren't you a doshi-san? Is something wrong?"
+  "en": "Oh, it's you, doshi-san! Is something wrong?"
  },
  {
   "id": "AV01_01.04.0271",
@@ -4261,7 +4261,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "それが、そうもいかんのだ。[nl]人間の世界には都合のいい制度があってのう。[01][04]落し物の拾い主には、拾得物の１割をもらえる[nl]という権利がな。[01][04]つまり、おぬしの命は、もうおぬし１人の[nl]ものではないのだ。[01][04]わしの同意がないと、おぬしは死ぬことすら[nl]許されんのだよ。[nl]そして、わしは当然、死など認めぬ。[01][04]おぬしには、わしと一緒に戦ってもらう。[01][04]それに、今はスープーの命もかかっておる。[nl]こんなにまじめなことはないぞ。",
-  "en": "I'm afraid I can't do that. The human world has a[nl]handy little rule, you see.[01][04]Whoever finds lost property has the right to a tenth[nl]of it.[01][04]In other words, your life no longer belongs to you[nl]alone.[01][04]You're not even allowed to die without my consent.[nl]And I, of course, will never give it.[01][04]You are going to fight at my side.[01][04]Besides, Supu's life is at stake, too. I have never been[nl]more serious."
+  "en": "I'm afraid I can't do that. The human world has a[nl]handy little rule, you see.[01][04]Whoever finds lost property has the right to a tenth[nl]of it.[01][04]In other words, a tenth of your life is mine now.[01][04]You're not even allowed to die without my consent.[nl]And I, of course, will never give it.[01][04]You are going to fight at my side.[01][04]Besides, Supu's life is at stake, too. I have never been[nl]more serious."
  },
  {
   "id": "AV01_01.09.1d72",

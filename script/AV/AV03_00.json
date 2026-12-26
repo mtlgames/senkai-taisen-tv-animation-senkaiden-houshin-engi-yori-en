@@ -3,7 +3,7 @@
   "id": "AV03_00.00.00be",
   "box": "win0f_2",
   "jp": "これが……[nl]こんな化け物が私たちの子供だと……[nl]こんな化け物が……化け物が……！！",
-  "en": "This... This monster is our child...? A monster like this...[nl]A monster... a monster...!!"
+  "en": "This... This monster is our child...? A monster like this...[nl]A monster...!!"
  },
  {
   "id": "AV03_00.00.011e",
@@ -485,7 +485,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "……用事で、人間界に降りてきた。[nl]ついでに、母上にあいさつに来ただけだ。",
-  "en": "...I have business in the human world. I only came to[nl]see you while I'm here, Mother."
+  "en": "...I have business in the human world. I only stopped[nl]by to say goodbye, Mother."
  },
  {
   "id": "AV03_00.03.0589",
@@ -867,7 +867,7 @@
   "box": "say",
   "speaker": "太乙真人",
   "jp": "よく来たね、拿澤。[nl]まあ、修行をしていきなさい。[nl]どうだ？　弟子思いの師匠だろう？",
-  "en": "So glad you came, Nataku. Do stay and train a while.[nl]Well? Aren't I a teacher who cares for his pupil?"
+  "en": "So glad you came, Nataku. Do stay and train a while.[nl]Well? Isn't your Teacher good to his pupil?"
  },
  {
   "id": "AV03_00.05.00e4",
@@ -2368,7 +2368,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "………………[nl]本当にいな……",
-  "en": "...So there really isn't anybo..."
+  "en": "...So nobody's really he..."
  },
  {
   "id": "AV03_00.09.0104",

@@ -4704,7 +4704,7 @@
   "box": "say",
   "speaker": "王天君",
   "jp": "キサマは、オレと同じ世界の住人なんだよ！！[nl]さぁ、こっちへ来いよ、楊喘ーッ！！",
-  "en": "You live in the same world as me!! So come on over[nl]here, Yozen! Yozeeen!!"
+  "en": "You belong in my world!! So come on over here,[nl]Yozeeen!!"
  },
  {
   "id": "AV06_02.1a.0b2c",
@@ -4804,7 +4804,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "やっぱり…オレに……妖怪の……血が！？[nl]だから……聞仲や妲己が……オレを見逃して……[01][04]くそっ！　高友乾の言ったことは……[nl]……本当だったんだな。[01][04]オレは……オレは……！！[01][04]人間でもなく……妖怪でもねぇ……くそっ。[nl]だったらオレの仲間は、味方は……[nl]いったい崑崙と金鰲の…どっちなんだぁ！？",
-  "en": "So it's true... I got... yokai blood... in me!? That's[nl]why... Bunchu and Dakki... let me go...[01][04]No... Everything Koyuken said... was true all along.[01][04]I'm... I'm...!![01][04]I ain't human... and I ain't a yokai... Then who are my[nl]friends!? Who's on my side!? Kongrong or Kingo[nl]Island... WHICH ONE!?"
+  "en": "So it's true... I got... yokai blood... in me!? That's[nl]why... Bunchu and Dakki... let me go...[01][04]Ngh! So what Koyuken said... was true all along.[01][04]I'm... I'm...!![01][04]I ain't human... and I ain't a yokai... Ngh! Then who are[nl]my friends!? Who's on my side!? Kongrong or Kingo[nl]Island... WHICH ONE!?"
  },
  {
   "id": "AV06_02.1a.11cf",
@@ -4864,7 +4864,7 @@
   "box": "say",
   "speaker": "泡天魚",
   "jp": "ぐぅぅ……あぁぁぁ……[nl]ぜ……うぁぁぁぁぁぁぁ！！",
-  "en": "Ngggh... Aaaah... Ze... Uwaaaaaaaah!!"
+  "en": "Ngggh... Aaaah... ...zen... Uwaaaaaaaah!!"
  },
  {
   "id": "AV06_02.1a.1587",
@@ -5443,7 +5443,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "僕が美味しい店を紹介するよ。[nl]では、先へ急ごう。[nl]竜吉公主も太公望師叔たちも心配だ。",
-  "en": "I know a place that makes excellent taiyaki. Now, let[nl]us hurry on. I am worried about Ryukitsu Koshu,[nl]Taikobo Susu and the others."
+  "en": "I can recommend a place that makes excellent taiyaki.[nl]Now, let us hurry on. I am worried about Ryukitsu[nl]Koshu, Taikobo Susu and the others."
  },
  {
   "id": "AV06_02.1c.0a3d",
@@ -5469,7 +5469,7 @@
   "box": "say",
   "speaker": "黄天化",
   "jp": "今までの妖怪とは……格が違うさ！！[nl]マジでヤバイさ……",
-  "en": "This guy's... in a whole other class from the yokai so[nl]far!! We're in real trouble, yeah..."
+  "en": "The other yokai... don't even come close to this guy!![nl]We're in real trouble, yeah..."
  },
  {
   "id": "AV06_02.1c.0b08",

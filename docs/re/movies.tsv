@@ -20,7 +20,7 @@ B01-10	STR/B/01	speech	34.64	40.4	Narrator	瞬く間に紂王を虜にし堕落�
 B01-11	STR/B/01	speech	40.72	43.6	Narrator	恐るべき秘密が隠されていた。	Behind them lay a terrible secret.	
 B01-12	STR/B/01	speech	44.4	46.8	Narrator	そう、妲己の正体は、	For Dakki was, in truth,	
 B01-13	STR/B/01	speech	46.92	51.7	Narrator	仙人界でも屈指の邪悪な妖怪仙人だったのである。	a yokai sennin, one of the most wicked in all the Sennin World.	
-B01-14	STR/B/01	speech	51.96	54.76	Narrator	妲己は紂王を裏で操り、	Dakki ruled King Chu from the shadows,	
+B01-14	STR/B/01	speech	51.96	54.76	Narrator	妲己は紂王を裏で操り、	Dakki controlled King Chu from the shadows,	
 B01-15	STR/B/01	speech	54.76	57.62	Narrator	仲間の妖怪仙人たちを呼び集め、	called her fellow yokai sennin to her side,	
 B01-16	STR/B/01	speech	57.62	60.9	Narrator	人々を思いのままに支配した。	and lorded it over the people as she pleased.	
 B01-17	STR/B/01	speech	61.24	63.96	Narrator	だが、三大仙人の一人、	But one of the Three Great Sennin,	
@@ -104,7 +104,7 @@ B14-n1	STR/B/14	none	0	4.26				no voice: music and effects
 B14-01	STR/B/14	speech	4.26	7.2	Otenkun	俺は仙人界最高のペテン師、	I'm the greatest con man in the whole Sennin World.	
 B14-02	STR/B/14	speech	7.42	10.2	Otenkun	王天君ってんだ。	The name's Otenkun.	
 B14-03	STR/B/14	speech	10.56	12.8	Otenkun	お見知りおき願うぜ、	Remember it,	
-B14-04	STR/B/14	speech	12.98	15.8	Otenkun	崑崙のクソ仙人ども！	you crappy Kongrong sennin!	
+B14-04	STR/B/14	speech	12.98	15.8	Otenkun	崑崙のクソ仙人ども！	you lousy Kongrong sennin!	
 B14-n2	STR/B/14	none	15.8	17.05				no voice: music and effects
 B14-05	STR/B/14	speech	17.06	20.5	Otenkun	この先は俺たち金鰲島の十天君が、	From here on, we Juttenkun of Kingo Island	
 B14-06	STR/B/14	speech	21.1	24.6	Otenkun	てめぇらのお相手をしてやるぜ。	are gonna play with ya.	

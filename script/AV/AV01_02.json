@@ -711,7 +711,7 @@
   "box": "say",
   "speaker": "武吉",
   "jp": "お師匠さま……やっぱりみつかりませんね。[nl]こんなに探してるのに……やっぱり、ゴミと[nl]一緒に捨てられてしまったんでしょうか？[01][04]そんなコトになったら、僕の身代わりになった[nl]四不象も……ああ、もう時間もあまりない。[nl]どうしたらいいんでしょうか？",
-  "en": "Teacher... we're just not finding it, are we? And we've[nl]looked so hard... Maybe it really did get thrown out[nl]with the trash?[01][04]If that's what happened, then Supushan, who took my[nl]place... Oh, we've hardly any time left. What should[nl]we do?"
+  "en": "Teacher... We still haven't found it, even after all that[nl]searching... What if it really did get thrown out with[nl]the trash?[01][04]Then they'll execute Supushan in my place... Oh, we're[nl]almost out of time! What do we do, sir?"
  },
  {
   "id": "AV01_02.03.069f",
@@ -975,7 +975,7 @@
   "box": "say",
   "speaker": "魔礼青",
   "jp": "おい、そこの２人……お前たち、道士だな。[nl]話に聞いていたイメージとは違うが……[nl]例の速達は手に入ったか？",
-  "en": "Hey, you two there... You're doshi, aren't you? You[nl]don't look the way I'd heard... Did you get hold of that[nl]express letter?"
+  "en": "Hey, you two there... You're doshi, aren't you? You[nl]don't quite fit the description I got... Did you get hold[nl]of that express letter?"
  },
  {
   "id": "AV01_02.05.01fb",
@@ -3805,7 +3805,7 @@
   "box": "say",
   "speaker": "魔礼青",
   "jp": "バカなヤツめ……では、俺は行かせてもらう。[nl]そいつらの始末は任せたぞ。",
-  "en": "What an idiot... Well, I'm off. I'll leave you to finish[nl]them off."
+  "en": "What an idiot... Well, I'm out of here. I'll leave you to[nl]finish them off."
  },
  {
   "id": "AV01_02.0d.0f46",

@@ -1949,7 +1949,7 @@
   "box": "say",
   "speaker": "カイ",
   "jp": "だって……楊喘さんは男じゃないか……[nl]……あっ！　もしかして！？",
-  "en": "But... Yozen-san, you're a guy... ...Oh! You don't[nl]mean...!?"
+  "en": "But... Yozen-san, you're a guy... Oh! You don't[nl]mean...!?"
  },
  {
   "id": "AV02_00.05.0d7c",
@@ -2131,7 +2131,7 @@
   "box": "say",
   "speaker": "ギャル",
   "jp": "キャー、カッコイイ道士さま！！[nl]なんでもお話ししてあげたくなっちゃうわ～！[01][04]でもぉ、ヘタなコト言うとパパにしかられるから[nl]アタシ、何にも言えないんですぅ……[nl]ごめんなさい！[01][04]でも、ひとつだけお話しますぅ。[nl]村の女の子は、絶対に夜は出歩かないわ。[nl]だって、怖いんだもん……[01][04]アタシがお話できるのは、ここまでですぅ。[nl]ごめんなさい、道士さま……",
-  "en": "Eeek, what a handsome doshi-sama!! I just wanna tell[nl]you anything and everything![01][04]But, like, if I say something dumb, my daddy'll yell at[nl]me, so I can't tell you anythiiing... Sorry![01][04]But I'll tell you just one thing. The girls in this village[nl]never, ever go out at night. I mean, it's scary...[01][04]That's all I can saaay. Sorry, doshi-sama..."
+  "en": "Eeek, what a handsome doshi-sama!! I just wanna tell[nl]you anything and everything![01][04]But, like, if I say the wrong thing, my daddy'll yell at[nl]me, so I can't tell you anythiiing... Sorry![01][04]But I'll tell you just one thing. The girls in this village[nl]never, ever go out at night. I mean, it's scary...[01][04]That's all I can saaay. Sorry, Doshi-sama..."
  },
  {
   "id": "AV02_00.06.03af",
@@ -2966,7 +2966,7 @@
   "box": "say",
   "speaker": "おじさん",
   "jp": "でな、霊獣さまが出るようになってから、[nl]村ではイロイロと事件や事故が起きたんだが、[nl]あの金持ちだけは幸せになってるんだよ。[01][04]だから、村の人はみんな、あの家に霊獣さまが[nl]住んでるんじゃないか？……とか、呪われてる[nl]とか言ってるんだよ。[01][04]あの家の主に立てついた人の娘が選ばれたり[nl]してるから、あんたも近づかない方がいいよ。",
-  "en": "And see, ever since the spirit beast showed up, there's[nl]been all kinds of trouble and accidents, but that rich[nl]family's doing just fine.[01][04]So everybody in the village says the spirit beast must[nl]be living in that house... or that it's cursed.[01][04]Folks who crossed the master of that house had their[nl]daughters picked, so you'd better not go near it,[nl]either."
+  "en": "And see, ever since the spirit beast showed up, there's[nl]been all kinds of trouble and accidents, but that rich[nl]family's the only one that's better off.[01][04]So everybody in the village says the spirit beast must[nl]be living in that house... or that it's cursed.[01][04]Folks who crossed the master of that house had their[nl]daughters picked, so you'd better not go near it,[nl]either."
  },
  {
   "id": "AV02_00.08.0a9c",
@@ -3709,7 +3709,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "あなたは……本物の霊獣さま……[nl]僕は当たり前のコトをしただけです。[nl]願いごとだなんて…………いや……[01][04]では、ひとつだけ。[nl]奈菜ちゃんの父親の病気を治してください。[nl]そして、この村をこれからも守ってください。",
-  "en": "You are... the real spirit beast... I only did what[nl]anyone should do. I could hardly ask for a wish...[nl]Wait...[01][04]Just one, then. Please cure Nana-chan's father. And[nl]please go on protecting this village."
+  "en": "You are... the real spirit beast... I only did what[nl]anyone should do. I could hardly ask for anything in[nl]return... Wait...[01][04]Just one, then. Please cure Nana-chan's father. And[nl]please go on protecting this village."
  },
  {
   "id": "AV02_00.09.20f9",
@@ -3958,7 +3958,7 @@
   "box": "say",
   "speaker": "楊喘",
   "jp": "あなたは……本物の霊獣さま……[nl]僕は当たり前のコトをしただけです。[nl]願いごとだなんて…………いや……[01][04]では、ひとつだけ。[nl]奈菜ちゃんの父親の病気を治してください。[nl]そして、この村をこれからも守ってください。",
-  "en": "You are... the real spirit beast... I only did what[nl]anyone should do. I could hardly ask for a wish...[nl]Wait...[01][04]Just one, then. Please cure Nana-chan's father. And[nl]please go on protecting this village."
+  "en": "You are... the real spirit beast... I only did what[nl]anyone should do. I could hardly ask for anything in[nl]return... Wait...[01][04]Just one, then. Please cure Nana-chan's father. And[nl]please go on protecting this village."
  },
  {
   "id": "AV02_00.09.2f6e",
@@ -4878,7 +4878,7 @@
   "box": "say",
   "speaker": "行商人Ａ",
   "jp": "そんな……私がウソを言ってるとでも？[nl]太公望さんこそ、はしゃいで、辛いのを[nl]ゴマ化してるんじゃありませんか？",
-  "en": "Come now... Are you saying I'm lying? Perhaps it's[nl]you, Taikobo-san, carrying on like that to hide that[nl]yours is spicy?"
+  "en": "Come now... Are you saying I'm lying? Perhaps you're[nl]making all that fuss to hide the fact that you got the[nl]hot one, Taikobo-san?"
  },
  {
   "id": "AV02_00.0a.19da",

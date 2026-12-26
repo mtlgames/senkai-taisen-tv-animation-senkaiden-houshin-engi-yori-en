@@ -3,7 +3,7 @@
   "id": "AV07_00.00.003e",
   "box": "win0f_0",
   "jp": "[06 050001000400][nl]金鰲島の総攻撃を見事うち破った太公望たちは、[nl]間もなく西岐に到着しようとしていた。[nl]だが、その頃、西岐に異変が起こっていた。",
-  "en": "[06 050001000400][nl]Taikobo and his friends had beaten back the all-out[nl]attack of Kingo Island, and would soon arrive in Seiki.[nl]But at that very moment, something was terribly[nl]wrong there."
+  "en": "[06 050001000400]Taikobo and his friends had beaten back Kingo Island's[nl]all-out attack and would soon arrive in Seiki. But at[nl]that very moment, something was terribly wrong[nl]there."
  },
  {
   "id": "AV07_00.00.00f2",
@@ -1243,7 +1243,7 @@
   "box": "say",
   "speaker": "太公望",
   "jp": "みんな、聞いて欲しい。残る敵は妲己とその姉妹[nl]のみとなった。だが、今回は今まで以上に激しい[nl]戦いとなろう。ゆえに強制はせぬ！[01][04]豊邑城へ乗り込むかどうか、自分で決めてくれ。",
-  "en": "Everyone, hear me out. The only enemies left are[nl]Dakki and her sisters. But this will be a fiercer battle[nl]than any before it. So I force no one![01][04]Decide for yourselves whether you'll storm Hoyu[nl]Castle."
+  "en": "Everyone, hear me out. The only enemies left are[nl]Dakki and her sisters. But this will be a fiercer battle[nl]than any before it. I will force no one![01][04]Decide for yourselves whether you'll storm Hoyu[nl]Castle."
  },
  {
   "id": "AV07_00.04.082d",
@@ -1289,7 +1289,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "妲己は強い。[nl]オレひとりで戦ってもいい。",
-  "en": "Dakki is strong. I will fight her alone if needed."
+  "en": "Dakki is strong. I can take her alone."
  },
  {
   "id": "AV07_00.04.09d7",
@@ -3207,7 +3207,7 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "そこが夢想だというのだ……そのような浅く幼い[nl]思想を持った……おまえに人間界は……人間界は[nl]……渡せぬ……",
-  "en": "That is precisely the delusion I speak of... With such[nl]shallow, childish ideas... I cannot entrust the human[nl]world... the human world to you..."
+  "en": "That is where you delude yourself... Your ideas are[nl]too shallow, too childish... I cannot entrust the human[nl]world... the human world to you..."
  },
  {
   "id": "AV07_00.09.0dd0",
@@ -9559,7 +9559,7 @@
   "box": "say",
   "speaker": "拿澤",
   "jp": "寄って行くか……",
-  "en": "I will stop by..."
+  "en": "Maybe I will stop by..."
  },
  {
   "id": "AV07_00.5d.102b",
@@ -10206,7 +10206,7 @@
   "box": "say",
   "speaker": "聞仲",
   "jp": "しかし、それももう終ったことだ。[nl]そして、私は気づいた。[03 0100f000][04]私が守りたかったのは、殷ではなく、飛虎……[nl]おまえのいるかつての殷だったのだ。",
-  "en": "But that, too, is over now. And at last I[nl]understand.[03 0100f000][04]What I really wanted to protect was... It[nl]was not Yin, Hiko... It was the Yin of old. The Yin[nl]with you in it."
+  "en": "But that, too, is over now. And at last I[nl]understand.[03 0100f000][04]What I really wanted to protect was never[nl]Yin itself, Hiko... It was the Yin of old. The Yin with[nl]you in it."
  },
  {
   "id": "AV07_00.5f.0854",
