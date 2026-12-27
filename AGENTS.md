@@ -14,7 +14,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Skill script from any shell: `python -X utf8 tools/skill.py <script>.py <args>`
 - Warp:     `python -X utf8 tools/debug/regen.py` (every scene + saves + viewer; states in `work/states/`). One scene: `emu.py <cue> --script tools/debug/warp.lua --var "SCENE='av10_003'" --debugger --frames 11600`. Any string in the game's box: `python -X utf8 tools/debug/view.py av10_003 all`. Saves: `tools/debug/save.py`. Never ask the user to play to a scene.
 - Release:  `python -X utf8 tools/release.py --version 1.0 --force` -> `release/*.zip` (build, gates, patch, verify; needs a QA round of this build; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original disc: `rom/Senkai Taisen - TV Animation Senkaiden Houshin Engi yori (Japan).cue` + 2 track .bin files (SLPS-02736; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked files: `work/tree/`, layout `work/layout.xml` (made by the build; never edit in place, the identity test packs it).
